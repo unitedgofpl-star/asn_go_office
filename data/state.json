@@ -8108,50 +8108,142 @@
    },
    "images": [],
    "klip_masuk": []
+  },
+  "11292006": {
+   "id": "11292006",
+   "status": "published",
+   "created": "2026-11-29T20:06+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_promo",
+   "product": "kantor",
+   "content": {
+    "hook": "BUMDes Sering Macet Laporan? Ini Cara Pintar Mengatasinya",
+    "subtitle": "Transformasi digital bikin pertanggungjawaban dana desa lebih transparan dan efisien.",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Audit Internal Berkala",
+      "sub": "Cek buku kas secara rutin tiap minggu.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Digitalisasi Arsip Dokumen",
+      "sub": "Simpan bukti transaksi dalam folder cloud aman.",
+      "icon": "☁️"
+     },
+     {
+      "title": "Standarisasi Format Laporan",
+      "sub": "Gunakan template baku agar mudah dikonsolidasi.",
+      "icon": "📑"
+     },
+     {
+      "title": "Manfaatkan Teknologi",
+      "sub": "Otomasi draf laporan dan surat menyurat desa.",
+      "icon": "🤖"
+     }
+    ],
+    "details": [
+     {
+      "title": "Audit Internal Berkala",
+      "body": "Jangan tunggu akhir tahun untuk cek kas. Lakukan audit internal sederhana setiap minggu agar selisih saldo bisa langsung ditemukan dan diperbaiki. Disiplin catatan adalah kunci utama laporan yang akuntabel.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Digitalisasi Arsip Dokumen",
+      "body": "Foto atau pindai semua bukti fisik transaksi seperti kuitansi dan nota. Simpan di penyimpanan awan agar aman dari risiko kerusakan fisik serta mempermudah pemeriksaan saat ada audit resmi.",
+      "icon": "☁️"
+     },
+     {
+      "title": "Standarisasi Format Laporan",
+      "body": "Gunakan template yang seragam untuk semua unit usaha BUMDes. Format yang konsisten memudahkan perangkat desa atau pendamping desa dalam memverifikasi data dan memastikan semua sesuai regulasi yang berlaku.",
+      "icon": "📑"
+     },
+     {
+      "title": "Manfaatkan Teknologi",
+      "body": "Gunakan perangkat digital untuk menyusun naskah dinas dan laporan secara efektif. Hemat waktu untuk fokus pada pengembangan bisnis desa dan peningkatan pelayanan masyarakat.",
+      "icon": "🤖"
+     }
+    ],
+    "note": "Pastikan selalu merujuk pada regulasi desa terbaru di daerah Anda.",
+    "cta": "Bagikan pengalaman penyusunan laporan BUMDes Anda di kolom komentar!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Sering pusing melihat tumpukan berkas BUMDes yang belum rapi? Laporan pertanggungjawaban yang transparan bukan cuma syarat administratif, tapi bentuk akuntabilitas dalam membangun ekonomi desa.\n\nBanyak perangkat desa masih menggunakan format manual yang memakan waktu lama. Padahal, dengan standarisasi dan pemanfaatan teknologi yang tepat, tugas administratif bisa diselesaikan dengan jauh lebih efisien.\n\nGeser slide di atas untuk menyimak tips lengkapnya! Jangan lupa simpan postingan ini agar tidak lupa, dan bagikan ke grup WhatsApp perangkat desa lainnya. Apa kendala terbesar Sobat Desa saat menyusun laporan BUMDes tahun ini? Tulis di komentar yuk!",
+    "hashtags": [
+     "#ASNDigital",
+     "#PemerintahanDesa",
+     "#BUMDes",
+     "#TransformasiDigital",
+     "#SobatDesa",
+     "#ASNGoDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "CTA dan caption memuat promosi penjualan komersial ('Paket Kantor' seharga Rp149.000) yang kurang etis untuk akun edukasi ASN murni atau berpotensi melanggar ketentuan instansi.",
+      "Terdapat sedikit inkonsistensi kunci pada objek details slide ketiga (menggunakan 'sub' alih-alih 'title')."
+     ],
+     "risk": "sedang"
+    }
+   },
+   "images": [
+    "public/11292006/slide_01.jpg",
+    "public/11292006/slide_02.jpg",
+    "public/11292006/slide_03.jpg",
+    "public/11292006/slide_04.jpg",
+    "public/11292006/slide_05.jpg",
+    "public/11292006/slide_06.jpg",
+    "public/11292006/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-11-30T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgUr4JYjfDe/",
+    "fb": "https://facebook.com/468307299696116_122227219850589464"
+   },
+   "published_at": "2026-11-29T20:08+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels asn",
-   "at": "2026-11-29 18:31"
+   "last": "Draft #11292006 dikirim ke Bos",
+   "at": "2026-11-29 20:07"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Wako Pontianak ajak ASN perkuat kebersamaan melalui HUT ke-5\" (1 sumber, 6 foto)",
-   "at": "2026-11-29 17:01"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-11-29 20:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Brief video Flow #F11291833 dikirim ke Bos",
-   "at": "2026-11-29 18:33"
+   "last": "Draft selesai: \"BUMDes Sering Macet Laporan? Ini Cara Pintar Mengatasinya\"",
+   "at": "2026-11-29 20:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-11-29 17:05"
+   "last": "QC selesai — risiko sedang, 2 catatan",
+   "at": "2026-11-29 20:06"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 6 slide siap",
-   "at": "2026-11-29 17:05"
+   "last": "7 slide gaya navy siap",
+   "at": "2026-11-29 20:06"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11291705 dikirim ke Bos",
-   "at": "2026-11-29 17:06"
+   "last": "Paket TikTok #11292006 dikirim ke Bos",
+   "at": "2026-11-29 20:09"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-11-29 18:31"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-11-29 20:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -8161,6 +8253,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-29 20:09",
+   "agent": "humas",
+   "msg": "Paket TikTok #11292006 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 20:08",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #11292006..."
+  },
+  {
+   "at": "2026-11-29 20:08",
+   "agent": "humas",
+   "msg": "#11292006 → ig, fb"
+  },
+  {
+   "at": "2026-11-29 20:07",
+   "agent": "humas",
+   "msg": "Menerbitkan #11292006 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-29 20:07",
+   "agent": "kepala",
+   "msg": "Draft #11292006 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 20:06",
+   "agent": "desain",
+   "msg": "7 slide gaya navy siap"
+  },
+  {
+   "at": "2026-11-29 20:06",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/berita/grid/kartu..."
+  },
+  {
+   "at": "2026-11-29 20:06",
+   "agent": "qc",
+   "msg": "QC selesai — risiko sedang, 2 catatan"
+  },
+  {
+   "at": "2026-11-29 20:04",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-11-29 20:04",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"BUMDes Sering Macet Laporan? Ini Cara Pintar Mengatasinya\""
+  },
+  {
+   "at": "2026-11-29 20:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2026-11-29 20:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-11-29 20:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-11-29 20:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-11-29 20:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-11-29 20:01",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel desa"
+  },
   {
    "at": "2026-11-29 18:33",
    "agent": "naskah",
@@ -8380,107 +8552,16 @@
    "at": "2026-11-29 15:53",
    "agent": "kepala",
    "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-29 15:43",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-11-29 15:43",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-29 15:33",
-   "agent": "humas",
-   "msg": "Paket TikTok #11291532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11291532..."
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "humas",
-   "msg": "#11291532 dikirim sebagai paket manual (token Meta mati)"
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #11291532 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "kepala",
-   "msg": "Draft #11291532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "desain",
-   "msg": "6 slide gaya navy siap"
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/berita/ceklis/versus..."
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-11-29 15:32",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bongkar Mitos Perencanaan Desa Siskeudes\""
-  },
-  {
-   "at": "2026-11-29 15:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
-  },
-  {
-   "at": "2026-11-29 15:31",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-11-29 15:31",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-11-29 15:31",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 83,
-  "drafts": 113
+  "published": 84,
+  "drafts": 114
  },
- "updated": "2026-11-29T18:33+09:00",
- "cuan_rot": 89,
+ "updated": "2026-11-29T20:09+09:00",
+ "cuan_rot": 90,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "ungu",
-   "cover": "berita",
-   "list": "ceklis",
-   "detail": "chat",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -8689,10 +8770,20 @@
    "pose": "menjelaskan__presentasi",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "ceria",
+   "theme": "navy",
+   "cover": "berita",
+   "list": "grid",
+   "detail": "kartu",
+   "pose": "menjelaskan__tangan_terbuka",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Rekomendasi Tools AI Gratis Biar ASN Kerja Sat-Set",
   "Awas Kebablasan! Ini Etika Pakai AI di Kantor",
   "Penguatan Demokrasi dan Koordinasi Bawaslu Bersama Pemerintah Desa",
   "Bikin surat dinas masih format lama?",
@@ -8731,7 +8822,8 @@
   "Bikin SKP Digital Anti Ribet Pakai AI",
   "Bongkar Mitos Perencanaan Desa Siskeudes",
   "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur",
-  "Memperkuat Solidaritas ASN di HUT ke-55 Korpri"
+  "Memperkuat Solidaritas ASN di HUT ke-55 Korpri",
+  "BUMDes Sering Macet Laporan? Ini Cara Pintar Mengatasinya"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -9111,12 +9203,17 @@
     "did": "F11291833",
     "status": "proses",
     "at": "2026-11-29T18:33+09:00"
+   },
+   "7": {
+    "did": "11292006",
+    "status": "proses",
+    "at": "2026-11-29T20:07+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-29",
-  "dibuat": "2026-11-29T18:33+09:00",
+  "dibuat": "2026-11-29T20:09+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9198,9 +9295,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Soft-selling",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "BUMDes Sering Macet Laporan? Ini Cara Pintar Mengatasinya",
+    "id": "11292006",
+    "status": "terbit",
+    "terbit": "20:08"
    }
   ],
   "manual": [
