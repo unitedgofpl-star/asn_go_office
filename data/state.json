@@ -8007,44 +8007,99 @@
    },
    "published_at": "2026-11-29T15:58+09:00",
    "errors": []
+  },
+  "11291705": {
+   "id": "11291705",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-11-29T17:05+09:00",
+   "pillar": "ASN",
+   "topic": "Wako Pontianak ajak ASN perkuat kebersamaan melalui HUT ke-55 Korpri - ANTARA News Kalimantan Barat",
+   "format": "berita",
+   "content": {
+    "hook": "Memperkuat Solidaritas ASN di HUT ke-55 Korpri",
+    "caption": "Memperkuat Solidaritas ASN di HUT ke-55 Korpri\n\nMemasuki usia ke-55 tahun, Korpri kembali mengingatkan arti penting solidaritas bagi aparatur sipil negara. Wali Kota Pontianak mengajak seluruh pegawai untuk menjadikan peringatan ini lebih dari sekadar seremoni. Tantangan pembangunan daerah seperti kebersihan dan ketertiban umum memerlukan sinergi serta koordinasi lintas sektor. Melalui kegiatan jalan santai, hubungan antar pegawai dapat terjalin lebih erat di luar rutinitas kantor. Semangat kebersamaan ini diharapkan terus dibawa ke dalam lingkungan kerja agar pelayanan kepada masyarakat semakin optimal.\n\n💡 Artinya bagi kita: Kekompakan tim mendukung efektivitas koordinasi kerja untuk mencapai target pelayanan.\n\n📰 Sumber:\n• ANTARA News: https://kalbar.antaranews.com/berita/725287/wako-pontianak-ajak-asn-perkuat-kebersamaan-melalui-hut-ke-55-korpri\n📷 Foto: ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNGODigital",
+     "#Korpri55",
+     "#ASNProfesional",
+     "#PelayananPublik",
+     "#SinergiASN",
+     "#InfoASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Klaim tentang penghargaan yang diraih sepanjang tahun 2026 terpotong dan tidak lengkap di sumber.",
+      "Beberapa kalimat pada poin dan caption terlalu mirip dengan sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Memperkuat Solidaritas ASN di HUT ke-55 Korpri. Wali Kota Pontianak mengajak ASN memperkuat kolaborasi demi meningkatkan kualitas pelayanan publik.",
+     "",
+     "",
+     "",
+     "",
+     " Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/11291705/slide_01.jpg",
+    "public/11291705/slide_02.jpg",
+    "public/11291705/slide_03.jpg",
+    "public/11291705/slide_04.jpg",
+    "public/11291705/slide_05.jpg",
+    "public/11291705/slide_06.jpg"
+   ],
+   "sources": [
+    "https://kalbar.antaranews.com/berita/725287/wako-pontianak-ajak-asn-perkuat-kebersamaan-melalui-hut-ke-55-korpri"
+   ],
+   "scheduled_at": "2026-11-29T17:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgUXECsgNK2/",
+    "fb": "https://facebook.com/468307299696116_122227203110589464"
+   },
+   "published_at": "2026-11-29T17:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Perintah selesai diproses",
-   "at": "2026-11-29 15:57"
+   "last": "Berita #11291705 dikirim ke Bos",
+   "at": "2026-11-29 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-11-29 15:53"
+   "last": "Berita: \"Wako Pontianak ajak ASN perkuat kebersamaan melalui HUT ke-5\" (1 sumber, 6 foto)",
+   "at": "2026-11-29 17:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur\"",
-   "at": "2026-11-29 15:54"
+   "last": "Rangkuman: \"Memperkuat Solidaritas ASN di HUT ke-55 Korpri\"",
+   "at": "2026-11-29 17:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-11-29 15:55"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-11-29 17:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya merah siap",
-   "at": "2026-11-29 15:55"
+   "last": "Berita 6 slide siap",
+   "at": "2026-11-29 17:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11291555 dikirim ke Bos",
-   "at": "2026-11-29 15:59"
+   "last": "Paket TikTok #11291705 dikirim ke Bos",
+   "at": "2026-11-29 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -8060,6 +8115,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-29 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #11291705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 17:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #11291705..."
+  },
+  {
+   "at": "2026-11-29 17:06",
+   "agent": "humas",
+   "msg": "#11291705 → ig, fb"
+  },
+  {
+   "at": "2026-11-29 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #11291705 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-29 17:05",
+   "agent": "kepala",
+   "msg": "Berita #11291705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 17:05",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-11-29 17:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-11-29 17:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-11-29 17:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-11-29 17:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Memperkuat Solidaritas ASN di HUT ke-55 Korpri\""
+  },
+  {
+   "at": "2026-11-29 17:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-11-29 17:01",
+   "agent": "riset",
+   "msg": "Berita: \"Wako Pontianak ajak ASN perkuat kebersamaan melalui HUT ke-5\" (1 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-11-29 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-11-29 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-11-29 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-11-29 15:59",
    "agent": "humas",
@@ -8284,88 +8414,13 @@
    "at": "2026-11-29 12:02",
    "agent": "qc",
    "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-11-29 12:01",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-11-29 12:01",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bikin SKP Digital Anti Ribet Pakai AI\""
-  },
-  {
-   "at": "2026-11-29 12:01",
-   "agent": "naskah",
-   "msg": "Menulis carousel: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Offic"
-  },
-  {
-   "at": "2026-11-29 12:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-11-29 12:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-11-29 12:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-11-29 12:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-11-29 12:01",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-11-29 09:02",
-   "agent": "humas",
-   "msg": "Paket TikTok #11290901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-29 09:02",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11290901..."
-  },
-  {
-   "at": "2026-11-29 09:02",
-   "agent": "humas",
-   "msg": "#11290901 dikirim sebagai paket manual (token Meta mati)"
-  },
-  {
-   "at": "2026-11-29 09:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #11290901 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-29 09:02",
-   "agent": "kepala",
-   "msg": "Reels #11290901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-29 09:02",
-   "agent": "desain",
-   "msg": "Reels 46 detik siap (gaya navy)"
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
   }
  ],
  "stats": {
-  "published": 82,
-  "drafts": 111
+  "published": 83,
+  "drafts": 112
  },
- "updated": "2026-11-29T15:59+09:00",
+ "updated": "2026-11-29T17:06+09:00",
  "cuan_rot": 88,
  "last_followers": 130,
  "style_hist": [
@@ -8591,7 +8646,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin SK Kades dan Perdes masih manual?",
   "Rekomendasi Tools AI Gratis Biar ASN Kerja Sat-Set",
   "Awas Kebablasan! Ini Etika Pakai AI di Kantor",
   "Penguatan Demokrasi dan Koordinasi Bawaslu Bersama Pemerintah Desa",
@@ -8630,7 +8684,8 @@
   "Awas, jangan asal input data kantor ke AI!",
   "Bikin SKP Digital Anti Ribet Pakai AI",
   "Bongkar Mitos Perencanaan Desa Siskeudes",
-  "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur"
+  "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur",
+  "Memperkuat Solidaritas ASN di HUT ke-55 Korpri"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -8686,7 +8741,9 @@
   "januari 2027  579 guru pppk paruh waktu di riau ditargetkan ",
   "guru pppk paruh waktu di karanganyar didata  diusulkan jadi ",
   "pendaftaran cpns 2026 dibuka  prabowo  guru pppk bisa ikut s",
-  "pendaftaran cpns 2026 dibuka hari ini  pemerintah sederhanak"
+  "pendaftaran cpns 2026 dibuka hari ini  pemerintah sederhanak",
+  "menyusuri gang  merajut kebersamaan asn pontianak di hut ke ",
+  "wako pontianak ajak asn perkuat kebersamaan melalui hut ke 5"
  ],
  "slot_log": {
   "2026-11-22": {
@@ -8998,12 +9055,17 @@
     "did": "11291532",
     "status": "proses",
     "at": "2026-11-29T15:32+09:00"
+   },
+   "5": {
+    "did": "11291705",
+    "status": "proses",
+    "at": "2026-11-29T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-29",
-  "dibuat": "2026-11-29T15:59+09:00",
+  "dibuat": "2026-11-29T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9064,9 +9126,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Memperkuat Solidaritas ASN di HUT ke-55 Korpri",
+    "id": "11291705",
+    "status": "terbit",
+    "terbit": "17:06"
    },
    {
     "slot": 6,
@@ -9076,7 +9139,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
