@@ -7926,7 +7926,7 @@
   },
   "11291555": {
    "id": "11291555",
-   "status": "draft",
+   "status": "published",
    "created": "2026-11-29T15:55+09:00",
    "pillar": "Pemerintahan Desa",
    "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
@@ -8000,7 +8000,13 @@
     "public/11291555/slide_05.jpg",
     "public/11291555/slide_06.jpg"
    ],
-   "scheduled_at": "2026-11-29T19:00+09:00"
+   "scheduled_at": "2026-11-29T15:57+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgUPUckjWvq/",
+    "fb": "https://facebook.com/468307299696116_122227197098589464"
+   },
+   "published_at": "2026-11-29T15:58+09:00",
+   "errors": []
   }
  },
  "agents": {
@@ -8008,7 +8014,7 @@
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
    "last": "Perintah selesai diproses",
-   "at": "2026-11-29 15:55"
+   "at": "2026-11-29 15:57"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8037,8 +8043,8 @@
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11291532 dikirim ke Bos",
-   "at": "2026-11-29 15:33"
+   "last": "Paket TikTok #11291555 dikirim ke Bos",
+   "at": "2026-11-29 15:59"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -8054,6 +8060,36 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-29 15:59",
+   "agent": "humas",
+   "msg": "Paket TikTok #11291555 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 15:58",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #11291555..."
+  },
+  {
+   "at": "2026-11-29 15:58",
+   "agent": "humas",
+   "msg": "#11291555 → ig, fb"
+  },
+  {
+   "at": "2026-11-29 15:57",
+   "agent": "humas",
+   "msg": "Menerbitkan #11291555 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-29 15:57",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-29 15:57",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-29 15:55",
    "agent": "kepala",
@@ -8323,43 +8359,13 @@
    "at": "2026-11-29 09:01",
    "agent": "desain",
    "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya navy..."
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Awas, jangan asal input data kantor ke AI!\""
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: etika & keamanan data saat pakai AI di instan"
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 81,
+  "published": 82,
   "drafts": 111
  },
- "updated": "2026-11-29T15:55+09:00",
+ "updated": "2026-11-29T15:59+09:00",
  "cuan_rot": 88,
  "last_followers": 130,
  "style_hist": [
@@ -8997,7 +9003,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-29",
-  "dibuat": "2026-11-29T15:55+09:00",
+  "dibuat": "2026-11-29T15:59+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9085,11 +9091,11 @@
   ],
   "manual": [
    {
-    "jam": "19:00",
+    "jam": "15:58",
     "id": "11291555",
     "jenis": "Carousel",
     "judul": "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur",
-    "status": "menunggu"
+    "status": "terbit"
    }
   ],
   "besok_tanggal": "2026-11-30",
@@ -9183,9 +9189,7 @@
    "hasil": "halaman terbuka tapi harga tidak terbaca"
   }
  },
- "meta": {
-  "token_mati": "2026-11-29T15:32+09:00"
- },
+ "meta": {},
  "flow_lokasi": [
   "Ruang kerja kantor desa dengan tumpukan ",
   "Ruang rapat koordinasi kantor dinas deng",
