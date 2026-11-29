@@ -7929,8 +7929,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #11291532 dikirim ke Bos",
-   "at": "2026-11-29 15:32"
+   "last": "Perintah selesai diproses",
+   "at": "2026-11-29 15:43"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -7976,6 +7976,16 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-29 15:43",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-29 15:43",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-29 15:33",
    "agent": "humas",
@@ -8265,23 +8275,13 @@
    "at": "2026-11-28 20:05",
    "agent": "kepala",
    "msg": "Draft #11282005 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-28 20:05",
-   "agent": "desain",
-   "msg": "6 slide gaya berita siap"
-  },
-  {
-   "at": "2026-11-28 20:05",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/kiri/grid/angka..."
   }
  ],
  "stats": {
   "published": 81,
   "drafts": 110
  },
- "updated": "2026-11-29T15:33+09:00",
+ "updated": "2026-11-29T15:43+09:00",
  "cuan_rot": 87,
  "last_followers": 130,
  "style_hist": [
@@ -8919,7 +8919,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-29",
-  "dibuat": "2026-11-29T15:33+09:00",
+  "dibuat": "2026-11-29T15:43+09:00",
   "hari_ini": [
    {
     "slot": 0,
