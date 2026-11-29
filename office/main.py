@@ -40,6 +40,9 @@ Perintah untuk Bos:
 /produk — daftar produk lynk.id
 /harga — lihat & ubah harga paket (CTA ikut berubah)
 /sudah [id] — tandai paket manual sudah diposting
+/lengkapi [id] — tambah slide penjelasan yang kurang
+/cek — cek kesehatan bot, token Meta & Instagram
+/kantor — buka kantor virtual 3D
 /laporan — laporan performa
 /jadwal — jadwal posting hari ini (/jadwal besok)
 /status — apa yang sedang dikerjakan karyawan
@@ -320,6 +323,24 @@ def preview(cfg, state, did):
 
 
 # ------------------------------------------------------------------ perintah
+MENU_V = 3
+
+
+def pasang_menu(state):
+    """Daftarkan semua perintah ke tombol Menu Telegram (sekali per versi)."""
+    if state.d.get("menu_v") == MENU_V:
+        return
+    cmds = []
+    for ln in HELP.splitlines():
+        m = re.match(r"^/(\w+)\s*(?:\[[^\]]*\]\s*|\S*\|\S*\s*)*—\s*(.+)$", ln.strip())
+        if m:
+            cmds.append({"command": m.group(1), "description": m.group(2)[:60]})
+    r = telegram.raw("setMyCommands", {"commands": json.dumps(cmds)})
+    if r.get("ok"):
+        state.d["menu_v"] = MENU_V
+        print(f"Menu Telegram dipasang: {len(cmds)} perintah")
+
+
 def handle_command(cfg, state, text):
     parts = text.strip().split(maxsplit=2)
     cmd = parts[0].split("@")[0].lower()
@@ -327,7 +348,11 @@ def handle_command(cfg, state, text):
     rest = parts[2] if len(parts) > 2 else ""
     drafts = state.d["drafts"]
 
-    if cmd in ("/start", "/bantuan", "/help"):
+    try:
+        pasang_menu(state)
+    except Exception as e:
+        print("pasang menu gagal:", e)
+    if cmd in ("/start", "/bantuan", "/help", "/menu"):
         telegram.send(HELP)
     elif cmd == "/buat":
         ack("👷 Siap Bos! Tim mulai produksi carousel... (± 1–2 menit)")
@@ -386,6 +411,14 @@ def handle_command(cfg, state, text):
     elif cmd == "/produk":
         rows = [f"• <code>{p['id']}</code> — {esc(p['name'])} ({p['price']})\n  {p['url']}" for p in cfg.get("products", [])]
         telegram.send("🛒 <b>Produk lynk.id</b>\n" + "\n".join(rows))
+    elif cmd == "/cek":
+        ack("🩺 Kaka Yohanes memeriksa kesehatan kantor...")
+        from . import diagnosa
+        diagnosa.run(cfg, state)
+    elif cmd == "/kantor":
+        repo = os.environ.get("GITHUB_REPOSITORY", "unitedgofpl-star/asn_go_office")
+        o, r = repo.split("/")
+        telegram.send(f"🏢 Kantor virtual 3D (live):\nhttps://{o}.github.io/{r}/")
     elif cmd == "/lengkapi":
         d = drafts.get(arg)
         if not d or d.get("type", "carousel") != "carousel" or not d["content"].get("items"):

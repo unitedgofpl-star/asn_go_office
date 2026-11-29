@@ -37,6 +37,8 @@ Perintah untuk Bos:
 /sudah [id] — tandai paket manual sudah diposting
 /flow [promo|edukasi] [topik] — brief video Google Flow
 /jadi [id] — rakit video Flow dari klip yang dikirim
+/lengkapi [id] — tambah slide penjelasan yang kurang
+/cek — cek kesehatan bot, token Meta & Instagram
 /laporan — laporan performa
 /jadwal — jadwal posting hari ini (/jadwal besok)
 /status — apa yang sedang dikerjakan karyawan
@@ -48,6 +50,8 @@ Atau ketik topik bebas, mis. "cara cepat bikin SK Kepala Desa".`;
 const SLOW = {
   "/flow": "🎬 Kaka Selfina menulis brief video Google Flow... (±1 menit)",
   "/jadi": "🛠 Kaka Elisa merakit video Flow... (±2–3 menit)",
+  "/cek": "🩺 Kaka Yohanes memeriksa kesehatan kantor, token Meta & Instagram (±1 menit).",
+  "/lengkapi": "🛠 Kaka Elisa melengkapi slide penjelasan (±2 menit).",
   "/buat": "👷 Siap Bos! Kaka Maria, Kaka Selfina, Kaka Agus & Kaka Elisa mulai bekerja. Pratinjau carousel dikirim ±2–3 menit lagi.",
   "/reels": "🎬 Tim membuat video Reels: naskah, desain, animasi. Pratinjau ±3–4 menit lagi.",
   "/berita": "📰 Kaka Maria memantau berita terkini dari media tepercaya, Kaka Selfina merangkum. Pratinjau ±3 menit lagi.",

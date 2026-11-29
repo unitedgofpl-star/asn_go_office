@@ -9,7 +9,7 @@ TIPE = {"carousel": "Carousel", "berita": "Berita Terkini", "reels": "Reels"}
 FMT = {"carousel_tutorial": "Tutorial", "carousel_listicle": "Listicle", "carousel_prompt": "Contekan Prompt",
        "carousel_mitos": "Mitos vs Fakta", "carousel_promo": "Soft-selling"}
 IKON = {"terbit": "✅", "menunggu": "⏸", "proses": "🔄", "gagal": "⚠️", "manual": "📦", "terlewat": "❌", "akan": "🕒", "berikutnya": "⏭"}
-LABEL = {"terbit": "Terbit", "menunggu": "Menunggu persetujuan", "proses": "Sedang diproses", "gagal": "Gagal",
+LABEL = {"terbit": "Terbit", "menunggu": "Menunggu persetujuan", "proses": "Sedang diproses", "gagal": "Gagal", "manual": "Paket manual (posting dari HP)",
          "terlewat": "Tidak jalan (pemicu jadwal telat/mati)", "akan": "Terjadwal", "berikutnya": "Berikutnya"}
 TOLERANSI_MENIT = 45  # cron GitHub kadang telat; selama ini dianggap "sedang diproses"
 
@@ -127,17 +127,17 @@ def teks(cfg, state, besok=False):
     lines = [f"📅 <b>Jadwal posting {'besok' if besok else 'hari ini'}</b>\n{tgl(day)} • jam WIT\n"]
     for r in rs:
         st = r["status"]
-        ln = f"{IKON[st]} <b>{r['jam']}</b> {e(r['jenis'])} • {e(r['pilar'])}"
+        ln = f"{IKON.get(st, '•')} <b>{r['jam']}</b> {e(r['jenis'])} • {e(r['pilar'])}"
         if r.get("judul"):
             ln += f"\n      “{e(r['judul'][:70])}”"
         if st not in ("akan",):
-            ln += f"\n      <i>{LABEL[st]}{(' ' + r['terbit']) if r.get('terbit') else ''}</i>" + (f" #{r['id']}" if r.get("id") else "")
+            ln += f"\n      <i>{LABEL.get(st, st)}{(' ' + r['terbit']) if r.get('terbit') else ''}</i>" + (f" #{r['id']}" if r.get("id") else "")
         lines.append(ln)
     if not besok:
         man = manual(state, day, rs)
         if man:
             lines.append("\n✍️ <b>Konten manual hari ini</b>")
-            lines += [f"{IKON[m['status']]} {m['jam']} {e(m['jenis'])} #{m['id']} — {e(m['judul'][:60])}" for m in man]
+            lines += [f"{IKON.get(m['status'], '•')} {m['jam']} {e(m['jenis'])} #{m['id']} — {e(m['judul'][:60])}" for m in man]
         done = sum(r["status"] == "terbit" for r in rs) + sum(m["status"] == "terbit" for m in man)
         nxt = next((r for r in rs if r["status"] == "berikutnya"), None)
         lines.append(f"\n📊 Terbit hari ini: <b>{done}</b> • Terjadwal: {len(rs)} slot")
