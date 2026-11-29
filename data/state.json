@@ -8062,14 +8062,60 @@
    },
    "published_at": "2026-11-29T17:06+09:00",
    "errors": []
+  },
+  "F11291833": {
+   "id": "F11291833",
+   "type": "flow",
+   "status": "menunggu_video",
+   "created": "2026-11-29T18:33+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "keamanan data & tanda tangan elektronik (TTE/BSrE)",
+   "format": "flow_edukasi",
+   "product": "naskah",
+   "promo": false,
+   "slot_jam": "18:30",
+   "content": {
+    "hook": "Aman Pakai TTE Resmi Pemerintah",
+    "caption": "Halo Rekan ASN & Sobat Desa!\n\nDi era digital sekarang, keamanan dokumen kedinasan itu nomor satu. Jangan sampai tanda tangan digital kita disalahgunakan atau pakai aplikasi abal-abal yang tidak jelas keamanannya.\n\nPastikan selalu menggunakan Tanda Tangan Elektronik resmi dari BSrE untuk setiap persuratan dinas maupun desa. Selain sah secara hukum, data pekerjaan kita juga jadi jauh lebih terlindungi.\n\nPunya pengalaman seputar TTE atau kendala teknis di kantor? Coba tulis di kolom komentar ya!\n\nJangan lupa simpan video ini dan follow @asn_go_digitals untuk trik digital kantor lainnya.",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#SobatDesa",
+     "#TandaTanganElektronik",
+     "#BSrE",
+     "#KeamananData",
+     "#ASNMelekDigital"
+    ],
+    "konsep": "Cicilia membagikan tips penting menjaga keamanan data kantor dengan TTE sah.",
+    "lokasi": "Ruang arsip dokumen kantor kecamatan yang rapi",
+    "klip": [
+     {
+      "adegan": "Medium close up of Cicilia standing near a filing cabinet in an archive room, smiling and holding a smartphone, camera slowly zooming in.",
+      "dialog": "Halo Rekan ASN & Sobat Desa! Dokumen penting rawan bocor kalau asal pakai [tanda tangan] sembarangan lho.",
+      "teks": "Awas Dokumen Bocor!",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. Medium close up of Cicilia standing near a filing cabinet in an archive room, smiling and holding a smartphone, camera slowly zooming in. She says in Indonesian: \"Halo Rekan ASN & Sobat Desa! Dokumen penting rawan bocor kalau asal pakai tanda tangan sembarangan lho.\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     },
+     {
+      "adegan": "Over the shoulder shot of Cicilia at a wooden desk, tapping her smartphone screen to open a digital signature app, camera panning slightly.",
+      "dialog": "Makanya yuk beralih ke TTE tersertifikasi BSrE supaya [keamanan data] instansi kita makin [terjaga] aman.",
+      "teks": "Gunakan TTE Resmi!",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. Over the shoulder shot of Cicilia at a wooden desk, tapping her smartphone screen to open a digital signature app, camera panning slightly. She says in Indonesian: \"Makanya yuk beralih ke TTE tersertifikasi BSrE supaya keamanan data instansi kita makin terjaga aman.\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [],
+   "klip_masuk": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Perintah selesai diproses",
-   "at": "2026-11-29 18:06"
+   "last": "Jadwal 18:30 WIT: reels asn",
+   "at": "2026-11-29 18:31"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8080,8 +8126,8 @@
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Memperkuat Solidaritas ASN di HUT ke-55 Korpri\"",
-   "at": "2026-11-29 17:03"
+   "last": "Brief video Flow #F11291833 dikirim ke Bos",
+   "at": "2026-11-29 18:33"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -8104,8 +8150,8 @@
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-11-29 15:53"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-11-29 18:31"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -8115,6 +8161,26 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-29 18:33",
+   "agent": "naskah",
+   "msg": "Brief video Flow #F11291833 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 18:31",
+   "agent": "naskah",
+   "msg": "Menulis brief video Flow: keamanan data & tanda tangan elektronik (TTE/"
+  },
+  {
+   "at": "2026-11-29 18:31",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-11-29 18:31",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels asn"
+  },
   {
    "at": "2026-11-29 18:06",
    "agent": "kepala",
@@ -8394,34 +8460,14 @@
    "at": "2026-11-29 15:31",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-11-29 15:31",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-11-29 15:31",
-   "agent": "kepala",
-   "msg": "Jadwal 15:30 WIT: carousel desa"
-  },
-  {
-   "at": "2026-11-29 12:03",
-   "agent": "humas",
-   "msg": "Paket TikTok #11291202 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-29 12:02",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11291202..."
   }
  ],
  "stats": {
   "published": 83,
-  "drafts": 112
+  "drafts": 113
  },
- "updated": "2026-11-29T18:06+09:00",
- "cuan_rot": 88,
+ "updated": "2026-11-29T18:33+09:00",
+ "cuan_rot": 89,
  "last_followers": 130,
  "style_hist": [
   {
@@ -9060,12 +9106,17 @@
     "did": "11291705",
     "status": "proses",
     "at": "2026-11-29T17:05+09:00"
+   },
+   "6": {
+    "did": "F11291833",
+    "status": "proses",
+    "at": "2026-11-29T18:33+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-29",
-  "dibuat": "2026-11-29T18:06+09:00",
+  "dibuat": "2026-11-29T18:33+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9137,9 +9188,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Aman Pakai TTE Resmi Pemerintah",
+    "id": "F11291833",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -9149,7 +9200,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
   "manual": [
@@ -9257,6 +9308,7 @@
   "Ruang kerja kantor desa dengan tumpukan ",
   "Ruang rapat koordinasi kantor dinas deng",
   "Ruang pelayanan publik kantor kecamatan ",
-  "Teras balai desa saat jam istirahat sian"
+  "Teras balai desa saat jam istirahat sian",
+  "Ruang arsip dokumen kantor kecamatan yan"
  ]
 }
