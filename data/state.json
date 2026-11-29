@@ -7923,6 +7923,84 @@
     "IG: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "FB: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
    ]
+  },
+  "11291555": {
+   "id": "11291555",
+   "status": "draft",
+   "created": "2026-11-29T15:55+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_promo",
+   "product": "kantor",
+   "content": {
+    "hook": "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur",
+    "subtitle": "Trik praktis susun laporan BUMDes dan Dana Desa kilat",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Kumpulkan Data Rinci",
+      "sub": "Pastikan nota dan kuitansi lengkap",
+      "icon": "📄"
+     },
+     {
+      "title": "Gunakan Format Baku",
+      "sub": "Sesuaikan dengan Permendagri dan aturan daerah",
+      "icon": "📊"
+     },
+     {
+      "title": "Manfaatkan Bantuan AI",
+      "sub": "Percepat penulisan narasi laporan resmi",
+      "icon": "⚡"
+     }
+    ],
+    "details": [
+     {
+      "title": "Kumpulkan Data Rinci",
+      "body": "Halo Rekan ASN & Sobat Desa! Langkah awal paling krusial adalah memastikan semua bukti transaksi, nota, dan laporan unit BUMDes sudah terkumpul rapi agar tidak repot mencarinya menjelang tenggat waktu.",
+      "icon": "📄"
+     },
+     {
+      "title": "Gunakan Format Baku",
+      "sub": "",
+      "body": "Selalu acu pada regulasi yang berlaku, seperti Permendagri terkait pengelolaan keuangan desa dan tata naskah dinas. Jangan lupa sesuaikan dengan pedoman terbaru dari pemerintah kabupaten setempat agar laporan sah secara administratif.",
+      "icon": "📊"
+     },
+     {
+      "title": "Manfaatkan Bantuan AI",
+      "sub": "",
+      "body": "Gunakan teknologi AI secara bijak untuk merangkum draf dokumen kantor dengan cepat. Pastikan untuk tetap menjaga kerahasiaan data instansi dan melakukan verifikasi manual secara teliti.",
+      "icon": "⚡"
+     }
+    ],
+    "note": "Cek selalu regulasi terbaru dan pedoman teknis di instansi masing-masing.",
+    "cta": "Ketik mau di kolom komentar atau cek tautan di bio kami!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Menyusun laporan pertanggungjawaban Dana Desa dan BUMDes sering kali membuat kita harus lembur di kantor. Padahal, jika tahu trik dan langkah praktisnya, pekerjaan ini bisa beres lebih cepat.\n\nMulai dari merapikan data fisik hingga memanfaatkan alat bantu digital secara bijak, yuk simak tips di atas supaya tugas administratif kantor makin lancar!\n\nSimpan postingan ini dan bagikan ke rekan kerja atau perangkat desa lainnya ya. Punya pengalaman seru seputar pelaporan desa? Yuk tulis di kolom komentar!\n\n#asn #perangkatdesa #danadesa #bumdes #pemerintahandesa #digitalisasi",
+    "hashtags": [
+     "#asn",
+     "#perangkatdesa",
+     "#danadesa",
+     "#bumdes",
+     "#pemerintahandesa",
+     "#digitalisasi"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki typo 'Selaluacu' menjadi 'Selalu acu' pada slide detail kedua.",
+      "Memastikan penggunaan AI untuk dokumen resmi tetap memperhatikan aspek kerahasiaan data (keamanan data instansi).",
+      "Menyesuaikan panjang teks agar tetap ringkas dan sesuai kaidah EYD."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/11291555/slide_01.jpg",
+    "public/11291555/slide_02.jpg",
+    "public/11291555/slide_03.jpg",
+    "public/11291555/slide_04.jpg",
+    "public/11291555/slide_05.jpg",
+    "public/11291555/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-11-29T19:00+09:00"
   }
  },
  "agents": {
@@ -7930,31 +8008,31 @@
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
    "last": "Perintah selesai diproses",
-   "at": "2026-11-29 15:43"
+   "at": "2026-11-29 15:55"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-11-29 15:31"
+   "at": "2026-11-29 15:53"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bongkar Mitos Perencanaan Desa Siskeudes\"",
-   "at": "2026-11-29 15:32"
+   "last": "Draft selesai: \"Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur\"",
+   "at": "2026-11-29 15:54"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-11-29 15:32"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-11-29 15:55"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2026-11-29 15:32"
+   "last": "6 slide gaya merah siap",
+   "at": "2026-11-29 15:55"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
@@ -7965,8 +8043,8 @@
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-11-29 15:31"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-11-29 15:53"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -7976,6 +8054,71 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-29 15:55",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-29 15:55",
+   "agent": "kepala",
+   "msg": "Draft #11291555 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 15:55",
+   "agent": "desain",
+   "msg": "6 slide gaya merah siap"
+  },
+  {
+   "at": "2026-11-29 15:55",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/kiri/kartu/chat..."
+  },
+  {
+   "at": "2026-11-29 15:55",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-11-29 15:54",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-11-29 15:54",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur\""
+  },
+  {
+   "at": "2026-11-29 15:53",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2026-11-29 15:53",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-11-29 15:53",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-11-29 15:53",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-11-29 15:53",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-11-29 15:53",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-29 15:43",
    "agent": "kepala",
@@ -8210,92 +8353,16 @@
    "at": "2026-11-29 09:01",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-11-29 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-11-28 21:33",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-11-28 21:33",
-   "agent": "analis",
-   "msg": "Gagal ambil data: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
-  },
-  {
-   "at": "2026-11-28 21:33",
-   "agent": "analis",
-   "msg": "Menarik data performa Instagram..."
-  },
-  {
-   "at": "2026-11-28 21:33",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-28 21:30",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-11-28 21:30",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-28 20:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #11282005 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-28 20:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11282005..."
-  },
-  {
-   "at": "2026-11-28 20:05",
-   "agent": "humas",
-   "msg": "#11282005 dikirim sebagai paket manual (token Meta mati)"
-  },
-  {
-   "at": "2026-11-28 20:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #11282005 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-28 20:05",
-   "agent": "kepala",
-   "msg": "Draft #11282005 dikirim ke Bos"
   }
  ],
  "stats": {
   "published": 81,
-  "drafts": 110
+  "drafts": 111
  },
- "updated": "2026-11-29T15:43+09:00",
- "cuan_rot": 87,
+ "updated": "2026-11-29T15:55+09:00",
+ "cuan_rot": 88,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "kertas",
-   "cover": "kiri",
-   "list": "timeline",
-   "detail": "kartu",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -8504,10 +8571,20 @@
    "pose": "terkejut__tangan_di_pipi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "merah",
+   "cover": "kiri",
+   "list": "kartu",
+   "detail": "chat",
+   "pose": "menjelaskan__presentasi",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Awas! Data kantor bocor karena AI?",
   "Bikin SK Kades dan Perdes masih manual?",
   "Rekomendasi Tools AI Gratis Biar ASN Kerja Sat-Set",
   "Awas Kebablasan! Ini Etika Pakai AI di Kantor",
@@ -8546,7 +8623,8 @@
   "Cara Cepat Pakai AI Bereskan Tugas Kantor",
   "Awas, jangan asal input data kantor ke AI!",
   "Bikin SKP Digital Anti Ribet Pakai AI",
-  "Bongkar Mitos Perencanaan Desa Siskeudes"
+  "Bongkar Mitos Perencanaan Desa Siskeudes",
+  "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -8919,7 +8997,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-29",
-  "dibuat": "2026-11-29T15:43+09:00",
+  "dibuat": "2026-11-29T15:55+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9005,7 +9083,15 @@
     "status": "akan"
    }
   ],
-  "manual": [],
+  "manual": [
+   {
+    "jam": "19:00",
+    "id": "11291555",
+    "jenis": "Carousel",
+    "judul": "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur",
+    "status": "menunggu"
+   }
+  ],
   "besok_tanggal": "2026-11-30",
   "besok": [
    {
