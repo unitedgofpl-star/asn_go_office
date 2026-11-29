@@ -7752,50 +7752,136 @@
     "IG: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "FB: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
    ]
+  },
+  "11291202": {
+   "id": "11291202",
+   "status": "manual",
+   "created": "2026-11-29T12:02+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Office",
+   "format": "carousel_prompt",
+   "product": "kantor",
+   "content": {
+    "hook": "Bikin SKP Digital Anti Ribet Pakai AI",
+    "subtitle": "Contekan prompt kilat untuk selesaikan e-Kinerja tanpa stres.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Susun RHK SKP",
+      "sub": "Bikin Rencana Hasil Kerja otomatis.",
+      "icon": "📝"
+     },
+     {
+      "title": "Uraian Bukti Dukung",
+      "sub": "Rinci laporan kinerja tanpa bingung.",
+      "icon": "📊"
+     },
+     {
+      "title": "Evaluasi Kinerja ASN",
+      "sub": "Draft narasi capaian kerja kilat.",
+      "icon": "✨"
+     }
+    ],
+    "details": [
+     {
+      "title": "Susun RHK SKP",
+      "sub": "",
+      "icon": "📝",
+      "body": "Halo Rekan ASN & Sobat Desa! Salin prompt ini ke AI: 'Bertindaklah sebagai Ahli SDM ASN. Buat draf Rencana Hasil Kerja (RHK) untuk jabatan umum berdasarkan orientasi hasil organisasi. Sesuaikan dengan kaidah e-Kinerja MyASN tanpa memasukkan data rahasia instansi.'"
+     },
+     {
+      "title": "Uraian Bukti Dukung",
+      "sub": "",
+      "icon": "📊",
+      "body": "Biar laporan makin mantap, gunakan prompt ini: 'Bantu saya merinci uraian kegiatan dan bukti dukung untuk laporan tugas umum. Ubah menjadi kalimat formal khas laporan kedinasan yang rapi dan profesional.'"
+     },
+     {
+      "title": "Evaluasi Kinerja ASN",
+      "sub": "",
+      "icon": "✨",
+      "body": "Mau cepat rekap capaian? Coba prompt ini: 'Buat draf narasi evaluasi capaian kinerja periodik untuk pengisian MyASN. Fokus pada efisiensi layanan, ketepatan waktu, dan kontribusi nyata secara objektif.'"
+     }
+    ],
+    "note": "Wajib menjaga kerahasiaan data jabatan dan instansi. Sesuaikan hasil AI dengan kondisi riil serta aturan yang berlaku.",
+    "cta": "SIMPAN postingan ini dan BAGIKAN ke rekan kerja Anda!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Musim pengisian e-Kinerja dan SKP digital sering bikin kepala pusing ya? Tenang, Kaka Agus punya contekan prompt AI siap salin yang bakal bantu merangkai bahasa administrasi MyASN dengan lebih cepat.\n\nPernah coba pakai AI untuk urusan SKP? Tulis pengalaman Rekan ASN di kolom komentar ya!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — Paket Kantor — Rp149.000 (10 perangkat). Cek link di bio 👉 https://lynk.id/asngodigital",
+    "hashtags": [
+     "#ASNGodigital",
+     "#SKPDigital",
+     "#MyASN",
+     "#SIASN",
+     "#KinerjaASN",
+     "#DigitalisasiASN",
+     "#PemerintahanDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Memastikan instruksi penggunaan AI tetap mematuhi etika kerahasiaan data instansi dengan tidak memasukkan data jabatan atau informasi rahasia ke dalam platform AI publik.",
+      "Memperbaiki beberapa kata agar sesuai kaidah EYD.",
+      "Memastikan panjang teks per slide di bawah 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/11291202/slide_01.jpg",
+    "public/11291202/slide_02.jpg",
+    "public/11291202/slide_03.jpg",
+    "public/11291202/slide_04.jpg",
+    "public/11291202/slide_05.jpg",
+    "public/11291202/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-11-29T19:00+09:00",
+   "published": {},
+   "published_at": "2026-11-29T12:02+09:00",
+   "errors": [
+    "IG: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "FB: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+   ]
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #11290901 dikirim ke Bos",
-   "at": "2026-11-29 09:02"
+   "last": "Draft #11291202 dikirim ke Bos",
+   "at": "2026-11-29 12:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-11-29 09:01"
+   "at": "2026-11-29 12:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Awas, jangan asal input data kantor ke AI!\"",
-   "at": "2026-11-29 09:01"
+   "last": "Draft selesai: \"Bikin SKP Digital Anti Ribet Pakai AI\"",
+   "at": "2026-11-29 12:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
    "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-11-28 20:05"
+   "at": "2026-11-29 12:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 46 detik siap (gaya navy)",
-   "at": "2026-11-29 09:02"
+   "last": "6 slide gaya merah siap",
+   "at": "2026-11-29 12:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11290901 dikirim ke Bos",
-   "at": "2026-11-29 09:02"
+   "last": "Paket TikTok #11291202 dikirim ke Bos",
+   "at": "2026-11-29 12:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-11-29 09:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-11-29 12:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -7805,6 +7891,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-29 12:03",
+   "agent": "humas",
+   "msg": "Paket TikTok #11291202 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 12:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #11291202..."
+  },
+  {
+   "at": "2026-11-29 12:02",
+   "agent": "humas",
+   "msg": "#11291202 dikirim sebagai paket manual (token Meta mati)"
+  },
+  {
+   "at": "2026-11-29 12:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #11291202 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-29 12:02",
+   "agent": "kepala",
+   "msg": "Draft #11291202 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 12:02",
+   "agent": "desain",
+   "msg": "6 slide gaya merah siap"
+  },
+  {
+   "at": "2026-11-29 12:02",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/potret/grid/chat..."
+  },
+  {
+   "at": "2026-11-29 12:02",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-11-29 12:01",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-11-29 12:01",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bikin SKP Digital Anti Ribet Pakai AI\""
+  },
+  {
+   "at": "2026-11-29 12:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Offic"
+  },
+  {
+   "at": "2026-11-29 12:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-11-29 12:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-11-29 12:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-11-29 12:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-11-29 12:01",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel asn"
+  },
   {
    "at": "2026-11-29 09:02",
    "agent": "humas",
@@ -8024,107 +8190,16 @@
    "at": "2026-11-28 17:12",
    "agent": "kepala",
    "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-28 17:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #11281704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-28 17:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11281704..."
-  },
-  {
-   "at": "2026-11-28 17:04",
-   "agent": "humas",
-   "msg": "#11281704 dikirim sebagai paket manual (token Meta mati)"
-  },
-  {
-   "at": "2026-11-28 17:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #11281704 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-28 17:04",
-   "agent": "kepala",
-   "msg": "Berita #11281704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-28 17:04",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-11-28 17:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-11-28 17:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-11-28 17:02",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-11-28 17:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Seleksi CPNS 2026 Resmi Dibuka dengan Persyaratan Lebih Ringkas\""
-  },
-  {
-   "at": "2026-11-28 17:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-11-28 17:02",
-   "agent": "riset",
-   "msg": "Berita: \"Pendaftaran CPNS 2026 Dibuka Hari Ini, Pemerintah Sederhanak\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-11-28 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-11-28 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-11-28 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-11-28 15:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #11281533 dikirim ke Bos"
   }
  ],
  "stats": {
   "published": 81,
-  "drafts": 108
+  "drafts": 109
  },
- "updated": "2026-11-29T09:02+09:00",
- "cuan_rot": 85,
+ "updated": "2026-11-29T12:03+09:00",
+ "cuan_rot": 86,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "merah",
-   "cover": "kiri",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -8333,10 +8408,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Bikin SK Kades dan Perdes Masih Manual?",
   "Trik Produktivitas ASN: Kerja Sat-Set Tanpa Lembur",
   "Awas! Data kantor bocor karena AI?",
   "Bikin SK Kades dan Perdes masih manual?",
@@ -8375,7 +8460,8 @@
   "Bikin Surat dan Notulen Kilat Pakai AI",
   "Seleksi CPNS 2026 Resmi Dibuka dengan Persyaratan Lebih Ringkas",
   "Cara Cepat Pakai AI Bereskan Tugas Kantor",
-  "Awas, jangan asal input data kantor ke AI!"
+  "Awas, jangan asal input data kantor ke AI!",
+  "Bikin SKP Digital Anti Ribet Pakai AI"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -8733,12 +8819,17 @@
     "did": "11290901",
     "status": "proses",
     "at": "2026-11-29T09:02+09:00"
+   },
+   "3": {
+    "did": "11291202",
+    "status": "proses",
+    "at": "2026-11-29T12:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-29",
-  "dibuat": "2026-11-29T09:02+09:00",
+  "dibuat": "2026-11-29T12:03+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -8777,9 +8868,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Contekan Prompt",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin SKP Digital Anti Ribet Pakai AI",
+    "id": "11291202",
+    "status": "manual",
+    "terbit": "12:02"
    },
    {
     "slot": 4,
@@ -8789,7 +8881,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
@@ -8915,7 +9007,7 @@
   }
  },
  "meta": {
-  "token_mati": "2026-11-29T09:02+09:00"
+  "token_mati": "2026-11-29T12:02+09:00"
  },
  "flow_lokasi": [
   "Ruang kerja kantor desa dengan tumpukan ",
