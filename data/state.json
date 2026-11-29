@@ -8332,44 +8332,91 @@
    },
    "published_at": "2026-11-30T06:32+09:00",
    "errors": []
+  },
+  "11300804": {
+   "id": "11300804",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-11-30T08:04+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Mengapa Prediksi Mahjong PGSOFT Bukan Tolok Ukur AI",
+   "format": "berita",
+   "content": {
+    "hook": "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru",
+    "caption": "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru\n\nPemerintah melalui Wakil Menteri Komunikasi dan Digital Nezar Patria dalam CIFP ke-10 di Jakarta pada Sabtu, 21 November 2026, menegaskan bahwa kecerdasan buatan harus mampu menciptakan lapangan kerja dan mendorong produktivitas. Hal serupa juga disampaikan oleh Sekretaris Jenderal Kementerian Komunikasi dan Digital Ismail dalam Rocket100 Summit di Jakarta Pusat pada 25 November 2026, yang menekankan investasi teknologi sebagai penggerak pertumbuhan.\n\n💡 Artinya bagi kita: Perkembangan teknologi menuntut adaptasi strategi dan peningkatan keahlian agar pemanfaatan digital di industri memberikan hasil yang optimal.\n\n📰 Sumber:\n• MMC Kabupaten Gunung Mas: https://mmc.gunungmaskab.go.id/2026/11/29/ai-lapangan-kerja-mahjong-pgsoft-batas-prediksi.html\n📷 Foto: MMC Kabupaten Gunung Mas\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#TransformasiDigital",
+     "#KecerdasanBuatan",
+     "#PemerintahanDesa",
+     "#ASNGoDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus referensi spesifik permainan judi online Mahjong PGSOFT yang tidak sesuai untuk konteks berita resmi.",
+      "Memasukkan nama narasumber Nezar Patria dan Ismail beserta tanggal dan lokasi kejadian yang terverifikasi dalam sumber.",
+      "Menyesuaikan klaim prediksi sistem acak agar selaras dengan narasi sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru. AI didorong tingkatkan produktivitas dan buka kesempatan ekonomi, bukan sekadar prediksi acak.",
+     "Poin pentingnya. Pemanfaatan AI diarahkan untuk menciptakan lapangan kerja dan meningkatkan produktivitas nasional.. Kemampuan memprediksi sistem acak dinilai tidak tepat menjadi tolok ukur kecanggihan teknologi.. Transformasi digital perlu menghasilkan nilai tambah serta mendukung pengembangan talenta berkualitas.. Investasi digital didorong sebagai penggerak pertumbuhan ekonomi, bukan sekadar alat penghematan biaya.. Perkembangan teknologi menuntut adaptasi strategi dan peningkatan keahlian agar pemanfaatan digital di industri memberikan hasil yang optimal. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/11300804/slide_01.jpg",
+    "public/11300804/slide_02.jpg"
+   ],
+   "sources": [
+    "https://mmc.gunungmaskab.go.id/2026/11/29/ai-lapangan-kerja-mahjong-pgsoft-batas-prediksi.html"
+   ],
+   "scheduled_at": "2026-11-30T08:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgV96GajO0I/",
+    "fb": "https://facebook.com/468307299696116_122227293092589464"
+   },
+   "published_at": "2026-11-30T08:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #11300632 dikirim ke Bos",
-   "at": "2026-11-30 06:32"
+   "last": "Berita #11300804 dikirim ke Bos",
+   "at": "2026-11-30 08:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-11-30 06:31"
+   "last": "Berita: \"Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Mengapa\" (1 sumber, 1 foto)",
+   "at": "2026-11-30 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"3 Tools AI Gratis Ini Bikin Tugas Kantor Beres Cepat\"",
-   "at": "2026-11-30 06:31"
+   "last": "Rangkuman: \"Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru\"",
+   "at": "2026-11-30 08:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-11-30 06:32"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-11-30 08:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya ungu siap",
-   "at": "2026-11-30 06:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-11-30 08:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11300632 dikirim ke Bos",
-   "at": "2026-11-30 06:33"
+   "last": "Paket TikTok #11300804 dikirim ke Bos",
+   "at": "2026-11-30 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -8385,6 +8432,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #11300804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #11300804..."
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "humas",
+   "msg": "#11300804 → ig, fb"
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #11300804 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "kepala",
+   "msg": "Berita #11300804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-11-30 08:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru\""
+  },
+  {
+   "at": "2026-11-30 08:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-11-30 08:02",
+   "agent": "riset",
+   "msg": "Berita: \"Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Mengapa\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-11-30 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-11-30 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-11-30 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-11-30 06:33",
    "agent": "humas",
@@ -8609,88 +8731,13 @@
    "at": "2026-11-29 17:06",
    "agent": "humas",
    "msg": "Paket TikTok #11291705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-29 17:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11291705..."
-  },
-  {
-   "at": "2026-11-29 17:06",
-   "agent": "humas",
-   "msg": "#11291705 → ig, fb"
-  },
-  {
-   "at": "2026-11-29 17:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #11291705 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-29 17:05",
-   "agent": "kepala",
-   "msg": "Berita #11291705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-29 17:05",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-11-29 17:05",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-11-29 17:05",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-11-29 17:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-11-29 17:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Memperkuat Solidaritas ASN di HUT ke-55 Korpri\""
-  },
-  {
-   "at": "2026-11-29 17:01",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-11-29 17:01",
-   "agent": "riset",
-   "msg": "Berita: \"Wako Pontianak ajak ASN perkuat kebersamaan melalui HUT ke-5\" (1 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-11-29 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-11-29 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-11-29 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-11-29 15:59",
-   "agent": "humas",
-   "msg": "Paket TikTok #11291555 dikirim ke Bos"
   }
  ],
  "stats": {
-  "published": 85,
-  "drafts": 116
+  "published": 86,
+  "drafts": 117
  },
- "updated": "2026-11-30T06:33+09:00",
+ "updated": "2026-11-30T08:05+09:00",
  "cuan_rot": 91,
  "last_followers": 130,
  "style_hist": [
@@ -8916,7 +8963,6 @@
   }
  ],
  "recent_hooks": [
-  "Penguatan Demokrasi dan Koordinasi Bawaslu Bersama Pemerintah Desa",
   "Bikin surat dinas masih format lama?",
   "Bikin surat dinas lama banget?",
   "4 Tools AI Bantu ASN Kerja Lebih Efektif",
@@ -8955,7 +9001,8 @@
   "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur",
   "Memperkuat Solidaritas ASN di HUT ke-55 Korpri",
   "BUMDes Sering Macet Laporan? Ini Cara Pintar Mengatasinya",
-  "Tools AI Gratis Ini Bikin Tugas Kantor Beres Cepat"
+  "Tools AI Gratis Ini Bikin Tugas Kantor Beres Cepat",
+  "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -9013,7 +9060,8 @@
   "pendaftaran cpns 2026 dibuka  prabowo  guru pppk bisa ikut s",
   "pendaftaran cpns 2026 dibuka hari ini  pemerintah sederhanak",
   "menyusuri gang  merajut kebersamaan asn pontianak di hut ke ",
-  "wako pontianak ajak asn perkuat kebersamaan melalui hut ke 5"
+  "wako pontianak ajak asn perkuat kebersamaan melalui hut ke 5",
+  "pemerintah tegaskan ai harus ciptakan lapangan kerja mengapa"
  ],
  "slot_log": {
   "2026-11-23": {
@@ -9305,12 +9353,17 @@
     "did": "11300632",
     "status": "proses",
     "at": "2026-11-30T06:32+09:00"
+   },
+   "1": {
+    "did": "11300804",
+    "status": "proses",
+    "at": "2026-11-30T08:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T06:33+09:00",
+  "dibuat": "2026-11-30T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9329,9 +9382,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru",
+    "id": "11300804",
+    "status": "terbit",
+    "terbit": "08:04"
    },
    {
     "slot": 2,
@@ -9341,7 +9395,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
