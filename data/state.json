@@ -7838,50 +7838,135 @@
     "IG: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
     "FB: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
    ]
+  },
+  "11291532": {
+   "id": "11291532",
+   "status": "manual",
+   "created": "2026-11-29T15:32+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "carousel_mitos",
+   "product": "naskah",
+   "content": {
+    "hook": "Bongkar Mitos Perencanaan Desa Siskeudes",
+    "subtitle": "Jangan sampai salah langkah bikin RPJMDes, RKPDes, dan APBDes!",
+    "mood": "terkejut",
+    "items": [
+     {
+      "title": "MITOS: APBDes Boleh Berubah",
+      "sub": "Kapan saja tanpa musyawarah desa",
+      "icon": "❌"
+     },
+     {
+      "title": "MITOS: Siskeudes Jalan Sendiri",
+      "sub": "Tanpa sinkron dengan RKPDes",
+      "icon": "💻"
+     },
+     {
+      "title": "MITOS: RPJMDes Kaku Total",
+      "sub": "Tidak boleh direvisi selama enam tahun",
+      "icon": "📜"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: APBDes Boleh Berubah",
+      "body": "FAKTA: Perubahan APBDes wajib melalui mekanisme resmi dan musyawarah desa sesuai ketentuan berlaku. Jangan asal ubah angka di aplikasi Siskeudes ya, Sobat Desa!",
+      "icon": "❌"
+     },
+     {
+      "title": "MITOS: Siskeudes Jalan Sendiri",
+      "sub": "Tanpa sinkron dengan RKPDes",
+      "body": "FAKTA: Input data di Siskeudes wajib merujuk serta selaras pada dokumen RKPDes dan APBDes yang sah. Pastikan tidak ada program tidak resmi yang masuk ke dalam aplikasi.",
+      "icon": "💻"
+     },
+     {
+      "title": "MITOS: RPJMDes Kaku Total",
+      "sub": "Tidak boleh direvisi selama enam tahun",
+      "body": "FAKTA: RPJMDes dapat diubah jika terjadi kondisi khusus, bencana alam, atau kebijakan pemerintah yang mengharuskan penyesuaian. Tetap ikuti regulasi yang berlaku ya!",
+      "icon": "📜"
+     }
+    ],
+    "note": "Cek regulasi terbaru tentang pengelolaan keuangan desa di wilayah Anda.",
+    "cta": "Bagikan info ini ke rekan operator desa lainnya sekarang juga!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Sering dengar selentingan keliru seputar perencanaan desa dan aplikasi Siskeudes? Yuk, kita luruskan biar tidak salah langkah dalam menyusun dokumen penting di kantor desa. Perencanaan yang rapi membuat pekerjaan cepat selesai dan bebas temuan! Jangan lupa simpan postingan ini dan bagikan ke sesama perangkat desa ya. Menurut Sobat Desa, bagian mana nih yang paling sering bikin bingung saat input data? Coba tulis di kolom komentar!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Cek link di bio 👉 https://lynk.id/asngodigital",
+    "hashtags": [
+     "#asngadigital",
+     "#pemerintahandesa",
+     "#siskeudes",
+     "#apbdes",
+     "#rkpdes",
+     "#rpjmdes",
+     "#perangkatdesa",
+     "#digitalisasidesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki beberapa tanda baca dan singkatan agar sesuai dengan EYD yang berlaku.",
+      "Memastikan jumlah kata per slide aman di bawah batas maksimal 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/11291532/slide_01.jpg",
+    "public/11291532/slide_02.jpg",
+    "public/11291532/slide_03.jpg",
+    "public/11291532/slide_04.jpg",
+    "public/11291532/slide_05.jpg",
+    "public/11291532/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-11-29T19:00+09:00",
+   "published": {},
+   "published_at": "2026-11-29T15:32+09:00",
+   "errors": [
+    "IG: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "FB: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+   ]
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #11291202 dikirim ke Bos",
-   "at": "2026-11-29 12:02"
+   "last": "Draft #11291532 dikirim ke Bos",
+   "at": "2026-11-29 15:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-11-29 12:01"
+   "at": "2026-11-29 15:31"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin SKP Digital Anti Ribet Pakai AI\"",
-   "at": "2026-11-29 12:01"
+   "last": "Draft selesai: \"Bongkar Mitos Perencanaan Desa Siskeudes\"",
+   "at": "2026-11-29 15:32"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-11-29 12:02"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-11-29 15:32"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya merah siap",
-   "at": "2026-11-29 12:02"
+   "last": "6 slide gaya navy siap",
+   "at": "2026-11-29 15:32"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11291202 dikirim ke Bos",
-   "at": "2026-11-29 12:03"
+   "last": "Paket TikTok #11291532 dikirim ke Bos",
+   "at": "2026-11-29 15:33"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-11-29 12:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-11-29 15:31"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -7891,6 +7976,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-29 15:33",
+   "agent": "humas",
+   "msg": "Paket TikTok #11291532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #11291532..."
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "humas",
+   "msg": "#11291532 dikirim sebagai paket manual (token Meta mati)"
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "humas",
+   "msg": "Menerbitkan #11291532 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "kepala",
+   "msg": "Draft #11291532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "desain",
+   "msg": "6 slide gaya navy siap"
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/berita/ceklis/versus..."
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-11-29 15:32",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bongkar Mitos Perencanaan Desa Siskeudes\""
+  },
+  {
+   "at": "2026-11-29 15:31",
+   "agent": "naskah",
+   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
+  },
+  {
+   "at": "2026-11-29 15:31",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-11-29 15:31",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-11-29 15:31",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-11-29 15:31",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-11-29 15:31",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel desa"
+  },
   {
    "at": "2026-11-29 12:03",
    "agent": "humas",
@@ -8110,107 +8275,16 @@
    "at": "2026-11-28 20:05",
    "agent": "desain",
    "msg": "Mendesain gaya berita/kiri/grid/angka..."
-  },
-  {
-   "at": "2026-11-28 20:05",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-11-28 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-11-28 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"3 Cara Kilat Pakai AI Bereskan Tugas Kantor\""
-  },
-  {
-   "at": "2026-11-28 20:01",
-   "agent": "naskah",
-   "msg": "Menulis carousel: AI untuk membuat bahan paparan, ringkasan regulasi"
-  },
-  {
-   "at": "2026-11-28 20:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-11-28 20:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-11-28 20:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-11-28 20:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-11-28 20:01",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-11-28 18:31",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels desa"
-  },
-  {
-   "at": "2026-11-28 17:12",
-   "agent": "humas",
-   "msg": "Paket TikTok #11281704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-28 17:12",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11281704..."
-  },
-  {
-   "at": "2026-11-28 17:12",
-   "agent": "humas",
-   "msg": "#11281704 dikirim sebagai paket manual (token Meta mati)"
-  },
-  {
-   "at": "2026-11-28 17:12",
-   "agent": "humas",
-   "msg": "Menerbitkan #11281704 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-28 17:12",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-11-28 17:12",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
   }
  ],
  "stats": {
   "published": 81,
-  "drafts": 109
+  "drafts": 110
  },
- "updated": "2026-11-29T12:03+09:00",
- "cuan_rot": 86,
+ "updated": "2026-11-29T15:33+09:00",
+ "cuan_rot": 87,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "tosca",
-   "cover": "kanan",
-   "list": "ceklis",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -8419,10 +8493,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "terkejut",
+   "expr": "terkejut",
+   "theme": "navy",
+   "cover": "berita",
+   "list": "ceklis",
+   "detail": "versus",
+   "pose": "terkejut__tangan_di_pipi",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Trik Produktivitas ASN: Kerja Sat-Set Tanpa Lembur",
   "Awas! Data kantor bocor karena AI?",
   "Bikin SK Kades dan Perdes masih manual?",
   "Rekomendasi Tools AI Gratis Biar ASN Kerja Sat-Set",
@@ -8461,7 +8545,8 @@
   "Seleksi CPNS 2026 Resmi Dibuka dengan Persyaratan Lebih Ringkas",
   "Cara Cepat Pakai AI Bereskan Tugas Kantor",
   "Awas, jangan asal input data kantor ke AI!",
-  "Bikin SKP Digital Anti Ribet Pakai AI"
+  "Bikin SKP Digital Anti Ribet Pakai AI",
+  "Bongkar Mitos Perencanaan Desa Siskeudes"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -8824,12 +8909,17 @@
     "did": "11291202",
     "status": "proses",
     "at": "2026-11-29T12:02+09:00"
+   },
+   "4": {
+    "did": "11291532",
+    "status": "proses",
+    "at": "2026-11-29T15:32+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-29",
-  "dibuat": "2026-11-29T12:03+09:00",
+  "dibuat": "2026-11-29T15:33+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -8879,9 +8969,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Mitos vs Fakta",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bongkar Mitos Perencanaan Desa Siskeudes",
+    "id": "11291532",
+    "status": "manual",
+    "terbit": "15:32"
    },
    {
     "slot": 5,
@@ -8891,7 +8982,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
@@ -9007,7 +9098,7 @@
   }
  },
  "meta": {
-  "token_mati": "2026-11-29T12:02+09:00"
+  "token_mati": "2026-11-29T15:32+09:00"
  },
  "flow_lokasi": [
   "Ruang kerja kantor desa dengan tumpukan ",
