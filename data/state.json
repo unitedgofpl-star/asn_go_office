@@ -8665,8 +8665,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #11301706 dikirim ke Bos",
-   "at": "2026-11-30 17:06"
+   "last": "Jadwal 18:30 WIT: reels ai",
+   "at": "2026-11-30 18:31"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8712,6 +8712,11 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 18:31",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels ai"
+  },
   {
    "at": "2026-11-30 17:06",
    "agent": "humas",
@@ -9006,18 +9011,13 @@
    "at": "2026-11-30 09:01",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-11-30 09:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
   "published": 88,
   "drafts": 121
  },
- "updated": "2026-11-30T17:06+09:00",
+ "updated": "2026-11-30T18:31+09:00",
  "cuan_rot": 94,
  "last_followers": 130,
  "style_hist": [
@@ -9661,12 +9661,17 @@
     "did": "11301706",
     "status": "proses",
     "at": "2026-11-30T17:06+09:00"
+   },
+   "6": {
+    "did": "F11300631",
+    "status": "proses",
+    "at": "2026-11-30T18:31+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T17:06+09:00",
+  "dibuat": "2026-11-30T18:31+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9739,9 +9744,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin Surat Dinas Anti Pusing",
+    "id": "F11300631",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -9751,17 +9756,10 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
   "manual": [
-   {
-    "jam": "06:31",
-    "id": "F11300631",
-    "jenis": "Carousel",
-    "judul": "Bikin Surat Dinas Anti Pusing",
-    "status": "proses"
-   },
    {
     "jam": "19:00",
     "id": "11301431",
