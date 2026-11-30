@@ -72,7 +72,7 @@ def brief(cfg, state, slot_jam=None, topic=None, promo=None, pillar_id=None):
     topic = topic or auto_topic
     if promo is None:
         promo = now_wit().date().toordinal() % 2 == 0  # selang-seling: hari genap promosi produk
-    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, topic=topic)
+    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, topic=str(topic or ""))
     used = state.d.setdefault("flow_lokasi", [])
     state.work("naskah", f"Menulis brief video Flow: {topic[:45]}")
     if promo and product:
@@ -142,8 +142,38 @@ def cocokkan(state, msg):
     m = re.search(r"#(F\d+)", teks)
     if m and m.group(1) in state.d["drafts"]:
         return state.d["drafts"][m.group(1)]
-    t = tunggu(state)
-    return t[0] if t else None
+    # brief terbaru (maks 2 hari) — brief lama yang tak pernah dikerjakan diabaikan
+    batas = (now_wit() - __import__("datetime").timedelta(days=2)).isoformat()
+    t = [d for d in tunggu(state) if d["created"] >= batas]
+    return t[-1] if t else None
+
+
+def draft_dari_video(cfg, state, catatan=""):
+    """Video Flow tanpa brief: buat draft baru; judul & caption ditulis dari catatan Bos (atau umum)."""
+    from . import naskah, cuan
+    promo = bool(re.search(r"promo|jual|beli|produk", catatan or "", re.I))
+    pillar, auto_topic = naskah.pick_topic(cfg, None)
+    topic = catatan.strip() or auto_topic
+    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, topic=str(topic or ""))
+    try:
+        sc = llm.ask(f"Ada video pendek Cicilia (influencer ASN Go Digital) untuk IG Reels/TikTok. Topik/catatan Bos: {topic}.\n"
+                     + (f"Video ini mempromosikan {product['name']} ({product['price']}): {product.get('pitch', '')}\n" if promo and product else "")
+                     + 'Balas HANYA JSON: {"judul": "maks 8 kata", "caption": "caption 2-4 paragraf pendek + ajakan", "hashtags": ["#..."]}',
+                     naskah._system(cfg), as_json=True)
+    except Exception as e:
+        print("caption video gagal:", e)
+        sc = {"judul": topic[:60], "caption": topic, "hashtags": cfg.get("hashtags", [])[:8]}
+    did = "F" + state.new_draft_id()
+    state.d["drafts"][did] = {
+        "id": did, "type": "flow", "status": "menunggu_video", "created": now_wit().isoformat(timespec="minutes"),
+        "pillar": pillar["name"], "topic": topic, "format": "flow_promo" if promo else "flow_edukasi",
+        "product": product and product["id"], "promo": promo, "slot_jam": now_wit().strftime("%H:%M"),
+        "content": {"hook": sc.get("judul", ""), "caption": sc.get("caption", ""), "hashtags": sc.get("hashtags", []),
+                    "klip": [], "_qc": {"issues": [], "risk": "rendah"}},
+        "images": [], "klip_masuk": [],
+    }
+    state.d["stats"]["drafts"] += 1
+    return state.d["drafts"][did]
 
 
 def terima_video(cfg, state, msg):
@@ -154,14 +184,15 @@ def terima_video(cfg, state, msg):
         return
     d = cocokkan(state, msg)
     if not d:
-        telegram.send("🎬 Video diterima, tapi belum ada brief Flow yang menunggu. Buat brief dulu dengan /flow")
-        return
+        catatan = re.sub(r"^/jadi\S*\s*", "", msg.get("caption") or "").strip()
+        d = draft_dari_video(cfg, state, catatan)
+        telegram.send(f"🎬 Video diterima tanpa brief — dibuatkan draft baru #{d['id']}: <b>{html.escape(d['content']['hook'])}</b>")
     if v.get("file_size", 0) > 20 * 1024 * 1024:
         telegram.send("⚠️ Video lebih dari 20 MB — batas unduhan bot Telegram. Kirim ulang sebagai <b>video</b> (bukan file) "
                       "supaya Telegram mengompresnya, atau unduh dari Flow di 720p.")
         return
     d.setdefault("klip_masuk", []).append({"file_id": v["file_id"], "durasi": v.get("duration", 0)})
-    n = len(d["content"]["klip"])
+    n = max(1, len(d["content"]["klip"]))
     total = sum(k.get("durasi", 0) for k in d["klip_masuk"])
     lengkap = len(d["klip_masuk"]) >= n or total >= n * 8 * 0.8 or "/jadi" in (msg.get("caption") or "")
     if not lengkap:
@@ -232,8 +263,8 @@ def rakit(cfg, state, did):
     # subtitle (dialog brief, dibagi rata sepanjang klip) + teks layar + lencana + kartu penutup
     views = []
     t = 0.0
-    for (p, du), k in zip(clips, c["klip"] + [c["klip"][-1]] * max(0, n - len(c["klip"]))):
-        if fc["subtitle"] and len(clips) == len(c["klip"]):
+    for (p, du), k in zip(clips, (c["klip"] + [c["klip"][-1]] * max(0, n - len(c["klip"]))) if c["klip"] else [None] * n):
+        if k and fc["subtitle"] and len(clips) == len(c["klip"]):
             toks = VK.tokens(k["dialog"])
             tms = VK.timing(toks, t + 0.4, t + du - 0.5)
             vs = VK.chunks(toks, tms)

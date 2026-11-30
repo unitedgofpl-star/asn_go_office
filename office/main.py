@@ -88,7 +88,7 @@ def create_draft(cfg, state, topic=None, pillar_id=None, fmt=None, product_id=No
     topic = topic or auto_topic
 
     promo = fmt == "carousel_promo" or product_id
-    product = cuan.pick_product(cfg, state, pillar["id"], force=bool(promo), product_id=product_id, topic=topic)
+    product = cuan.pick_product(cfg, state, pillar["id"], force=bool(promo), product_id=product_id, topic=str(topic or ""))
     news = riset.headlines(cfg, state) if not base else None
 
     content = naskah.write(cfg, state, pillar, topic, fmt, news=news, product=product if promo else None, notes=notes,
@@ -131,7 +131,7 @@ def create_reels(cfg, state, topic=None, pillar_id=None, notes=None, base=None, 
     state.work("kepala", "Membagi tugas produksi Reels" + (" promosi" if promo else ""))
     pillar, auto_topic = naskah.pick_topic(cfg, pillar_id)
     topic = topic or auto_topic
-    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, topic=topic)
+    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, topic=str(topic or ""))
     if cfg.get("video", {}).get("gaya", "kinetik") == "kinetik" and list(videokinetik.CLIP_DIR.glob("cicilia_*.mp4")):
         sc = videokinetik.write_script(cfg, state, pillar, topic + (f" (catatan Bos: {notes})" if notes else ""),
                                        product=product, promo=promo, avoid=state.d.get("recent_hooks", []))
@@ -464,7 +464,9 @@ def handle_command(cfg, state, text):
         if d and d.get("klip_masuk"):
             flow.rakit(cfg, state, d["id"])
         else:
-            telegram.send("Belum ada klip yang diterima. Balas pesan brief Flow dengan video dari Flow.")
+            telegram.send("Belum ada video Flow yang diterima kantor.\n\nCara paling pasti: kirim videonya ke bot, lalu "
+                          "<b>balas (reply) video itu</b> dengan <code>/jadi</code> — boleh ditambah catatan, mis. "
+                          "<code>/jadi promo simulasi CPNS</code>.")
     elif cmd == "/sudah":
         if arg in drafts:
             drafts[arg]["status"] = "published"
@@ -547,6 +549,14 @@ def handle_update(cfg, state, upd):
         elif msg.get("video") or msg.get("document"):
             from .agents import flow
             flow.terima_video(cfg, state, msg)
+        elif msg.get("text", "").startswith("/jadi") and ((msg.get("reply_to_message") or {}).get("video")
+                                                          or (msg.get("reply_to_message") or {}).get("document")):
+            # /jadi sebagai BALASAN ke video → video itu yang diproses (jalan juga dengan Worker lama)
+            from .agents import flow
+            rep = dict(msg["reply_to_message"])
+            rep["caption"] = msg["text"] + " " + (rep.get("caption") or "")
+            rep.pop("reply_to_message", None)
+            flow.terima_video(cfg, state, rep)
         elif msg.get("text", "").startswith("/"):
             handle_command(cfg, state, msg["text"])
         elif msg.get("text"):

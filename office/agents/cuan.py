@@ -14,6 +14,7 @@ def pick_product(cfg, state, pillar_id, force=False, product_id=None, topic=None
         return None
     if product_id:
         return next((p for p in prods if p["id"] == product_id), None)
+    topic = topic if isinstance(topic, str) else str(topic or "")
     if topic:  # topik jelas menyangkut produk tertentu → pakai produk itu
         for pid, pat in KATA_PRODUK.items():
             if re.search(pat, topic, re.I):
