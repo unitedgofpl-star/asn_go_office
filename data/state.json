@@ -8611,44 +8611,92 @@
     "public/11301431/slide_06.jpg"
    ],
    "scheduled_at": "2026-11-30T19:00+09:00"
+  },
+  "11301706": {
+   "id": "11301706",
+   "type": "berita",
+   "status": "manual",
+   "created": "2026-11-30T17:06+09:00",
+   "pillar": "ASN",
+   "topic": "Momentum HUT ke-55 KORPRI, Kakan Kemenag Buol Ajak ASN Perkuat Integritas Dan Pelayanan",
+   "format": "berita",
+   "content": {
+    "hook": "Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas",
+    "caption": "Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas\n\nHalo Rekan ASN & Sobat Desa! Belum lama ini, Kantor Kementerian Agama Kabupaten Buol menggelar apel pagi untuk memperingati HUT ke-55 KORPRI. Kegiatan yang berlangsung khidmat ini dipimpin langsung oleh Taufik Abd. Aziz dan diikuti oleh seluruh jajaran pejabat serta staf ASN di lingkungan Kemenag Buol. Mengusung tema nasional tahun ini, momentum tersebut dimanfaatkan untuk mengajak para pegawai memperkuat dedikasi, menjaga integritas, serta meningkatkan kualitas pelayanan publik. Nilai-nilai BerAKHLAK dan Panca Prasetya KORPRI kembali ditekankan sebagai pedoman utama dalam menjalankan tugas sehari-hari, baik dalam administrasi maupun layanan keagamaan. Kekompakan dan kedisiplinan antarunit juga menjadi kunci agar program kerja dapat berjalan optimal bagi masyarakat. Bagaimana cara rekan-rekan ASN di instansi masing-masing memperingati HUT KORPRI tahun ini? Yuk, tulis cerita dan pengalaman seru di kolom komentar!\n\n💡 Artinya bagi kita: Kegiatan ini meneguhkan semangat pengabdian ASN dalam mendukung pelayanan publik dan pembangunan daerah di Kabupaten Buol.\n\n📰 Sumber:\n• Kemenag Sulteng: https://sulteng.kemenag.go.id/index.php/giat/y278n/30-11-2026-momentum-hut-ke55-korpri-kakan-kemenag-buol-ajak-asn-perkuat-integritas-dan-pelayanan?giat-kemenag\n📷 Foto: Kemenag Sulteng\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#KORPRI55",
+     "#ASNBersatu",
+     "#PelayananPublik",
+     "#KemenagBuol",
+     "#BerAKHLAK"
+    ],
+    "_qc": {
+     "issues": [
+      "Tidak ada isu faktual yang signifikan karena tanggal, nama, dan klaim dalam rangkuman telah sesuai dengan sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas. Kakan Kemenag Buol mengajak ASN memperkuat integritas dan kualitas pelayanan publik.",
+     "Kegiatan apel diikuti oleh pejabat struktural, pengawas, fungsional, dan seluruh staf ASN Kemenag Buol.",
+     "Momentum HUT KORPRI menjadi pengingat bagi pegawai untuk terus meningkatkan kualitas pelayanan kepada masyarakat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/11301706/slide_01.jpg",
+    "public/11301706/slide_02.jpg",
+    "public/11301706/slide_03.jpg"
+   ],
+   "sources": [
+    "https://sulteng.kemenag.go.id/index.php/giat/y278n/30-11-2026-momentum-hut-ke55-korpri-kakan-kemenag-buol-ajak-asn-perkuat-integritas-dan-pelayanan?giat-kemenag"
+   ],
+   "scheduled_at": "2026-11-30T17:06+09:00",
+   "published": {},
+   "published_at": "2026-11-30T17:06+09:00",
+   "errors": [
+    "IG: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+    "FB: Meta API: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons."
+   ]
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Membagi tugas produksi konten",
-   "at": "2026-11-30 15:32"
+   "last": "Berita #11301706 dikirim ke Bos",
+   "at": "2026-11-30 17:06"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-11-30 14:31"
+   "last": "Berita: \"Momentum HUT ke-55 KORPRI, Kakan Kemenag Buol Ajak ASN Perku\" (1 sumber, 3 foto)",
+   "at": "2026-11-30 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Transformasi Digital Desa Dimulai dari Genggaman Anda\"",
-   "at": "2026-11-30 14:31"
+   "last": "Rangkuman: \"Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas\"",
+   "at": "2026-11-30 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-11-30 14:31"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-11-30 17:06"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-11-30 14:31"
+   "last": "Berita 3 slide siap",
+   "at": "2026-11-30 17:06"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11301201 dikirim ke Bos",
-   "at": "2026-11-30 12:04"
+   "last": "Paket TikTok #11301706 dikirim ke Bos",
+   "at": "2026-11-30 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -8664,6 +8712,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #11301706 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-30 17:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #11301706..."
+  },
+  {
+   "at": "2026-11-30 17:06",
+   "agent": "humas",
+   "msg": "#11301706 dikirim sebagai paket manual (token Meta mati)"
+  },
+  {
+   "at": "2026-11-30 17:06",
+   "agent": "humas",
+   "msg": "Menerbitkan #11301706 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-30 17:06",
+   "agent": "kepala",
+   "msg": "Berita #11301706 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-30 17:06",
+   "agent": "desain",
+   "msg": "Berita 3 slide siap"
+  },
+  {
+   "at": "2026-11-30 17:06",
+   "agent": "desain",
+   "msg": "Mendesain berita (3 foto)..."
+  },
+  {
+   "at": "2026-11-30 17:06",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-11-30 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-11-30 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas\""
+  },
+  {
+   "at": "2026-11-30 17:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-11-30 17:02",
+   "agent": "riset",
+   "msg": "Berita: \"Momentum HUT ke-55 KORPRI, Kakan Kemenag Buol Ajak ASN Perku\" (1 sumber, 3 foto)"
+  },
+  {
+   "at": "2026-11-30 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-11-30 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-11-30 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-11-30 15:32",
    "agent": "kepala",
@@ -8888,88 +9011,13 @@
    "at": "2026-11-30 09:01",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-11-30 09:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-11-30 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-11-30 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-11-30 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #11300804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11300804..."
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "humas",
-   "msg": "#11300804 → ig, fb"
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #11300804 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "kepala",
-   "msg": "Berita #11300804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-11-30 08:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru\""
-  },
-  {
-   "at": "2026-11-30 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-11-30 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Mengapa\" (1 sumber, 1 foto)"
   }
  ],
  "stats": {
   "published": 88,
-  "drafts": 120
+  "drafts": 121
  },
- "updated": "2026-11-30T15:32+09:00",
+ "updated": "2026-11-30T17:06+09:00",
  "cuan_rot": 94,
  "last_followers": 130,
  "style_hist": [
@@ -9195,7 +9243,6 @@
   }
  ],
  "recent_hooks": [
-  "Efisiensi Layanan Desa dengan Bantuan AI",
   "Waspada Penipuan Digital, Komdigi Catat Ratusan Ribu Aduan",
   "Laporan Excel Berantakan? Pakai Trik Ini!",
   "Langkah Praktis Kelola Dana Desa Tepat Sasaran",
@@ -9234,7 +9281,8 @@
   "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru",
   "Sering pusing susun RPJMDes dan Siskeudes?",
   "Bikin Surat Dinas Selesai Cepat Pakai AI",
-  "Transformasi Digital Desa Dimulai dari Genggaman Anda"
+  "Transformasi Digital Desa Dimulai dari Genggaman Anda",
+  "Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -9293,7 +9341,10 @@
   "pendaftaran cpns 2026 dibuka hari ini  pemerintah sederhanak",
   "menyusuri gang  merajut kebersamaan asn pontianak di hut ke ",
   "wako pontianak ajak asn perkuat kebersamaan melalui hut ke 5",
-  "pemerintah tegaskan ai harus ciptakan lapangan kerja mengapa"
+  "pemerintah tegaskan ai harus ciptakan lapangan kerja mengapa",
+  "hut ke 55 korpri  asn perlu perkuat integritas dan kualitas ",
+  "momentum hut ke 55 korpri  kakan kemenag buol ajak asn perku",
+  "hut ke 55 korpri  sekda meranti ajak asn perkuat integritas "
  ],
  "slot_log": {
   "2026-11-23": {
@@ -9605,12 +9656,17 @@
     "did": null,
     "status": "gagal",
     "at": "2026-11-30T15:32+09:00"
+   },
+   "5": {
+    "did": "11301706",
+    "status": "proses",
+    "at": "2026-11-30T17:06+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T15:32+09:00",
+  "dibuat": "2026-11-30T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9672,9 +9728,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas",
+    "id": "11301706",
+    "status": "manual",
+    "terbit": "17:06"
    },
    {
     "slot": 6,
@@ -9684,7 +9741,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
@@ -9804,7 +9861,9 @@
    "hasil": "halaman terbuka tapi harga tidak terbaca"
   }
  },
- "meta": {},
+ "meta": {
+  "token_mati": "2026-11-30T17:06+09:00"
+ },
  "flow_lokasi": [
   "Ruang kerja kantor desa dengan tumpukan ",
   "Ruang rapat koordinasi kantor dinas deng",
