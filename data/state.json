@@ -8533,6 +8533,84 @@
    },
    "published_at": "2026-11-30T12:02+09:00",
    "errors": []
+  },
+  "11301431": {
+   "id": "11301431",
+   "status": "draft",
+   "created": "2026-11-30T14:31+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "caraosel baru tentang berita Calon Wakil Presiden",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "Transformasi Digital Desa Dimulai dari Genggaman Anda",
+    "subtitle": "Tiga langkah mudah kuasai layanan desa berbasis teknologi digital.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Buka Akses Data",
+      "sub": "Kumpulkan informasi administrasi warga secara terpusat.",
+      "icon": "📂"
+     },
+     {
+      "title": "Gunakan Teknologi Praktis",
+      "sub": "Manfaatkan perangkat digital untuk buat draf surat cepat.",
+      "icon": "🤖"
+     },
+     {
+      "title": "Evaluasi Berkala",
+      "sub": "Pantau progres pelayanan publik lewat dashboard digital.",
+      "icon": "📊"
+     }
+    ],
+    "details": [
+     {
+      "title": "Buka Akses Data",
+      "sub": "Kumpulkan informasi administrasi warga secara terpusat.",
+      "icon": "📂",
+      "body": "Halo Rekan ASN dan Sobat Desa! Langkah awal wujudkan transparansi dimulai dari merapikan data kependudukan. Gunakan sistem yang aman agar data mudah diakses perangkat desa sesuai kewenangan."
+     },
+     {
+      "title": "Gunakan Teknologi Praktis",
+      "sub": "Manfaatkan perangkat digital untuk buat draf surat cepat.",
+      "icon": "🤖",
+      "body": "Optimalkan waktu kerja dengan memanfaatkan aplikasi resmi kantor untuk menyusun kerangka laporan atau surat kedinasan. Pekerjaan jadi lebih cepat dan efektif!"
+     },
+     {
+      "title": "Evaluasi Berkala",
+      "sub": "Pantau progres pelayanan publik lewat dashboard digital.",
+      "icon": "📊",
+      "body": "Terakhir, pastikan perangkat desa rutin mengecek laporan masuk secara digital. Transformasi ini bukan cuma soal aplikasi, tapi budaya kerja yang makin responsif terhadap kebutuhan masyarakat."
+     }
+    ],
+    "note": "Cek regulasi dan pedoman keamanan data di instansi Anda sebelum menerapkan sistem digital.",
+    "cta": "Simpan postingan ini agar tidak lupa, Sobat Desa!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Transformasi digital di tingkat desa kini jadi prioritas penting untuk tingkatkan transparansi dan kecepatan pelayanan publik. Mau tahu cara praktis memulainya tanpa membingungkan operator desa? Geser ke slide samping ya untuk ikuti langkah-langkah mudahnya! Jangan lupa SIMPAN postingan ini dan BAGIKAN ke grup WhatsApp rekan kerja Anda. Menurut Sobat Desa, apa tantangan terberat saat mulai digitalisasi di kantor? Tulis di kolom komentar ya!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn",
+     "#perangkatdesa",
+     "#digitalisasidesa",
+     "#pelayananpublik",
+     "#asnkinikini",
+     "#asngodigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Memeriksa penggunaan tools AI secara umum agar tetap mematuhi ketentuan keamanan data instansi pemerintah.",
+      "Memperbaiki beberapa penulisan agar sesuai dengan kaidah EYD yang berlaku."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/11301431/slide_01.jpg",
+    "public/11301431/slide_02.jpg",
+    "public/11301431/slide_03.jpg",
+    "public/11301431/slide_04.jpg",
+    "public/11301431/slide_05.jpg",
+    "public/11301431/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-11-30T19:00+09:00"
   }
  },
  "agents": {
@@ -8540,31 +8618,31 @@
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
    "last": "Perintah selesai diproses",
-   "at": "2026-11-30 13:57"
+   "at": "2026-11-30 14:31"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-11-30 12:01"
+   "at": "2026-11-30 14:31"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Surat Dinas Selesai Dua Menit Pakai AI\"",
-   "at": "2026-11-30 12:01"
+   "last": "Draft selesai: \"Transformasi Digital Desa Dimulai dari Genggaman Anda\"",
+   "at": "2026-11-30 14:31"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
    "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-11-30 12:01"
+   "at": "2026-11-30 14:31"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya berita siap",
-   "at": "2026-11-30 12:01"
+   "last": "6 slide gaya kertas siap",
+   "at": "2026-11-30 14:31"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
@@ -8576,7 +8654,7 @@
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-11-30 12:01"
+   "at": "2026-11-30 14:31"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -8586,6 +8664,71 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "kepala",
+   "msg": "Draft #11301431 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "desain",
+   "msg": "6 slide gaya kertas siap"
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "desain",
+   "msg": "Mendesain gaya kertas/kiri/kartu/kartu..."
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Transformasi Digital Desa Dimulai dari Genggaman Anda\""
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "naskah",
+   "msg": "Menulis carousel: caraosel baru tentang berita Calon Wakil Presiden"
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-11-30 14:31",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-30 13:57",
    "agent": "kepala",
@@ -8820,92 +8963,16 @@
    "at": "2026-11-30 08:01",
    "agent": "kepala",
    "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-11-30 08:01",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-11-30 06:33",
-   "agent": "humas",
-   "msg": "Paket TikTok #11300632 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 06:32",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11300632..."
-  },
-  {
-   "at": "2026-11-30 06:32",
-   "agent": "humas",
-   "msg": "#11300632 → ig, fb"
-  },
-  {
-   "at": "2026-11-30 06:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #11300632 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-30 06:32",
-   "agent": "kepala",
-   "msg": "Draft #11300632 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 06:32",
-   "agent": "desain",
-   "msg": "6 slide gaya ungu siap"
-  },
-  {
-   "at": "2026-11-30 06:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya ungu/kiri/kartu/angka..."
-  },
-  {
-   "at": "2026-11-30 06:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-11-30 06:31",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-11-30 06:31",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"3 Tools AI Gratis Ini Bikin Tugas Kantor Beres Cepat\""
-  },
-  {
-   "at": "2026-11-30 06:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-11-30 06:31",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
   "published": 88,
-  "drafts": 119
+  "drafts": 120
  },
- "updated": "2026-11-30T13:57+09:00",
- "cuan_rot": 93,
+ "updated": "2026-11-30T14:31+09:00",
+ "cuan_rot": 94,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "terkejut",
-   "expr": "terkejut",
-   "theme": "merah",
-   "cover": "kanan",
-   "list": "ceklis",
-   "detail": "versus",
-   "pose": "terkejut__tangan_di_pipi",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -9114,10 +9181,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "kertas",
+   "cover": "kiri",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "4 Tools AI Bantu ASN Kerja Lebih Efektif",
   "Efisiensi Layanan Desa dengan Bantuan AI",
   "Waspada Penipuan Digital, Komdigi Catat Ratusan Ribu Aduan",
   "Laporan Excel Berantakan? Pakai Trik Ini!",
@@ -9156,7 +9233,8 @@
   "Tools AI Gratis Ini Bikin Tugas Kantor Beres Cepat",
   "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru",
   "Sering pusing susun RPJMDes dan Siskeudes?",
-  "Bikin Surat Dinas Selesai Cepat Pakai AI"
+  "Bikin Surat Dinas Selesai Cepat Pakai AI",
+  "Transformasi Digital Desa Dimulai dari Genggaman Anda"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -9527,7 +9605,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T13:57+09:00",
+  "dibuat": "2026-11-30T14:31+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9621,6 +9699,13 @@
     "jenis": "Carousel",
     "judul": "Bikin Surat Dinas Anti Pusing",
     "status": "proses"
+   },
+   {
+    "jam": "19:00",
+    "id": "11301431",
+    "jenis": "Carousel",
+    "judul": "Transformasi Digital Desa Dimulai dari Genggaman Anda",
+    "status": "menunggu"
    }
   ],
   "besok_tanggal": "2026-12-01",
