@@ -8255,12 +8255,12 @@
     }
    ],
    "video": "public/F11300631/reels.mp4",
-   "scheduled_at": "2026-11-30T19:31",
+   "scheduled_at": "2026-11-30T19:34+09:00",
    "published": {
-    "ig": "https://www.instagram.com/reel/DgXMlqiushO/",
-    "fb": "https://facebook.com/1743773810802503"
+    "ig": "https://www.instagram.com/reel/DgXM40muE8v/",
+    "fb": "https://facebook.com/2404157676819660"
    },
-   "published_at": "2026-11-30T19:32+09:00",
+   "published_at": "2026-11-30T19:35+09:00",
    "errors": []
   },
   "11300632": {
@@ -8687,7 +8687,7 @@
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
    "last": "Perintah selesai diproses",
-   "at": "2026-11-30 19:31"
+   "at": "2026-11-30 19:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8717,7 +8717,7 @@
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
    "last": "Paket TikTok #F11300631 dikirim ke Bos",
-   "at": "2026-11-30 19:32"
+   "at": "2026-11-30 19:35"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -8733,6 +8733,36 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 19:35",
+   "agent": "humas",
+   "msg": "Paket TikTok #F11300631 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-30 19:35",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #F11300631..."
+  },
+  {
+   "at": "2026-11-30 19:35",
+   "agent": "humas",
+   "msg": "#F11300631 → ig, fb"
+  },
+  {
+   "at": "2026-11-30 19:34",
+   "agent": "humas",
+   "msg": "Menerbitkan #F11300631 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-30 19:34",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-30 19:34",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-30 19:32",
    "agent": "humas",
@@ -9002,43 +9032,13 @@
    "at": "2026-11-30 12:02",
    "agent": "humas",
    "msg": "#11301201 → ig, fb"
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "humas",
-   "msg": "Menerbitkan #11301201 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "kepala",
-   "msg": "Draft #11301201 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "desain",
-   "msg": "7 slide gaya berita siap"
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/potret/timeline/angka..."
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 90,
+  "published": 91,
   "drafts": 121
  },
- "updated": "2026-11-30T19:32+09:00",
+ "updated": "2026-11-30T19:35+09:00",
  "cuan_rot": 94,
  "last_followers": 130,
  "style_hist": [
@@ -9692,7 +9692,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T19:32+09:00",
+  "dibuat": "2026-11-30T19:35+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9768,7 +9768,7 @@
     "judul": "Bikin Surat Dinas Anti Pusing",
     "id": "F11300631",
     "status": "terbit",
-    "terbit": "19:32"
+    "terbit": "19:35"
    },
    {
     "slot": 7,
