@@ -413,9 +413,11 @@ def handle_command(cfg, state, text):
         if arg:
             prods = [p for p in prods if p["id"] == arg.lower()] or prods
         pk = harga.paket_aktif(cfg, state)
-        telegram.send(f"🛒 <b>Produk ASN Go Digital</b> ({len(prods)})\n🏪 Toko: {cfg.get('lynk_url', '')}")
+        telegram.send(f"🛒 <b>Produk ASN Go Digital</b> ({len(prods)})\n🏪 Toko: {cfg.get('lynk_url', '')}"
+                      + (f"\n💬 WhatsApp admin: https://wa.me/{cfg['whatsapp']}" if cfg.get("whatsapp") else ""))
         for p in prods:
             paket = "\n".join(f"   • {esc(pk[i]['nama'])}: <b>{harga.rp(pk[i]['harga'])}</b> — {esc(pk[i].get('ket', ''))}"
+                              + (f"\n     🛒 {pk[i]['beli']}" if pk[i].get("beli") else "")
                               for i in p.get("paket", []) if i in pk)
             fitur = "\n".join(f"   ✓ {esc(f)}" for f in p.get("fitur", [])[:5])
             telegram.send(

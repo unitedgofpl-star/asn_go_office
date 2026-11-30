@@ -142,6 +142,7 @@ tiktok:
 
 # Produk digital Anda (lynk.id). Agent Sales akan menyelipkan CTA.
 lynk_url: "https://lynk.id/asngodigital"
+whatsapp: "6281389491337"   # admin ASN Go Digital (wa.me)
 landing_url: "https://asngodigital.netlify.app"   # cadangan; tiap produk punya url sendiri
 # HARGA PAKET — ubah cepat lewat Telegram: /harga pro 149000  (atau /harga sync untuk ambil dari lynk.id)
 # "cocok" = kata yang harus ada di nama produk di lynk.id agar harga bisa disinkron otomatis.
@@ -150,21 +151,25 @@ paket:
     nama: Personal
     harga: 49000
     ket: "1 perangkat + update 6 bulan"
+    beli: "https://lynk.id/asngodigital/qod1q7zjvdzl"
     cocok: ["naskah", "personal"]
   - id: pro
     nama: Pro
     harga: 99000
     ket: "2 perangkat + update 12 bulan + bonus 100 prompt surat & notulen + grup WA"
+    beli: "https://lynk.id/asngodigital/xexj1p1jj1e9"
     cocok: ["naskah", "pro"]
   - id: kantor
     nama: Kantor
     harga: 149000
     ket: "10 perangkat + kop & logo disiapkan + pelatihan 60 menit + kuitansi"
+    beli: "https://lynk.id/asngodigital/ggl7mqvekp28"
     cocok: ["naskah", "kantor"]
   - id: cpns
     nama: Lisensi
     harga: 49000
     ket: "1 perangkat, semua 6 paket soal"
+    beli: "https://lynk.id/asngodigital/1er9z745m409"
     cocok: ["cpns"]
 harga_sync_lynk: true   # tiap pagi cek harga di lynk.id & kabari Bos bila berubah
 
@@ -223,7 +228,7 @@ products:
     price: "Rp149.000 (10 perangkat)"   # otomatis dari bagian paket
     paket: [kantor]
     url: "https://asngodigital.netlify.app"
-    beli: "https://lynk.id/asngodigital"
+    beli: "https://lynk.id/asngodigital/ggl7mqvekp28"
     hook: "🏢 Satu kantor, satu format surat yang seragam?"
     tag: "SATU PAKET SEKANTOR"
     untuk: "OPD, kecamatan, kelurahan, kantor desa/kampung"

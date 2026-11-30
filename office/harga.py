@@ -40,7 +40,8 @@ def paket_aktif(cfg, state):
     for p in cfg.get("paket", []):
         o = over.get(p["id"], {})
         out[p["id"]] = {"id": p["id"], "nama": p["nama"], "ket": p.get("ket", ""),
-                        "harga": int(o.get("harga", p["harga"])), "normal": o.get("normal", p.get("normal"))}
+                        "harga": int(o.get("harga", p["harga"])), "normal": o.get("normal", p.get("normal")),
+                        "beli": p.get("beli", "")}
     return out
 
 

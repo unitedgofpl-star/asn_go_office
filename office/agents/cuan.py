@@ -54,7 +54,8 @@ def promo_copy(cfg, state, product):
         f"Versi 1 untuk Story IG, versi 2 untuk broadcast WhatsApp, versi 3 untuk komentar balasan. "
         f"Untuk siapa: {product.get('untuk', 'ASN & perangkat desa')}. "
         f"Sertakan link info {product['url']} dan link beli {product.get('beli') or cfg.get('lynk_url', '')}"
-        + (f" serta demo gratis {product['demo']}" if product.get('demo') else "") + ". "
+        + (f" serta demo gratis {product['demo']}" if product.get('demo') else "")
+        + (f", dan WhatsApp admin wa.me/{cfg['whatsapp']} untuk tanya-tanya" if cfg.get('whatsapp') else "") + ". "
         "Bahasa Indonesia, tidak lebay, jangan mengaku resmi dari pemerintah/Kemendagri.")
     state.done("cuan", f"Copy promo {product['name']} siap")
     return out
