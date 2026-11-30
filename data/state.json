@@ -8672,7 +8672,7 @@
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
    "last": "Perintah selesai diproses",
-   "at": "2026-11-30 18:59"
+   "at": "2026-11-30 19:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8718,6 +8718,16 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 19:05",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-30 19:05",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-30 18:59",
    "agent": "kepala",
@@ -9007,23 +9017,13 @@
    "at": "2026-11-30 09:04",
    "agent": "humas",
    "msg": "Paket TikTok #11300902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 09:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #11300902..."
-  },
-  {
-   "at": "2026-11-30 09:04",
-   "agent": "humas",
-   "msg": "#11300902 → ig, fb"
   }
  ],
  "stats": {
   "published": 89,
   "drafts": 121
  },
- "updated": "2026-11-30T18:59+09:00",
+ "updated": "2026-11-30T19:05+09:00",
  "cuan_rot": 94,
  "last_followers": 130,
  "style_hist": [
@@ -9677,7 +9677,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T18:59+09:00",
+  "dibuat": "2026-11-30T19:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
