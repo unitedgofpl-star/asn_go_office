@@ -8617,8 +8617,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Perintah selesai diproses",
-   "at": "2026-11-30 14:31"
+   "last": "Membagi tugas produksi konten",
+   "at": "2026-11-30 15:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8664,6 +8664,16 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 15:32",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-11-30 15:32",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel asn"
+  },
   {
    "at": "2026-11-30 14:31",
    "agent": "kepala",
@@ -8953,23 +8963,13 @@
    "at": "2026-11-30 08:02",
    "agent": "riset",
    "msg": "Berita: \"Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Mengapa\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-11-30 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-11-30 08:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
   }
  ],
  "stats": {
   "published": 88,
   "drafts": 120
  },
- "updated": "2026-11-30T14:31+09:00",
+ "updated": "2026-11-30T15:32+09:00",
  "cuan_rot": 94,
  "last_followers": 130,
  "style_hist": [
@@ -9600,12 +9600,17 @@
     "did": "11301201",
     "status": "proses",
     "at": "2026-11-30T12:01+09:00"
+   },
+   "4": {
+    "did": null,
+    "status": "gagal",
+    "at": "2026-11-30T15:32+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T14:31+09:00",
+  "dibuat": "2026-11-30T15:32+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9659,7 +9664,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "berikutnya"
+    "status": "gagal"
    },
    {
     "slot": 5,
@@ -9669,7 +9674,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
