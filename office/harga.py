@@ -66,7 +66,7 @@ def apply(cfg, state):
         if len(items) == 1:
             it = items[0]
             prod["price"] = rp(it["harga"]) + (f" (normal {rp(it['normal'])})" if it.get("normal") and int(it["normal"]) > it["harga"] else "") + \
-                (f" ({it['ket'].split(' + ')[0]})" if it.get("ket") else "")
+                f" (sekali bayar" + (f", {re.split(r' \+ |, ', it['ket'])[0]})" if it.get("ket") else ")")
         else:
             prod["price"] = f"mulai {rp(min(i['harga'] for i in items))} (sekali bayar)"
         base = prod.get("_pitch_base") or re.sub(r"\s*Paket:.*$", "", prod.get("pitch", ""), flags=re.S).strip()
@@ -92,9 +92,8 @@ def ringkas(cfg, state):
         asal = f" <i>(diubah {o['diubah'][5:16].replace('T', ' ')} via {o.get('sumber', '-')})</i>" if o else ""
         rows.append(f"• <code>{p['id']}</code> {e(_label(p, ket=False))}{asal}")
     prods = "\n".join(f"• {e(x['name'])}: <b>{e(x['price'])}</b>" for x in cfg.get("products", []))
-    contoh = next((x for x in cfg.get("products", []) if x.get("paket")), None)
-    cta = (f"🛠 Capek ngetik surat dinas dari nol? {contoh['name']} — {contoh['price']}. Cek link di bio 👉 {cfg.get('lynk_url', '')}"
-           if contoh else "")
+    from .agents import cuan
+    cta = "\n".join(cuan.cta_line(cfg, x) for x in cfg.get("products", [])[:2])
     sync = state.d.get("harga", {}).get("sync", {})
     sline = f"\n🔄 Sinkron lynk.id terakhir: {sync.get('at', '-')[:16].replace('T', ' ')} — {e(sync.get('hasil', '-'))}" if sync else ""
     return ("💰 <b>Harga paket saat ini</b>\n" + "\n".join(rows) +

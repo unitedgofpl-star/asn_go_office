@@ -256,7 +256,7 @@ def end_card(cfg, sc, product, harga_txt, ket_txt, t, promo):
     while d.textlength(nama, font=f) > W - 120 and f.size > 40:
         f = font("pop_b", f.size - 4)
     d.text((W / 2, 410), nama, font=f, fill=WHITE + (int(255 * a1),), anchor="mm")
-    tag = (sc.get("penutup_tag") or ("SURAT DINAS 1 MENIT" if promo else "FOLLOW BIAR NGGAK KETINGGALAN")).upper()[:30]
+    tag = (sc.get("penutup_tag") or ((product or {}).get("tag", "CEK LINK DI BIO") if promo else "FOLLOW BIAR NGGAK KETINGGALAN")).upper()[:30]
     ft = font("int_k", 50)
     tw = d.textlength(tag, font=ft)
     d.rounded_rectangle([W / 2 - tw / 2 - 26, 460, W / 2 + tw / 2 + 26, 532], 14, fill=RED + (int(255 * a1),))
@@ -285,7 +285,7 @@ def end_card(cfg, sc, product, harga_txt, ket_txt, t, promo):
             d.text((250, y + 60), p[:30], font=font("pop_b", 42), fill=WHITE + (int(255 * ak),), anchor="lm")
             y += 150
         if product and harga_txt:
-            d.text((W / 2, 1230), f"Butuh surat dinas cepat? {product['name']}", font=font("pop_m", 32), fill=(220, 228, 240, int(255 * a3)), anchor="mm")
+            d.text((W / 2, 1230), f"{re.sub(r'^[^A-Za-z]+', '', product.get('hook', 'Butuh?'))} {product['name']}", font=font("pop_m", 32), fill=(220, 228, 240, int(255 * a3)), anchor="mm")
             d.text((W / 2, 1280), f"mulai {harga_txt}", font=font("int_k", 46), fill=GOLD + (int(255 * a3),), anchor="mm")
     # tombol & tautan
     fb = font("int_k", 46)
@@ -295,8 +295,8 @@ def end_card(cfg, sc, product, harga_txt, ket_txt, t, promo):
     d.text((W / 2, 1485), lbl, font=fb, fill=WHITE + (int(255 * a3),), anchor="mm")
     url = re.sub(r"^https?://", "", cfg.get("lynk_url", ""))
     d.text((W / 2, 1572), url, font=font("pop_b", 32), fill=WHITE + (int(255 * a3),), anchor="mm")
-    if promo and cfg.get("landing_url"):
-        d.text((W / 2, 1618), "Info lengkap: " + re.sub(r"^https?://", "", cfg["landing_url"]), font=font("pop_r", 24),
+    if promo and (product or {}).get("url"):
+        d.text((W / 2, 1618), "Info lengkap: " + re.sub(r"^https?://", "", product["url"]), font=font("pop_r", 24),
                fill=(200, 210, 228, int(255 * a3)), anchor="mm")
     return im
 

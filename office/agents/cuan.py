@@ -1,13 +1,26 @@
 """Kaka Yance — memilih produk lynk.id yang relevan dan menyiapkan CTA penjualan."""
+import re
+
 from .. import llm
 
 
-def pick_product(cfg, state, pillar_id, force=False, product_id=None):
+KATA_PRODUK = {"cpns": r"cpns|pppk|skd|\bcat\b|seleksi asn|twk|tiu|tkp|tes kompetensi",
+               "naskah": r"surat|naskah|nota dinas|undangan|kop|arsip|tata naskah|sk kades|sk kepala"}
+
+
+def pick_product(cfg, state, pillar_id, force=False, product_id=None, topic=None):
     prods = cfg.get("products", [])
     if not prods:
         return None
     if product_id:
         return next((p for p in prods if p["id"] == product_id), None)
+    if topic:  # topik jelas menyangkut produk tertentu → pakai produk itu
+        for pid, pat in KATA_PRODUK.items():
+            if re.search(pat, topic, re.I):
+                hit = next((p for p in prods if p["id"] == pid), None)
+                if hit:
+                    state.work("cuan", f"Menyiapkan CTA produk: {hit['name']}", status="idle" if not force else "working")
+                    return hit
     matches = [p for p in prods if pillar_id in p.get("match_pillars", [])] or prods
     # rotasi agar tidak itu-itu saja
     n = state.d.setdefault("cuan_rot", 0)
@@ -17,12 +30,18 @@ def pick_product(cfg, state, pillar_id, force=False, product_id=None):
     return p
 
 
+def cta_line(cfg, product):
+    """Satu baris ajakan beli untuk caption/Telegram."""
+    hook = product.get("hook", "🛠 Butuh kerja lebih cepat?")
+    info = (f"\nℹ️ Info: {product['url']}" if product.get("url") else "") + (f"\n🆓 Coba gratis: {product['demo']}" if product.get("demo") else "")
+    return (f"{hook} {product['name']} — {product['price']}. "
+            f"Beli lewat link di bio 👉 {cfg.get('lynk_url', '')}{info}")
+
+
 def add_soft_cta(cfg, content, product):
     if not product:
         return content
-    line = (f"\n\n🛠 Capek ngetik surat dinas dari nol? {product['name']} — {product['price']}. "
-            f"Cek link di bio 👉 {cfg.get('lynk_url', '')}")
-    content["caption"] = content.get("caption", "") + line
+    content["caption"] = content.get("caption", "") + "\n\n" + cta_line(cfg, product)
     return content
 
 
@@ -31,9 +50,11 @@ def promo_copy(cfg, state, product):
     state.work("cuan", f"Menulis copy promo {product['name']}")
     out = llm.ask(
         f"Tulis 3 versi copy promosi singkat (maks 60 kata/versi) untuk produk '{product['name']}' "
-        f"seharga {product['price']}: {product['pitch']} Target: ASN & perangkat desa. "
+        f"seharga {product['price']}: {product['pitch']} "
         f"Versi 1 untuk Story IG, versi 2 untuk broadcast WhatsApp, versi 3 untuk komentar balasan. "
-        f"Sertakan link landing page {product['url']} dan link toko {cfg.get('lynk_url', '')}. "
+        f"Untuk siapa: {product.get('untuk', 'ASN & perangkat desa')}. "
+        f"Sertakan link info {product['url']} dan link beli {product.get('beli') or cfg.get('lynk_url', '')}"
+        + (f" serta demo gratis {product['demo']}" if product.get('demo') else "") + ". "
         "Bahasa Indonesia, tidak lebay, jangan mengaku resmi dari pemerintah/Kemendagri.")
     state.done("cuan", f"Copy promo {product['name']} siap")
     return out

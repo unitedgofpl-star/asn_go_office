@@ -48,6 +48,7 @@ pillars:
       - tips produktivitas ASN pakai tools digital gratis
       - keamanan data & tanda tangan elektronik (TTE/BSrE)
       - Google Workspace / Excel untuk laporan kantor
+      - persiapan seleksi CPNS/PPPK 2026/2027: tips SKD (TWK, TIU, TKP), strategi waktu ujian CAT
   - id: desa
     name: "Pemerintahan Desa"
     topics:
@@ -141,47 +142,100 @@ tiktok:
 
 # Produk digital Anda (lynk.id). Agent Sales akan menyelipkan CTA.
 lynk_url: "https://lynk.id/asngodigital"
-landing_url: "https://famous-travesseiro-bce23d.netlify.app"
+landing_url: "https://asngodigital.netlify.app"   # cadangan; tiap produk punya url sendiri
 # HARGA PAKET — ubah cepat lewat Telegram: /harga pro 149000  (atau /harga sync untuk ambil dari lynk.id)
 # "cocok" = kata yang harus ada di nama produk di lynk.id agar harga bisa disinkron otomatis.
 paket:
   - id: personal
     nama: Personal
     harga: 49000
-    ket: "1 perangkat"
+    ket: "1 perangkat + update 6 bulan"
     cocok: ["naskah", "personal"]
   - id: pro
     nama: Pro
     harga: 99000
-    ket: "2 perangkat + bonus 100 prompt surat & notulen + grup WA"
+    ket: "2 perangkat + update 12 bulan + bonus 100 prompt surat & notulen + grup WA"
     cocok: ["naskah", "pro"]
   - id: kantor
     nama: Kantor
     harga: 149000
-    ket: "10 perangkat + kop & logo disiapkan + pelatihan 60 menit"
+    ket: "10 perangkat + kop & logo disiapkan + pelatihan 60 menit + kuitansi"
     cocok: ["naskah", "kantor"]
+  - id: cpns
+    nama: Lisensi
+    harga: 49000
+    ket: "1 perangkat, semua 6 paket soal"
+    cocok: ["cpns"]
 harga_sync_lynk: true   # tiap pagi cek harga di lynk.id & kabari Bos bila berubah
 
+# PRODUK lynk.id ASN Go Digital yang dipromosikan bergiliran di konten (CTA caption, slide, video, /promo, Telegram)
 products:
   - id: naskah
     name: "Generator Naskah Dinas"
     price: "mulai Rp49.000 (sekali bayar)"   # otomatis dari bagian paket
     paket: [personal, pro, kantor]
-    url: "https://famous-travesseiro-bce23d.netlify.app"
+    url: "https://asngodigital.netlify.app"          # landing page
+    beli: "https://lynk.id/asngodigital"             # tombol beli (toko lynk.id)
+    hook: "🛠 Capek ngetik surat dinas dari nol?"
+    tag: "SURAT DINAS DALAM MENIT"
+    untuk: "ASN pemda, OPD, kecamatan, perangkat desa/kampung & kelurahan"
+    platform: "Web app di Chrome/Edge (laptop/PC), jalan offline setelah aktivasi (kecuali fitur AI)"
+    fitur:
+      - "8 jenis naskah: surat dinas, undangan, nota dinas, surat tugas, edaran, keterangan, pengantar, SPMT"
+      - "Sesuai Permendagri 1/2023 + 2.988 kode klasifikasi arsip (Permendagri 83/2022)"
+      - "3 gaya kop: OPD, kepala daerah, desa/kampung/kelurahan"
+      - "Ekspor Word, PDF, Excel & gambar; nomor & agenda surat otomatis"
+      - "Bantuan tulis AI (Gemini/ChatGPT/Claude/Groq akun sendiri); data tersimpan di perangkat"
     pitch: >
-      Buat surat dinas, undangan, nota dinas, surat tugas, surat edaran, surat keterangan, surat pengantar
-      dan surat pernyataan sesuai Permendagri 1/2023 dalam hitungan menit. 3 gaya kop (OPD, kepala daerah,
-      desa/kampung/kelurahan), 2.988 kode klasifikasi arsip, ekspor Word/PDF/Excel/gambar, nomor & agenda
-      surat otomatis, bisa dibantu AI. Data tersimpan di perangkat sendiri, jalan offline.
+      Surat dinas rapi sesuai Permendagri 1/2023 dalam hitungan menit. 8 jenis naskah (surat dinas, undangan,
+      nota dinas, surat tugas, surat edaran, surat keterangan, surat pengantar, SPMT) lengkap dengan lampiran tabel;
+      3 gaya kop (OPD, kepala daerah, desa/kampung/kelurahan); 2.988 kode klasifikasi arsip; ekspor Word/PDF/Excel/gambar;
+      nomor & agenda surat otomatis; penandatangan a.n./u.b./Plt./Plh. dan kotak paraf; bantuan tulis AI dengan akun
+      Gemini/ChatGPT/Claude/Groq sendiri. Web app di Chrome/Edge laptop, jalan offline setelah aktivasi (kecuali AI),
+      data tersimpan di perangkat sendiri. Sekali bayar, tanpa langganan.
     match_pillars: [desa, asn, ai]
+  - id: cpns
+    name: "Simulasi CAT CPNS 2026/2027"
+    price: "Rp49.000 (sekali bayar)"   # otomatis dari bagian paket
+    paket: [cpns]
+    url: "https://simulasi-cpns-2026-2027.netlify.app"
+    beli: "https://lynk.id/asngodigital/1er9z745m409"
+    demo: "https://simulasi-cpns-2026-2027.netlify.app/demo/"
+    hook: "🎯 Mau lolos SKD CPNS 2026/2027?"
+    tag: "LATIHAN SEPERTI UJIAN ASLI"
+    untuk: "Peserta seleksi SKD CPNS 2026/2027"
+    platform: "Web app di browser Android, iPhone & laptop; offline setelah aktivasi; 1 perangkat"
+    fitur:
+      - "110 soal per simulasi, timer 100 menit, tampilan seperti CAT asli"
+      - "Soal acak tiap sesi (TIU & psikotes dibangkitkan, TWK & TKP dari bank soal)"
+      - "Skor otomatis TWK/TIU/TKP (maks 550) + perbandingan ambang batas"
+      - "Indeks kesiapan & tren skor, kunci jawaban + pembahasan per soal"
+      - "Mengacu KepmenPANRB 321/2024 • coba gratis 10 soal"
+    pitch: >
+      Simulasi CAT CPNS 2026/2027: latihan seperti ujian sungguhan untuk lolos SKD. 110 soal per simulasi dengan timer
+      100 menit dan tampilan menyerupai CAT (grid nomor soal, tombol ragu-ragu, hitung mundur). Soal acak tiap sesi,
+      skor otomatis TWK/TIU/TKP (maks 550) dibandingkan ambang batas, indeks kesiapan & tren skor, kunci jawaban dan
+      pembahasan per soal, latihan psikotes, mengacu KepmenPANRB 321/2024. Berisi 6 paket soal + bank soal, jalan offline
+      setelah aktivasi di HP Android/iPhone/laptop (1 perangkat). Bisa coba gratis 10 soal. Sekali bayar, tanpa langganan.
+    match_pillars: [asn]
   - id: kantor
     name: "Generator Naskah Dinas — Paket Kantor"
     price: "Rp149.000 (10 perangkat)"   # otomatis dari bagian paket
     paket: [kantor]
-    url: "https://famous-travesseiro-bce23d.netlify.app"
+    url: "https://asngodigital.netlify.app"
+    beli: "https://lynk.id/asngodigital"
+    hook: "🏢 Satu kantor, satu format surat yang seragam?"
+    tag: "SATU PAKET SEKANTOR"
+    untuk: "OPD, kecamatan, kelurahan, kantor desa/kampung"
+    platform: "Web app di Chrome/Edge (laptop/PC), hingga 10 perangkat"
+    fitur:
+      - "Hingga 10 perangkat (±Rp14.900/perangkat)"
+      - "Semua fitur Pro + kop & logo instansi disiapkan"
+      - "Pelatihan online 60 menit + kuitansi pembelian"
     pitch: >
-      Satu paket untuk satu kantor (OPD, kecamatan, kelurahan, kantor desa/kampung): hingga 10 perangkat,
-      kop dan logo instansi disiapkan, pelatihan online 60 menit, kuitansi pembelian. Sekali bayar.
+      Satu paket Generator Naskah Dinas untuk satu kantor (OPD, kecamatan, kelurahan, kantor desa/kampung): hingga
+      10 perangkat (±Rp14.900 per perangkat), semua fitur Pro, kop dan logo instansi disiapkan, pelatihan online
+      60 menit, kuitansi pembelian. Sekali bayar.
     match_pillars: [desa, asn]
 
 # Sumber riset tren (RSS gratis). Tambah/hapus sesuka hati.

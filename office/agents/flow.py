@@ -72,12 +72,12 @@ def brief(cfg, state, slot_jam=None, topic=None, promo=None, pillar_id=None):
     topic = topic or auto_topic
     if promo is None:
         promo = now_wit().date().toordinal() % 2 == 0  # selang-seling: hari genap promosi produk
-    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, product_id=("naskah" if promo else None))
+    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, topic=topic)
     used = state.d.setdefault("flow_lokasi", [])
     state.work("naskah", f"Menulis brief video Flow: {topic[:45]}")
     if promo and product:
         isi = (f"Video PROMOSI soft-selling. Produk: {product['name']} ({product['price']}). Fakta produk (HANYA ini): "
-               f"{product.get('pitch', '')}\nAlur: situasi masalah nyata → Cicilia menunjukkan solusinya di laptop/HP → manfaat → ajak cek link di bio.")
+               f"{product.get('pitch', '')}\nAlur: situasi masalah nyata → Cicilia menunjukkan solusinya di laptop/HP (tanpa menampilkan layar aplikasi palsu) → manfaat → ajak cek link di bio.")
     else:
         isi = (f"Video EDUKASI. Pilar: {pillar['name']}. Topik: {topic}.\nAlur: hook masalah → 1-2 tips inti yang bisa langsung dipraktikkan → ajak simpan & follow.")
     sc = llm.ask(isi + f"\nSudah dipakai (hindari): {', '.join(used[-15:]) or '-'}\n" + SCHEMA.replace("{n}", str(fc["klip"])),
@@ -251,7 +251,7 @@ def rakit(cfg, state, did):
             p0 = min((pk[i] for i in ids), key=lambda x: x["harga"])
             harga_txt = harga.rp(p0["harga"])
             ket_txt = "sekali bayar" + (f" • {p0['ket'].split(' + ')[0]}" if p0.get("ket") else "")
-    sc_end = {"penutup_tag": "SURAT DINAS 1 MENIT" if d["promo"] else "FOLLOW BIAR NGGAK KETINGGALAN"}
+    sc_end = {"penutup_tag": (product or {}).get("tag", "CEK LINK DI BIO") if d["promo"] else "FOLLOW BIAR NGGAK KETINGGALAN"}
     bdg = _small_badge(cfg)
     cache = {}
 
@@ -302,7 +302,7 @@ def rakit(cfg, state, did):
     if not d["promo"] and product:
         c.update(cuan.add_soft_cta(cfg, {"caption": c["caption"]}, product))
     elif product and cfg.get("lynk_url") and cfg["lynk_url"] not in c["caption"]:
-        c["caption"] += f"\n\n👉 {product['name']} — {product['price']}. Link di bio: {cfg['lynk_url']}"
+        c["caption"] += "\n\n" + cuan.cta_line(cfg, product)
     d.update({"type": "reels", "video": str(video.relative_to(ROOT)), "images": [str(cover.relative_to(ROOT))]})
     jam = d.get("slot_jam", "00:00")
     when = now_wit().strftime("%Y-%m-%dT") + jam

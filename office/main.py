@@ -88,7 +88,7 @@ def create_draft(cfg, state, topic=None, pillar_id=None, fmt=None, product_id=No
     topic = topic or auto_topic
 
     promo = fmt == "carousel_promo" or product_id
-    product = cuan.pick_product(cfg, state, pillar["id"], force=bool(promo), product_id=product_id)
+    product = cuan.pick_product(cfg, state, pillar["id"], force=bool(promo), product_id=product_id, topic=topic)
     news = riset.headlines(cfg, state) if not base else None
 
     content = naskah.write(cfg, state, pillar, topic, fmt, news=news, product=product if promo else None, notes=notes,
@@ -131,7 +131,7 @@ def create_reels(cfg, state, topic=None, pillar_id=None, notes=None, base=None, 
     state.work("kepala", "Membagi tugas produksi Reels" + (" promosi" if promo else ""))
     pillar, auto_topic = naskah.pick_topic(cfg, pillar_id)
     topic = topic or auto_topic
-    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, product_id=("naskah" if promo else None))
+    product = cuan.pick_product(cfg, state, pillar["id"], force=promo, topic=topic)
     if cfg.get("video", {}).get("gaya", "kinetik") == "kinetik" and list(videokinetik.CLIP_DIR.glob("cicilia_*.mp4")):
         sc = videokinetik.write_script(cfg, state, pillar, topic + (f" (catatan Bos: {notes})" if notes else ""),
                                        product=product, promo=promo, avoid=state.d.get("recent_hooks", []))
@@ -141,7 +141,7 @@ def create_reels(cfg, state, topic=None, pillar_id=None, notes=None, base=None, 
         if not promo:
             content = cuan.add_soft_cta(cfg, content, product)
         elif cfg.get("lynk_url") and cfg["lynk_url"] not in content["caption"]:
-            content["caption"] += f"\n\n👉 {product['name']} — {product['price']}. Link di bio: {cfg['lynk_url']}"
+            content["caption"] += "\n\n" + cuan.cta_line(cfg, product)
         did = base or state.new_draft_id()
         video, cover = videokinetik.render(cfg, state, did, sc, product, promo=promo, seed=hash(did) % 10000)
         remember_hook(state, content["hook"])
@@ -409,8 +409,25 @@ def handle_command(cfg, state, text):
         did = arg or next((k for k, v in sorted(drafts.items(), reverse=True) if v.get("status") in ("published", "approved", "draft")), "")
         tiktok.send_package(cfg, state, did)
     elif cmd == "/produk":
-        rows = [f"• <code>{p['id']}</code> — {esc(p['name'])} ({p['price']})\n  {p['url']}" for p in cfg.get("products", [])]
-        telegram.send("🛒 <b>Produk lynk.id</b>\n" + "\n".join(rows))
+        prods = cfg.get("products", [])
+        if arg:
+            prods = [p for p in prods if p["id"] == arg.lower()] or prods
+        pk = harga.paket_aktif(cfg, state)
+        telegram.send(f"🛒 <b>Produk ASN Go Digital</b> ({len(prods)})\n🏪 Toko: {cfg.get('lynk_url', '')}")
+        for p in prods:
+            paket = "\n".join(f"   • {esc(pk[i]['nama'])}: <b>{harga.rp(pk[i]['harga'])}</b> — {esc(pk[i].get('ket', ''))}"
+                              for i in p.get("paket", []) if i in pk)
+            fitur = "\n".join(f"   ✓ {esc(f)}" for f in p.get("fitur", [])[:5])
+            telegram.send(
+                f"<b>{esc(p['name'])}</b>  <code>{p['id']}</code>\n"
+                f"💰 {esc(p['price'])}\n" + (paket + "\n" if paket and len(p.get("paket", [])) > 1 else "")
+                + (f"👥 {esc(p['untuk'])}\n" if p.get("untuk") else "")
+                + (f"💻 {esc(p['platform'])}\n" if p.get("platform") else "")
+                + (f"✨ Fitur:\n{fitur}\n" if fitur else "")
+                + f"\n🌐 Info: {p.get('url', '-')}\n🛒 Beli: {p.get('beli') or cfg.get('lynk_url', '')}"
+                + (f"\n🆓 Demo gratis: {p['demo']}" if p.get("demo") else "")
+                + f"\n\n📣 CTA di konten:\n<i>{esc(cuan.cta_line(cfg, p))}</i>\n"
+                f"Buat konten promo: <code>/buat_promo {p['id']}</code> • copy WA/Story: <code>/promo {p['id']}</code>")
     elif cmd == "/cek":
         ack("🩺 Kaka Yohanes memeriksa kesehatan kantor...")
         from . import diagnosa
