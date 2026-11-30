@@ -8900,44 +8900,90 @@
    },
    "published_at": "2026-12-01T06:33+09:00",
    "errors": []
+  },
+  "12010801": {
+   "id": "12010801",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-01T08:01+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Peringati HUT ke-55 KORPRI, Afni Z Dorong ASN Adaptif Hadapi Era AI dan Wujudkan Asta Cita",
+   "format": "berita",
+   "content": {
+    "hook": "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita",
+    "caption": "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita\n\nPemerintah Kabupaten Siak menggelar upacara peringatan HUT ke-55 Korps Pegawai Republik Indonesia yang disejalankan dengan HUT ke-81 PGRI dan Hari Guru Nasional 2026 di Lapangan Tugu Proklamasi 17 Agustus. Disampaikan apresiasi kepada seluruh abdi negara mulai dari guru, tenaga kesehatan, penyuluh pertanian, hingga petugas di wilayah 3T. Jajaran birokrasi didorong untuk adaptif menghadapi era kecerdasan buatan. Peningkatan literasi digital serta alih keterampilan menjadi kunci agar pelayanan publik tetap relevan.\n\n💡 Artinya bagi kita: Menuntut rekan ASN untuk terus mengasah keterampilan digital dan memanfaatkan kecerdasan buatan demi pelayanan publik yang lebih lincah serta tepat sasaran.\n\n📰 Sumber:\n• Pemkab Siak: https://siakkab.go.id/peringati-hut-ke-55-korpri-afni-z-dorong-asn-adaptif-hadapi-era-ai-dan-wujudkan-asta-cita\n• Pemerintah Kota Palembang: https://palembang.go.id/berita/berita-836\n📷 Foto: Pemkab Siak\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNGoDigital",
+     "#KORPRI",
+     "#TransformasiDigital",
+     "#LiterasiDigital",
+     "#PemerintahKabupatenSiak"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus referensi empat pesan utama yang tidak selesai dijabarkan di sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita. Peringatan HUT KORPRI di Siak dorong ASN tingkatkan literasi digital dan pelayanan publik.",
+     "Poin pentingnya. Pemkab Siak menggelar upacara HUT ke-55 KORPRI yang disejalankan dengan HUT ke-81 PGRI dan Hari Guru Nasional 2026.. Afni Z mengapresiasi dedikasi ASN serta tenaga pelayanan publik di garda terdepan termasuk wilayah 3T.. ASN diingatkan agar sigap menghadapi era disrupsi teknologi dan AI melalui peningkatan literasi digital serta reskilling.. Menuntut rekan ASN untuk terus mengasah keterampilan digital dan memanfaatkan kecerdasan buatan demi pelayanan publik yang lebih lincah serta tepat sasaran. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12010801/slide_01.jpg",
+    "public/12010801/slide_02.jpg"
+   ],
+   "sources": [
+    "https://siakkab.go.id/peringati-hut-ke-55-korpri-afni-z-dorong-asn-adaptif-hadapi-era-ai-dan-wujudkan-asta-cita",
+    "https://palembang.go.id/berita/berita-836"
+   ],
+   "scheduled_at": "2026-12-01T08:01+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgYidQxjbR3/",
+    "fb": "https://facebook.com/468307299696116_122227436498589464"
+   },
+   "published_at": "2026-12-01T08:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12010632 dikirim ke Bos",
-   "at": "2026-12-01 06:32"
+   "last": "Berita #12010801 dikirim ke Bos",
+   "at": "2026-12-01 08:01"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-01 06:31"
+   "last": "Berita: \"Peringati HUT ke-55 KORPRI, Afni Z Dorong ASN Adaptif Hadapi\" (2 sumber, 1 foto)",
+   "at": "2026-12-01 08:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Website Desa Sepi? Pakai Prompt AI Ini Saja!\"",
-   "at": "2026-12-01 06:31"
+   "last": "Rangkuman: \"ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita\"",
+   "at": "2026-12-01 08:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-01 06:32"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-01 08:01"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2026-12-01 06:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-01 08:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12010632 dikirim ke Bos",
-   "at": "2026-12-01 06:34"
+   "last": "Paket TikTok #12010801 dikirim ke Bos",
+   "at": "2026-12-01 08:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -8953,6 +8999,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-01 08:03",
+   "agent": "humas",
+   "msg": "Paket TikTok #12010801 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-01 08:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12010801..."
+  },
+  {
+   "at": "2026-12-01 08:02",
+   "agent": "humas",
+   "msg": "#12010801 → ig, fb"
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "humas",
+   "msg": "Menerbitkan #12010801 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "kepala",
+   "msg": "Berita #12010801 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita\""
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-01 08:01",
+   "agent": "riset",
+   "msg": "Berita: \"Peringati HUT ke-55 KORPRI, Afni Z Dorong ASN Adaptif Hadapi\" (2 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-01 08:00",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-01 08:00",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-01 08:00",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-01 06:34",
    "agent": "humas",
@@ -9177,88 +9298,13 @@
    "at": "2026-11-30 19:34",
    "agent": "humas",
    "msg": "Menerbitkan #F11300631 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-30 19:34",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-11-30 19:34",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-30 19:32",
-   "agent": "humas",
-   "msg": "Paket TikTok #F11300631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 19:32",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #F11300631..."
-  },
-  {
-   "at": "2026-11-30 19:32",
-   "agent": "humas",
-   "msg": "#F11300631 → ig, fb"
-  },
-  {
-   "at": "2026-11-30 19:31",
-   "agent": "humas",
-   "msg": "Menerbitkan #F11300631 ke IG & FB..."
-  },
-  {
-   "at": "2026-11-30 19:31",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-11-30 19:31",
-   "agent": "desain",
-   "msg": "Video Flow #F11300631 siap (38 detik)"
-  },
-  {
-   "at": "2026-11-30 19:30",
-   "agent": "desain",
-   "msg": "Merakit video Flow #F11300631"
-  },
-  {
-   "at": "2026-11-30 19:30",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-30 19:05",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-11-30 19:05",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-30 18:59",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-11-30 18:59",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-11-30 18:57",
-   "agent": "humas",
-   "msg": "Paket TikTok #11301431 dikirim ke Bos"
   }
  ],
  "stats": {
-  "published": 94,
-  "drafts": 124
+  "published": 95,
+  "drafts": 125
  },
- "updated": "2026-12-01T06:34+09:00",
+ "updated": "2026-12-01T08:03+09:00",
  "cuan_rot": 96,
  "last_followers": 130,
  "style_hist": [
@@ -9484,7 +9530,6 @@
   }
  ],
  "recent_hooks": [
-  "Langkah Praktis Kelola Dana Desa Tepat Sasaran",
   "Kesalahan Administrasi Desa yang Bikin Kerja Melambat",
   "Amankah Data Kantor Jika Diinput ke AI?",
   "Komdigi Tangani Puluhan Ribu Konten dan Laporan Penipuan Digital",
@@ -9523,7 +9568,8 @@
   "Transformasi Digital Desa Dimulai dari Genggaman Anda",
   "Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas",
   "Strategi Jitu Taklukkan CAT CPNS Tanpa Panik",
-  "Website Desa Sepi? Pakai Prompt AI Ini Saja!"
+  "Website Desa Sepi? Pakai Prompt AI Ini Saja!",
+  "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -9585,7 +9631,10 @@
   "pemerintah tegaskan ai harus ciptakan lapangan kerja mengapa",
   "hut ke 55 korpri  asn perlu perkuat integritas dan kualitas ",
   "momentum hut ke 55 korpri  kakan kemenag buol ajak asn perku",
-  "hut ke 55 korpri  sekda meranti ajak asn perkuat integritas "
+  "hut ke 55 korpri  sekda meranti ajak asn perkuat integritas ",
+  "peringati hut ke 55 korpri  afni z dorong asn adaptif hadapi",
+  "peringati hut ke 55 korpri  sekda palangka raya tekankan int",
+  "hut ke 55 korpri  ratu dewa dorong asn palembang hadirkan pe"
  ],
  "slot_log": {
   "2026-11-24": {
@@ -9877,12 +9926,17 @@
     "did": "12010632",
     "status": "proses",
     "at": "2026-12-01T06:32+09:00"
+   },
+   "1": {
+    "did": "12010801",
+    "status": "proses",
+    "at": "2026-12-01T08:01+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-01",
-  "dibuat": "2026-12-01T06:34+09:00",
+  "dibuat": "2026-12-01T08:03+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9901,9 +9955,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita",
+    "id": "12010801",
+    "status": "terbit",
+    "terbit": "08:02"
    },
    {
     "slot": 2,
@@ -9913,7 +9968,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
