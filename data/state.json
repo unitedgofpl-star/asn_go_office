@@ -8539,8 +8539,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #11301201 dikirim ke Bos",
-   "at": "2026-11-30 12:01"
+   "last": "Perintah selesai diproses",
+   "at": "2026-11-30 13:57"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8586,6 +8586,16 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 13:57",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-30 13:57",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-30 12:04",
    "agent": "humas",
@@ -8875,23 +8885,13 @@
    "at": "2026-11-30 06:31",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-11-30 06:31",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-11-30 06:31",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
   "published": 88,
   "drafts": 119
  },
- "updated": "2026-11-30T12:04+09:00",
+ "updated": "2026-11-30T13:57+09:00",
  "cuan_rot": 93,
  "last_followers": 130,
  "style_hist": [
@@ -9527,7 +9527,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T12:04+09:00",
+  "dibuat": "2026-11-30T13:57+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9722,5 +9722,6 @@
   "Teras balai desa saat jam istirahat sian",
   "Ruang arsip dokumen kantor kecamatan yan",
   "Ruang kubikal meja kerja kantor dinas sa"
- ]
+ ],
+ "menu_v": 3
 }
