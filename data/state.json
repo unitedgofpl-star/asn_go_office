@@ -8203,8 +8203,8 @@
   },
   "F11300631": {
    "id": "F11300631",
-   "type": "flow",
-   "status": "menunggu_video",
+   "type": "reels",
+   "status": "published",
    "created": "2026-11-30T06:31+09:00",
    "pillar": "AI untuk Kerja Kantor",
    "topic": "tools AI gratis untuk ASN dan perangkat desa",
@@ -8214,7 +8214,7 @@
    "slot_jam": "18:30",
    "content": {
     "hook": "Bikin Surat Dinas Anti Pusing",
-    "caption": "Halo Rekan ASN & Sobat Desa! Sering gemas sendiri kan kalau pas mau bikin surat dinas, undangan, atau nota dinas tapi format Permendagri 1/2023 bikin mata lelah karena harus bolak-balik ngecek aturan? Belum lagi urusan klasifikasi arsip yang bikin pusing.\n\nTenang, sekarang ada Generator Naskah Dinas yang bisa bikin semua jenis surat mulai dari surat tugas, edaran, keterangan, pengantar, hingga pernyataan secara otomatis. Sudah lengkap dengan 3 gaya kop, ribuan kode klasifikasi arsip, nomor otomatis, dan bisa jalan offline di perangkat sendiri!\n\nPilih paketmu: Personal cuma Rp49.000 untuk 1 perangkat, Pro Rp99.000 untuk 2 perangkat plus bonus prompt dan grup WA, atau Paket Kantor Rp149.000 untuk 10 perangkat lengkap dengan kop disiapkan dan pelatihan 60 menit. Yuk, segera cek link di bio untuk amankan aplikasinya sekarang juga!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering gemas sendiri kan kalau pas mau bikin surat dinas, undangan, atau nota dinas tapi format Permendagri 1/2023 bikin mata lelah karena harus bolak-balik ngecek aturan? Belum lagi urusan klasifikasi arsip yang bikin pusing.\n\nTenang, sekarang ada Generator Naskah Dinas yang bisa bikin semua jenis surat mulai dari surat tugas, edaran, keterangan, pengantar, hingga pernyataan secara otomatis. Sudah lengkap dengan 3 gaya kop, ribuan kode klasifikasi arsip, nomor otomatis, dan bisa jalan offline di perangkat sendiri!\n\nPilih paketmu: Personal cuma Rp49.000 untuk 1 perangkat, Pro Rp99.000 untuk 2 perangkat plus bonus prompt dan grup WA, atau Paket Kantor Rp149.000 untuk 10 perangkat lengkap dengan kop disiapkan dan pelatihan 60 menit. Yuk, segera cek link di bio untuk amankan aplikasinya sekarang juga!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
     "hashtags": [
      "#asn_go_digitals",
      "#naskahdinas",
@@ -8245,8 +8245,23 @@
      "risk": "rendah"
     }
    },
-   "images": [],
-   "klip_masuk": []
+   "images": [
+    "public/F11300631/cover.jpg"
+   ],
+   "klip_masuk": [
+    {
+     "file_id": "BAACAgUAAxkBAAIFJ2sNSvI0Ph1DqPL-dR_hmu64wrjnAAJOJAACYxhoVM3-IKtmGy7gPQQ",
+     "durasi": 34
+    }
+   ],
+   "video": "public/F11300631/reels.mp4",
+   "scheduled_at": "2026-11-30T19:31",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DgXMlqiushO/",
+    "fb": "https://facebook.com/1743773810802503"
+   },
+   "published_at": "2026-11-30T19:32+09:00",
+   "errors": []
   },
   "11300632": {
    "id": "11300632",
@@ -8672,7 +8687,7 @@
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
    "last": "Perintah selesai diproses",
-   "at": "2026-11-30 19:05"
+   "at": "2026-11-30 19:31"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8695,14 +8710,14 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 3 slide siap",
-   "at": "2026-11-30 17:06"
+   "last": "Video Flow #F11300631 siap (38 detik)",
+   "at": "2026-11-30 19:31"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11301431 dikirim ke Bos",
-   "at": "2026-11-30 18:57"
+   "last": "Paket TikTok #F11300631 dikirim ke Bos",
+   "at": "2026-11-30 19:32"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -8718,6 +8733,46 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 19:32",
+   "agent": "humas",
+   "msg": "Paket TikTok #F11300631 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-30 19:32",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #F11300631..."
+  },
+  {
+   "at": "2026-11-30 19:32",
+   "agent": "humas",
+   "msg": "#F11300631 → ig, fb"
+  },
+  {
+   "at": "2026-11-30 19:31",
+   "agent": "humas",
+   "msg": "Menerbitkan #F11300631 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-30 19:31",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-30 19:31",
+   "agent": "desain",
+   "msg": "Video Flow #F11300631 siap (38 detik)"
+  },
+  {
+   "at": "2026-11-30 19:30",
+   "agent": "desain",
+   "msg": "Merakit video Flow #F11300631"
+  },
+  {
+   "at": "2026-11-30 19:30",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-30 19:05",
    "agent": "kepala",
@@ -8977,53 +9032,13 @@
    "at": "2026-11-30 12:01",
    "agent": "qc",
    "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bikin Surat Dinas Selesai Dua Menit Pakai AI\""
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "naskah",
-   "msg": "Menulis carousel: prompt ChatGPT/Claude/Gemini untuk surat dinas, no"
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-11-30 12:01",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-11-30 09:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #11300902 dikirim ke Bos"
   }
  ],
  "stats": {
-  "published": 89,
+  "published": 90,
   "drafts": 121
  },
- "updated": "2026-11-30T19:05+09:00",
+ "updated": "2026-11-30T19:32+09:00",
  "cuan_rot": 94,
  "last_followers": 130,
  "style_hist": [
@@ -9677,7 +9692,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T19:05+09:00",
+  "dibuat": "2026-11-30T19:32+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9752,7 +9767,8 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "Bikin Surat Dinas Anti Pusing",
     "id": "F11300631",
-    "status": "menunggu"
+    "status": "terbit",
+    "terbit": "19:32"
    },
    {
     "slot": 7,
