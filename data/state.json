@@ -8536,7 +8536,7 @@
   },
   "11301431": {
    "id": "11301431",
-   "status": "draft",
+   "status": "published",
    "created": "2026-11-30T14:31+09:00",
    "pillar": "AI untuk Kerja Kantor",
    "topic": "caraosel baru tentang berita Calon Wakil Presiden",
@@ -8610,7 +8610,13 @@
     "public/11301431/slide_05.jpg",
     "public/11301431/slide_06.jpg"
    ],
-   "scheduled_at": "2026-11-30T19:00+09:00"
+   "scheduled_at": "2026-11-30T18:55+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgXIhZgH_hJ/",
+    "fb": "https://facebook.com/468307299696116_122227353548589464"
+   },
+   "published_at": "2026-11-30T18:56+09:00",
+   "errors": []
   },
   "11301706": {
    "id": "11301706",
@@ -8665,8 +8671,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2026-11-30 18:31"
+   "last": "Perintah selesai diproses",
+   "at": "2026-11-30 18:55"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -8695,8 +8701,8 @@
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #11301706 dikirim ke Bos",
-   "at": "2026-11-30 17:06"
+   "last": "Paket TikTok #11301431 dikirim ke Bos",
+   "at": "2026-11-30 18:57"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -8712,6 +8718,36 @@
   }
  },
  "log": [
+  {
+   "at": "2026-11-30 18:57",
+   "agent": "humas",
+   "msg": "Paket TikTok #11301431 dikirim ke Bos"
+  },
+  {
+   "at": "2026-11-30 18:56",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #11301431..."
+  },
+  {
+   "at": "2026-11-30 18:56",
+   "agent": "humas",
+   "msg": "#11301431 → ig, fb"
+  },
+  {
+   "at": "2026-11-30 18:55",
+   "agent": "humas",
+   "msg": "Menerbitkan #11301431 ke IG & FB..."
+  },
+  {
+   "at": "2026-11-30 18:55",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-11-30 18:55",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-11-30 18:31",
    "agent": "kepala",
@@ -8981,43 +9017,13 @@
    "at": "2026-11-30 09:03",
    "agent": "kepala",
    "msg": "Reels #11300902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 09:03",
-   "agent": "desain",
-   "msg": "Reels 42 detik siap (gaya navy)"
-  },
-  {
-   "at": "2026-11-30 09:02",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-11-30 09:02",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya navy..."
-  },
-  {
-   "at": "2026-11-30 09:02",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Sering pusing susun RPJMDes dan Siskeudes?\""
-  },
-  {
-   "at": "2026-11-30 09:01",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
-  },
-  {
-   "at": "2026-11-30 09:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
-  "published": 88,
+  "published": 89,
   "drafts": 121
  },
- "updated": "2026-11-30T18:31+09:00",
+ "updated": "2026-11-30T18:57+09:00",
  "cuan_rot": 94,
  "last_followers": 130,
  "style_hist": [
@@ -9671,7 +9677,7 @@
  },
  "jadwal": {
   "tanggal": "2026-11-30",
-  "dibuat": "2026-11-30T18:31+09:00",
+  "dibuat": "2026-11-30T18:57+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9761,11 +9767,11 @@
   ],
   "manual": [
    {
-    "jam": "19:00",
+    "jam": "18:56",
     "id": "11301431",
     "jenis": "Carousel",
     "judul": "Transformasi Digital Desa Dimulai dari Genggaman Anda",
-    "status": "menunggu"
+    "status": "terbit"
    }
   ],
   "besok_tanggal": "2026-12-01",
@@ -9859,9 +9865,7 @@
    "hasil": "halaman terbuka tapi harga tidak terbaca"
   }
  },
- "meta": {
-  "token_mati": "2026-11-30T17:06+09:00"
- },
+ "meta": {},
  "flow_lokasi": [
   "Ruang kerja kantor desa dengan tumpukan ",
   "Ruang rapat koordinasi kantor dinas deng",
