@@ -8946,26 +8946,85 @@
    },
    "published_at": "2026-12-01T08:02+09:00",
    "errors": []
+  },
+  "12010901": {
+   "id": "12010901",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-01T09:02+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD (TWK, TIU, TKP), strategi waktu ujian CAT",
+   "format": "reels",
+   "product": "cpns",
+   "content": {
+    "hook": "Mau lolos seleksi ASN 2026 tanpa panik?",
+    "caption": "Halo Rekan ASN & Sobat Desa! Persiapan matang adalah kunci sukses tembus seleksi CPNS dan PPPK. Latih manajemen waktu CAT dari sekarang supaya makin pede di hari H. Yuk, manfaatkan Simulasi CAT CPNS 2026/2027 hanya Rp49.000 (sekali bayar, 1 perangkat) — link ada di bio ya! Simpan postingan ini dan tulis target instansi impianmu di kolom komentar.\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#ASNGoDigitals",
+     "#CPNS2026",
+     "#PPPK2027",
+     "#TipsCAT",
+     "#SimulasiCAT",
+     "#InfoASN"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Persiapkan diri hadapi seleksi CPNS dan PPPK.",
+      "icon": "🎯"
+     },
+     {
+      "text": "Taklukkan soal TWK, TIU, dan TKP dengan latihan rutin.",
+      "icon": "📚"
+     },
+     {
+      "text": "Atur strategi waktu ujian CAT agar tidak kehabisan detik.",
+      "icon": "⏱️"
+     },
+     {
+      "text": "Yuk coba Simulasi CAT kami sekarang juga!",
+      "icon": "💻"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12010901/cover.jpg"
+   ],
+   "video": "public/12010901/reels.mp4",
+   "scheduled_at": "2026-12-01T09:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DgYpWBfBY2Q/",
+    "fb": "https://facebook.com/1517180913559406"
+   },
+   "published_at": "2026-12-01T09:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12010801 dikirim ke Bos",
-   "at": "2026-12-01 08:01"
+   "last": "Reels #12010901 dikirim ke Bos",
+   "at": "2026-12-01 09:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Peringati HUT ke-55 KORPRI, Afni Z Dorong ASN Adaptif Hadapi\" (2 sumber, 1 foto)",
-   "at": "2026-12-01 08:01"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-01 09:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita\"",
-   "at": "2026-12-01 08:01"
+   "last": "Naskah Reels: \"Mau lolos seleksi ASN 2026 tanpa panik?\"",
+   "at": "2026-12-01 09:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -8976,20 +9035,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-01 08:01"
+   "last": "Reels 41 detik siap (gaya tosca)",
+   "at": "2026-12-01 09:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12010801 dikirim ke Bos",
-   "at": "2026-12-01 08:03"
+   "last": "Paket TikTok #12010901 dikirim ke Bos",
+   "at": "2026-12-01 09:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-01 06:31"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-01 09:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -8999,6 +9058,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-01 09:03",
+   "agent": "humas",
+   "msg": "Paket TikTok #12010901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-01 09:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12010901..."
+  },
+  {
+   "at": "2026-12-01 09:03",
+   "agent": "humas",
+   "msg": "#12010901 → ig, fb"
+  },
+  {
+   "at": "2026-12-01 09:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12010901 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-01 09:02",
+   "agent": "kepala",
+   "msg": "Reels #12010901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-01 09:02",
+   "agent": "desain",
+   "msg": "Reels 41 detik siap (gaya tosca)"
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya tosca..."
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Mau lolos seleksi ASN 2026 tanpa panik?\""
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: persiapan seleksi CPNS/PPPK 2026/2027 — tips "
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-01 09:01",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels asn"
+  },
   {
    "at": "2026-12-01 08:03",
    "agent": "humas",
@@ -9223,102 +9357,16 @@
    "at": "2026-11-30 20:01",
    "agent": "kepala",
    "msg": "Draft #11302001 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 20:01",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-11-30 20:01",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/potret/timeline/angka..."
-  },
-  {
-   "at": "2026-11-30 20:01",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-11-30 20:00",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-11-30 20:00",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Strategi Jitu Taklukkan CAT CPNS 2026 Tanpa Panik\""
-  },
-  {
-   "at": "2026-11-30 20:00",
-   "agent": "naskah",
-   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
-  },
-  {
-   "at": "2026-11-30 20:00",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-11-30 20:00",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-11-30 20:00",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-11-30 20:00",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-11-30 20:00",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-11-30 19:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #F11300631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-11-30 19:35",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #F11300631..."
-  },
-  {
-   "at": "2026-11-30 19:35",
-   "agent": "humas",
-   "msg": "#F11300631 → ig, fb"
-  },
-  {
-   "at": "2026-11-30 19:34",
-   "agent": "humas",
-   "msg": "Menerbitkan #F11300631 ke IG & FB..."
   }
  ],
  "stats": {
-  "published": 95,
-  "drafts": 125
+  "published": 96,
+  "drafts": 126
  },
- "updated": "2026-12-01T08:03+09:00",
+ "updated": "2026-12-01T09:03+09:00",
  "cuan_rot": 96,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "merah",
-   "cover": "kiri",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -9527,10 +9575,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "tosca",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Kesalahan Administrasi Desa yang Bikin Kerja Melambat",
   "Amankah Data Kantor Jika Diinput ke AI?",
   "Komdigi Tangani Puluhan Ribu Konten dan Laporan Penipuan Digital",
   "Tools AI Andalan ASN untuk Kerja Lebih Efektif",
@@ -9569,7 +9627,8 @@
   "Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas",
   "Strategi Jitu Taklukkan CAT CPNS Tanpa Panik",
   "Website Desa Sepi? Pakai Prompt AI Ini Saja!",
-  "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita"
+  "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita",
+  "Mau lolos seleksi ASN 2026 tanpa panik?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -9931,12 +9990,17 @@
     "did": "12010801",
     "status": "proses",
     "at": "2026-12-01T08:01+09:00"
+   },
+   "2": {
+    "did": "12010901",
+    "status": "proses",
+    "at": "2026-12-01T09:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-01",
-  "dibuat": "2026-12-01T08:03+09:00",
+  "dibuat": "2026-12-01T09:03+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -9966,9 +10030,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Mau lolos seleksi ASN 2026 tanpa panik?",
+    "id": "12010901",
+    "status": "terbit",
+    "terbit": "09:03"
    },
    {
     "slot": 3,
@@ -9978,7 +10043,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
