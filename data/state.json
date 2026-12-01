@@ -9193,44 +9193,98 @@
    },
    "published_at": "2026-12-01T15:32+09:00",
    "errors": []
+  },
+  "12011704": {
+   "id": "12011704",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-01T17:04+09:00",
+   "pillar": "ASN",
+   "topic": "Bupati Sutjidra Pimpin Upacara HUT ke-55 KORPRI, Tekankan ASN Bergerak, Berkarya, Wujudkan Asta Cita | Bagian Protokol dan Komunikasi Pimpinan",
+   "format": "berita",
+   "content": {
+    "hook": "Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya",
+    "caption": "Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya\n\nPeringatan Hari Ulang Tahun ke-55 Korps Pegawai Republik Indonesia yang diselenggarakan di berbagai daerah menjadi pengingat penting bagi aparatur sipil negara. Mengusung tema pengabdian dan Asta Cita, para kepala daerah menekankan pentingnya memperkuat solidaritas, integritas, dan netralitas dalam bekerja. Orientasi birokrasi harus berfokus pada hasil nyata yang dirasakan oleh rakyat. Mari jadikan nilai-nilai dasar ASN sebagai pegangan utama dalam memberikan pelayanan terbaik.\n\n💡 Artinya bagi kita: Momen ini mengingatkan ASN untuk terus meningkatkan profesionalisme dan menghadirkan pelayanan publik yang berdampak bagi masyarakat.\n\n📰 Sumber:\n• Pemkab Buleleng: https://prokomsetda.bulelengkab.go.id/informasi/detail/berita/79_bupati-sutjidra-pimpin-upacara-hut-ke-55-korpri-tekankan-asn-bergerak-berkarya-wujudkan-asta-cita\n• Kemenag Sulteng: https://sulteng.kemenag.go.id/index.php/giat/p8pon/01-12-2026-kakan-kemenag-banggai-hadiri-upacara-hut-ke55-korpri-dukung-asn-bergerak-dan-berkarya?giat-kemenag\n📷 Foto: Pemkab Buleleng, Kemenag Sulteng\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#KORPRI55",
+     "#ASNProfesional",
+     "#PelayananPublik",
+     "#KorpriBergerakBerkarya"
+    ],
+    "_qc": {
+     "issues": [
+      "Slide foto 3 menyebut Bupati Banggai H. Amirudin, yang tidak ada dalam sumber pertama tetapi ada di sumber kedua, namun karena merujuk ke berbagai daerah perlu disesuaikan agar tidak membingungkan.",
+      "Beberapa detail pada slide foto mencampuradukkan peristiwa dari dua sumber berbeda (Buleleng dan Banggai) tanpa konteks wilayah yang jelas dalam teks ringkasan."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya. Peringatan HUT ke-55 KORPRI menjadi momentum penguatan pelayanan publik dan profesionalisme ASN.",
+     "Kehadiran jajaran instansi dalam rangkaian acara peringatan hari ulang tahun KORPRI.",
+     "Kepala daerah bertindak sebagai Pembina Upacara dalam peringatan KORPRI.",
+     "Para peserta upacara mengikuti jalannya kegiatan dengan khidmat.",
+     "Pimpinan instansi dan perangkat daerah turut hadir meriahkan peringatan HUT KORPRI.",
+     "Kebersamaan pegawai pemerintah daerah dan instansi vertikal dalam momen KORPRI. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12011704/slide_01.jpg",
+    "public/12011704/slide_02.jpg",
+    "public/12011704/slide_03.jpg",
+    "public/12011704/slide_04.jpg",
+    "public/12011704/slide_05.jpg",
+    "public/12011704/slide_06.jpg"
+   ],
+   "sources": [
+    "https://prokomsetda.bulelengkab.go.id/informasi/detail/berita/79_bupati-sutjidra-pimpin-upacara-hut-ke-55-korpri-tekankan-asn-bergerak-berkarya-wujudkan-asta-cita",
+    "https://sulteng.kemenag.go.id/index.php/giat/p8pon/01-12-2026-kakan-kemenag-banggai-hadiri-upacara-hut-ke55-korpri-dukung-asn-bergerak-dan-berkarya?giat-kemenag"
+   ],
+   "scheduled_at": "2026-12-01T17:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgZgheaDdkj/",
+    "fb": "https://facebook.com/468307299696116_122227490264589464"
+   },
+   "published_at": "2026-12-01T17:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12011531 dikirim ke Bos",
-   "at": "2026-12-01 15:31"
+   "last": "Berita #12011704 dikirim ke Bos",
+   "at": "2026-12-01 17:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-01 15:31"
+   "last": "Berita: \"Bupati Sutjidra Pimpin Upacara HUT ke-55 KORPRI, Tekankan AS\" (2 sumber, 6 foto)",
+   "at": "2026-12-01 17:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bolehkah ASN Pakai AI? Ini Batas Amannya\"",
-   "at": "2026-12-01 15:31"
+   "last": "Rangkuman: \"Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya\"",
+   "at": "2026-12-01 17:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 1 catatan",
-   "at": "2026-12-01 15:31"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-01 17:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya ungu siap",
-   "at": "2026-12-01 15:31"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-01 17:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12011531 dikirim ke Bos",
-   "at": "2026-12-01 15:33"
+   "last": "Paket TikTok #12011704 dikirim ke Bos",
+   "at": "2026-12-01 17:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -9246,6 +9300,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-01 17:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12011704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-01 17:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12011704..."
+  },
+  {
+   "at": "2026-12-01 17:04",
+   "agent": "humas",
+   "msg": "#12011704 → ig, fb"
+  },
+  {
+   "at": "2026-12-01 17:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12011704 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-01 17:04",
+   "agent": "kepala",
+   "msg": "Berita #12011704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-01 17:04",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-01 17:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-01 17:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-01 17:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-01 17:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya\""
+  },
+  {
+   "at": "2026-12-01 17:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-01 17:01",
+   "agent": "riset",
+   "msg": "Berita: \"Bupati Sutjidra Pimpin Upacara HUT ke-55 KORPRI, Tekankan AS\" (2 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-01 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-01 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-01 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-01 15:33",
    "agent": "humas",
@@ -9470,88 +9599,13 @@
    "at": "2026-12-01 09:01",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-01 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-01 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-01 08:03",
-   "agent": "humas",
-   "msg": "Paket TikTok #12010801 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-01 08:02",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12010801..."
-  },
-  {
-   "at": "2026-12-01 08:02",
-   "agent": "humas",
-   "msg": "#12010801 → ig, fb"
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "humas",
-   "msg": "Menerbitkan #12010801 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "kepala",
-   "msg": "Berita #12010801 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita\""
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-01 08:01",
-   "agent": "riset",
-   "msg": "Berita: \"Peringati HUT ke-55 KORPRI, Afni Z Dorong ASN Adaptif Hadapi\" (2 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-01 08:00",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 98,
-  "drafts": 128
+  "published": 99,
+  "drafts": 129
  },
- "updated": "2026-12-01T15:33+09:00",
+ "updated": "2026-12-01T17:05+09:00",
  "cuan_rot": 98,
  "last_followers": 130,
  "style_hist": [
@@ -9777,7 +9831,6 @@
   }
  ],
  "recent_hooks": [
-  "Tools AI Andalan ASN untuk Kerja Lebih Efektif",
   "4 Tools Digital Bantu Kerja ASN Lebih Efisien",
   "Teguran Keras Bagi Perangkat Desa Akibat Perilaku Tidak Pantas",
   "Bikin paparan kantor cuma dalam satu menit?",
@@ -9816,7 +9869,8 @@
   "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita",
   "Mau lolos seleksi ASN 2026 tanpa panik?",
   "Kesalahan Fatal Perencanaan Desa yang Bikin Siskeudes Error",
-  "Bolehkah ASN Pakai AI? Ini Batas Amannya"
+  "Bolehkah ASN Pakai AI? Ini Batas Amannya",
+  "Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -9881,7 +9935,9 @@
   "hut ke 55 korpri  sekda meranti ajak asn perkuat integritas ",
   "peringati hut ke 55 korpri  afni z dorong asn adaptif hadapi",
   "peringati hut ke 55 korpri  sekda palangka raya tekankan int",
-  "hut ke 55 korpri  ratu dewa dorong asn palembang hadirkan pe"
+  "hut ke 55 korpri  ratu dewa dorong asn palembang hadirkan pe",
+  "bupati sutjidra pimpin upacara hut ke 55 korpri  tekankan as",
+  "kakan kemenag banggai hadiri upacara hut ke 55 korpri  dukun"
  ],
  "slot_log": {
   "2026-11-24": {
@@ -10193,12 +10249,17 @@
     "did": "12011531",
     "status": "proses",
     "at": "2026-12-01T15:31+09:00"
+   },
+   "5": {
+    "did": "12011704",
+    "status": "proses",
+    "at": "2026-12-01T17:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-01",
-  "dibuat": "2026-12-01T15:33+09:00",
+  "dibuat": "2026-12-01T17:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -10261,9 +10322,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya",
+    "id": "12011704",
+    "status": "terbit",
+    "terbit": "17:04"
    },
    {
     "slot": 6,
@@ -10273,7 +10335,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
