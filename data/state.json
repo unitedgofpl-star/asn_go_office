@@ -9473,44 +9473,90 @@
    },
    "published_at": "2026-12-02T06:33+09:00",
    "errors": []
+  },
+  "12020801": {
+   "id": "12020801",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-02T08:01+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Airlangga Target Ekonomi Berbasis AI RI Capai US$400 M pada 2030",
+   "format": "berita",
+   "content": {
+    "hook": "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar",
+    "caption": "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar\n\nHalo Rekan ASN & Sobat Desa! Ada kabar penting nih terkait arah kebijakan ekonomi digital kita. Pemerintah menargetkan nilai ekonomi berbasis kecerdasan buatan atau AI di Indonesia dapat mencapai angka US$360 miliar hingga US$400 miliar pada tahun 2030 mendatang. Menteri Koordinator Bidang Perekonomian menyampaikan hal tersebut dalam sebuah acara di Jakarta Pusat. Selain AI, sektor lain seperti semikonduktor, pusat data, dan ekonomi digital juga diproyeksikan tumbuh pesat untuk mendukung target pertumbuhan ekonomi nasional. Untuk mewujudkan hal ini, tantangan besar yang dihadapi adalah kebutuhan talenta digital nasional yang diperkirakan mencapai 9 juta orang pada 2030. Pemerintah sendiri telah memulai berbagai langkah, termasuk kerja sama pelatihan insinyur dan pengembangan pendidikan teknologi. Artinya, kemampuan beradaptasi dengan teknologi dan AI akan semakin krusial bagi kita di instansi pemerintahan maupun di desa. Bagaimana persiapan di kantor atau desa Rekan-rekan sekalian dalam menghadapi transformasi digital ini? Yuk, tulis pendapat dan pengalaman Anda di kolom komentar!\n\n💡 Artinya bagi kita: Perkembangan sektor digital dan kecerdasan buatan ini menuntut peningkatan kapasitas serta keahlian digital.\n\n📰 Sumber:\n• Tirto.id: https://tirto.id/airlangga-target-ekonomi-berbasis-ai-ri-capai-us400-m-pada-2030-ieoe\n📷 Foto: Tirto.id\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#DigitalisasiASN",
+     "#KecerdasanBuatan",
+     "#TransformasiDigital",
+     "#PemerintahanDesa",
+     "#ASNmelekTeknologi"
+    ],
+    "_qc": {
+     "issues": [
+      "Ada kalimat klaim tentang 'kerja sama menciptakan ribuan insinyur serta memperkuat pendidikan teknologi' yang tidak lengkap atau kurang akurat dibandingkan sumber yang menyebutkan kerja sama dengan ARM untuk melatih 150.000 insinyur."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar. Pemerintah dorong pengembangan kecerdasan buatan untuk capai target pertumbuhan ekonomi nasional.",
+     "Poin pentingnya. Nilai ekonomi berbasis AI di Indonesia ditargetkan mencapai US$360 miliar hingga US$400 miliar pada tahun 2030.. Sektor kecerdasan buatan, semikonduktor, pusat data, dan ekonomi digital dinilai mampu tumbuh lebih dari 6 hingga 7 persen.. Kebutuhan talenta digital nasional diperkirakan mencapai 9 juta orang pada tahun 2030.. Pemerintah menjalin kerja sama dengan pihak terkait untuk melatih insinyur serta memperkuat ekosistem teknologi.. Perkembangan sektor digital dan kecerdasan buatan ini menuntut peningkatan kapasitas serta keahlian digital. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12020801/slide_01.jpg",
+    "public/12020801/slide_02.jpg"
+   ],
+   "sources": [
+    "https://tirto.id/airlangga-target-ekonomi-berbasis-ai-ri-capai-us400-m-pada-2030-ieoe"
+   ],
+   "scheduled_at": "2026-12-02T08:01+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgbHNfijebf/",
+    "fb": "https://facebook.com/468307299696116_122227588790589464"
+   },
+   "published_at": "2026-12-02T08:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12020631 dikirim ke Bos",
-   "at": "2026-12-02 06:32"
+   "last": "Berita #12020801 dikirim ke Bos",
+   "at": "2026-12-02 08:01"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-02 06:31"
+   "last": "Berita: \"Airlangga Target Ekonomi Berbasis AI RI Capai US$400 M pada \" (1 sumber, 1 foto)",
+   "at": "2026-12-02 08:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Awas Website Instansi Tumbang! 4 Langkah Amankan Data Kantor\"",
-   "at": "2026-12-02 06:31"
+   "last": "Rangkuman: \"Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar\"",
+   "at": "2026-12-02 08:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 1 catatan",
-   "at": "2026-12-02 06:31"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-02 08:01"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya tosca siap",
-   "at": "2026-12-02 06:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-02 08:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12020631 dikirim ke Bos",
-   "at": "2026-12-02 06:34"
+   "last": "Paket TikTok #12020801 dikirim ke Bos",
+   "at": "2026-12-02 08:02"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -9526,6 +9572,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-02 08:02",
+   "agent": "humas",
+   "msg": "Paket TikTok #12020801 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 08:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12020801..."
+  },
+  {
+   "at": "2026-12-02 08:02",
+   "agent": "humas",
+   "msg": "#12020801 → ig, fb"
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "humas",
+   "msg": "Menerbitkan #12020801 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "kepala",
+   "msg": "Berita #12020801 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar\""
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "riset",
+   "msg": "Berita: \"Airlangga Target Ekonomi Berbasis AI RI Capai US$400 M pada \" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-02 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-02 06:34",
    "agent": "humas",
@@ -9750,88 +9871,13 @@
    "at": "2026-12-01 17:01",
    "agent": "kepala",
    "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-01 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-01 15:33",
-   "agent": "humas",
-   "msg": "Paket TikTok #12011531 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-01 15:32",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12011531..."
-  },
-  {
-   "at": "2026-12-01 15:32",
-   "agent": "humas",
-   "msg": "#12011531 → ig, fb"
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "humas",
-   "msg": "Menerbitkan #12011531 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "kepala",
-   "msg": "Draft #12011531 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "desain",
-   "msg": "7 slide gaya ungu siap"
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "desain",
-   "msg": "Mendesain gaya ungu/kanan/kartu/angka..."
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 1 catatan"
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bolehkah ASN Pakai AI? Ini Batas Amannya\""
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: etika & keamanan data saat pakai AI di instansi"
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-01 15:31",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 100,
-  "drafts": 132
+  "published": 101,
+  "drafts": 133
  },
- "updated": "2026-12-02T06:34+09:00",
+ "updated": "2026-12-02T08:02+09:00",
  "cuan_rot": 100,
  "last_followers": 130,
  "style_hist": [
@@ -10057,7 +10103,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin paparan kantor cuma dalam satu menit?",
   "Bikin Narasi Program Desa Nggak Pake Lama",
   "Bikin SK Kades dan Perdes Pakai AI? Ini Faktanya!",
   "Percepatan Transformasi Digital dan Integrasi Data Instansi Pemerintah",
@@ -10096,7 +10141,8 @@
   "Bolehkah ASN Pakai AI? Ini Batas Amannya",
   "Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya",
   "Rahasia Prompt AI Biar Surat Dinas Cepat Kelar",
-  "Awas Website Instansi Tumbang! Amankan Data Kantor Anda"
+  "Awas Website Instansi Tumbang! Amankan Data Kantor Anda",
+  "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -10163,7 +10209,9 @@
   "peringati hut ke 55 korpri  sekda palangka raya tekankan int",
   "hut ke 55 korpri  ratu dewa dorong asn palembang hadirkan pe",
   "bupati sutjidra pimpin upacara hut ke 55 korpri  tekankan as",
-  "kakan kemenag banggai hadiri upacara hut ke 55 korpri  dukun"
+  "kakan kemenag banggai hadiri upacara hut ke 55 korpri  dukun",
+  "pemerintah bidik ekonomi berbasis ai ri tembus usd 400 milia",
+  "airlangga target ekonomi berbasis ai ri capai us 400 m pada "
  ],
  "slot_log": {
   "2026-11-25": {
@@ -10455,12 +10503,17 @@
     "did": "12020631",
     "status": "proses",
     "at": "2026-12-02T06:32+09:00"
+   },
+   "1": {
+    "did": "12020801",
+    "status": "proses",
+    "at": "2026-12-02T08:01+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-02",
-  "dibuat": "2026-12-02T06:34+09:00",
+  "dibuat": "2026-12-02T08:02+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -10479,9 +10532,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar",
+    "id": "12020801",
+    "status": "terbit",
+    "terbit": "08:02"
    },
    {
     "slot": 2,
@@ -10491,7 +10545,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
