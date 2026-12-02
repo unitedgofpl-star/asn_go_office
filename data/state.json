@@ -10005,44 +10005,98 @@
    },
    "published_at": "2026-12-03T06:32+09:00",
    "errors": []
+  },
+  "12030801": {
+   "id": "12030801",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-03T08:01+09:00",
+   "pillar": "ASN",
+   "topic": "Pemprov Malut tingkatkan kapasitas ASN susun produk hukum daerah - ANTARA News Ambon, Maluku",
+   "format": "berita",
+   "content": {
+    "hook": "Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum",
+    "caption": "Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum\n\nHalo Rekan ASN & Sobat Desa! Pemerintah Provinsi Maluku Utara baru saja menggelar bimbingan teknis untuk memperkuat kemampuan aparatur sipil negara dalam menyusun produk hukum daerah yang berkualitas dan sesuai aturan. Kegiatan ini dibuka oleh Asisten I Bidang Pemerintahan dan Kesejahteraan Rakyat Kadri La Etje di Ternate. Beliau menegaskan bahwa aturan yang dibuat harus memberikan kepastian hukum serta mendukung percepatan pembangunan daerah. Plt. Kepala Biro Hukum Setda Provinsi Maluku Utara Mustafa Hasan juga menambahkan bahwa proses pembentukan aturan melalui tahapan perencanaan hingga penyebarluasan. Bagaimana pengalaman Rekan ASN di instansi masing-masing dalam menyusun rancangan regulasi? Yuk, ceritakan di kolom komentar!\n\n💡 Artinya bagi kita: Peningkatan kapasitas ini menuntut ASN agar lebih cermat, sistematis, dan memahami tahapan pembentukan regulasi.\n\n📰 Sumber:\n• ANTARA News: https://ambon.antaranews.com/berita/356771/pemprov-malut-tingkatkan-kapasitas-asn-susun-produk-hukum-daerah\n• Pemerintah Provinsi Maluku Utara: https://malutprov.go.id/pemprov-malut-perkuat-kapasitas-asn-dalam-penyusunan-produk-hukum-daerah\n📷 Foto: ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn",
+     "#pemprovmalut",
+     "#produkhukum",
+     "#birokrasi"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim 'bebas tumpang tindih' pada sub karena tidak ada secara persis, diganti dengan frasa yang sesuai sumber.",
+      "Memeriksa kesesuaian nama pejabat (Kadri La Etje dan Mustafa Hasan) serta lokasi Ternate yang sudah sesuai dengan sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum. Bimbingan teknis tingkatkan kemampuan aparatur susun regulasi daerah berkualitas dan harmonis.",
+     "",
+     "",
+     "",
+     "",
+     " Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12030801/slide_01.jpg",
+    "public/12030801/slide_02.jpg",
+    "public/12030801/slide_03.jpg",
+    "public/12030801/slide_04.jpg",
+    "public/12030801/slide_05.jpg",
+    "public/12030801/slide_06.jpg"
+   ],
+   "sources": [
+    "https://ambon.antaranews.com/berita/356771/pemprov-malut-tingkatkan-kapasitas-asn-susun-produk-hukum-daerah",
+    "https://malutprov.go.id/pemprov-malut-perkuat-kapasitas-asn-dalam-penyusunan-produk-hukum-daerah"
+   ],
+   "scheduled_at": "2026-12-03T08:01+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgdsCdAiTm4/",
+    "fb": "https://facebook.com/468307299696116_122227753262589464"
+   },
+   "published_at": "2026-12-03T08:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12030631 dikirim ke Bos",
-   "at": "2026-12-03 06:31"
+   "last": "Berita #12030801 dikirim ke Bos",
+   "at": "2026-12-03 08:01"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-03 06:31"
+   "last": "Berita: \"Pemprov Malut tingkatkan kapasitas ASN susun produk hukum da\" (2 sumber, 6 foto)",
+   "at": "2026-12-03 08:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Bahan Paparan Kantor Cuma 5 Menit Pakai AI\"",
-   "at": "2026-12-03 06:31"
+   "last": "Rangkuman: \"Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum\"",
+   "at": "2026-12-03 08:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-03 06:31"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-03 08:01"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-12-03 06:31"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-03 08:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok gagal: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2', '-y', '-loglevel', 'error', '-i', '/tmp/tmp1amhpmtt/f00.jpg', '-i', '/tmp/tmp1amhpmtt/f01.jpg', '-i', '/tmp/tmp1amhpmtt/f02.jpg', '-i', '/tmp/tmp1amhpmtt/f03.jpg', '-i', '/tmp/tmp1amhpmtt/f04.jpg', '-i', '/tmp/tmp1amhpmtt/f05.jpg', '-i', '/tmp/tmp1amhpmtt/v00.mp3', '-i', '/tmp/tmp1amhpmtt/v01.mp3', '-i', '/tmp/tmp1amhpmtt/v02.mp3', '-i', '/tmp/tmp1amhpmtt/v03.mp3', '-i', '/tmp/tmp1amhpmtt/v04.mp3', '-i', '/tmp/tmp1amhpmtt/v05.mp3', '-stream_loop', '-1', '-i', '/tmp/tmp1amhpmtt/musik.wav', '-filter_complex', \"[0:v]scale=1296:2304,zoompan=z='min(zoom+0.0008,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=403:s=1080x1920:fps=30,setsar=1,format=yuv420p[v0];[1:v]scale=1296:2304,zoompan=z='if(eq(on,0),1.12,max(zoom-0.0008,1.0))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=306:s=1080x1920:fps=30,setsar=1,format=yuv420p[v1];[2:v]scale=1296:2304,zoompan=z='if(eq(on,0),1.12,max(zoom-0.0008,1.0))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=350:s=1080x1920:fps=30,setsar=1,format=yuv420p[v2];[3:v]scale=1296:2304,zoompan=z='min(zoom+0.0008,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=330:s=1080x1920:fps=30,setsar=1,format=yuv420p[v3];[4:v]scale=1296:2304,zoompan=z='min(zoom+0.0008,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=348:s=1080x1920:fps=30,setsar=1,format=yuv420p[v4];[5:v]scale=1296:2304,zoompan=z='min(zoom+0.0008,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=291:s=1080x1920:fps=30,setsar=1,format=yuv420p[v5];[v0][v1]xfade=transition=circleopen:duration=0.45:offset=12.99[x1];[x1][v2]xfade=transition=radial:duration=0.45:offset=22.77[x2];[x2][v3]xfade=transition=smoothleft:duration=0.45:offset=34.01[x3];[x3][v4]xfade=transition=radial:duration=0.45:offset=44.58[x4];[x4][v5]xfade=transition=slideup:duration=0.45:offset=55.73[x5];[6:a]aresample=44100,aformat=channel_layouts=stereo,adelay=300|300,volume=1.6[n0];[7:a]aresample=44100,aformat=channel_layouts=stereo,adelay=13290|13290,volume=1.6[n1];[8:a]aresample=44100,aformat=channel_layouts=stereo,adelay=23070|23070,volume=1.6[n2];[9:a]aresample=44100,aformat=channel_layouts=stereo,adelay=34309|34309,volume=1.6[n3];[10:a]aresample=44100,aformat=channel_layouts=stereo,adelay=44879|44879,volume=1.6[n4];[11:a]aresample=44100,aformat=channel_layouts=stereo,adelay=56029|56029,volume=1.6[n5];[12:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:65.45,lowpass=f=3800,afade=t=out:st=63.95:d=1.5,volume=0.16[m];[n0][n1][n2][n3][n4][n5][m]amix=inputs=7:normalize=0:duration=longest,atrim=0:65.45,alimiter=limit=0.95[a]\", '-map', '[x5]', '-map', '[a]', '-t', '65.45', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-movflags', '+faststart', '/home/runner/work/asn_go_office/asn_go_office/public/12030631/tiktok.mp4']' died with <Signals.SIGSEGV: 11>.",
-   "at": "2026-12-03 06:33"
+   "last": "Paket TikTok #12030801 dikirim ke Bos",
+   "at": "2026-12-03 08:02"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -10058,6 +10112,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-03 08:02",
+   "agent": "humas",
+   "msg": "Paket TikTok #12030801 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-03 08:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12030801..."
+  },
+  {
+   "at": "2026-12-03 08:02",
+   "agent": "humas",
+   "msg": "#12030801 → ig, fb"
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "humas",
+   "msg": "Menerbitkan #12030801 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "kepala",
+   "msg": "Berita #12030801 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum\""
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "riset",
+   "msg": "Berita: \"Pemprov Malut tingkatkan kapasitas ASN susun produk hukum da\" (2 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-03 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-03 06:33",
    "agent": "humas",
@@ -10282,88 +10411,13 @@
    "at": "2026-12-02 17:01",
    "agent": "riset",
    "msg": "Berita: \"Dana Desa Sisa Rp 300 Juta, Kades di Batang Curhat Habis unt\" (1 sumber, 2 foto)"
-  },
-  {
-   "at": "2026-12-02 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-02 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-02 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-12-02 15:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12021531 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 15:32",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12021531..."
-  },
-  {
-   "at": "2026-12-02 15:32",
-   "agent": "humas",
-   "msg": "#12021531 → ig, fb"
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "humas",
-   "msg": "Menerbitkan #12021531 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "kepala",
-   "msg": "Draft #12021531 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "desain",
-   "msg": "6 slide gaya kertas siap"
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "desain",
-   "msg": "Mendesain gaya kertas/kanan/ceklis/versus..."
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "naskah",
-   "msg": "Melengkapi penjelasan 1 poin yang belum ada slidenya"
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Mitos Bikin SK Kades dan Perdes Ribet?\""
-  },
-  {
-   "at": "2026-12-02 15:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
   }
  ],
  "stats": {
-  "published": 107,
-  "drafts": 140
+  "published": 108,
+  "drafts": 141
  },
- "updated": "2026-12-03T06:33+09:00",
+ "updated": "2026-12-03T08:02+09:00",
  "cuan_rot": 105,
  "last_followers": 130,
  "style_hist": [
@@ -10589,7 +10643,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin laporan Dana Desa anti pusing?",
   "Kerja Kantor Kilat Pakai AI, Beres Tanpa Lembur",
   "Trik Excel Ini Bikin Laporan Kantor Cepat Kelar",
   "Peluang Guru PPPK Usia di Atas 35 Tahun Ikut Seleksi CPNS",
@@ -10628,7 +10681,8 @@
   "Mitos Bikin SK Kades dan Perdes Ribet?",
   "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran",
   "Optimalkan Layanan Desa Agar Lebih Cepat dan Efisien",
-  "Bikin Bahan Paparan Kantor Cuma 5 Menit Pakai AI"
+  "Bikin Bahan Paparan Kantor Cuma 5 Menit Pakai AI",
+  "Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -10699,7 +10753,9 @@
   "pemerintah bidik ekonomi berbasis ai ri tembus usd 400 milia",
   "airlangga target ekonomi berbasis ai ri capai us 400 m pada ",
   "dana desa tinggal rp300 juta  kades karangtengah curhat ke b",
-  "dana desa sisa rp 300 juta  kades di batang curhat habis unt"
+  "dana desa sisa rp 300 juta  kades di batang curhat habis unt",
+  "pemprov malut tingkatkan kapasitas asn susun produk hukum da",
+  "pemprov malut perkuat kapasitas asn dalam penyusunan produk "
  ],
  "slot_log": {
   "2026-11-26": {
@@ -10991,12 +11047,17 @@
     "did": "12030631",
     "status": "proses",
     "at": "2026-12-03T06:31+09:00"
+   },
+   "1": {
+    "did": "12030801",
+    "status": "proses",
+    "at": "2026-12-03T08:01+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-03",
-  "dibuat": "2026-12-03T06:33+09:00",
+  "dibuat": "2026-12-03T08:02+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -11015,9 +11076,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum",
+    "id": "12030801",
+    "status": "terbit",
+    "terbit": "08:02"
    },
    {
     "slot": 2,
@@ -11027,7 +11089,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
