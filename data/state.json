@@ -9519,26 +9519,86 @@
    },
    "published_at": "2026-12-02T08:02+09:00",
    "errors": []
+  },
+  "12020901": {
+   "id": "12020901",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-02T09:01+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "etika & keamanan data saat pakai AI di instansi",
+   "format": "reels",
+   "product": "naskah",
+   "content": {
+    "hook": "Jangan sembarang copy paste ke AI kantor!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Cicilia ingatkan ya: kerja canggih boleh, tapi keamanan data tetap nomor satu. Jangan pernah input NIK warga atau dokumen rahasia ke AI publik! Gunakan AI sebatas pembuat kerangka dan perapian kalimat. Mau bikin surat kedinasan yang rapi dan aman? Pakai Generator Naskah Dinas (mulai Rp49.000 sekali bayar, link di bio). Simpan video ini sekarang! Di kantor Rekan ASN, sudah ada aturan pakai AI belum?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNGoDigital",
+     "#KeamananData",
+     "#EtikaAI",
+     "#ASNAdaptif",
+     "#SmartASN",
+     "#PerangkatDesa",
+     "#TataNaskahDinas"
+    ],
+    "beats": [
+     {
+      "text": "AI itu pintar, tapi dia simpan semua teks yang kita masukkan.",
+      "icon": "⚠️"
+     },
+     {
+      "text": "Hapus NIK, nama warga, dan data anggaran rahasia sebelum generate.",
+      "icon": "🚫"
+     },
+     {
+      "text": "Ganti data sensitif memakai nama samaran atau angka permisalan.",
+      "icon": "🔄"
+     },
+     {
+      "text": "Gunakan AI cukup untuk rapikan tata bahasa dan kerangka konsep.",
+      "icon": "✍️"
+     },
+     {
+      "text": "Selalu cek ulang faktanya, jangan telan mentah-mentah hasil jawabannya.",
+      "icon": "🔍"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12020901/cover.jpg"
+   ],
+   "video": "public/12020901/reels.mp4",
+   "scheduled_at": "2026-12-02T09:01+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DgbOGyeKm4e/",
+    "fb": "https://facebook.com/1010710141523722"
+   },
+   "published_at": "2026-12-02T09:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12020801 dikirim ke Bos",
-   "at": "2026-12-02 08:01"
+   "last": "Reels #12020901 dikirim ke Bos",
+   "at": "2026-12-02 09:01"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Airlangga Target Ekonomi Berbasis AI RI Capai US$400 M pada \" (1 sumber, 1 foto)",
-   "at": "2026-12-02 08:01"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-02 09:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar\"",
-   "at": "2026-12-02 08:01"
+   "last": "Naskah Reels: \"Jangan sembarang copy paste ke AI kantor!\"",
+   "at": "2026-12-02 09:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -9549,20 +9609,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-02 08:01"
+   "last": "Reels 46 detik siap (gaya kertas)",
+   "at": "2026-12-02 09:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12020801 dikirim ke Bos",
-   "at": "2026-12-02 08:02"
+   "last": "Paket TikTok #12020901 dikirim ke Bos",
+   "at": "2026-12-02 09:02"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-02 06:31"
+   "at": "2026-12-02 09:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -9572,6 +9632,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-02 09:02",
+   "agent": "humas",
+   "msg": "Paket TikTok #12020901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 09:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12020901..."
+  },
+  {
+   "at": "2026-12-02 09:02",
+   "agent": "humas",
+   "msg": "#12020901 → ig, fb"
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "humas",
+   "msg": "Menerbitkan #12020901 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "kepala",
+   "msg": "Reels #12020901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "desain",
+   "msg": "Reels 46 detik siap (gaya kertas)"
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya kertas..."
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Jangan sembarang copy paste ke AI kantor!\""
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: etika & keamanan data saat pakai AI di instan"
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-02 09:01",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels ai"
+  },
   {
    "at": "2026-12-02 08:02",
    "agent": "humas",
@@ -9796,102 +9931,16 @@
    "at": "2026-12-01 20:01",
    "agent": "kepala",
    "msg": "Jadwal 20:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-01 18:31",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-01 17:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12011704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-01 17:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12011704..."
-  },
-  {
-   "at": "2026-12-01 17:04",
-   "agent": "humas",
-   "msg": "#12011704 → ig, fb"
-  },
-  {
-   "at": "2026-12-01 17:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12011704 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-01 17:04",
-   "agent": "kepala",
-   "msg": "Berita #12011704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-01 17:04",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-01 17:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-01 17:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-01 17:02",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-01 17:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya\""
-  },
-  {
-   "at": "2026-12-01 17:01",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-01 17:01",
-   "agent": "riset",
-   "msg": "Berita: \"Bupati Sutjidra Pimpin Upacara HUT ke-55 KORPRI, Tekankan AS\" (2 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-01 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-01 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
   }
  ],
  "stats": {
-  "published": 101,
-  "drafts": 133
+  "published": 102,
+  "drafts": 134
  },
- "updated": "2026-12-02T08:02+09:00",
- "cuan_rot": 100,
+ "updated": "2026-12-02T09:02+09:00",
+ "cuan_rot": 101,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "berita",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -10100,10 +10149,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "kertas",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Bikin Narasi Program Desa Nggak Pake Lama",
   "Bikin SK Kades dan Perdes Pakai AI? Ini Faktanya!",
   "Percepatan Transformasi Digital dan Integrasi Data Instansi Pemerintah",
   "Website Desa Sepi Pengunjung? Ini Rahasia Layanan Modern",
@@ -10142,7 +10201,8 @@
   "Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya",
   "Rahasia Prompt AI Biar Surat Dinas Cepat Kelar",
   "Awas Website Instansi Tumbang! Amankan Data Kantor Anda",
-  "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar"
+  "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar",
+  "Jangan sembarang copy paste ke AI kantor!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -10508,12 +10568,17 @@
     "did": "12020801",
     "status": "proses",
     "at": "2026-12-02T08:01+09:00"
+   },
+   "2": {
+    "did": "12020901",
+    "status": "proses",
+    "at": "2026-12-02T09:01+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-02",
-  "dibuat": "2026-12-02T08:02+09:00",
+  "dibuat": "2026-12-02T09:02+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -10543,9 +10608,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Jangan sembarang copy paste ke AI kantor!",
+    "id": "12020901",
+    "status": "terbit",
+    "terbit": "09:02"
    },
    {
     "slot": 3,
@@ -10555,7 +10621,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
