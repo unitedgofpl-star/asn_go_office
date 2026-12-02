@@ -9662,50 +9662,133 @@
    },
    "published_at": "2026-12-02T12:02+09:00",
    "errors": []
+  },
+  "12021531": {
+   "id": "12021531",
+   "status": "published",
+   "created": "2026-12-02T15:31+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "administrasi desa, tata naskah dinas desa, SK Kades, Perdes",
+   "format": "carousel_mitos",
+   "product": "naskah",
+   "content": {
+    "hook": "Mitos Bikin SK Kades dan Perdes Ribet?",
+    "subtitle": "Yuk, luruskan faktanya biar administrasi desa makin sat-set!",
+    "mood": "terkejut",
+    "items": [
+     {
+      "title": "MITOS: Format Naskah Kaku",
+      "sub": "Harus ketik manual dari nol setiap kali buat.",
+      "icon": "📜"
+     },
+     {
+      "title": "MITOS: Cepat Itu Melanggar",
+      "sub": "Proses birokrasi kilat pasti ada aturan yang dilanggar.",
+      "icon": "⚠️"
+     },
+     {
+      "title": "MITOS: Digitalisasi Itu Rumit",
+      "sub": "Perangkat desa gaptek susah pakai aplikasi administrasi.",
+      "icon": "💻"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: Format Naskah Kaku",
+      "body": "FAKTA: Aturan tata naskah dinas membolehkan penggunaan templat digital baku. Simpan draf SK Kades dan Perdes di penyimpanan kantor agar tinggal edit bagian pentingnya saja.",
+      "icon": "📜"
+     },
+     {
+      "title": "MITOS: Cepat Itu Melanggar",
+      "body": "FAKTA: Birokrasi modern mendorong proses kerja sederhana dan cepat. Selama substansi sesuai regulasi dan paraf koordinasi lengkap, proses cepat justru lebih baik.",
+      "icon": "⚠️"
+     },
+     {
+      "title": "MITOS: Digitalisasi Itu Rumit",
+      "body": "Salah besar, Rekan ASN! Aplikasi desa kini dirancang ramah pengguna. Cukup ikuti panduan singkat, terbiasa sendiri. Yuk, mulai eksplorasi fitur dasarnya!",
+      "icon": "💻"
+     }
+    ],
+    "note": "Cek selalu peraturan terbaru dan pedoman tata naskah di daerah masing-masing ya!",
+    "cta": "Kirim postingan ini ke grup WhatsApp perangkat desa sekarang!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering dengar anggapan kalau bikin SK Kades atau Perdes itu jalurnya harus berbelit-belit supaya benar? Padahal di era digital ini, birokrasi justru didorong untuk makin cepat lewat proses kerja yang sederhana lho! Yuk, kita bedah mitos dan fakta administrasi desa biar makin produktif dan taat aturan tanpa bikin lembur berhari-hari. Simpan postingan ini buat panduan kerja kantor, dan bagikan ke rekan sesama perangkat desa ya! Apa tantangan administrasi tersulit di desamu saat ini? Tulis di kolom komentar yuk!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNGODigital",
+     "#DigitalisasiDesa",
+     "#AdministrasiDesa",
+     "#PerangkatDesa",
+     "#TataNaskahDinas",
+     "#PemerintahanDesa",
+     "#InovasiDesa",
+     "#ASNMelayani"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki typo pada hashtag #asn_go_digitals menjadi #ASNGODigital",
+      "Memastikan teks pada setiap slide tetap ringkas dan sesuai kaidah EYD serta netral dari potensi salah kutip pasal spesifik."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12021531/slide_01.jpg",
+    "public/12021531/slide_02.jpg",
+    "public/12021531/slide_03.jpg",
+    "public/12021531/slide_04.jpg",
+    "public/12021531/slide_05.jpg",
+    "public/12021531/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-02T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgb6xxYlQ-C/",
+    "fb": "https://facebook.com/468307299696116_122227630676589464"
+   },
+   "published_at": "2026-12-02T15:32+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12021201 dikirim ke Bos",
-   "at": "2026-12-02 12:01"
+   "last": "Draft #12021531 dikirim ke Bos",
+   "at": "2026-12-02 15:31"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-02 12:01"
+   "at": "2026-12-02 15:31"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Data Kantor Aman dengan TTE dan AI\"",
-   "at": "2026-12-02 12:01"
+   "last": "Melengkapi penjelasan 1 poin yang belum ada slidenya",
+   "at": "2026-12-02 15:31"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
    "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-02 12:01"
+   "at": "2026-12-02 15:31"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2026-12-02 12:01"
+   "last": "6 slide gaya kertas siap",
+   "at": "2026-12-02 15:31"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12021201 dikirim ke Bos",
-   "at": "2026-12-02 12:03"
+   "last": "Paket TikTok #12021531 dikirim ke Bos",
+   "at": "2026-12-02 15:34"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-02 12:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-02 15:31"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -9715,6 +9798,91 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-02 15:34",
+   "agent": "humas",
+   "msg": "Paket TikTok #12021531 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 15:32",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12021531..."
+  },
+  {
+   "at": "2026-12-02 15:32",
+   "agent": "humas",
+   "msg": "#12021531 → ig, fb"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "humas",
+   "msg": "Menerbitkan #12021531 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "kepala",
+   "msg": "Draft #12021531 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "desain",
+   "msg": "6 slide gaya kertas siap"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "desain",
+   "msg": "Mendesain gaya kertas/kanan/ceklis/versus..."
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "naskah",
+   "msg": "Melengkapi penjelasan 1 poin yang belum ada slidenya"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Mitos Bikin SK Kades dan Perdes Ribet?\""
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "naskah",
+   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-02 15:31",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel desa"
+  },
   {
    "at": "2026-12-02 12:03",
    "agent": "humas",
@@ -9929,112 +10097,16 @@
    "at": "2026-12-02 08:01",
    "agent": "riset",
    "msg": "Berita: \"Airlangga Target Ekonomi Berbasis AI RI Capai US$400 M pada \" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-02 06:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12020631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 06:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12020631..."
-  },
-  {
-   "at": "2026-12-02 06:33",
-   "agent": "humas",
-   "msg": "#12020631 → ig, fb"
-  },
-  {
-   "at": "2026-12-02 06:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12020631 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-02 06:32",
-   "agent": "kepala",
-   "msg": "Draft #12020631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 06:32",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/kiri/kartu/chat..."
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 1 catatan"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Awas Website Instansi Tumbang! 4 Langkah Amankan Data Kantor\""
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 103,
-  "drafts": 135
+  "published": 104,
+  "drafts": 136
  },
- "updated": "2026-12-02T12:03+09:00",
+ "updated": "2026-12-02T15:34+09:00",
  "cuan_rot": 102,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "navy",
-   "cover": "berita",
-   "list": "timeline",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -10243,10 +10315,20 @@
    "pose": "menjelaskan__presentasi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "terkejut",
+   "expr": "terkejut",
+   "theme": "kertas",
+   "cover": "kanan",
+   "list": "ceklis",
+   "detail": "versus",
+   "pose": "terkejut__tangan_di_pipi",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Percepatan Transformasi Digital dan Integrasi Data Instansi Pemerintah",
   "Website Desa Sepi Pengunjung? Ini Rahasia Layanan Modern",
   "Selesaikan Laporan dan Paparan Dinas dalam Hitungan Menit",
   "Menkomdigi Minta Dewas Baru Kawal Transformasi Digital RRI",
@@ -10285,7 +10367,8 @@
   "Awas Website Instansi Tumbang! Amankan Data Kantor Anda",
   "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar",
   "Jangan sembarang copy paste ke AI kantor!",
-  "Data Kantor Aman dengan TTE dan AI"
+  "Data Kantor Aman dengan TTE dan AI",
+  "Mitos Bikin SK Kades dan Perdes Ribet?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -10661,12 +10744,17 @@
     "did": "12021201",
     "status": "proses",
     "at": "2026-12-02T12:01+09:00"
+   },
+   "4": {
+    "did": "12021531",
+    "status": "proses",
+    "at": "2026-12-02T15:31+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-02",
-  "dibuat": "2026-12-02T12:03+09:00",
+  "dibuat": "2026-12-02T15:34+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -10718,9 +10806,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Mitos vs Fakta",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Mitos Bikin SK Kades dan Perdes Ribet?",
+    "id": "12021531",
+    "status": "terbit",
+    "terbit": "15:32"
    },
    {
     "slot": 5,
@@ -10730,7 +10819,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
