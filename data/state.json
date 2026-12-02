@@ -9579,50 +9579,133 @@
    },
    "published_at": "2026-12-02T09:02+09:00",
    "errors": []
+  },
+  "12021201": {
+   "id": "12021201",
+   "status": "published",
+   "created": "2026-12-02T12:01+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "keamanan data & tanda tangan elektronik (TTE/BSrE)",
+   "format": "carousel_prompt",
+   "product": "kantor",
+   "content": {
+    "hook": "Data Kantor Aman dengan TTE dan AI",
+    "subtitle": "Contekan prompt AI untuk keamanan dokumen dan tanda tangan elektronik",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Edukasi Keamanan Data",
+      "sub": "Pahami dasar keamanan siber instansi",
+      "icon": "🔒"
+     },
+     {
+      "title": "Draft Kebijakan TTE",
+      "sub": "Buat SOP tanda tangan elektronik cepat",
+      "icon": "✍️"
+     },
+     {
+      "title": "Simulasi Phishing ASN",
+      "sub": "Latih rekan kantor deteksi email palsu",
+      "icon": "🛡️"
+     }
+    ],
+    "details": [
+     {
+      "title": "Edukasi Keamanan Data",
+      "body": "Prompt: 'Bertindaklah sebagai Ahli Keamanan Siber Pemerintahan. Buatkan materi sosialisasi poin-poin penting tentang cara menjaga kerahasiaan sandi akun resmi dan data instansi dari ancaman siber, dengan bahasa yang lugas dan mudah dipahami rekan ASN.'",
+      "icon": "🔒"
+     },
+     {
+      "title": "Draft Kebijakan TTE",
+      "body": "Prompt: 'Bertindaklah sebagai Analis Kebijakan Publik. Susun draf SOP transisi dari tanda tangan basah ke TTE (Tanda Tangan Elektronik) tersertifikasi untuk instansi pemerintah daerah, lengkap dengan alur verifikasinya.'",
+      "icon": "✍️"
+     },
+     {
+      "title": "Simulasi Phishing ASN",
+      "body": "Prompt: 'Bertindaklah sebagai dukungan teknis pemerintah. Buat panduan singkat dan skenario simulasi deteksi email phishing bagi pegawai desa dan ASN agar tidak mudah tertipu tautan palsu.'",
+      "icon": "🛡️"
+     }
+    ],
+    "note": "Selalu gunakan layanan resmi instansi dan patuhi regulasi persuratan yang berlaku.",
+    "cta": "Simpan postingan ini agar mudah disalin saat butuh!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Isu keamanan siber dan digitalisasi administrasi makin kencang dibahas di berbagai instansi. Biar tidak keteteran, kita harus makin melek pengamanan data kantor dan penggunaan TTE yang sah. Tenang, biar tidak pusing menyusun panduannya, saya sudah siapkan contekan prompt AI praktis yang bisa langsung Anda pakai di kantor. Mulai dari edukasi dasar siber, draf SOP TTE, hingga simulasi anti-phishing untuk rekan kerja. Yuk, tingkatkan literasi digital instansi kita agar makin aman dan profesional! SIMPAN postingan ini agar tidak lupa, dan BAGIKAN ke rekan kerja atau grup WhatsApp kantor ya. Menurut Rekan ASN, apa tantangan terbesar pakai TTE di kantor Anda?\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#AsnGoDigital",
+     "#DigitalisasiASN",
+     "#PemerintahanDesa",
+     "#KeamananData",
+     "#TandaTanganElektronik",
+     "#BSrE",
+     "#SPBE",
+     "#KeluargaBesarASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Memeriksa kesesuaian regulasi dan EYD, serta memastikan panjang teks per slide atau item aman dari batas maksimal.",
+      "Memperbaiki beberapa istilah penulisan agar sesuai dengan kaidah bahasa Indonesia baku."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12021201/slide_01.jpg",
+    "public/12021201/slide_02.jpg",
+    "public/12021201/slide_03.jpg",
+    "public/12021201/slide_04.jpg",
+    "public/12021201/slide_05.jpg",
+    "public/12021201/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-02T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgbitxSDZuq/",
+    "fb": "https://facebook.com/468307299696116_122227612148589464"
+   },
+   "published_at": "2026-12-02T12:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12020901 dikirim ke Bos",
-   "at": "2026-12-02 09:01"
+   "last": "Draft #12021201 dikirim ke Bos",
+   "at": "2026-12-02 12:01"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-02 09:01"
+   "at": "2026-12-02 12:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Jangan sembarang copy paste ke AI kantor!\"",
-   "at": "2026-12-02 09:01"
+   "last": "Draft selesai: \"Data Kantor Aman dengan TTE dan AI\"",
+   "at": "2026-12-02 12:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-02 08:01"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-02 12:01"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 46 detik siap (gaya kertas)",
-   "at": "2026-12-02 09:01"
+   "last": "6 slide gaya navy siap",
+   "at": "2026-12-02 12:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12020901 dikirim ke Bos",
-   "at": "2026-12-02 09:02"
+   "last": "Paket TikTok #12021201 dikirim ke Bos",
+   "at": "2026-12-02 12:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-02 09:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-02 12:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -9632,6 +9715,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-02 12:03",
+   "agent": "humas",
+   "msg": "Paket TikTok #12021201 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 12:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12021201..."
+  },
+  {
+   "at": "2026-12-02 12:02",
+   "agent": "humas",
+   "msg": "#12021201 → ig, fb"
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "humas",
+   "msg": "Menerbitkan #12021201 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "kepala",
+   "msg": "Draft #12021201 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "desain",
+   "msg": "6 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/kiri/grid/chat..."
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Data Kantor Aman dengan TTE dan AI\""
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-02 12:01",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-02 09:02",
    "agent": "humas",
@@ -9851,107 +10014,16 @@
    "at": "2026-12-02 06:31",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12020631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: keamanan data & tanda tangan elektronik (TTE/"
-  },
-  {
-   "at": "2026-12-02 06:31",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-01 20:03",
-   "agent": "desain",
-   "msg": "7 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-01 20:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/potret/grid/kartu..."
-  },
-  {
-   "at": "2026-12-01 20:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-01 20:02",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-01 20:02",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Rahasia Prompt AI Biar Surat Dinas Cepat Kelar\""
-  },
-  {
-   "at": "2026-12-01 20:01",
-   "agent": "naskah",
-   "msg": "Menulis carousel: prompt ChatGPT/Claude/Gemini untuk surat dinas, no"
-  },
-  {
-   "at": "2026-12-01 20:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-01 20:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-01 20:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-01 20:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-01 20:01",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel ai"
   }
  ],
  "stats": {
-  "published": 102,
-  "drafts": 134
+  "published": 103,
+  "drafts": 135
  },
- "updated": "2026-12-02T09:02+09:00",
- "cuan_rot": 101,
+ "updated": "2026-12-02T12:03+09:00",
+ "cuan_rot": 102,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "merah",
-   "cover": "kiri",
-   "list": "grid",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -10160,10 +10232,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "ceria",
+   "theme": "navy",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "menjelaskan__presentasi",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Bikin SK Kades dan Perdes Pakai AI? Ini Faktanya!",
   "Percepatan Transformasi Digital dan Integrasi Data Instansi Pemerintah",
   "Website Desa Sepi Pengunjung? Ini Rahasia Layanan Modern",
   "Selesaikan Laporan dan Paparan Dinas dalam Hitungan Menit",
@@ -10202,7 +10284,8 @@
   "Rahasia Prompt AI Biar Surat Dinas Cepat Kelar",
   "Awas Website Instansi Tumbang! Amankan Data Kantor Anda",
   "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar",
-  "Jangan sembarang copy paste ke AI kantor!"
+  "Jangan sembarang copy paste ke AI kantor!",
+  "Data Kantor Aman dengan TTE dan AI"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -10573,12 +10656,17 @@
     "did": "12020901",
     "status": "proses",
     "at": "2026-12-02T09:01+09:00"
+   },
+   "3": {
+    "did": "12021201",
+    "status": "proses",
+    "at": "2026-12-02T12:01+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-02",
-  "dibuat": "2026-12-02T09:02+09:00",
+  "dibuat": "2026-12-02T12:03+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -10619,9 +10707,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Contekan Prompt",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Data Kantor Aman dengan TTE dan AI",
+    "id": "12021201",
+    "status": "terbit",
+    "terbit": "12:02"
    },
    {
     "slot": 4,
@@ -10631,7 +10720,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
