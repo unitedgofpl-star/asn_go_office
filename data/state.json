@@ -9745,44 +9745,90 @@
    },
    "published_at": "2026-12-02T15:32+09:00",
    "errors": []
+  },
+  "12021704": {
+   "id": "12021704",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-02T17:04+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Dana Desa Sisa Rp 300 Juta, Kades di Batang Curhat Habis untuk Gaji",
+   "format": "berita",
+   "content": {
+    "hook": "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran",
+    "caption": "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran\n\nHalo Rekan ASN & Sobat Desa! Pengelolaan keuangan desa kembali menghadapi dinamika di lapangan. Kepala Desa Karangtengah, Kecamatan Subah, Kabupaten Batang, Slamet Mugiyono, menyampaikan keluhannya terkait alokasi Dana Desa yang kini hanya tersisa sekitar Rp 300 juta.\n\nSaat bertemu Bupati Batang M Faiz Kurniawan pada agenda Sambang Desa, sang kades menuturkan bahwa anggaran tersebut hampir habis untuk membiayai gaji serta operasional kegiatan masyarakat, seperti PKK, posyandu, dan madrasah. Akibatnya, pemerintah desa kesulitan mengeksekusi pembangunan infrastruktur yang masih sangat dibutuhkan warga.\n\nMenanggapi hal ini, Bupati Batang berpesan agar aparatur desa tidak berkecil hati menghadapi kebijakan efisiensi anggaran. Beliau mengajak jajaran desa membangun pola pikir adaptif dan jeli menangkap peluang agar desa mampu bertransformasi menjadi desa mandiri secara ekonomi.\n\nKondisi ini menegaskan pentingnya kecermatan dalam merencanakan prioritas belanja desa. Bagaimana situasi pos anggaran di tempat Sobat Desa saat ini? Yuk, diskusi santai di kolom komentar!\n\n💡 Artinya bagi kita: Perangkat desa dituntut lebih selektif dalam menyusun skala prioritas agar layanan dasar tetap berjalan tanpa mengabaikan kebutuhan pembangunan fisik.\n\n📰 Sumber:\n• Kompas.com: https://regional.kompas.com/read/2026/12/02/120536278/dana-desa-sisa-rp-300-juta-kades-di-batang-curhat-habis-untuk-gaji\n📷 Foto: Kompas.com\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#DanaDesa",
+     "#PemerintahanDesa",
+     "#SobatDesa",
+     "#KabarDesa",
+     "#TataKelolaDesa",
+     "#Batang"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus referensi tanggal spesifik (Selasa (1/12/2026), Rabu (2/12/2026)) yang tidak boleh asumsi karena belum tentu valid di masa depan, meskipun ada di teks, untuk menjaga netralitas dan menghindari ketidakpastian."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran. Kades Karangtengah menyampaikan keluhan anggaran Dana Desa yang tersisa minim kepada Bupati Batang.",
+     "Kades Karangtengah menyampaikan keterbatasan anggaran kepada Bupati Batang saat agenda Sambang Desa untuk mencari jalan keluar bersama. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12021704/slide_01.jpg",
+    "public/12021704/slide_02.jpg"
+   ],
+   "sources": [
+    "https://regional.kompas.com/read/2026/12/02/120536278/dana-desa-sisa-rp-300-juta-kades-di-batang-curhat-habis-untuk-gaji"
+   ],
+   "scheduled_at": "2026-12-02T17:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgcFT0DEd5H/",
+    "fb": "https://facebook.com/468307299696116_122227639082589464"
+   },
+   "published_at": "2026-12-02T17:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12021531 dikirim ke Bos",
-   "at": "2026-12-02 15:31"
+   "last": "Berita #12021704 dikirim ke Bos",
+   "at": "2026-12-02 17:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-02 15:31"
+   "last": "Berita: \"Dana Desa Sisa Rp 300 Juta, Kades di Batang Curhat Habis unt\" (1 sumber, 2 foto)",
+   "at": "2026-12-02 17:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Melengkapi penjelasan 1 poin yang belum ada slidenya",
-   "at": "2026-12-02 15:31"
+   "last": "Rangkuman: \"Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran\"",
+   "at": "2026-12-02 17:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-02 15:31"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-02 17:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-12-02 15:31"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-02 17:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12021531 dikirim ke Bos",
-   "at": "2026-12-02 15:34"
+   "last": "Paket TikTok #12021704 dikirim ke Bos",
+   "at": "2026-12-02 17:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -9798,6 +9844,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-02 17:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12021704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 17:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12021704..."
+  },
+  {
+   "at": "2026-12-02 17:04",
+   "agent": "humas",
+   "msg": "#12021704 → ig, fb"
+  },
+  {
+   "at": "2026-12-02 17:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12021704 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-02 17:04",
+   "agent": "kepala",
+   "msg": "Berita #12021704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 17:04",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-02 17:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (2 foto)..."
+  },
+  {
+   "at": "2026-12-02 17:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-02 17:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-02 17:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran\""
+  },
+  {
+   "at": "2026-12-02 17:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-02 17:01",
+   "agent": "riset",
+   "msg": "Berita: \"Dana Desa Sisa Rp 300 Juta, Kades di Batang Curhat Habis unt\" (1 sumber, 2 foto)"
+  },
+  {
+   "at": "2026-12-02 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-02 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-02 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-02 15:34",
    "agent": "humas",
@@ -10022,88 +10143,13 @@
    "at": "2026-12-02 09:01",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-02 08:02",
-   "agent": "humas",
-   "msg": "Paket TikTok #12020801 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 08:02",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12020801..."
-  },
-  {
-   "at": "2026-12-02 08:02",
-   "agent": "humas",
-   "msg": "#12020801 → ig, fb"
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "humas",
-   "msg": "Menerbitkan #12020801 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "kepala",
-   "msg": "Berita #12020801 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar\""
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-02 08:01",
-   "agent": "riset",
-   "msg": "Berita: \"Airlangga Target Ekonomi Berbasis AI RI Capai US$400 M pada \" (1 sumber, 1 foto)"
   }
  ],
  "stats": {
-  "published": 104,
-  "drafts": 136
+  "published": 105,
+  "drafts": 137
  },
- "updated": "2026-12-02T15:34+09:00",
+ "updated": "2026-12-02T17:05+09:00",
  "cuan_rot": 102,
  "last_followers": 130,
  "style_hist": [
@@ -10329,7 +10375,6 @@
   }
  ],
  "recent_hooks": [
-  "Website Desa Sepi Pengunjung? Ini Rahasia Layanan Modern",
   "Selesaikan Laporan dan Paparan Dinas dalam Hitungan Menit",
   "Menkomdigi Minta Dewas Baru Kawal Transformasi Digital RRI",
   "Bikin laporan Dana Desa anti pusing?",
@@ -10368,7 +10413,8 @@
   "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar",
   "Jangan sembarang copy paste ke AI kantor!",
   "Data Kantor Aman dengan TTE dan AI",
-  "Mitos Bikin SK Kades dan Perdes Ribet?"
+  "Mitos Bikin SK Kades dan Perdes Ribet?",
+  "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -10437,7 +10483,9 @@
   "bupati sutjidra pimpin upacara hut ke 55 korpri  tekankan as",
   "kakan kemenag banggai hadiri upacara hut ke 55 korpri  dukun",
   "pemerintah bidik ekonomi berbasis ai ri tembus usd 400 milia",
-  "airlangga target ekonomi berbasis ai ri capai us 400 m pada "
+  "airlangga target ekonomi berbasis ai ri capai us 400 m pada ",
+  "dana desa tinggal rp300 juta  kades karangtengah curhat ke b",
+  "dana desa sisa rp 300 juta  kades di batang curhat habis unt"
  ],
  "slot_log": {
   "2026-11-25": {
@@ -10749,12 +10797,17 @@
     "did": "12021531",
     "status": "proses",
     "at": "2026-12-02T15:31+09:00"
+   },
+   "5": {
+    "did": "12021704",
+    "status": "proses",
+    "at": "2026-12-02T17:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-02",
-  "dibuat": "2026-12-02T15:34+09:00",
+  "dibuat": "2026-12-02T17:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -10817,9 +10870,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran",
+    "id": "12021704",
+    "status": "terbit",
+    "terbit": "17:04"
    },
    {
     "slot": 6,
@@ -10829,7 +10883,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
