@@ -9791,50 +9791,134 @@
    },
    "published_at": "2026-12-02T17:04+09:00",
    "errors": []
+  },
+  "12022003": {
+   "id": "12022003",
+   "status": "published",
+   "created": "2026-12-02T20:03+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "carousel_promo",
+   "product": "naskah",
+   "content": {
+    "hook": "Optimalkan Layanan Desa Agar Lebih Cepat dan Efisien",
+    "subtitle": "Strategi praktis mewujudkan tata kelola pemerintahan digital yang ramah warga.",
+    "mood": "profesional dan semangat",
+    "items": [
+     {
+      "title": "Tantangan Layanan",
+      "sub": "Administrasi manual sering menyebabkan antrean panjang di kantor desa.",
+      "icon": "⏳"
+     },
+     {
+      "title": "Optimalisasi Digital",
+      "sub": "Manfaatkan Prodeskel, IDM, dan website desa secara optimal.",
+      "icon": "💻"
+     },
+     {
+      "title": "Efisiensi Naskah",
+      "sub": "Penyederhanaan tata naskah dinas mempercepat pelayanan publik.",
+      "icon": "📄"
+     }
+    ],
+    "details": [
+     {
+      "title": "Tantangan Layanan",
+      "body": "Rekan ASN dan perangkat desa, keluhan warga terkait antrean surat menyurat adalah tantangan umum. Transformasi dari sistem manual ke digital adalah langkah tepat untuk meningkatkan kualitas pelayanan publik agar lebih responsif.",
+      "icon": "⏳"
+     },
+     {
+      "title": "Optimalisasi Digital",
+      "body": "Segera aktifkan Prodeskel dan IDM secara berkelanjutan. Pastikan website desa berfungsi sebagai media transparansi anggaran dan penyedia informasi layanan publik yang akurat bagi masyarakat.",
+      "icon": "💻"
+     },
+     {
+      "title": "Efisiensi Naskah",
+      "body": "Administrasi yang tertib sesuai regulasi naskah dinas akan mempercepat alur kerja. Dengan sistem yang teratur, perangkat desa memiliki waktu lebih untuk terjun langsung melayani kebutuhan masyarakat.",
+      "icon": "📄"
+     }
+    ],
+    "note": "Pastikan setiap langkah sesuai dengan regulasi terbaru di instansi Anda.",
+    "cta": "Simpan postingan ini dan diskusikan bersama tim desa!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Pelayanan publik di desa dituntut serba cepat dan transparan. Mengelola laporan manual sambil melayani warga tentu bukan hal mudah.\n\nIntegrasi data melalui Prodeskel, IDM, dan pengelolaan website desa adalah kunci birokrasi modern. Selain itu, tertib administrasi naskah dinas sesuai aturan akan membuat pelayanan makin sat-set.\n\nMari tingkatkan efisiensi kerja agar pelayanan masyarakat semakin optimal. Simpan postingan ini dan bagikan ke rekan perangkat desa lainnya!\n\nBagaimana tantangan digitalisasi di desa Anda saat ini?",
+    "hashtags": [
+     "#PemerintahanDesa",
+     "#DigitalisasiDesa",
+     "#SobatDesa",
+     "#PerangkatDesa",
+     "#Prodeskel",
+     "#IDM",
+     "#ASNGoDigital",
+     "#PelayananPublik"
+    ],
+    "_qc": {
+     "issues": [
+      "Promosi produk komersial (Generator Naskah Dinas berbayar) dalam konten edukasi ASN berpotensi melanggar kode etik ASN terkait pemanfaatan jabatan atau instansi untuk keuntungan pribadi/komersial.",
+      "Perlu penyesuaian diksi agar tetap profesional sesuai standar ASN.",
+      "Terdapat potensi penyebutan harga yang tidak relevan dengan edukasi tata kelola pemerintahan."
+     ],
+     "risk": "sedang"
+    }
+   },
+   "images": [
+    "public/12022003/slide_01.jpg",
+    "public/12022003/slide_02.jpg",
+    "public/12022003/slide_03.jpg",
+    "public/12022003/slide_04.jpg",
+    "public/12022003/slide_05.jpg",
+    "public/12022003/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-03T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgcZ4kvEXKg/",
+    "fb": "https://facebook.com/468307299696116_122227656140589464"
+   },
+   "published_at": "2026-12-02T20:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels asn",
-   "at": "2026-12-02 18:31"
+   "last": "Draft #12022003 dikirim ke Bos",
+   "at": "2026-12-02 20:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Dana Desa Sisa Rp 300 Juta, Kades di Batang Curhat Habis unt\" (1 sumber, 2 foto)",
-   "at": "2026-12-02 17:01"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-02 20:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran\"",
-   "at": "2026-12-02 17:03"
+   "last": "Draft selesai: \"Bikin Layanan Desa Cepat Tanpa Pusing Tujuh Keliling\"",
+   "at": "2026-12-02 20:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-02 17:04"
+   "last": "QC selesai — risiko sedang, 3 catatan",
+   "at": "2026-12-02 20:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-02 17:04"
+   "last": "6 slide gaya navy siap",
+   "at": "2026-12-02 20:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12021704 dikirim ke Bos",
-   "at": "2026-12-02 17:05"
+   "last": "Menerbitkan #12022003 ke IG & FB...",
+   "at": "2026-12-02 20:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-02 15:31"
+   "at": "2026-12-02 20:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -9844,6 +9928,71 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-02 20:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12022003 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-02 20:03",
+   "agent": "kepala",
+   "msg": "Draft #12022003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-02 20:03",
+   "agent": "desain",
+   "msg": "6 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-02 20:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/potret/kartu/kartu..."
+  },
+  {
+   "at": "2026-12-02 20:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko sedang, 3 catatan"
+  },
+  {
+   "at": "2026-12-02 20:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-02 20:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bikin Layanan Desa Cepat Tanpa Pusing Tujuh Keliling\""
+  },
+  {
+   "at": "2026-12-02 20:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: digitalisasi layanan desa, website desa, Prodeskel"
+  },
+  {
+   "at": "2026-12-02 20:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-02 20:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-02 20:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-02 20:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-02 20:01",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-02 18:31",
    "agent": "kepala",
@@ -10078,92 +10227,16 @@
    "at": "2026-12-02 12:01",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-02 12:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-02 12:01",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-02 09:02",
-   "agent": "humas",
-   "msg": "Paket TikTok #12020901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 09:02",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12020901..."
-  },
-  {
-   "at": "2026-12-02 09:02",
-   "agent": "humas",
-   "msg": "#12020901 → ig, fb"
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "humas",
-   "msg": "Menerbitkan #12020901 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "kepala",
-   "msg": "Reels #12020901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "desain",
-   "msg": "Reels 46 detik siap (gaya kertas)"
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya kertas..."
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Jangan sembarang copy paste ke AI kantor!\""
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: etika & keamanan data saat pakai AI di instan"
-  },
-  {
-   "at": "2026-12-02 09:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
-  "published": 105,
-  "drafts": 137
+  "published": 106,
+  "drafts": 138
  },
- "updated": "2026-12-02T18:31+09:00",
- "cuan_rot": 102,
+ "updated": "2026-12-02T20:04+09:00",
+ "cuan_rot": 103,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "berita",
-   "cover": "kiri",
-   "list": "grid",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -10372,10 +10445,20 @@
    "pose": "terkejut__tangan_di_pipi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "sayang",
+   "expr": "ceria",
+   "theme": "navy",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "sayang__finger_heart_kacamata",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Selesaikan Laporan dan Paparan Dinas dalam Hitungan Menit",
   "Menkomdigi Minta Dewas Baru Kawal Transformasi Digital RRI",
   "Bikin laporan Dana Desa anti pusing?",
   "Kerja Kantor Kilat Pakai AI, Beres Tanpa Lembur",
@@ -10414,7 +10497,8 @@
   "Jangan sembarang copy paste ke AI kantor!",
   "Data Kantor Aman dengan TTE dan AI",
   "Mitos Bikin SK Kades dan Perdes Ribet?",
-  "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran"
+  "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran",
+  "Optimalkan Layanan Desa Agar Lebih Cepat dan Efisien"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -10807,12 +10891,17 @@
     "did": "F12020631",
     "status": "proses",
     "at": "2026-12-02T18:31+09:00"
+   },
+   "7": {
+    "did": "12022003",
+    "status": "proses",
+    "at": "2026-12-02T20:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-02",
-  "dibuat": "2026-12-02T18:31+09:00",
+  "dibuat": "2026-12-02T20:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -10896,9 +10985,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Soft-selling",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Optimalkan Layanan Desa Agar Lebih Cepat dan Efisien",
+    "id": "12022003",
+    "status": "terbit",
+    "terbit": "20:04"
    }
   ],
   "manual": [
