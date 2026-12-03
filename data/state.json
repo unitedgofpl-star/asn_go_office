@@ -10569,44 +10569,94 @@
    },
    "published_at": "2026-12-04T06:33+09:00",
    "errors": []
+  },
+  "12040803": {
+   "id": "12040803",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-04T08:03+09:00",
+   "pillar": "ASN",
+   "topic": "BKN beri penghargaan Morowali Utara atas penerapan manajemen talenta",
+   "format": "berita",
+   "content": {
+    "hook": "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng",
+    "caption": "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng\n\nHalo Rekan ASN & Sobat Desa!\n\nBadan Kepegawaian Negara (BKN) memberikan penghargaan kepada sejumlah daerah di Sulawesi Tengah atas komitmen mereka dalam menerapkan manajemen talenta ASN. Penyerahan penghargaan ini berlangsung dalam kegiatan sosialisasi kebijakan manajemen talenta dan penganggaran formasi PPPK.\n\nKepala BKN menyampaikan bahwa manajemen talenta bukan sekadar urusan administrasi, melainkan strategi agar setiap ASN ditempatkan sesuai potensi dan kompetensinya demi mendukung reformasi birokrasi dan pelayanan publik yang optimal. Sementara itu, Pemprov Sulteng juga menegaskan komitmennya untuk memberlakukan sistem manajemen talenta dalam pengisian jabatan mulai tahun 2027.\n\nBagaimana pengalaman penerapan sistem manajemen talenta di instansi tempat Rekan ASN bertugas? Yuk, bagikan cerita dan pendapat Rekan ASN di kolom komentar!\n\n💡 Artinya bagi kita: Penerapan manajemen talenta memastikan penempatan dan pengembangan karier ASN dilakukan secara objektif berdasarkan kompetensi serta prestasi kerja.\n\n📰 Sumber:\n• ANTARA News Sulteng: https://sulteng.antaranews.com/berita/403287/bkn-beri-penghargaan-morowali-utara-atas-penerapan-manajemen-talenta\n• Kompas.com: https://regional.kompas.com/read/2026/12/03/212300378/pemkot-palu-terima-penghargaan-bkn-atas-penerapan-manajemen-talenta?page=all\n📷 Foto: ANTARA News Sulteng, Kompas.com\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn",
+     "#manajementalenta",
+     "#bkn",
+     "#reformasibirokrasi",
+     "#pns",
+     "#pppk"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim pada poin dan slide_foto yang menyebutkan beberapa daerah secara spesifik selain Pemkab Morowali Utara dan Pemkot Palu karena tidak dirinci secara lengkap di sumber pertama, namun karena sumber menyebutkan ada 9 daerah (Pemprov Sulteng, Pemkot Palu, Pemkab Sigi, Donggala, Buol, Tolitoli, Morowali, Banggai Kepulauan, dan Morowali Utara), maka penyebutan umum 'sejumlah daerah di Sulawesi Tengah' sudah sesuai.",
+      "Memastikan tanggal 2027 dan nama-nama pejabat seperti Zudan Arif Fakhrulloh, Anwar Hafid, Djira, dan Eka Komalasari konsisten dengan sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng. Sejumlah daerah di Sulawesi Tengah terima penghargaan BKN terkait komitmen manajemen talenta ASN.",
+     "Pemerintah Kota Palu turut meraih penghargaan serupa dari Kepala BKN dalam kegiatan sosialisasi kebijakan di Kota Palu.",
+     "Perwakilan Pemkot Palu menerima piagam penghargaan manajemen talenta langsung dari Kepala BKN Zudan Arif Fakhrulloh. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12040803/slide_01.jpg",
+    "public/12040803/slide_02.jpg",
+    "public/12040803/slide_03.jpg"
+   ],
+   "sources": [
+    "https://sulteng.antaranews.com/berita/403287/bkn-beri-penghargaan-morowali-utara-atas-penerapan-manajemen-talenta",
+    "https://regional.kompas.com/read/2026/12/03/212300378/pemkot-palu-terima-penghargaan-bkn-atas-penerapan-manajemen-talenta?page=all"
+   ],
+   "scheduled_at": "2026-12-04T08:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DggRA0LjWHY/",
+    "fb": "https://facebook.com/468307299696116_122227928084589464"
+   },
+   "published_at": "2026-12-04T08:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12040632 dikirim ke Bos",
-   "at": "2026-12-04 06:32"
+   "last": "Berita #12040803 dikirim ke Bos",
+   "at": "2026-12-04 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-04 06:32"
+   "last": "Berita: \"BKN beri penghargaan Morowali Utara atas penerapan manajemen\" (2 sumber, 3 foto)",
+   "at": "2026-12-04 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Dana Desa Makin Terbatas? Ini Cara Cerdas Perencanaan Desa\"",
-   "at": "2026-12-04 06:32"
+   "last": "Rangkuman: \"BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng\"",
+   "at": "2026-12-04 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 1 catatan",
-   "at": "2026-12-04 06:32"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-04 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya tosca siap",
-   "at": "2026-12-04 06:32"
+   "last": "Berita 3 slide siap",
+   "at": "2026-12-04 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12040632 dikirim ke Bos",
-   "at": "2026-12-04 06:35"
+   "last": "Paket TikTok #12040803 dikirim ke Bos",
+   "at": "2026-12-04 08:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -10622,6 +10672,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-04 08:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12040803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-04 08:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12040803..."
+  },
+  {
+   "at": "2026-12-04 08:04",
+   "agent": "humas",
+   "msg": "#12040803 → ig, fb"
+  },
+  {
+   "at": "2026-12-04 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12040803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-04 08:03",
+   "agent": "kepala",
+   "msg": "Berita #12040803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-04 08:03",
+   "agent": "desain",
+   "msg": "Berita 3 slide siap"
+  },
+  {
+   "at": "2026-12-04 08:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (3 foto)..."
+  },
+  {
+   "at": "2026-12-04 08:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-04 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-04 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng\""
+  },
+  {
+   "at": "2026-12-04 08:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-04 08:02",
+   "agent": "riset",
+   "msg": "Berita: \"BKN beri penghargaan Morowali Utara atas penerapan manajemen\" (2 sumber, 3 foto)"
+  },
+  {
+   "at": "2026-12-04 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-04 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-04 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-04 06:35",
    "agent": "humas",
@@ -10846,88 +10971,13 @@
    "at": "2026-12-03 17:02",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN\""
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "riset",
-   "msg": "Berita: \"Bupati Blitar Tekankan Manajemen Talenta dan Disiplin ASN\" (2 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-03 15:37",
-   "agent": "humas",
-   "msg": "Paket TikTok #12031535 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-03 15:36",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12031535..."
-  },
-  {
-   "at": "2026-12-03 15:36",
-   "agent": "humas",
-   "msg": "#12031535 → ig, fb"
-  },
-  {
-   "at": "2026-12-03 15:36",
-   "agent": "humas",
-   "msg": "Menerbitkan #12031535 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-03 15:36",
-   "agent": "kepala",
-   "msg": "Draft #12031535 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-03 15:35",
-   "agent": "desain",
-   "msg": "6 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-03 15:35",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/berita/kartu/chat..."
-  },
-  {
-   "at": "2026-12-03 15:35",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-03 15:35",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 114,
-  "drafts": 148
+  "published": 115,
+  "drafts": 149
  },
- "updated": "2026-12-04T06:35+09:00",
+ "updated": "2026-12-04T08:04+09:00",
  "cuan_rot": 109,
  "last_followers": 130,
  "style_hist": [
@@ -11153,7 +11203,6 @@
   }
  ],
  "recent_hooks": [
-  "Mau SKP digital beres tanpa ribet?",
   "Langkah Jitu Wujudkan Digitalisasi Layanan Desa Mandiri",
   "Bikin Surat dan Notulen Kilat Pakai AI",
   "Seleksi CPNS 2026 Resmi Dibuka dengan Persyaratan Lebih Ringkas",
@@ -11192,7 +11241,8 @@
   "Tools Gratis Ini Bikin Kerja ASN Makin Cepat!",
   "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN",
   "Cara Gampang Tanda Tangan Elektronik Resmi BSrE",
-  "Dana Desa Makin Terbatas? Ini Cara Cerdas Perencanaan Desa"
+  "Dana Desa Makin Terbatas? Ini Cara Cerdas Perencanaan Desa",
+  "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -11267,7 +11317,9 @@
   "pemprov malut tingkatkan kapasitas asn susun produk hukum da",
   "pemprov malut perkuat kapasitas asn dalam penyusunan produk ",
   "bupati blitar tekankan manajemen talenta dan disiplin asn",
-  "bkn terapkan manajemen talenta asn lewat simata"
+  "bkn terapkan manajemen talenta asn lewat simata",
+  "bkn beri penghargaan morowali utara atas penerapan manajemen",
+  "pemkot palu terima penghargaan bkn atas penerapan manajemen "
  ],
  "slot_log": {
   "2026-11-27": {
@@ -11559,12 +11611,17 @@
     "did": "12040632",
     "status": "proses",
     "at": "2026-12-04T06:32+09:00"
+   },
+   "1": {
+    "did": "12040803",
+    "status": "proses",
+    "at": "2026-12-04T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-04",
-  "dibuat": "2026-12-04T06:35+09:00",
+  "dibuat": "2026-12-04T08:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -11583,9 +11640,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng",
+    "id": "12040803",
+    "status": "terbit",
+    "terbit": "08:04"
    },
    {
     "slot": 2,
@@ -11595,7 +11653,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
