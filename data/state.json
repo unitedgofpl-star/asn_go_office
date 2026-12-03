@@ -10284,44 +10284,91 @@
    },
    "published_at": "2026-12-03T15:36+09:00",
    "errors": []
+  },
+  "12031702": {
+   "id": "12031702",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-03T17:02+09:00",
+   "pillar": "ASN",
+   "topic": "Bupati Blitar Tekankan Manajemen Talenta dan Disiplin ASN",
+   "format": "berita",
+   "content": {
+    "hook": "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN",
+    "caption": "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN\n\nBadan Kepegawaian Negara (BKN) menerapkan Sistem Informasi Manajemen Talenta (Simata) untuk membantu pemerintah daerah mengelola pengembangan karier pegawai secara lebih transparan. Kepala BKN Zudan Arif Fakrulloh menjelaskan bahwa sistem ini dirancang untuk mempermudah instansi tanpa harus membangun aplikasi sendiri dari nol. Melalui Simata, data kompetensi pegawai akan dikelompokkan ke dalam kolam talenta khusus dan dipetakan secara objektif guna meminimalkan subjektivitas dalam pengisian jabatan.\n\n💡 Artinya bagi kita: Sistem digital ini meminimalkan unsur subjektivitas dan intervensi dalam penempatan karier serta pengisian jabatan.\n\n📰 Sumber:\n• Pemerintah Kabupaten Blitar: https://www.blitarkab.go.id/2026/12/03/bupati-blitar-tekankan-manajemen-talenta-dan-disiplin-asn/\n• ANTARA News: https://www.antaranews.com/berita/5895839/bkn-terapkan-manajemen-talenta-asn-lewat-simata\n📷 Foto: ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ManajemenTalentaASN",
+     "#BKN",
+     "#Simata",
+     "#KarierASN",
+     "#ASNProfesional"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim terkait Kabupaten Blitar yang tercampur dalam sumber karena tidak relevan dengan pokok berita utama tentang Simata BKN.",
+      "Memastikan semua poin, slide foto, dan caption hanya merujuk pada berita ANTARA mengenai peluncuran Simata oleh BKN."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN. Sistem digital baru dari BKN mudahkan pemda kelola karier ASN secara transparan tanpa buat aplikasi rumit.",
+     "Poin pentingnya. BKN menerapkan Sistem Informasi Manajemen Talenta (Simata) untuk membantu pemerintah daerah mengelola karier ASN secara transparan.. Pemerintah kabupaten dan kota tidak perlu lagi membuat aplikasi baru karena sistem telah disiapkan oleh BKN.. ASN diminta aktif mengisi lemari digital secara mandiri agar data kompetensi tercatat di dalam sistem.. Pemetaan talenta menggunakan kotak 1 hingga 9, di mana promosi jabatan mensyaratkan posisi di kotak 7, 8, dan 9.. Sistem digital ini meminimalkan unsur subjektivitas dan intervensi dalam penempatan karier serta pengisian jabatan. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12031702/slide_01.jpg",
+    "public/12031702/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.blitarkab.go.id/2026/12/03/bupati-blitar-tekankan-manajemen-talenta-dan-disiplin-asn/",
+    "https://www.antaranews.com/berita/5895839/bkn-terapkan-manajemen-talenta-asn-lewat-simata"
+   ],
+   "scheduled_at": "2026-12-03T17:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgep8gTG7LO/",
+    "fb": "https://facebook.com/468307299696116_122227827524589464"
+   },
+   "published_at": "2026-12-03T17:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12031535 dikirim ke Bos",
-   "at": "2026-12-03 15:36"
+   "last": "Berita #12031702 dikirim ke Bos",
+   "at": "2026-12-03 17:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-03 15:35"
+   "last": "Berita: \"Bupati Blitar Tekankan Manajemen Talenta dan Disiplin ASN\" (2 sumber, 1 foto)",
+   "at": "2026-12-03 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"5 Tools Gratis Ini Bikin Kerja ASN Makin Cepat!\"",
-   "at": "2026-12-03 15:35"
+   "last": "Rangkuman: \"BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN\"",
+   "at": "2026-12-03 17:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-03 15:35"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-03 17:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya tosca siap",
-   "at": "2026-12-03 15:35"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-03 17:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12031535 dikirim ke Bos",
-   "at": "2026-12-03 15:37"
+   "last": "Paket TikTok #12031702 dikirim ke Bos",
+   "at": "2026-12-03 17:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -10337,6 +10384,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-03 17:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12031702 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-03 17:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12031702..."
+  },
+  {
+   "at": "2026-12-03 17:03",
+   "agent": "humas",
+   "msg": "#12031702 → ig, fb"
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12031702 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "kepala",
+   "msg": "Berita #12031702 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN\""
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "riset",
+   "msg": "Berita: \"Bupati Blitar Tekankan Manajemen Talenta dan Disiplin ASN\" (2 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-03 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-03 15:37",
    "agent": "humas",
@@ -10561,88 +10683,13 @@
    "at": "2026-12-03 09:01",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-03 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-03 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-03 08:02",
-   "agent": "humas",
-   "msg": "Paket TikTok #12030801 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-03 08:02",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12030801..."
-  },
-  {
-   "at": "2026-12-03 08:02",
-   "agent": "humas",
-   "msg": "#12030801 → ig, fb"
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "humas",
-   "msg": "Menerbitkan #12030801 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "kepala",
-   "msg": "Berita #12030801 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum\""
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "riset",
-   "msg": "Berita: \"Pemprov Malut tingkatkan kapasitas ASN susun produk hukum da\" (2 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-03 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 111,
-  "drafts": 144
+  "published": 112,
+  "drafts": 145
  },
- "updated": "2026-12-03T15:37+09:00",
+ "updated": "2026-12-03T17:04+09:00",
  "cuan_rot": 107,
  "last_followers": 130,
  "style_hist": [
@@ -10868,7 +10915,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin Laporan Kantor Tanpa Rumus Rumit",
   "Bikin Draft SK Kades dan Perdes Kilat Pakai AI",
   "Pendataan Guru PPPK Karanganyar Menuju Status Penuh Waktu",
   "Mau SKP digital beres tanpa ribet?",
@@ -10907,7 +10953,8 @@
   "Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum",
   "Pusing kejar deadline RPJMDes dan Siskeudes?",
   "Bikin Surat Dinas Anti-Revisi Pakai 3 Prompt AI Ini!",
-  "Tools Gratis Ini Bikin Kerja ASN Makin Cepat!"
+  "Tools Gratis Ini Bikin Kerja ASN Makin Cepat!",
+  "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -10980,7 +11027,9 @@
   "dana desa tinggal rp300 juta  kades karangtengah curhat ke b",
   "dana desa sisa rp 300 juta  kades di batang curhat habis unt",
   "pemprov malut tingkatkan kapasitas asn susun produk hukum da",
-  "pemprov malut perkuat kapasitas asn dalam penyusunan produk "
+  "pemprov malut perkuat kapasitas asn dalam penyusunan produk ",
+  "bupati blitar tekankan manajemen talenta dan disiplin asn",
+  "bkn terapkan manajemen talenta asn lewat simata"
  ],
  "slot_log": {
   "2026-11-26": {
@@ -11292,12 +11341,17 @@
     "did": "12031535",
     "status": "proses",
     "at": "2026-12-03T15:36+09:00"
+   },
+   "5": {
+    "did": "12031702",
+    "status": "proses",
+    "at": "2026-12-03T17:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-03",
-  "dibuat": "2026-12-03T15:37+09:00",
+  "dibuat": "2026-12-03T17:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -11360,9 +11414,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN",
+    "id": "12031702",
+    "status": "terbit",
+    "terbit": "17:03"
    },
    {
     "slot": 6,
@@ -11372,7 +11427,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
