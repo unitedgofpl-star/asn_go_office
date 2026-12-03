@@ -10331,50 +10331,148 @@
    },
    "published_at": "2026-12-03T17:03+09:00",
    "errors": []
+  },
+  "12032003": {
+   "id": "12032003",
+   "status": "published",
+   "created": "2026-12-03T20:03+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "keamanan data & tanda tangan elektronik (TTE/BSrE)",
+   "format": "carousel_tutorial",
+   "product": "kantor",
+   "content": {
+    "hook": "Cara Gampang Tanda Tangan Elektronik Resmi BSrE",
+    "subtitle": "Aman dari kebocoran data, dokumen kantor langsung sah!",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Siapkan Akun Resmi",
+      "sub": "Pastikan terdaftar di instansi Anda",
+      "icon": "🔑"
+     },
+     {
+      "title": "Akses Portal TTE",
+      "sub": "Gunakan tautan resmi BSrE BSSN",
+      "icon": "🌐"
+     },
+     {
+      "title": "Unggah Dokumen PDF",
+      "sub": "Pilih surat dinas yang akan ditandatangani",
+      "icon": "📄"
+     },
+     {
+      "title": "Masukkan Passphrase",
+      "sub": "Kunci rahasia pengaman tanda tangan digital",
+      "icon": "🔐"
+     }
+    ],
+    "details": [
+     {
+      "title": "Siapkan Akun Resmi",
+      "sub": "",
+      "body": "Koordinasikan dengan Dinas Kominfo atau bagian kepegawaian setempat untuk pembuatan akun TTE yang terhubung dengan BSrE. Jangan gunakan layanan pihak ketiga yang tidak resmi.",
+      "icon": "🔑"
+     },
+     {
+      "title": "Akses Portal TTE",
+      "sub": "",
+      "body": "Buka peramban aman di komputer kantor, lalu masuk ke laman resmi layanan penandatanganan digital yang disediakan oleh instansi atau langsung ke portal BSrE BSSN.",
+      "icon": "🌐"
+     },
+     {
+      "title": "Unggah Dokumen PDF",
+      "sub": "",
+      "body": "Pastikan surat dinas atau produk hukum desa sudah berformat PDF. Letakkan posisi tanda tangan digital pada area yang tepat di dalam dokumen tersebut.",
+      "icon": "📄"
+     },
+     {
+      "title": "Masukkan Passphrase",
+      "sub": "",
+      "body": "Ketik passphrase pribadi Anda yang aman (kombinasi huruf dan angka). Dokumen langsung terenkripsi, sah secara hukum, dan siap dikirim tanpa takut dipalsukan.",
+      "icon": "🔐"
+     }
+    ],
+    "note": "Cek regulasi tata naskah dinas dan sandi instansi Anda.",
+    "cta": "Bagikan trik ini ke rekan kerja dan simpan postingannya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Urusan surat-menyurat di kantor makin praktis kalau kita paham cara pakai Tanda Tangan Elektronik (TTE) dari BSrE. Selain birokrasi jadi lebih cepat dan anti-ribet, keamanan data dokumen instansi kita juga jauh lebih terjaga dari pemalsuan. Yuk, ikuti langkah-langkah praktis di atas agar urusan administrasi makin sat-set! Jangan lupa SIMPAN postingan ini agar gampang dicari saat butuh, dan BAGIKAN ke rekan kerja satu kantor. Punya pengalaman seru atau kendala seputar TTE di instansi? Tulis di kolom komentar ya!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#PemerintahanDesa",
+     "#TTE",
+     "#BSrE",
+     "#KeamananData",
+     "#ASNBerAKHLAK",
+     "#TransformasiDigital",
+     "#Siskeudes",
+     "#SIPD"
+    ],
+    "_qc": {
+     "issues": [
+      "Memeriksa kesesuaian regulasi BSrE dan memastikan tidak ada pelanggaran etika ASN. Panjang teks per slide aman (di bawah 45 kata). Tata bahasa diperbaiki sesuai EYD."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12032003/slide_01.jpg",
+    "public/12032003/slide_02.jpg",
+    "public/12032003/slide_03.jpg",
+    "public/12032003/slide_04.jpg",
+    "public/12032003/slide_05.jpg",
+    "public/12032003/slide_06.jpg",
+    "public/12032003/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-04T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dge-rngoM6W/",
+    "fb": "https://facebook.com/468307299696116_122227845200589464"
+   },
+   "published_at": "2026-12-03T20:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2026-12-03 18:31"
+   "last": "Draft #12032003 dikirim ke Bos",
+   "at": "2026-12-03 20:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Bupati Blitar Tekankan Manajemen Talenta dan Disiplin ASN\" (2 sumber, 1 foto)",
-   "at": "2026-12-03 17:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-03 20:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN\"",
-   "at": "2026-12-03 17:02"
+   "last": "Draft selesai: \"Cara Gampang Tanda Tangan Elektronik Resmi BSrE\"",
+   "at": "2026-12-03 20:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-03 17:02"
+   "last": "QC selesai — risiko rendah, 1 catatan",
+   "at": "2026-12-03 20:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-03 17:02"
+   "last": "7 slide gaya berita siap",
+   "at": "2026-12-03 20:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12031702 dikirim ke Bos",
-   "at": "2026-12-03 17:04"
+   "last": "Paket TikTok #12032003 dikirim ke Bos",
+   "at": "2026-12-03 20:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-03 15:35"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-03 20:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -10384,6 +10482,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-03 20:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12032003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-03 20:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12032003..."
+  },
+  {
+   "at": "2026-12-03 20:04",
+   "agent": "humas",
+   "msg": "#12032003 → ig, fb"
+  },
+  {
+   "at": "2026-12-03 20:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12032003 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-03 20:03",
+   "agent": "kepala",
+   "msg": "Draft #12032003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-03 20:03",
+   "agent": "desain",
+   "msg": "7 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-03 20:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kanan/timeline/kartu..."
+  },
+  {
+   "at": "2026-12-03 20:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 1 catatan"
+  },
+  {
+   "at": "2026-12-03 20:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-03 20:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Cara Gampang Tanda Tangan Elektronik Resmi BSrE\""
+  },
+  {
+   "at": "2026-12-03 20:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
+  },
+  {
+   "at": "2026-12-03 20:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-03 20:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-03 20:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-03 20:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-03 20:01",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-03 18:31",
    "agent": "kepala",
@@ -10603,107 +10781,16 @@
    "at": "2026-12-03 12:01",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-03 12:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-03 12:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-03 12:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-03 12:01",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-03 09:03",
-   "agent": "humas",
-   "msg": "Paket TikTok #12030901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-03 09:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12030901..."
-  },
-  {
-   "at": "2026-12-03 09:03",
-   "agent": "humas",
-   "msg": "#12030901 → ig, fb"
-  },
-  {
-   "at": "2026-12-03 09:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12030901 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-03 09:02",
-   "agent": "kepala",
-   "msg": "Reels #12030901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-03 09:02",
-   "agent": "desain",
-   "msg": "Reels 45 detik siap (gaya tosca)"
-  },
-  {
-   "at": "2026-12-03 09:01",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-03 09:01",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya tosca..."
-  },
-  {
-   "at": "2026-12-03 09:01",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Pusing kejar deadline RPJMDes dan Siskeudes?\""
-  },
-  {
-   "at": "2026-12-03 09:01",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
-  },
-  {
-   "at": "2026-12-03 09:01",
-   "agent": "riset",
-   "msg": "Menemukan 5 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-03 09:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 112,
-  "drafts": 145
+  "published": 113,
+  "drafts": 146
  },
- "updated": "2026-12-03T18:31+09:00",
- "cuan_rot": 107,
+ "updated": "2026-12-03T20:06+09:00",
+ "cuan_rot": 108,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "ceria",
-   "theme": "navy",
-   "cover": "berita",
-   "list": "grid",
-   "detail": "kartu",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -10912,10 +10999,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "berita",
+   "cover": "kanan",
+   "list": "timeline",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Bikin Draft SK Kades dan Perdes Kilat Pakai AI",
   "Pendataan Guru PPPK Karanganyar Menuju Status Penuh Waktu",
   "Mau SKP digital beres tanpa ribet?",
   "Langkah Jitu Wujudkan Digitalisasi Layanan Desa Mandiri",
@@ -10954,7 +11051,8 @@
   "Pusing kejar deadline RPJMDes dan Siskeudes?",
   "Bikin Surat Dinas Anti-Revisi Pakai 3 Prompt AI Ini!",
   "Tools Gratis Ini Bikin Kerja ASN Makin Cepat!",
-  "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN"
+  "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN",
+  "Cara Gampang Tanda Tangan Elektronik Resmi BSrE"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -11351,12 +11449,17 @@
     "did": "F12030631",
     "status": "proses",
     "at": "2026-12-03T18:31+09:00"
+   },
+   "7": {
+    "did": "12032003",
+    "status": "proses",
+    "at": "2026-12-03T20:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-03",
-  "dibuat": "2026-12-03T18:31+09:00",
+  "dibuat": "2026-12-03T20:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -11440,9 +11543,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Cara Gampang Tanda Tangan Elektronik Resmi BSrE",
+    "id": "12032003",
+    "status": "terbit",
+    "terbit": "20:04"
    }
   ],
   "manual": [],
