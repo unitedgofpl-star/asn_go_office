@@ -10619,26 +10619,89 @@
    },
    "published_at": "2026-12-04T08:04+09:00",
    "errors": []
+  },
+  "12040901": {
+   "id": "12040901",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-04T09:02+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "keamanan data & tanda tangan elektronik (TTE/BSrE)",
+   "format": "reels",
+   "product": "cpns",
+   "content": {
+    "hook": "Data dinas bocor? Bahaya, segera amankan sekarang!",
+    "caption": "Halo Rekan ASN! Sering lihat teman kantor yang masih tempel scan tanda tangan di surat resmi? Duh, mending stop mulai sekarang ya. Itu celah keamanan fatal lho! Demi keamanan data dan keabsahan dokumen, yuk mulai beralih ke Tanda Tangan Elektronik (TTE) resmi BSrE. Praktis, legal, dan anti-palsu. Rekan ASN sudah pakai TTE di kantor? Atau masih terkendala teknisnya? Tulis pengalamanmu di kolom komentar ya! Jangan lupa simpan video ini agar tidak lupa cara amannya. \n\nPersiapkan diri untuk seleksi masa depan dengan Simulasi CAT CPNS 2026/2027 (Rp49.000, sekali bayar) - cek link di bio!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#ASNGoDigitals",
+     "#TandaTanganElektronik",
+     "#KeamananData",
+     "#ASNIndonesia",
+     "#TipsASN",
+     "#DigitalisasiPemerintahan"
+    ],
+    "beats": [
+     {
+      "text": "Jangan pernah pakai tanda tangan scan sembarangan di dokumen resmi.",
+      "icon": "🚫"
+     },
+     {
+      "text": "Bisa disalahgunakan pihak tidak bertanggung jawab untuk memalsukan surat.",
+      "icon": "⚠️"
+     },
+     {
+      "text": "Gunakan Tanda Tangan Elektronik resmi dari BSrE atau PSrE tersertifikasi.",
+      "icon": "✅"
+     },
+     {
+      "text": "Pastikan dokumen memiliki QR Code terverifikasi agar sah secara hukum.",
+      "icon": "🔐"
+     },
+     {
+      "text": "Cek ke bagian IT atau Kominfo setempat untuk aktivasi akunnya.",
+      "icon": "💻"
+     },
+     {
+      "text": "Ingat, keamanan data adalah tanggung jawab kita sebagai ASN.",
+      "icon": "🛡️"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12040901/cover.jpg"
+   ],
+   "video": "public/12040901/reels.mp4",
+   "scheduled_at": "2026-12-04T09:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DggX0j_A1D7/",
+    "fb": "https://facebook.com/2216290169273385"
+   },
+   "published_at": "2026-12-04T09:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12040803 dikirim ke Bos",
-   "at": "2026-12-04 08:03"
+   "last": "Reels #12040901 dikirim ke Bos",
+   "at": "2026-12-04 09:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"BKN beri penghargaan Morowali Utara atas penerapan manajemen\" (2 sumber, 3 foto)",
-   "at": "2026-12-04 08:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-04 09:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng\"",
-   "at": "2026-12-04 08:03"
+   "last": "Naskah Reels: \"Data dinas bocor? Bahaya, segera amankan sekarang!\"",
+   "at": "2026-12-04 09:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -10649,20 +10712,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 3 slide siap",
-   "at": "2026-12-04 08:03"
+   "last": "Reels 53 detik siap (gaya berita)",
+   "at": "2026-12-04 09:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12040803 dikirim ke Bos",
-   "at": "2026-12-04 08:04"
+   "last": "Paket TikTok #12040901 dikirim ke Bos",
+   "at": "2026-12-04 09:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-04 06:32"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-04 09:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -10672,6 +10735,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-04 09:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12040901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-04 09:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12040901..."
+  },
+  {
+   "at": "2026-12-04 09:04",
+   "agent": "humas",
+   "msg": "#12040901 → ig, fb"
+  },
+  {
+   "at": "2026-12-04 09:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12040901 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-04 09:02",
+   "agent": "kepala",
+   "msg": "Reels #12040901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-04 09:02",
+   "agent": "desain",
+   "msg": "Reels 53 detik siap (gaya berita)"
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya berita..."
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Data dinas bocor? Bahaya, segera amankan sekarang!\""
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: keamanan data & tanda tangan elektronik (TTE/"
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-04 09:01",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels asn"
+  },
   {
    "at": "2026-12-04 08:04",
    "agent": "humas",
@@ -10896,102 +11034,16 @@
    "at": "2026-12-03 20:01",
    "agent": "naskah",
    "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
-  },
-  {
-   "at": "2026-12-03 20:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-03 20:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-03 20:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-03 20:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-03 20:01",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-03 18:31",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-03 17:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12031702 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-03 17:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12031702..."
-  },
-  {
-   "at": "2026-12-03 17:03",
-   "agent": "humas",
-   "msg": "#12031702 → ig, fb"
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12031702 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "kepala",
-   "msg": "Berita #12031702 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-03 17:02",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 115,
-  "drafts": 149
+  "published": 116,
+  "drafts": 150
  },
- "updated": "2026-12-04T08:04+09:00",
- "cuan_rot": 109,
+ "updated": "2026-12-04T09:04+09:00",
+ "cuan_rot": 110,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "navy",
-   "cover": "berita",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -11200,10 +11252,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "berita",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Langkah Jitu Wujudkan Digitalisasi Layanan Desa Mandiri",
   "Bikin Surat dan Notulen Kilat Pakai AI",
   "Seleksi CPNS 2026 Resmi Dibuka dengan Persyaratan Lebih Ringkas",
   "Cara Cepat Pakai AI Bereskan Tugas Kantor",
@@ -11242,7 +11304,8 @@
   "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN",
   "Cara Gampang Tanda Tangan Elektronik Resmi BSrE",
   "Dana Desa Makin Terbatas? Ini Cara Cerdas Perencanaan Desa",
-  "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng"
+  "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng",
+  "Data dinas bocor? Bahaya, segera amankan sekarang!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -11616,12 +11679,17 @@
     "did": "12040803",
     "status": "proses",
     "at": "2026-12-04T08:03+09:00"
+   },
+   "2": {
+    "did": "12040901",
+    "status": "proses",
+    "at": "2026-12-04T09:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-04",
-  "dibuat": "2026-12-04T08:04+09:00",
+  "dibuat": "2026-12-04T09:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -11651,9 +11719,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Data dinas bocor? Bahaya, segera amankan sekarang!",
+    "id": "12040901",
+    "status": "terbit",
+    "terbit": "09:04"
    },
    {
     "slot": 3,
@@ -11663,7 +11732,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
