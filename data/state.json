@@ -10857,50 +10857,143 @@
    },
    "published_at": "2026-12-04T15:33+09:00",
    "errors": []
+  },
+  "12041704": {
+   "id": "12041704",
+   "status": "published",
+   "created": "2026-12-04T17:04+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "keamanan data & tanda tangan elektronik (TTE/BSrE)",
+   "format": "carousel_listicle",
+   "product": "cpns",
+   "content": {
+    "hook": "Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!",
+    "subtitle": "Langkah Mudah Jaga Keamanan Dokumen dan TTE Resmi",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "Waspada Link Phishing",
+      "sub": "Jangan asal klik tautan undangan atau aplikasi tak dikenal",
+      "icon": "🚨"
+     },
+     {
+      "title": "Gunakan TTE Resmi BSrE BSSN",
+      "sub": "Validasi dokumen dinas sah dan bebas dari pemalsuan",
+      "icon": "✍️"
+     },
+     {
+      "title": "Aktifkan Autentikasi Dua Faktor",
+      "sub": "Lapisan pengaman ganda untuk akun instansi dan email",
+      "icon": "🔐"
+     },
+     {
+      "title": "Backup Data Berkala",
+      "sub": "Pindahkan arsip penting ke cloud resmi yang aman",
+      "icon": "💾"
+     }
+    ],
+    "details": [
+     {
+      "title": "Waspada Link Phishing",
+      "body": "Banyak modus penipuan mengatasnamakan instansi pemerintah. Selalu periksa pengirim email sebelum mengunduh lampiran agar perangkat kantor terhindar dari malware.",
+      "icon": "🚨"
+     },
+     {
+      "title": "Gunakan TTE Resmi BSrE BSSN",
+      "body": "Tanda Tangan Elektronik dari Badan Siber dan Sandi Negara menjamin keabsahan surat keputusan atau laporan agar tidak mudah dipalsukan pihak luar.",
+      "icon": "✍️"
+     },
+     {
+      "title": "Aktifkan Autentikasi Dua Faktor",
+      "body": "Jangan hanya mengandalkan kata sandi. Nyalakan verifikasi dua langkah agar akun sistem informasi instansi atau email dinas tidak mudah dibobol pihak tidak bertanggung jawab.",
+      "icon": "🔐"
+     },
+     {
+      "title": "Backup Data Berkala",
+      "body": "Jangan simpan data penting hanya di satu perangkat. Rutin salin arsip ke cloud resmi instansi untuk antisipasi serangan siber yang mengancam.",
+      "icon": "💾"
+     }
+    ],
+    "note": "Selalu patuhi SOP pengamanan data di instansi Anda.",
+    "cta": "Bagikan info ini ke rekan kerja di kantor!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Di tengah maraknya ancaman siber, keamanan data bukan lagi pilihan, tapi kewajiban. Sebagai abdi negara yang profesional, kita wajib menjaga kerahasiaan dokumen dari tangan jahil. Mulai dari waspada link phishing, wajib pakai TTE resmi BSrE, hingga rajin backup data berkala. Yuk, tingkatkan kewaspadaan digital demi pelayanan publik yang aman! SIMPAN postingan ini dan BAGIKAN ke grup WhatsApp kantor. Apa tantangan terbesar menjaga data di instansi Anda? Tulis di kolom komentar!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#SobatDesa",
+     "#KeamananData",
+     "#TTEBSrE",
+     "#PemerintahanDesa",
+     "#ASNMelekDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Koreksi penulisan 'BSrE' menjadi 'BSrE BSSN' untuk akurasi instansi",
+      "Penyebutan 'Siskeudes' diganti menjadi 'sistem informasi instansi' agar lebih inklusif dan aman secara keamanan siber",
+      "Perbaikan tanda baca dan konsistensi EYD"
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12041704/slide_01.jpg",
+    "public/12041704/slide_02.jpg",
+    "public/12041704/slide_03.jpg",
+    "public/12041704/slide_04.jpg",
+    "public/12041704/slide_05.jpg",
+    "public/12041704/slide_06.jpg",
+    "public/12041704/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-04T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DghO_HooH2E/",
+    "fb": "https://facebook.com/468307299696116_122227985990589464"
+   },
+   "published_at": "2026-12-04T17:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12041532 dikirim ke Bos",
-   "at": "2026-12-04 15:32"
+   "last": "Draft #12041704 dikirim ke Bos",
+   "at": "2026-12-04 17:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-04 15:31"
+   "at": "2026-12-04 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Awas Kebablasan! Ini Batas Aman Pakai AI Kantor\"",
-   "at": "2026-12-04 15:31"
+   "last": "Draft selesai: \"Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!\"",
+   "at": "2026-12-04 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 1 catatan",
-   "at": "2026-12-04 15:32"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-04 17:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya berita siap",
-   "at": "2026-12-04 15:32"
+   "last": "7 slide gaya merah siap",
+   "at": "2026-12-04 17:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12041532 dikirim ke Bos",
-   "at": "2026-12-04 15:34"
+   "last": "Paket TikTok #12041704 dikirim ke Bos",
+   "at": "2026-12-04 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-04 15:31"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-04 17:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -10910,6 +11003,101 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-04 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12041704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-04 17:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12041704..."
+  },
+  {
+   "at": "2026-12-04 17:05",
+   "agent": "humas",
+   "msg": "#12041704 → ig, fb"
+  },
+  {
+   "at": "2026-12-04 17:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12041704 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-04 17:04",
+   "agent": "kepala",
+   "msg": "Draft #12041704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-04 17:04",
+   "agent": "desain",
+   "msg": "7 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-04 17:04",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/potret/ceklis/chat..."
+  },
+  {
+   "at": "2026-12-04 17:04",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-04 17:04",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-04 17:04",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!\""
+  },
+  {
+   "at": "2026-12-04 17:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
+  },
+  {
+   "at": "2026-12-04 17:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-04 17:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-04 17:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-04 17:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-04 17:02",
+   "agent": "riset",
+   "msg": "Belum ada berita baru yang cocok"
+  },
+  {
+   "at": "2026-12-04 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-04 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-04 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-04 15:34",
    "agent": "humas",
@@ -11114,122 +11302,16 @@
    "at": "2026-12-04 09:01",
    "agent": "naskah",
    "msg": "Naskah Reels: \"Data dinas bocor? Bahaya, segera amankan sekarang!\""
-  },
-  {
-   "at": "2026-12-04 09:01",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: keamanan data & tanda tangan elektronik (TTE/"
-  },
-  {
-   "at": "2026-12-04 09:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-04 09:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-04 09:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-04 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-04 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-04 08:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12040803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-04 08:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12040803..."
-  },
-  {
-   "at": "2026-12-04 08:04",
-   "agent": "humas",
-   "msg": "#12040803 → ig, fb"
-  },
-  {
-   "at": "2026-12-04 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12040803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-04 08:03",
-   "agent": "kepala",
-   "msg": "Berita #12040803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-04 08:03",
-   "agent": "desain",
-   "msg": "Berita 3 slide siap"
-  },
-  {
-   "at": "2026-12-04 08:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (3 foto)..."
-  },
-  {
-   "at": "2026-12-04 08:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-04 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-04 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng\""
-  },
-  {
-   "at": "2026-12-04 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-04 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"BKN beri penghargaan Morowali Utara atas penerapan manajemen\" (2 sumber, 3 foto)"
-  },
-  {
-   "at": "2026-12-04 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 118,
-  "drafts": 152
+  "published": 119,
+  "drafts": 153
  },
- "updated": "2026-12-04T15:34+09:00",
- "cuan_rot": 112,
+ "updated": "2026-12-04T17:06+09:00",
+ "cuan_rot": 113,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "tosca",
-   "cover": "potret",
-   "list": "timeline",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -11438,10 +11520,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "ceklis",
+   "detail": "chat",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Cara Cepat Pakai AI Bereskan Tugas Kantor",
   "Awas, jangan asal input data kantor ke AI!",
   "Bikin SKP Digital Anti Ribet Pakai AI",
   "Bongkar Mitos Perencanaan Desa Siskeudes",
@@ -11480,7 +11572,8 @@
   "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng",
   "Data dinas bocor? Bahaya, segera amankan sekarang!",
   "Langkah Jitu Bikin Perencanaan Desa Anti-Revisi",
-  "Awas Kebablasan! Ini Batas Aman Pakai AI di Kantor"
+  "Awas Kebablasan! Ini Batas Aman Pakai AI di Kantor",
+  "Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -11869,12 +11962,17 @@
     "did": "12041532",
     "status": "proses",
     "at": "2026-12-04T15:32+09:00"
+   },
+   "5": {
+    "did": "12041704",
+    "status": "proses",
+    "at": "2026-12-04T17:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-04",
-  "dibuat": "2026-12-04T15:34+09:00",
+  "dibuat": "2026-12-04T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -11937,9 +12035,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!",
+    "id": "12041704",
+    "status": "terbit",
+    "terbit": "17:05"
    },
    {
     "slot": 6,
@@ -11949,7 +12048,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
