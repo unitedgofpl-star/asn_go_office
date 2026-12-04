@@ -11183,50 +11183,143 @@
    },
    "published_at": "2026-12-05T06:34+09:00",
    "errors": []
+  },
+  "12050803": {
+   "id": "12050803",
+   "status": "published",
+   "created": "2026-12-05T08:03+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_listicle",
+   "product": "kantor",
+   "content": {
+    "hook": "Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas",
+    "subtitle": "Optimalkan BUMDes dan Laporan Pertanggungjawaban agar tetap akuntabel dan produktif.",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Penetapan Skala Prioritas",
+      "sub": "Fokus pada program yang berdampak langsung bagi masyarakat.",
+      "icon": "🎯"
+     },
+     {
+      "title": "Optimalisasi Pendapatan BUMDes",
+      "sub": "Ubah BUMDes jadi motor penggerak ekonomi desa mandiri.",
+      "icon": "📈"
+     },
+     {
+      "title": "Digitalisasi Pelaporan Keuangan",
+      "sub": "Manfaatkan sistem aplikasi untuk transparansi dan kecepatan data.",
+      "icon": "💻"
+     },
+     {
+      "title": "Mitigasi Risiko Konflik",
+      "sub": "Kelola kepentingan dengan jujur dan sesuai aturan berlaku.",
+      "icon": "⚖️"
+     }
+    ],
+    "details": [
+     {
+      "title": "Penetapan Skala Prioritas",
+      "body": "Saat alokasi dana berubah, pilih kegiatan yang benar-benar dibutuhkan warga, seperti infrastruktur mendesak atau pemberdayaan ekonomi. Tunda pengadaan barang non-esensial dan alihkan dana untuk pelatihan UMKM.",
+      "icon": "🎯"
+     },
+     {
+      "title": "Optimalisasi Pendapatan BUMDes",
+      "sub": "Ubah BUMDes jadi motor penggerak ekonomi desa mandiri.",
+      "body": "Jangan hanya mengandalkan dana desa. BUMDes harus memiliki unit usaha yang menghasilkan keuntungan nyata, seperti mengelola wisata desa atau mendistribusikan produk pertanian.",
+      "icon": "📈"
+     },
+     {
+      "title": "Digitalisasi Pelaporan Keuangan",
+      "body": "Laporan yang cepat dan akurat adalah kunci akuntabilitas. Gunakan aplikasi resmi untuk sinkronisasi data keuangan secara transparan dan disiplin input setiap hari.",
+      "icon": "💻"
+     },
+     {
+      "title": "Mitigasi Risiko Konflik",
+      "body": "Pengelolaan dana desa rawan benturan kepentingan. Selalu terapkan pakta integritas dan libatkan BPD dalam rapat pembahasan anggaran agar keputusan diambil secara kolektif.",
+      "icon": "⚖️"
+     }
+    ],
+    "note": "Cek regulasi terbaru di website resmi Kemendagri atau Kemendes PDTT.",
+    "cta": "Share postingan ini ke grup WA perangkat desa Anda sekarang!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Dinamika anggaran Dana Desa menuntut kita untuk berinovasi lebih cerdas. Keterbatasan anggaran bukan berarti pembangunan desa harus berhenti. Sebagai perangkat desa, kita memiliki tanggung jawab besar untuk menjaga akuntabilitas dan memastikan manfaat dana sampai ke masyarakat. Berikut adalah 4 strategi praktis mulai dari skala prioritas hingga mitigasi konflik kepentingan yang bisa langsung diterapkan. Yuk, buat tata kelola desa makin profesional dan transparan! Jangan lupa klik tombol SIMPAN dan tulis tantangan di daerahmu pada kolom komentar!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNDigital",
+     "#PemerintahanDesa",
+     "#DanaDesa",
+     "#SobatDesa",
+     "#TataKelolaDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Terdapat sedikit pengulangan kata pada judul item pertama ('Prioritas Program Skala Prioritas').",
+      "Penyebutan nama 'Cicilia' pada caption tidak relevan dengan identitas Kaka Agus sebagai editor.",
+      "Panjang teks pada slide detail pertama melebihi 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12050803/slide_01.jpg",
+    "public/12050803/slide_02.jpg",
+    "public/12050803/slide_03.jpg",
+    "public/12050803/slide_04.jpg",
+    "public/12050803/slide_05.jpg",
+    "public/12050803/slide_06.jpg",
+    "public/12050803/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-05T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgi11tWGiW2/",
+    "fb": "https://facebook.com/468307299696116_122228077028589464"
+   },
+   "published_at": "2026-12-05T08:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12050633 dikirim ke Bos",
-   "at": "2026-12-05 06:33"
+   "last": "Draft #12050803 dikirim ke Bos",
+   "at": "2026-12-05 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-05 06:32"
+   "at": "2026-12-05 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Lolos Seleksi ASN: Strategi Jitu Taklukkan Soal SKD\"",
-   "at": "2026-12-05 06:33"
+   "last": "Draft selesai: \"4 Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas\"",
+   "at": "2026-12-05 08:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
    "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-05 06:33"
+   "at": "2026-12-05 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-05 06:33"
+   "last": "7 slide gaya navy siap",
+   "at": "2026-12-05 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12050633 dikirim ke Bos",
-   "at": "2026-12-05 06:35"
+   "last": "Paket TikTok #12050803 dikirim ke Bos",
+   "at": "2026-12-05 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-05 06:32"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-05 08:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -11236,6 +11329,101 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-05 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12050803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-05 08:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12050803..."
+  },
+  {
+   "at": "2026-12-05 08:04",
+   "agent": "humas",
+   "msg": "#12050803 → ig, fb"
+  },
+  {
+   "at": "2026-12-05 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12050803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-05 08:03",
+   "agent": "kepala",
+   "msg": "Draft #12050803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-05 08:03",
+   "agent": "desain",
+   "msg": "7 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-05 08:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/kiri/grid/kartu..."
+  },
+  {
+   "at": "2026-12-05 08:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-05 08:02",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-05 08:02",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas\""
+  },
+  {
+   "at": "2026-12-05 08:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2026-12-05 08:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-05 08:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-05 08:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-05 08:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-05 08:02",
+   "agent": "riset",
+   "msg": "Belum ada berita baru yang cocok"
+  },
+  {
+   "at": "2026-12-05 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-05 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-05 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-05 06:35",
    "agent": "humas",
@@ -11440,122 +11628,16 @@
    "at": "2026-12-04 17:04",
    "agent": "kepala",
    "msg": "Draft #12041704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-04 17:04",
-   "agent": "desain",
-   "msg": "7 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-04 17:04",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/potret/ceklis/chat..."
-  },
-  {
-   "at": "2026-12-04 17:04",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-04 17:04",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-04 17:04",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!\""
-  },
-  {
-   "at": "2026-12-04 17:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
-  },
-  {
-   "at": "2026-12-04 17:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-04 17:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-04 17:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-04 17:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-04 17:02",
-   "agent": "riset",
-   "msg": "Belum ada berita baru yang cocok"
-  },
-  {
-   "at": "2026-12-04 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-04 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-04 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-04 15:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12041532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-04 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12041532..."
-  },
-  {
-   "at": "2026-12-04 15:33",
-   "agent": "humas",
-   "msg": "#12041532 → ig, fb"
-  },
-  {
-   "at": "2026-12-04 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12041532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-04 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12041532 dikirim ke Bos"
   }
  ],
  "stats": {
-  "published": 121,
-  "drafts": 156
+  "published": 122,
+  "drafts": 157
  },
- "updated": "2026-12-05T06:35+09:00",
- "cuan_rot": 113,
+ "updated": "2026-12-05T08:05+09:00",
+ "cuan_rot": 114,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "grid",
-   "detail": "chat",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -11764,10 +11846,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "ceria",
+   "theme": "navy",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "kartu",
+   "pose": "menjelaskan__tangan_terbuka",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Bongkar Mitos Perencanaan Desa Siskeudes",
   "Bikin Laporan Pertanggungjawaban Dana Desa Tanpa Lembur",
   "Memperkuat Solidaritas ASN di HUT ke-55 Korpri",
   "BUMDes Sering Macet Laporan? Ini Cara Pintar Mengatasinya",
@@ -11806,7 +11898,8 @@
   "Awas Kebablasan! Ini Batas Aman Pakai AI di Kantor",
   "Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!",
   "Trik Prompt AI Mempercepat Penyusunan Laporan Kedinasan",
-  "Lolos Seleksi ASN: Strategi Jitu Taklukkan Soal SKD"
+  "Lolos Seleksi ASN: Strategi Jitu Taklukkan Soal SKD",
+  "Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -12175,12 +12268,17 @@
     "did": "12050633",
     "status": "proses",
     "at": "2026-12-05T06:33+09:00"
+   },
+   "1": {
+    "did": "12050803",
+    "status": "proses",
+    "at": "2026-12-05T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-05",
-  "dibuat": "2026-12-05T06:35+09:00",
+  "dibuat": "2026-12-05T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -12199,9 +12297,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas",
+    "id": "12050803",
+    "status": "terbit",
+    "terbit": "08:04"
    },
    {
     "slot": 2,
@@ -12211,7 +12310,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
