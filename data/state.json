@@ -10956,8 +10956,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12041704 dikirim ke Bos",
-   "at": "2026-12-04 17:04"
+   "last": "Jadwal 18:30 WIT: reels desa",
+   "at": "2026-12-04 18:31"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -11003,6 +11003,11 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-04 18:31",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels desa"
+  },
   {
    "at": "2026-12-04 17:06",
    "agent": "humas",
@@ -11297,18 +11302,13 @@
    "at": "2026-12-04 09:01",
    "agent": "desain",
    "msg": "Membuat Reels gaya berita..."
-  },
-  {
-   "at": "2026-12-04 09:01",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Data dinas bocor? Bahaya, segera amankan sekarang!\""
   }
  ],
  "stats": {
   "published": 119,
   "drafts": 153
  },
- "updated": "2026-12-04T17:06+09:00",
+ "updated": "2026-12-04T18:31+09:00",
  "cuan_rot": 113,
  "last_followers": 130,
  "style_hist": [
@@ -11967,12 +11967,17 @@
     "did": "12041704",
     "status": "proses",
     "at": "2026-12-04T17:04+09:00"
+   },
+   "6": {
+    "did": "F12040632",
+    "status": "proses",
+    "at": "2026-12-04T18:31+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-04",
-  "dibuat": "2026-12-04T17:06+09:00",
+  "dibuat": "2026-12-04T18:31+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -12046,9 +12051,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin Surat Dinas Anti Pusing",
+    "id": "F12040632",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -12058,18 +12063,10 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
-  "manual": [
-   {
-    "jam": "06:32",
-    "id": "F12040632",
-    "jenis": "Carousel",
-    "judul": "Bikin Surat Dinas Anti Pusing",
-    "status": "proses"
-   }
-  ],
+  "manual": [],
   "besok_tanggal": "2026-12-05",
   "besok": [
    {
