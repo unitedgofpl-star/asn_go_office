@@ -11801,44 +11801,91 @@
    },
    "published_at": "2026-12-06T06:33+09:00",
    "errors": []
+  },
+  "12060803": {
+   "id": "12060803",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-06T08:03+09:00",
+   "pillar": "ASN",
+   "topic": "Pemkot Bogor Dorong Perluasan Digitalisasi Transaksi Pemerintah",
+   "format": "berita",
+   "content": {
+    "hook": "Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik",
+    "caption": "Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik\n\nHalo Rekan ASN & Sobat Desa! Pemerintah Kota Bogor terus memperkuat komitmennya dalam memperluas digitalisasi pemerintahan melalui Tim Percepatan dan Perluasan Digitalisasi Daerah (TP2DD). Langkah ini diambil untuk meningkatkan efektivitas transaksi pemerintah daerah sekaligus memperluas pemanfaatan teknologi dalam pelayanan publik. Komitmen tersebut semakin dikuatkan setelah Pemkot Bogor meraih penghargaan Program Unggulan Terbaik 1 Kategori Umum dalam ajang Rapat Koordinasi Sinergi Pusat dan Daerah TPID dan TP2DD yang diserahkan oleh Menteri Koordinator Bidang Perekonomian. Sekda Kota Bogor, Denny Mulyadi, menyatakan bahwa capaian ini adalah hasil kerja bersama seluruh perangkat daerah untuk menghadirkan tata kelola pemerintahan yang semakin transparan dan akuntabel.\n\n💡 Artinya bagi kita: Langkah digitalisasi transaksi pemerintah daerah membantu mewujudkan tata kelola yang transparan, akuntabel, dan berorientasi pada peningkatan kualitas pelayanan publik.\n\n📰 Sumber:\n• detikNews: https://news.detik.com/berita/d-8784408/pemkot-bogor-dorong-perluasan-digitalisasi-transaksi-pemerintah\n📷 Foto: detikNews\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#AsnGoDigitals",
+     "#DigitalisasiPemerintahan",
+     "#TP2DD",
+     "#RekanASN",
+     "#TataKelolaPemerintahan",
+     "#TransformasiDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim terkait pengendalian inflasi pada sub dan poin yang tidak didukung penuh konteks sumber secara langsung pada bagian tersebut.",
+      "Menghapus penyebutan tahun 2026 dan lokasi Hotel Shangri-La pada caption karena tidak boleh ada asumsi atau penambahan detail di luar sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik. Digitalisasi transaksi dorong efektivitas tata kelola pemerintahan daerah.",
+     "Poin pentingnya. Pemkot Bogor memperkuat digitalisasi pemerintahan lewat Tim Percepatan dan Perluasan Digitalisasi Daerah (TP2DD).. Pemerintah daerah menerima penghargaan Program Unggulan Terbaik 1 Kategori Umum pada ajang TPID dan TP2DD.. Digitalisasi bertujuan menghadirkan tata kelola pemerintahan yang efektif, transparan, dan akuntabel.. Langkah digitalisasi transaksi pemerintah daerah membantu mewujudkan tata kelola yang transparan, akuntabel, dan berorientasi pada peningkatan kualitas pelayanan publik. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12060803/slide_01.jpg",
+    "public/12060803/slide_02.jpg"
+   ],
+   "sources": [
+    "https://news.detik.com/berita/d-8784408/pemkot-bogor-dorong-perluasan-digitalisasi-transaksi-pemerintah"
+   ],
+   "scheduled_at": "2026-12-06T08:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dglak50miNu/",
+    "fb": "https://facebook.com/468307299696116_122228213480589464"
+   },
+   "published_at": "2026-12-06T08:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12060633 dikirim ke Bos",
-   "at": "2026-12-06 06:33"
+   "last": "Berita #12060803 dikirim ke Bos",
+   "at": "2026-12-06 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-06 06:32"
+   "last": "Berita: \"Pemkot Bogor Dorong Perluasan Digitalisasi Transaksi Pemerin\" (1 sumber, 1 foto)",
+   "at": "2026-12-06 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Surat Dinas dan Laporan Cuma 2 Menit Pakai AI\"",
-   "at": "2026-12-06 06:33"
+   "last": "Rangkuman: \"Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik\"",
+   "at": "2026-12-06 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-06 06:33"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-06 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya berita siap",
-   "at": "2026-12-06 06:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-06 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12060633 dikirim ke Bos",
-   "at": "2026-12-06 06:35"
+   "last": "Paket TikTok #12060803 dikirim ke Bos",
+   "at": "2026-12-06 08:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -11854,6 +11901,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-06 08:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12060803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12060803..."
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "humas",
+   "msg": "#12060803 → ig, fb"
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12060803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "kepala",
+   "msg": "Berita #12060803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-06 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik\""
+  },
+  {
+   "at": "2026-12-06 08:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-06 08:02",
+   "agent": "riset",
+   "msg": "Berita: \"Pemkot Bogor Dorong Perluasan Digitalisasi Transaksi Pemerin\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-06 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-06 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-06 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-06 06:35",
    "agent": "humas",
@@ -12078,88 +12200,13 @@
    "at": "2026-12-05 17:04",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-05 17:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik\""
-  },
-  {
-   "at": "2026-12-05 17:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-05 17:02",
-   "agent": "riset",
-   "msg": "Berita: \"Pemkab Lampung Selatan tekankan pelayanan publik kepada tuju\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-05 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-05 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-05 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-12-05 15:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12051532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 15:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12051532..."
-  },
-  {
-   "at": "2026-12-05 15:34",
-   "agent": "humas",
-   "msg": "#12051532 → ig, fb"
-  },
-  {
-   "at": "2026-12-05 15:33",
-   "agent": "humas",
-   "msg": "Menerbitkan #12051532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-05 15:33",
-   "agent": "kepala",
-   "msg": "Draft #12051532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 15:32",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-05 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/berita/ceklis/versus..."
-  },
-  {
-   "at": "2026-12-05 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-05 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 128,
-  "drafts": 164
+  "published": 129,
+  "drafts": 165
  },
- "updated": "2026-12-06T06:35+09:00",
+ "updated": "2026-12-06T08:04+09:00",
  "cuan_rot": 117,
  "last_followers": 130,
  "style_hist": [
@@ -12385,7 +12432,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin Surat Dinas Selesai Cepat Pakai AI",
   "Transformasi Digital Desa Dimulai dari Genggaman Anda",
   "Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas",
   "Strategi Jitu Taklukkan CAT CPNS Tanpa Panik",
@@ -12424,7 +12470,8 @@
   "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing",
   "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik",
   "Anggaran Desa Terbatas, Layanan Warga Tetap Prima?",
-  "Bikin Surat Dinas dan Laporan Cuma 2 Menit Pakai AI"
+  "Bikin Surat Dinas dan Laporan Cuma 2 Menit Pakai AI",
+  "Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -12503,7 +12550,9 @@
   "bkn beri penghargaan morowali utara atas penerapan manajemen",
   "pemkot palu terima penghargaan bkn atas penerapan manajemen ",
   "pj kepala desa cugung resmi dilantik  pemkab lampung selatan",
-  "pemkab lampung selatan tekankan pelayanan publik kepada tuju"
+  "pemkab lampung selatan tekankan pelayanan publik kepada tuju",
+  "sekda cilegon tegaskan penguatan kompetensi digital asn jadi",
+  "pemkot bogor dorong perluasan digitalisasi transaksi pemerin"
  ],
  "slot_log": {
   "2026-11-29": {
@@ -12795,12 +12844,17 @@
     "did": "12060633",
     "status": "proses",
     "at": "2026-12-06T06:33+09:00"
+   },
+   "1": {
+    "did": "12060803",
+    "status": "proses",
+    "at": "2026-12-06T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-06",
-  "dibuat": "2026-12-06T06:35+09:00",
+  "dibuat": "2026-12-06T08:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -12819,9 +12873,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik",
+    "id": "12060803",
+    "status": "terbit",
+    "terbit": "08:03"
    },
    {
     "slot": 2,
@@ -12831,7 +12886,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
