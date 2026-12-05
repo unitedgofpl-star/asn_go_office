@@ -11574,50 +11574,149 @@
    },
    "published_at": "2026-12-05T17:06+09:00",
    "errors": []
+  },
+  "12052002": {
+   "id": "12052002",
+   "status": "published",
+   "created": "2026-12-05T20:02+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "carousel_promo",
+   "product": "naskah",
+   "content": {
+    "hook": "Anggaran Desa Terbatas, Layanan Warga Tetap Prima?",
+    "subtitle": "Trik digitalisasi desa efisien tanpa bikin operator pusing!",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Masalah Layanan Desa",
+      "sub": "Tantangan anggaran ketat dan warga butuh cepat",
+      "icon": "💸"
+     },
+     {
+      "title": "Andalkan Portal Web",
+      "sub": "Pusat informasi dan transparansi anggaran desa",
+      "icon": "🌐"
+     },
+     {
+      "title": "Percepat Administrasi Surat",
+      "sub": "Bikin surat dinas desa kilat sesuai aturan",
+      "icon": "⚡"
+     },
+     {
+      "title": "Solusi Pintar Cepat",
+      "sub": "Jalan pintas administrasi beres tanpa ribet",
+      "icon": "🚀"
+     }
+    ],
+    "details": [
+     {
+      "title": "Masalah Layanan Desa",
+      "body": "Halo Rekan ASN & Sobat Desa! Dana desa makin menuntut efisiensi, sementara kebutuhan warga kian dinamis. Jangan biarkan pelayanan publik terhambat akibat administrasi manual yang memakan waktu.",
+      "icon": "💸"
+     },
+     {
+      "title": "Andalkan Portal Web",
+      "sub": "Pusat informasi dan transparansi anggaran desa",
+      "body": "Maksimalkan situs web desa serta pemutakhiran data Prodeskel dan IDM secara berkala. Data yang mutakhir membantu perencanaan kegiatan lebih presisi dan tepat sasaran.",
+      "icon": "🌐"
+     },
+     {
+      "title": "Percepat Administrasi Surat",
+      "sub": "Bikin surat dinas desa kilat sesuai aturan",
+      "body": "Urusan surat kantor desa dapat dipermudah dengan standardisasi draf. Pastikan format selalu mengacu pada pedoman tata naskah dinas yang berlaku di daerah agar tertib administrasi.",
+      "icon": "⚡"
+     },
+     {
+      "title": "Solusi Pintar Cepat",
+      "sub": "Jalan pintas administrasi beres tanpa ribet",
+      "body": "Manfaatkan alat bantu seperti Generator Naskah Dinas mandiri. Mulai Rp49.000 sekali bayar, format persuratan selesai cepat, tanpa langganan, dan data tetap aman tersimpan di perangkat kantor.",
+      "icon": "🚀"
+     }
+    ],
+    "note": "Selalu sesuaikan pengelolaan administrasi dengan regulasi terbaru di daerah Anda.",
+    "cta": "Bagikan trik ini ke rekan perangkat desa lainnya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Menghadapi pengelolaan anggaran yang ketat menuntut aparatur desa bekerja lebih cerdas dan efisien. Jangan sampai urusan pelayanan warga terhambat karena kendala teknis format surat-menyurat manual.\n\nKuncinya ada pada standardisasi dan digitalisasi alur kerja, mulai dari keteraturan data hingga pemanfaatan alat bantu penyusunan dokumen dinas yang aman tanpa membocorkan data kependudukan.\n\nYuk, SIMPAN postingan ini dan BAGIKAN ke rekan sesama perangkat desa!\n\nBagaimana pengalaman di desa Sobat dalam mengoptimalkan layanan tahun ini? Tulis di kolom komentar ya!",
+    "hashtags": [
+     "#asngodigital",
+     "#pemerintahandesa",
+     "#digitalisasidesa",
+     "#perangkatdesa",
+     "#danadesa",
+     "#prodeskel",
+     "#administrasidesa",
+     "#tatanaskahdinas",
+     "#pelayananpublik"
+    ],
+    "_qc": {
+     "issues": [
+      "Frasa 'Permendagri tentang Tata Naskah Dinas' disederhanakan menjadi 'pedoman tata naskah dinas yang berlaku' karena aturan tata naskah dinas desa kerap merujuk pada regulasi turunan bupati/wali kota dan Permendagri No. 47 Tahun 2016 serta regulasi umum tata naskah dinas daerah.",
+      "Promosi alat komersial ('Generator Naskah Dinas') diselaraskan agar tidak menimbulkan kesan pengadaan alat resmi kementerian dan tetap menggarisbawahi perlindungan kerahasiaan data warga.",
+      "Koreksi tagar '#asn_go_digitals' yang mengandung typo menjadi '#asngodigital' agar lebih tepat sasaran dan mudah ditemukan."
+     ],
+     "risk": "sedang"
+    }
+   },
+   "images": [
+    "public/12052002/slide_01.jpg",
+    "public/12052002/slide_02.jpg",
+    "public/12052002/slide_03.jpg",
+    "public/12052002/slide_04.jpg",
+    "public/12052002/slide_05.jpg",
+    "public/12052002/slide_06.jpg",
+    "public/12052002/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-06T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgkIIBrjB0m/",
+    "fb": "https://facebook.com/468307299696116_122228148056589464"
+   },
+   "published_at": "2026-12-05T20:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels asn",
-   "at": "2026-12-05 18:31"
+   "last": "Draft #12052002 dikirim ke Bos",
+   "at": "2026-12-05 20:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Pemkab Lampung Selatan tekankan pelayanan publik kepada tuju\" (1 sumber, 1 foto)",
-   "at": "2026-12-05 17:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-05 20:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik\"",
-   "at": "2026-12-05 17:04"
+   "last": "Draft selesai: \"Anggaran Desa Terbatas, Layanan Warga Tetap Prima?\"",
+   "at": "2026-12-05 20:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-05 17:05"
+   "last": "QC selesai — risiko sedang, 3 catatan",
+   "at": "2026-12-05 20:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-05 17:05"
+   "last": "7 slide gaya ungu siap",
+   "at": "2026-12-05 20:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12051705 dikirim ke Bos",
-   "at": "2026-12-05 17:07"
+   "last": "Paket TikTok #12052002 dikirim ke Bos",
+   "at": "2026-12-05 20:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-05 15:31"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-05 20:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -11627,6 +11726,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-05 20:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12052002 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-05 20:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12052002..."
+  },
+  {
+   "at": "2026-12-05 20:03",
+   "agent": "humas",
+   "msg": "#12052002 → ig, fb"
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12052002 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "kepala",
+   "msg": "Draft #12052002 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "desain",
+   "msg": "7 slide gaya ungu siap"
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "desain",
+   "msg": "Mendesain gaya ungu/kanan/kartu/kartu..."
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "qc",
+   "msg": "QC selesai — risiko sedang, 3 catatan"
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Anggaran Desa Terbatas, Layanan Warga Tetap Prima?\""
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: digitalisasi layanan desa, website desa, Prodeskel"
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-05 20:02",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-05 18:31",
    "agent": "kepala",
@@ -11846,107 +12025,16 @@
    "at": "2026-12-05 12:02",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-05 12:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-05 12:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-05 12:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-05 12:02",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-05 09:03",
-   "agent": "humas",
-   "msg": "Paket TikTok #12050901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 09:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12050901..."
-  },
-  {
-   "at": "2026-12-05 09:03",
-   "agent": "humas",
-   "msg": "#12050901 → ig, fb"
-  },
-  {
-   "at": "2026-12-05 09:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12050901 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-05 09:02",
-   "agent": "kepala",
-   "msg": "Reels #12050901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 09:02",
-   "agent": "desain",
-   "msg": "Reels 40 detik siap (gaya kertas)"
-  },
-  {
-   "at": "2026-12-05 09:01",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-05 09:01",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya kertas..."
-  },
-  {
-   "at": "2026-12-05 09:01",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Bikin paparan kantor cuma dua menit?\""
-  },
-  {
-   "at": "2026-12-05 09:01",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: AI untuk membuat bahan paparan, ringkasan reg"
-  },
-  {
-   "at": "2026-12-05 09:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-05 09:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 126,
-  "drafts": 161
+  "published": 127,
+  "drafts": 162
  },
- "updated": "2026-12-05T18:31+09:00",
- "cuan_rot": 116,
+ "updated": "2026-12-05T20:04+09:00",
+ "cuan_rot": 117,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "kertas",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "ceria",
@@ -12155,10 +12243,20 @@
    "pose": "terkejut__tangan_di_pipi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "ungu",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "menjelaskan__presentasi",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru",
   "Sering pusing susun RPJMDes dan Siskeudes?",
   "Bikin Surat Dinas Selesai Cepat Pakai AI",
   "Transformasi Digital Desa Dimulai dari Genggaman Anda",
@@ -12197,7 +12295,8 @@
   "Bikin paparan kantor cuma dua menit?",
   "Strategi Prompt AI untuk Taklukkan CAT SKD CPNS",
   "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing",
-  "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik"
+  "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik",
+  "Anggaran Desa Terbatas, Layanan Warga Tetap Prima?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -12598,12 +12697,17 @@
     "did": "F12050632",
     "status": "proses",
     "at": "2026-12-05T18:31+09:00"
+   },
+   "7": {
+    "did": "12052002",
+    "status": "proses",
+    "at": "2026-12-05T20:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-05",
-  "dibuat": "2026-12-05T18:31+09:00",
+  "dibuat": "2026-12-05T20:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -12687,9 +12791,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Soft-selling",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Anggaran Desa Terbatas, Layanan Warga Tetap Prima?",
+    "id": "12052002",
+    "status": "terbit",
+    "terbit": "20:03"
    }
   ],
   "manual": [],
