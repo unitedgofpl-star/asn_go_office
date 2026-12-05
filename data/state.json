@@ -11433,50 +11433,145 @@
    },
    "published_at": "2026-12-05T12:03+09:00",
    "errors": []
+  },
+  "12051532": {
+   "id": "12051532",
+   "status": "published",
+   "created": "2026-12-05T15:32+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "carousel_mitos",
+   "product": "kantor",
+   "content": {
+    "hook": "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing",
+    "subtitle": "Cek fakta sebenarnya biar pelayanan warga makin sat-set!",
+    "mood": "terkejut",
+    "items": [
+     {
+      "title": "MITOS: Website Desa Harus Mahal",
+      "sub": "Bisa manfaatkan domain resmi dan platform dari pemerintah.",
+      "icon": "🌐"
+     },
+     {
+      "title": "MITOS: Digitalisasi Bikin Warga Bingung",
+      "sub": "Layanan daring justru memangkas antrean dan birokrasi berbelit.",
+      "icon": "📱"
+     },
+     {
+      "title": "MITOS: Input Prodeskel/IDM Cuma Formalitas",
+      "sub": "Data menentukan status kemandirian dan arah pembangunan desa.",
+      "icon": "📊"
+     },
+     {
+      "title": "MITOS: Butuh Programmer Khusus Desa",
+      "sub": "Sistem kini mudah digunakan oleh operator desa terlatih.",
+      "icon": "💻"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: Website Desa Harus Mahal",
+      "body": "FAKTA: Pemerintah daerah dan kementerian sudah menyediakan ekosistem domain dan platform gratis. Desa cukup memaksimalkan infrastruktur yang ada dan fokus menyajikan transparansi data serta keterbukaan informasi publik secara konsisten.",
+      "icon": "🌐"
+     },
+     {
+      "title": "MITOS: Digitalisasi Bikin Warga Bingung",
+      "body": "FAKTA: Sistem digital desa seperti kanal aduan dan permohonan surat via ponsel justru memudahkan warga. Pelayanan jadi transparan tanpa perlu bolak-balik ke kantor desa secara terus-menerus.",
+      "icon": "📱"
+     },
+     {
+      "title": "MITOS: Input Prodeskel/IDM Cuma Formalitas",
+      "body": "FAKTA: Pemutakhiran data IDM dan Prodeskel adalah dasar penentuan status kemandirian desa serta alokasi prioritas pembangunan. Data yang valid memastikan bantuan dan program pemerintah tepat sasaran.",
+      "icon": "📊"
+     },
+     {
+      "title": "MITOS: Butuh Programmer Khusus Desa",
+      "body": "FAKTA: Saat ini aplikasi desa dirancang mudah dipakai pengguna. Pemerintah juga aktif memfasilitasi peningkatan kapasitas aparatur desa. Kunci utamanya adalah komitmen belajar operator, bukan keahlian coding tingkat tinggi.",
+      "icon": "💻"
+     }
+    ],
+    "note": "Konsultasikan implementasi sistem digital dan domain resmi pada dinas terkait setempat.",
+    "cta": "Simpan postingan ini dan bagikan ke perangkat desa lainnya!",
+    "caption": "Masih ada yang mengira digitalisasi desa itu rumit dan mahal? Eits, jangan salah kaprah dulu ya!\n\nHalo Rekan ASN dan Sobat Desa! Kaka Agus sering mendengar anggapan kalau bikin website desa atau rutin update Prodeskel dan IDM itu cuma beban kerja tambahan. Padahal, transformasi digital justru memangkas birokrasi, membuat layanan lebih transparan, dan memudahkan warga.\n\nOperator desa pun tidak harus jago coding karena sistem pemerintah sekarang makin ramah pengguna. Kuncinya ada pada komitmen keterbukaan informasi publik.\n\nYuk, SIMPAN dan BAGIKAN postingan ini ke rekan perangkat desa lainnya! Apa tantangan digitalisasi terbesar di wilayahmu saat ini? Yuk, diskusi di kolom komentar!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DesaDigital",
+     "#PemerintahanDesa",
+     "#SobatDesa",
+     "#RekanASN",
+     "#DigitalisasiBirokrasi",
+     "#IDM",
+     "#Prodeskel",
+     "#InovasiDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki nama panggilan di caption dari 'Cicilia' menjadi 'Kaka Agus' agar konsisten dengan peran editor.",
+      "Memastikan panjang teks per slide dan detail tetap di bawah batas 45 kata.",
+      "Memeriksa kesesuaian EYD dan tata bahasa baku ASN."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12051532/slide_01.jpg",
+    "public/12051532/slide_02.jpg",
+    "public/12051532/slide_03.jpg",
+    "public/12051532/slide_04.jpg",
+    "public/12051532/slide_05.jpg",
+    "public/12051532/slide_06.jpg",
+    "public/12051532/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-05T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgjpTBLjYEd/",
+    "fb": "https://facebook.com/468307299696116_122228119796589464"
+   },
+   "published_at": "2026-12-05T15:34+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12051202 dikirim ke Bos",
-   "at": "2026-12-05 12:02"
+   "last": "Draft #12051532 dikirim ke Bos",
+   "at": "2026-12-05 15:33"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-05 12:02"
+   "at": "2026-12-05 15:31"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Persiapan SKD CPNS 2026: Strategi Prompt AI Taklukkan CAT\"",
-   "at": "2026-12-05 12:02"
+   "last": "Draft selesai: \"Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing\"",
+   "at": "2026-12-05 15:32"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
    "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-05 12:02"
+   "at": "2026-12-05 15:32"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-05 12:02"
+   "last": "7 slide gaya tosca siap",
+   "at": "2026-12-05 15:32"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12051202 dikirim ke Bos",
-   "at": "2026-12-05 12:04"
+   "last": "Paket TikTok #12051532 dikirim ke Bos",
+   "at": "2026-12-05 15:35"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-05 12:02"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-05 15:31"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -11486,6 +11581,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-05 15:35",
+   "agent": "humas",
+   "msg": "Paket TikTok #12051532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-05 15:34",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12051532..."
+  },
+  {
+   "at": "2026-12-05 15:34",
+   "agent": "humas",
+   "msg": "#12051532 → ig, fb"
+  },
+  {
+   "at": "2026-12-05 15:33",
+   "agent": "humas",
+   "msg": "Menerbitkan #12051532 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-05 15:33",
+   "agent": "kepala",
+   "msg": "Draft #12051532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-05 15:32",
+   "agent": "desain",
+   "msg": "7 slide gaya tosca siap"
+  },
+  {
+   "at": "2026-12-05 15:32",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/berita/ceklis/versus..."
+  },
+  {
+   "at": "2026-12-05 15:32",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-05 15:32",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-05 15:32",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing\""
+  },
+  {
+   "at": "2026-12-05 15:31",
+   "agent": "naskah",
+   "msg": "Menulis carousel: digitalisasi layanan desa, website desa, Prodeskel"
+  },
+  {
+   "at": "2026-12-05 15:31",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-05 15:31",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-05 15:31",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-05 15:31",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-05 15:31",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel desa"
+  },
   {
    "at": "2026-12-05 12:04",
    "agent": "humas",
@@ -11705,107 +11880,16 @@
    "at": "2026-12-05 08:02",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-05 08:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-05 08:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-05 08:02",
-   "agent": "riset",
-   "msg": "Belum ada berita baru yang cocok"
-  },
-  {
-   "at": "2026-12-05 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-05 08:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-05 08:01",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-05 06:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12050633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 06:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12050633..."
-  },
-  {
-   "at": "2026-12-05 06:34",
-   "agent": "humas",
-   "msg": "#12050633 → ig, fb"
-  },
-  {
-   "at": "2026-12-05 06:33",
-   "agent": "humas",
-   "msg": "Menerbitkan #12050633 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-05 06:33",
-   "agent": "kepala",
-   "msg": "Draft #12050633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 06:33",
-   "agent": "desain",
-   "msg": "7 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-05 06:33",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/potret/ceklis/angka..."
-  },
-  {
-   "at": "2026-12-05 06:33",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-05 06:33",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-05 06:33",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Lolos Seleksi ASN: Strategi Jitu Taklukkan Soal SKD\""
   }
  ],
  "stats": {
-  "published": 124,
-  "drafts": 159
+  "published": 125,
+  "drafts": 160
  },
- "updated": "2026-12-05T12:04+09:00",
- "cuan_rot": 115,
+ "updated": "2026-12-05T15:35+09:00",
+ "cuan_rot": 116,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "tosca",
-   "cover": "kiri",
-   "list": "kartu",
-   "detail": "chat",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -12014,10 +12098,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "terkejut",
+   "expr": "terkejut",
+   "theme": "tosca",
+   "cover": "berita",
+   "list": "ceklis",
+   "detail": "versus",
+   "pose": "terkejut__tangan_di_pipi",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "BUMDes Sering Macet Laporan? Ini Cara Pintar Mengatasinya",
   "Tools AI Gratis Ini Bikin Tugas Kantor Beres Cepat",
   "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru",
   "Sering pusing susun RPJMDes dan Siskeudes?",
@@ -12056,7 +12150,8 @@
   "Lolos Seleksi ASN: Strategi Jitu Taklukkan Soal SKD",
   "Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas",
   "Bikin paparan kantor cuma dua menit?",
-  "Strategi Prompt AI untuk Taklukkan CAT SKD CPNS"
+  "Strategi Prompt AI untuk Taklukkan CAT SKD CPNS",
+  "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -12440,12 +12535,17 @@
     "did": "12051202",
     "status": "proses",
     "at": "2026-12-05T12:02+09:00"
+   },
+   "4": {
+    "did": "12051532",
+    "status": "proses",
+    "at": "2026-12-05T15:33+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-05",
-  "dibuat": "2026-12-05T12:04+09:00",
+  "dibuat": "2026-12-05T15:35+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -12497,9 +12597,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Mitos vs Fakta",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing",
+    "id": "12051532",
+    "status": "terbit",
+    "terbit": "15:34"
    },
    {
     "slot": 5,
@@ -12509,7 +12610,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
