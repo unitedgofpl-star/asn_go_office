@@ -11528,44 +11528,90 @@
    },
    "published_at": "2026-12-05T15:34+09:00",
    "errors": []
+  },
+  "12051705": {
+   "id": "12051705",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-05T17:05+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Pemkab Lampung Selatan tekankan pelayanan publik kepada tujuh kades PAW",
+   "format": "berita",
+   "content": {
+    "hook": "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik",
+    "caption": "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik\n\nHalo Rekan ASN & Sobat Desa! Pemerintah Kabupaten Lampung Selatan belum lama ini resmi melantik tujuh kepala desa hasil pergantian antarwaktu. Dalam pelantikan tersebut, para kepala desa yang baru ditekankan untuk selalu mengutamakan pelayanan publik, menjaga kekompakan, serta bekerja sepenuh hati dalam menjalankan amanah masyarakat. Bupati mengingatkan bahwa jabatan kepala desa adalah tanggung jawab besar yang menuntut komitmen tinggi dan ketulusan dalam mengabdi. Meskipun masa jabatan yang diemban merupakan sisa waktu tertentu, hal tersebut tidak boleh mengurangi semangat para kepala desa untuk menghadirkan kerja nyata bagi warga di wilayah masing-masing. Penyelarasan visi antara pemerintah desa dan kabupaten juga menjadi kunci penting untuk mendukung kelancaran pembangunan daerah ke depannya. Bagaimana pengalaman Rekan-rekan di daerah dalam mendampingi perangkat desa yang baru dilantik? Yuk, tulis cerita atau pendapat Sobat Desa di kolom komentar!\n\n💡 Artinya bagi kita: Menunjukkan bahwa kepala desa merupakan ujung tombak pemerintahan yang harus tetap fokus memberikan pelayanan terbaik kepada masyarakat terlepas dari mekanisme pengangkatannya.\n\n📰 Sumber:\n• ANTARA News Lampung: https://lampung.antaranews.com/berita/833859/pemkab-lampung-selatan-tekankan-pelayanan-publik-kepada-tujuh-kades-paw\n📷 Foto: ANTARA News Lampung\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#PemerintahanDesa",
+     "#KepalaDesa",
+     "#LampungSelatan",
+     "#PelayananPublik"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus lokasi 'Aula Krakatau, Kantor Bupati Lampung Selatan' dari caption karena tidak ada di sumber.",
+      "Memastikan semua nama pejabat, lokasi spesifik, dan tanggal sesuai dengan teks sumber yang tersedia."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik. Pemkab Lampung Selatan menekankan pentingnya pelayanan publik yang optimal bagi kepala desa pergantian antarwaktu.",
+     "Poin pentingnya. Pemerintah Kabupaten Lampung Selatan melantik tujuh kepala desa hasil pergantian antarwaktu.. Para kepala desa diminta mengutamakan pelayanan publik serta menjaga kekompakan dalam bekerja.. Jabatan kepala desa ditekankan sebagai tanggung jawab besar untuk mengabdi sepenuh hati kepada masyarakat.. Meskipun memiliki sisa masa jabatan tertentu, para kepala desa diharapkan tetap memberikan kontribusi nyata.. Menunjukkan bahwa kepala desa merupakan ujung tombak pemerintahan yang harus tetap fokus memberikan pelayanan terbaik kepada masyarakat terlepas dari mekanisme pengangkatannya. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12051705/slide_01.jpg",
+    "public/12051705/slide_02.jpg"
+   ],
+   "sources": [
+    "https://lampung.antaranews.com/berita/833859/pemkab-lampung-selatan-tekankan-pelayanan-publik-kepada-tujuh-kades-paw"
+   ],
+   "scheduled_at": "2026-12-05T17:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgjz1YLjk55/",
+    "fb": "https://facebook.com/468307299696116_122228130794589464"
+   },
+   "published_at": "2026-12-05T17:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12051532 dikirim ke Bos",
-   "at": "2026-12-05 15:33"
+   "last": "Berita #12051705 dikirim ke Bos",
+   "at": "2026-12-05 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-05 15:31"
+   "last": "Berita: \"Pemkab Lampung Selatan tekankan pelayanan publik kepada tuju\" (1 sumber, 1 foto)",
+   "at": "2026-12-05 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing\"",
-   "at": "2026-12-05 15:32"
+   "last": "Rangkuman: \"Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik\"",
+   "at": "2026-12-05 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-05 15:32"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-05 17:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya tosca siap",
-   "at": "2026-12-05 15:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-05 17:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12051532 dikirim ke Bos",
-   "at": "2026-12-05 15:35"
+   "last": "Paket TikTok #12051705 dikirim ke Bos",
+   "at": "2026-12-05 17:07"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -11581,6 +11627,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-05 17:07",
+   "agent": "humas",
+   "msg": "Paket TikTok #12051705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-05 17:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12051705..."
+  },
+  {
+   "at": "2026-12-05 17:06",
+   "agent": "humas",
+   "msg": "#12051705 → ig, fb"
+  },
+  {
+   "at": "2026-12-05 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12051705 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-05 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12051705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-05 17:05",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-05 17:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-05 17:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-05 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-05 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik\""
+  },
+  {
+   "at": "2026-12-05 17:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-05 17:02",
+   "agent": "riset",
+   "msg": "Berita: \"Pemkab Lampung Selatan tekankan pelayanan publik kepada tuju\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-05 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-05 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-05 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-05 15:35",
    "agent": "humas",
@@ -11805,88 +11926,13 @@
    "at": "2026-12-05 09:01",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-05 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-05 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-05 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12050803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 08:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12050803..."
-  },
-  {
-   "at": "2026-12-05 08:04",
-   "agent": "humas",
-   "msg": "#12050803 → ig, fb"
-  },
-  {
-   "at": "2026-12-05 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12050803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-05 08:03",
-   "agent": "kepala",
-   "msg": "Draft #12050803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 08:03",
-   "agent": "desain",
-   "msg": "7 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-05 08:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/kiri/grid/kartu..."
-  },
-  {
-   "at": "2026-12-05 08:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-05 08:02",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-05 08:02",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas\""
-  },
-  {
-   "at": "2026-12-05 08:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
-  },
-  {
-   "at": "2026-12-05 08:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-05 08:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 125,
-  "drafts": 160
+  "published": 126,
+  "drafts": 161
  },
- "updated": "2026-12-05T15:35+09:00",
+ "updated": "2026-12-05T17:07+09:00",
  "cuan_rot": 116,
  "last_followers": 130,
  "style_hist": [
@@ -12112,7 +12158,6 @@
   }
  ],
  "recent_hooks": [
-  "Tools AI Gratis Ini Bikin Tugas Kantor Beres Cepat",
   "Pemerintah Tegaskan AI Harus Ciptakan Lapangan Kerja Baru",
   "Sering pusing susun RPJMDes dan Siskeudes?",
   "Bikin Surat Dinas Selesai Cepat Pakai AI",
@@ -12151,7 +12196,8 @@
   "Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas",
   "Bikin paparan kantor cuma dua menit?",
   "Strategi Prompt AI untuk Taklukkan CAT SKD CPNS",
-  "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing"
+  "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing",
+  "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -12228,7 +12274,9 @@
   "bupati blitar tekankan manajemen talenta dan disiplin asn",
   "bkn terapkan manajemen talenta asn lewat simata",
   "bkn beri penghargaan morowali utara atas penerapan manajemen",
-  "pemkot palu terima penghargaan bkn atas penerapan manajemen "
+  "pemkot palu terima penghargaan bkn atas penerapan manajemen ",
+  "pj kepala desa cugung resmi dilantik  pemkab lampung selatan",
+  "pemkab lampung selatan tekankan pelayanan publik kepada tuju"
  ],
  "slot_log": {
   "2026-11-28": {
@@ -12540,12 +12588,17 @@
     "did": "12051532",
     "status": "proses",
     "at": "2026-12-05T15:33+09:00"
+   },
+   "5": {
+    "did": "12051705",
+    "status": "proses",
+    "at": "2026-12-05T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-05",
-  "dibuat": "2026-12-05T15:35+09:00",
+  "dibuat": "2026-12-05T17:07+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -12608,9 +12661,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik",
+    "id": "12051705",
+    "status": "terbit",
+    "terbit": "17:06"
    },
    {
     "slot": 6,
@@ -12620,7 +12674,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
