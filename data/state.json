@@ -12370,44 +12370,100 @@
    },
    "published_at": "2026-12-07T06:34+09:00",
    "errors": []
+  },
+  "12070803": {
+   "id": "12070803",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-07T08:03+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "PMD Lebong siapkan pelantikan 78 kades hasil Pilkades serentak 2026 - ANTARA News Bengkulu",
+   "format": "berita",
+   "content": {
+    "hook": "Update Pilkades Serentak di Lebong dan Subang",
+    "caption": "Update Pilkades Serentak di Lebong dan Subang\n\nHalo Rekan ASN & Sobat Desa! Kali ini kita simak informasi seputar perkembangan pemilihan kepala desa di dua daerah. Dinas Pemberdayaan Masyarakat dan Desa Kabupaten Lebong menyampaikan jadwal pelantikan kades terpilih dari Pilkades serentak pada 29 Desember 2026 di Pendopo Rumah Dinas Bupati Lebong, dengan masa jabatan delapan tahun. Seluruh tahapan di Lebong telah berjalan dengan baik. Sementara itu di Jawa Barat, Polres Subang mengerahkan personel untuk mengamankan pelaksanaan Pilkades serentak digital yang digelar di sejumlah desa. Pengamanan ini dilakukan bersama TNI dan Satpol PP untuk memastikan seluruh proses pemungutan suara berjalan kondusif. Bagaimana persiapan di wilayah Sobat Desa? Yuk tulis di kolom komentar!\n\n💡 Artinya bagi kita: Perangkat desa perlu memahami dinamika tata kelola pemerintahan desa dan koordinasi keamanan dalam pelaksanaan pemilihan.\n\n📰 Sumber:\n• ANTARA News Bengkulu: https://bengkulu.antaranews.com/berita/489267/pmd-lebong-siapkan-pelantikan-78-kades-hasil-pilkades-serentak-2026\n• ANTARA News Megapolitan: https://megapolitan.antaranews.com/berita/567579/polres-subang-kerahkan-885-personel-kawal-pilkades-serentak-di-165-desa\n📷 Foto: ANTARA News Bengkulu\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#PilkadesSerentak",
+     "#PemerintahanDesa",
+     "#SobatDesa",
+     "#KadesTerpilih",
+     "#InfoDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim Subang terkait jumlah TPS, bilik suara, dan calon kades karena teks sumber terpotong dan tidak lengkap untuk bagian tersebut.",
+      "Menyesuaikan tahun pelantikan di Lebong menjadi tahun 2026 sesuai sumber.",
+      "Memastikan tidak ada kalimat panjang yang disalin langsung secara identik."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Update Pilkades Serentak di Lebong dan Subang. Informasi persiapan pelantikan kepala desa terpilih serta pengamanan pemilihan secara digital di daerah.",
+     "Foto ilustrasi kegiatan tidak terkait langsung dengan agenda pemerintahan desa.",
+     "Foto ilustrasi pengungkapan kasus hukum tidak terkait agenda desa.",
+     "Foto ilustrasi kendaraan operasional tidak terkait agenda Pilkades.",
+     "Foto ilustrasi kegiatan lingkungan tidak terkait agenda Pilkades.",
+     "Foto ilustrasi infrastruktur tidak terkait agenda pemerintahan desa. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12070803/slide_01.jpg",
+    "public/12070803/slide_02.jpg",
+    "public/12070803/slide_03.jpg",
+    "public/12070803/slide_04.jpg",
+    "public/12070803/slide_05.jpg",
+    "public/12070803/slide_06.jpg"
+   ],
+   "sources": [
+    "https://bengkulu.antaranews.com/berita/489267/pmd-lebong-siapkan-pelantikan-78-kades-hasil-pilkades-serentak-2026",
+    "https://megapolitan.antaranews.com/berita/567579/polres-subang-kerahkan-885-personel-kawal-pilkades-serentak-di-165-desa"
+   ],
+   "scheduled_at": "2026-12-07T08:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgn_blumqK9/",
+    "fb": "https://facebook.com/468307299696116_122228366072589464"
+   },
+   "published_at": "2026-12-07T08:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12070634 dikirim ke Bos",
-   "at": "2026-12-07 06:34"
+   "last": "Berita #12070803 dikirim ke Bos",
+   "at": "2026-12-07 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-07 06:33"
+   "last": "Berita: \"PMD Lebong siapkan pelantikan 78 kades hasil Pilkades serent\" (2 sumber, 6 foto)",
+   "at": "2026-12-07 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Ngebut Perencanaan Desa: Contekan Prompt AI Siskeudes\"",
-   "at": "2026-12-07 06:34"
+   "last": "Rangkuman: \"Update Pilkades Serentak di Lebong dan Subang\"",
+   "at": "2026-12-07 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-07 06:34"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-07 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-12-07 06:34"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-07 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12070634 dikirim ke Bos",
-   "at": "2026-12-07 06:36"
+   "last": "Paket TikTok #12070803 dikirim ke Bos",
+   "at": "2026-12-07 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -12423,6 +12479,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-07 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12070803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-07 08:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12070803..."
+  },
+  {
+   "at": "2026-12-07 08:04",
+   "agent": "humas",
+   "msg": "#12070803 → ig, fb"
+  },
+  {
+   "at": "2026-12-07 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12070803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-07 08:03",
+   "agent": "kepala",
+   "msg": "Berita #12070803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-07 08:03",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-07 08:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-07 08:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-07 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-07 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Update Pilkades Serentak di Lebong dan Subang\""
+  },
+  {
+   "at": "2026-12-07 08:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-07 08:02",
+   "agent": "riset",
+   "msg": "Berita: \"PMD Lebong siapkan pelantikan 78 kades hasil Pilkades serent\" (2 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-07 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-07 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-07 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-07 06:36",
    "agent": "humas",
@@ -12647,88 +12778,13 @@
    "at": "2026-12-06 17:02",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-06 17:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal\""
-  },
-  {
-   "at": "2026-12-06 17:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-06 17:02",
-   "agent": "riset",
-   "msg": "Berita: \"Ahmad Luthfi Bakal Kaji Penempatan Guru PPPK, Upayakan Lebih\" (2 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-06 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-06 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-06 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-06 15:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12061532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-06 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12061532..."
-  },
-  {
-   "at": "2026-12-06 15:33",
-   "agent": "humas",
-   "msg": "#12061532 → ig, fb"
-  },
-  {
-   "at": "2026-12-06 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12061532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-06 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12061532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-06 15:32",
-   "agent": "desain",
-   "msg": "7 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-06 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/kanan/ceklis/chat..."
-  },
-  {
-   "at": "2026-12-06 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-06 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 135,
-  "drafts": 172
+  "published": 136,
+  "drafts": 173
  },
- "updated": "2026-12-07T06:36+09:00",
+ "updated": "2026-12-07T08:05+09:00",
  "cuan_rot": 122,
  "last_followers": 130,
  "style_hist": [
@@ -12954,7 +13010,6 @@
   }
  ],
  "recent_hooks": [
-  "Kesalahan Fatal Perencanaan Desa yang Bikin Siskeudes Error",
   "Bolehkah ASN Pakai AI? Ini Batas Amannya",
   "Refleksi HUT KORPRI: ASN Dituntut Bergerak dan Berkarya",
   "Rahasia Prompt AI Biar Surat Dinas Cepat Kelar",
@@ -12993,7 +13048,8 @@
   "Strategi CAT SKD ASN Biar Tak Keteteran",
   "Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal",
   "Biar SKP Digital MyASN Tidak Bikin Pusing Lagi",
-  "Ngebut Perencanaan Desa: Contekan Prompt AI Siskeudes"
+  "Ngebut Perencanaan Desa: Contekan Prompt AI Siskeudes",
+  "Update Pilkades Serentak di Lebong dan Subang"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -13076,7 +13132,9 @@
   "sekda cilegon tegaskan penguatan kompetensi digital asn jadi",
   "pemkot bogor dorong perluasan digitalisasi transaksi pemerin",
   "ahmad luthfi bakal kaji penempatan guru pppk  upayakan lebih",
-  "pemprov jateng kaji penempatan lokasi mengajar guru pppk leb"
+  "pemprov jateng kaji penempatan lokasi mengajar guru pppk leb",
+  "pmd lebong siapkan pelantikan 78 kades hasil pilkades serent",
+  "polres subang kerahkan 885 personel kawal pilkades serentak "
  ],
  "slot_log": {
   "2026-11-30": {
@@ -13378,12 +13436,17 @@
     "did": "12070634",
     "status": "proses",
     "at": "2026-12-07T06:34+09:00"
+   },
+   "1": {
+    "did": "12070803",
+    "status": "proses",
+    "at": "2026-12-07T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-07",
-  "dibuat": "2026-12-07T06:36+09:00",
+  "dibuat": "2026-12-07T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -13402,9 +13465,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Update Pilkades Serentak di Lebong dan Subang",
+    "id": "12070803",
+    "status": "terbit",
+    "terbit": "08:04"
    },
    {
     "slot": 2,
@@ -13414,7 +13478,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
