@@ -11912,50 +11912,145 @@
    },
    "published_at": "2026-12-06T09:03+09:00",
    "errors": []
+  },
+  "12061203": {
+   "id": "12061203",
+   "status": "published",
+   "created": "2026-12-06T12:03+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "etika & keamanan data saat pakai AI di instansi",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "4 Langkah Praktis Pakai AI Kedinasan Tetap Aman",
+    "subtitle": "Panduan cegah keteledoran saat mengolah berkas dinas harian",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Samarkan Data Pribadi Penting",
+      "sub": "Hapus NIK, nama lengkap, dan nomor rekening",
+      "icon": "🎭"
+     },
+     {
+      "title": "Matikan Fitur Riwayat Training",
+      "sub": "Cegah berkas kantor tersimpan di server AI",
+      "icon": "⚙️"
+     },
+     {
+      "title": "Gunakan Data Contoh Fiktif",
+      "sub": "Pakai angka permisalan saat menyusun kerangka",
+      "icon": "📝"
+     },
+     {
+      "title": "Verifikasi Manual Regulasi Terbitan",
+      "sub": "Cek silang nomor aturan dan substansi pasal",
+      "icon": "🔍"
+     }
+    ],
+    "details": [
+     {
+      "title": "Samarkan Data Pribadi Penting",
+      "body": "Ganti NIK, nama warga, atau nomor kontak dengan kode inisial sebelum menulis instruksi. AI hanya butuh konteks persoalan, bukan identitas asli pemilik data demi menjaga kerahasiaan pribadi.",
+      "icon": "🎭"
+     },
+     {
+      "title": "Matikan Fitur Riwayat Training",
+      "body": "Buka menu setelan akun AI Anda, lalu nonaktifkan opsi Data Controls atau Model Training. Langkah ini mencegah materi teks ketikan kedinasan Anda dijadikan bahan pembelajaran sistem AI publik.",
+      "icon": "⚙️"
+     },
+     {
+      "title": "Gunakan Data Contoh Fiktif",
+      "body": "Saat merapikan tabel atau membuat format laporan, gunakan angka dan nama permisalan. Setelah susunan naskah selesai, salin kembali data riil pada sistem internal instansi yang terlindungi.",
+      "icon": "📝"
+     },
+     {
+      "title": "Verifikasi Manual Regulasi Terbitan",
+      "body": "AI kerap berhalusinasi mengarang nomor regulasi dan bunyi pasal. Gunakan AI sebatas penyusun draf awal; keabsahan rujukan hukum tetap wajib diverifikasi manual langsung dari JDIH resmi.",
+      "icon": "🔍"
+     }
+    ],
+    "note": "Ingat: dokumen berstatus rahasia negara dilarang keras dimasukkan ke alat AI publik apa pun.",
+    "cta": "Simpan panduan ini dan terapkan saat mengolah berkas dinas besok pagi!",
+    "caption": "Niatnya mau kerja cepat pakai AI, jangan sampai malah kena teguran pimpinan karena teledor menjaga data dinas!\n\nHalo Rekan ASN & Sobat Desa! Tentu kita paham besarnya godaan memakai AI untuk mempercepat draf surat atau rekap bahan rapat. Namun ingat, etika dan kerahasiaan data instansi tetap nomor satu. Dokumen rahasia dilarang diunggah ke AI publik, sedangkan data kedinasan umum harus dikelola dengan sangat hati-hati.\n\nTerapkan 4 langkah pengamanan ini: samarkan data identitas, nonaktifkan riwayat pelatihan akun AI, manfaatkan data permisalan untuk kerangka, dan selalu verifikasi rujukan regulasi secara mandiri.\n\nYuk, jadi aparatur yang cerdas dan berintegritas! SIMPAN postingan ini untuk panduan di meja kerja, dan BAGIKAN ke rekan kerja seruangan.\n\nDi instansi Rekan sekalian, sudah ada surat edaran resmi terkait pemanfaatan AI belum nih?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNGoDigital",
+     "#TransformasiDigital",
+     "#EtikaAI",
+     "#KeamananInformasi",
+     "#ManajemenASN",
+     "#AparaturSipilNegara",
+     "#PerangkatDesa",
+     "#ProduktivitasKerja"
+    ],
+    "_qc": {
+     "issues": [
+      "Penyebutan frasa 'dokumen rahasia' pada subtitle berisiko fatal terhadap keamanan informasi negara/instansi; dokumen berklasifikasi rahasia dilarang keras diunggah ke AI publik meski disamarkan. Frasa disesuaikan menjadi 'data kedinasan'.",
+      "Terdapat nama 'Cicilia' pada caption yang merupakan sisa draf atau inkonsistensi persona, diganti menjadi gaya tutur yang netral dan profesional.",
+      "Perbaikan penulisan dan EYD: bentuk gabung 'anti teledor' diperbaiki menjadi 'cegah keteledoran', serta istilah tidak baku 'kroscek' disesuaikan menjadi 'verifikasi silang'."
+     ],
+     "risk": "sedang"
+    }
+   },
+   "images": [
+    "public/12061203/slide_01.jpg",
+    "public/12061203/slide_02.jpg",
+    "public/12061203/slide_03.jpg",
+    "public/12061203/slide_04.jpg",
+    "public/12061203/slide_05.jpg",
+    "public/12061203/slide_06.jpg",
+    "public/12061203/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-06T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgl2KCeDJ__/",
+    "fb": "https://facebook.com/468307299696116_122228237108589464"
+   },
+   "published_at": "2026-12-06T12:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12060901 dikirim ke Bos",
-   "at": "2026-12-06 09:02"
+   "last": "Draft #12061203 dikirim ke Bos",
+   "at": "2026-12-06 12:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-06 09:01"
+   "last": "Menemukan 0 berita tren minggu ini",
+   "at": "2026-12-06 12:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"BUMDes mandek dan laporan keuangan pusing?\"",
-   "at": "2026-12-06 09:01"
+   "last": "Draft selesai: \"4 Langkah Praktis Pakai AI Kedinasan Tetap Aman\"",
+   "at": "2026-12-06 12:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-06 08:03"
+   "last": "QC selesai — risiko sedang, 3 catatan",
+   "at": "2026-12-06 12:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 48 detik siap (gaya navy)",
-   "at": "2026-12-06 09:02"
+   "last": "7 slide gaya berita siap",
+   "at": "2026-12-06 12:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12060901 dikirim ke Bos",
-   "at": "2026-12-06 09:03"
+   "last": "Paket TikTok #12061203 dikirim ke Bos",
+   "at": "2026-12-06 12:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-06 09:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-06 12:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -11965,6 +12060,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-06 12:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12061203 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-06 12:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12061203..."
+  },
+  {
+   "at": "2026-12-06 12:04",
+   "agent": "humas",
+   "msg": "#12061203 → ig, fb"
+  },
+  {
+   "at": "2026-12-06 12:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12061203 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-06 12:03",
+   "agent": "kepala",
+   "msg": "Draft #12061203 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-06 12:03",
+   "agent": "desain",
+   "msg": "7 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-06 12:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/angka/timeline/angka..."
+  },
+  {
+   "at": "2026-12-06 12:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko sedang, 3 catatan"
+  },
+  {
+   "at": "2026-12-06 12:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-06 12:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Langkah Praktis Pakai AI Kedinasan Tetap Aman\""
+  },
+  {
+   "at": "2026-12-06 12:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: etika & keamanan data saat pakai AI di instansi"
+  },
+  {
+   "at": "2026-12-06 12:02",
+   "agent": "riset",
+   "msg": "Menemukan 0 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-06 12:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-06 12:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-06 12:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-06 12:01",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel ai"
+  },
   {
    "at": "2026-12-06 09:03",
    "agent": "humas",
@@ -12184,107 +12359,16 @@
    "at": "2026-12-06 06:32",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-06 06:32",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-06 06:32",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-06 06:32",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12060632 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-06 06:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: prompt ChatGPT/Claude/Gemini untuk surat dina"
-  },
-  {
-   "at": "2026-12-06 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-05 20:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12052002 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 20:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12052002..."
-  },
-  {
-   "at": "2026-12-05 20:03",
-   "agent": "humas",
-   "msg": "#12052002 → ig, fb"
-  },
-  {
-   "at": "2026-12-05 20:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12052002 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-05 20:02",
-   "agent": "kepala",
-   "msg": "Draft #12052002 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-05 20:02",
-   "agent": "desain",
-   "msg": "7 slide gaya ungu siap"
-  },
-  {
-   "at": "2026-12-05 20:02",
-   "agent": "desain",
-   "msg": "Mendesain gaya ungu/kanan/kartu/kartu..."
-  },
-  {
-   "at": "2026-12-05 20:02",
-   "agent": "qc",
-   "msg": "QC selesai — risiko sedang, 3 catatan"
-  },
-  {
-   "at": "2026-12-05 20:02",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-05 20:02",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Anggaran Desa Terbatas, Layanan Warga Tetap Prima?\""
-  },
-  {
-   "at": "2026-12-05 20:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: digitalisasi layanan desa, website desa, Prodeskel"
   }
  ],
  "stats": {
-  "published": 130,
-  "drafts": 166
+  "published": 131,
+  "drafts": 167
  },
- "updated": "2026-12-06T09:03+09:00",
- "cuan_rot": 118,
+ "updated": "2026-12-06T12:06+09:00",
+ "cuan_rot": 119,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "sayang",
-   "expr": "ceria",
-   "theme": "navy",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "sayang__finger_heart_kacamata",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -12493,10 +12577,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "berita",
+   "cover": "angka",
+   "list": "timeline",
+   "detail": "angka",
+   "pose": "menjelaskan__tangan_terbuka",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Peringatan HUT ke-55 KORPRI, ASN Kemenag Buol Perkuat Integritas",
   "Strategi Jitu Taklukkan CAT CPNS Tanpa Panik",
   "Website Desa Sepi? Pakai Prompt AI Ini Saja!",
   "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita",
@@ -12535,7 +12629,8 @@
   "Anggaran Desa Terbatas, Layanan Warga Tetap Prima?",
   "Bikin Surat Dinas dan Laporan Cuma 2 Menit Pakai AI",
   "Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik",
-  "BUMDes mandek dan laporan keuangan pusing?"
+  "BUMDes mandek dan laporan keuangan pusing?",
+  "4 Langkah Praktis Pakai AI Kedinasan Tetap Aman"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -12918,12 +13013,17 @@
     "did": "12060901",
     "status": "proses",
     "at": "2026-12-06T09:02+09:00"
+   },
+   "3": {
+    "did": "12061203",
+    "status": "proses",
+    "at": "2026-12-06T12:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-06",
-  "dibuat": "2026-12-06T09:03+09:00",
+  "dibuat": "2026-12-06T12:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -12964,9 +13064,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "4 Langkah Praktis Pakai AI Kedinasan Tetap Aman",
+    "id": "12061203",
+    "status": "terbit",
+    "terbit": "12:04"
    },
    {
     "slot": 4,
@@ -12976,7 +13077,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
