@@ -12099,44 +12099,90 @@
    },
    "published_at": "2026-12-06T15:33+09:00",
    "errors": []
+  },
+  "12061703": {
+   "id": "12061703",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-06T17:03+09:00",
+   "pillar": "ASN",
+   "topic": "Ahmad Luthfi Bakal Kaji Penempatan Guru PPPK, Upayakan Lebih Dekat dengan Tempat Tinggal – Pemerintah Provinsi Jawa Tengah",
+   "format": "berita",
+   "content": {
+    "hook": "Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal",
+    "caption": "Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal\n\nHalo Rekan ASN & Sobat Desa! Berdasarkan laporan Pemprov Jateng dan ANTARA News, Gubernur Jawa Tengah Ahmad Luthfi menyampaikan bahwa dinas terkait akan mengkaji penempatan lokasi mengajar guru berstatus Pegawai Pemerintah dengan Perjanjian Kerja (PPPK). Kebijakan ini disiapkan agar lokasi bertugas dapat lebih dekat dengan tempat tinggal masing-masing guru.\n\nRencana tersebut disampaikan dalam agenda peringatan HUT PGRI dan Hari Guru Nasional di UPGRIS, Semarang. Pemprov menekankan bahwa pengkajian perpindahan lokasi kerja dilakukan untuk meningkatkan efektivitas kerja serta mengutamakan kesejahteraan tenaga pendidik. Selain penataan penugasan, ditekankan pula pentingnya pendampingan hukum guna menjamin perlindungan profesi guru.\n\nKetua PGRI Jawa Tengah, Muhdi, mengapresiasi pengangkatan guru PPPK serta berharap penanganan mutasi terus diperhatikan agar guru tidak terpisah jauh dari keluarga.\n\nBagaimana pendapat rekan-rekan terkait penempatan tugas PPPK di daerah masing-masing? Yuk, bagikan pandanganmu di kolom komentar!\n\n💡 Artinya bagi kita: Guru berstatus PPPK di Jawa Tengah berpeluang bertugas lebih dekat dengan domisili sehingga efektivitas dan fokus mengajar dapat meningkat.\n\n📰 Sumber:\n• Pemerintah Provinsi Jawa Tengah: https://jatengprov.go.id/publik/ahmad-luthfi-bakal-kaji-penempatan-guru-pppk-upayakan-lebih-dekat-dengan-tempat-tinggal/\n• ANTARA News Jateng: https://jateng.antaranews.com/berita/657503/pemprov-jateng-kaji-penempatan-lokasi-mengajar-guru-pppk-lebih-dekat-tempat-tinggal\n📷 Foto: ANTARA News Jateng\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#GuruPPPK",
+     "#PPPKJateng",
+     "#KesejahteraanGuru",
+     "#InfoASN",
+     "#PemerintahanDaerah"
+    ],
+    "_qc": {
+     "issues": [
+      "Poin keempat menyatakan ruang masukan dibuka khusus terkait mutasi tenaga pendidik, padahal di sumber ruang masukan dari PGRI dibuka secara umum untuk pembangunan Jawa Tengah khususnya bidang pendidikan, sedangkan aspirasi mutasi disampaikan oleh Ketua PGRI."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal. Pemerintah Provinsi Jawa Tengah mengkaji penataan lokasi tugas guru PPPK agar dekat domisili demi efektivitas mengajar.",
+     "Poin pentingnya. Kajian penempatan tugas guru PPPK diupayakan lebih dekat dengan tempat tinggal masing-masing.. Langkah penataan ini bertujuan mendorong efektivitas kerja sekaligus memprioritaskan kesejahteraan pendidik.. Penegasan pentingnya perlindungan profesi melalui pendampingan hukum bagi guru yang menghadapi persoalan hukum.. Pemprov Jateng membuka ruang masukan dari PGRI sebagai mitra pembangunan daerah di bidang pendidikan.. Guru berstatus PPPK di Jawa Tengah berpeluang bertugas lebih dekat dengan domisili sehingga efektivitas dan fokus mengajar dapat meningkat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12061703/slide_01.jpg",
+    "public/12061703/slide_02.jpg"
+   ],
+   "sources": [
+    "https://jatengprov.go.id/publik/ahmad-luthfi-bakal-kaji-penempatan-guru-pppk-upayakan-lebih-dekat-dengan-tempat-tinggal/",
+    "https://jateng.antaranews.com/berita/657503/pemprov-jateng-kaji-penempatan-lokasi-mengajar-guru-pppk-lebih-dekat-tempat-tinggal"
+   ],
+   "scheduled_at": "2026-12-06T17:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgmYYtxjCKu/",
+    "fb": "https://facebook.com/468307299696116_122228264414589464"
+   },
+   "published_at": "2026-12-06T17:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12061532 dikirim ke Bos",
-   "at": "2026-12-06 15:32"
+   "last": "Berita #12061703 dikirim ke Bos",
+   "at": "2026-12-06 17:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-06 15:32"
+   "last": "Berita: \"Ahmad Luthfi Bakal Kaji Penempatan Guru PPPK, Upayakan Lebih\" (2 sumber, 1 foto)",
+   "at": "2026-12-06 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Trik CAT SKD ASN Biar Tak Keteteran\"",
-   "at": "2026-12-06 15:32"
+   "last": "Rangkuman: \"Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal\"",
+   "at": "2026-12-06 17:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-06 15:32"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-06 17:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-06 15:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-06 17:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12061532 dikirim ke Bos",
-   "at": "2026-12-06 15:34"
+   "last": "Paket TikTok #12061703 dikirim ke Bos",
+   "at": "2026-12-06 17:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -12152,6 +12198,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-06 17:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12061703 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-06 17:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12061703..."
+  },
+  {
+   "at": "2026-12-06 17:03",
+   "agent": "humas",
+   "msg": "#12061703 → ig, fb"
+  },
+  {
+   "at": "2026-12-06 17:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12061703 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-06 17:03",
+   "agent": "kepala",
+   "msg": "Berita #12061703 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-06 17:03",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-06 17:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-06 17:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-06 17:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-06 17:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal\""
+  },
+  {
+   "at": "2026-12-06 17:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-06 17:02",
+   "agent": "riset",
+   "msg": "Berita: \"Ahmad Luthfi Bakal Kaji Penempatan Guru PPPK, Upayakan Lebih\" (2 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-06 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-06 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-06 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-06 15:34",
    "agent": "humas",
@@ -12376,88 +12497,13 @@
    "at": "2026-12-06 09:01",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-06 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-06 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-06 08:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12060803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12060803..."
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "humas",
-   "msg": "#12060803 → ig, fb"
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12060803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "kepala",
-   "msg": "Berita #12060803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-06 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik\""
-  },
-  {
-   "at": "2026-12-06 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-06 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"Pemkot Bogor Dorong Perluasan Digitalisasi Transaksi Pemerin\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-06 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 132,
-  "drafts": 168
+  "published": 133,
+  "drafts": 169
  },
- "updated": "2026-12-06T15:34+09:00",
+ "updated": "2026-12-06T17:04+09:00",
  "cuan_rot": 119,
  "last_followers": 130,
  "style_hist": [
@@ -12683,7 +12729,6 @@
   }
  ],
  "recent_hooks": [
-  "Website Desa Sepi? Pakai Prompt AI Ini Saja!",
   "ASN Siak Didorong Adaptif Hadapi AI dan Wujudkan Asta Cita",
   "Mau lolos seleksi ASN 2026 tanpa panik?",
   "Kesalahan Fatal Perencanaan Desa yang Bikin Siskeudes Error",
@@ -12722,7 +12767,8 @@
   "Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik",
   "BUMDes mandek dan laporan keuangan pusing?",
   "4 Langkah Praktis Pakai AI Kedinasan Tetap Aman",
-  "Strategi CAT SKD ASN Biar Tak Keteteran"
+  "Strategi CAT SKD ASN Biar Tak Keteteran",
+  "Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -12803,7 +12849,9 @@
   "pj kepala desa cugung resmi dilantik  pemkab lampung selatan",
   "pemkab lampung selatan tekankan pelayanan publik kepada tuju",
   "sekda cilegon tegaskan penguatan kompetensi digital asn jadi",
-  "pemkot bogor dorong perluasan digitalisasi transaksi pemerin"
+  "pemkot bogor dorong perluasan digitalisasi transaksi pemerin",
+  "ahmad luthfi bakal kaji penempatan guru pppk  upayakan lebih",
+  "pemprov jateng kaji penempatan lokasi mengajar guru pppk leb"
  ],
  "slot_log": {
   "2026-11-29": {
@@ -13115,12 +13163,17 @@
     "did": "12061532",
     "status": "proses",
     "at": "2026-12-06T15:32+09:00"
+   },
+   "5": {
+    "did": "12061703",
+    "status": "proses",
+    "at": "2026-12-06T17:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-06",
-  "dibuat": "2026-12-06T15:34+09:00",
+  "dibuat": "2026-12-06T17:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -13183,9 +13236,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal",
+    "id": "12061703",
+    "status": "terbit",
+    "terbit": "17:03"
    },
    {
     "slot": 6,
@@ -13195,7 +13249,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
