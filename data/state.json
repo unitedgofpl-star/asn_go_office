@@ -12948,44 +12948,100 @@
    },
    "published_at": "2026-12-08T06:36+09:00",
    "errors": []
+  },
+  "12080802": {
+   "id": "12080802",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-08T08:02+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Desa Sekardadi di Bangli jadi percontohan desa antikorupsi - ANTARA News Bali",
+   "format": "berita",
+   "content": {
+    "hook": "Desa Percontohan Antikorupsi Bertambah di Bali",
+    "caption": "Desa Percontohan Antikorupsi Bertambah di Bali\n\nHalo Rekan ASN & Sobat Desa! Tata kelola pemerintahan yang transparan kembali menjadi sorotan penting di tingkat desa. Desa Sekardadi di Bangli resmi menerima penghargaan sebagai percontohan desa antikorupsi. Penghargaan ini diserahkan langsung oleh Wakil Gubernur Bali dalam acara yang dihadiri oleh perbekel setempat. Program yang diinisiasi oleh Komisi Pemberantasan Korupsi ini melalui berbagai tahapan penilaian. Para pemimpin daerah mengingatkan pentingnya pengelolaan anggaran yang tertib, terencana, serta didukung administrasi yang terdokumentasi dengan baik dari perencanaan hingga pertanggungjawaban. Bagaimana Sobat Desa menjaga transparansi dan tertib administrasi di tempat tugas masing-masing? Yuk, bagikan cerita atau tips versi rekan-rekan di kolom komentar!\n\n💡 Artinya bagi kita: Perangkat desa perlu meningkatkan transparansi tata kelola serta ketertiban administrasi pengelolaan anggaran.\n\n📰 Sumber:\n• ANTARA News Bali: https://bali.antaranews.com/berita/421127/desa-sekardadi-di-bangli-jadi-percontohan-desa-antikorupsi\n• detikcom: https://www.detik.com/bali/berita/d-8787563/dua-desa-di-denpasar-raih-penghargaan-percontohan-desa-antikorupsi-2026\n📷 Foto: ANTARA News Bali\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#DesaAntikorupsi",
+     "#PemerintahanDesa",
+     "#TransparansiDesa",
+     "#SobatDesa",
+     "#RekanASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus penyebutan dua desa di Denpasar pada bagian sub dan poin karena tidak ada di sumber ANTARA Bali, dan sumber detikcom hanya menyebutkan dua desa di Denpasar tanpa menyebutkan gabungan jumlah desa dengan Bangli secara spesifik dalam satu kalimat yang sama.",
+      "Mengubah singkatan Komisi Pemberangkatan Korupsi menjadi Komisi Pemberantasan Korupsi sesuai fakta sumber.",
+      "Menghapus klaim kehadiran para sekda karena sumber menyatakan dihadiri oleh Sekda Bangli dan Sekda Kota Denpasar, bukan jamak secara umum."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Desa Percontohan Antikorupsi Bertambah di Bali. Desa di Bangli meraih penghargaan percontohan antikorupsi.",
+     "Desa di Bangli meraih penghargaan percontohan antikorupsi.",
+     "Desa di Bangli meraih penghargaan percontohan antikorupsi.",
+     "Desa di Bangli meraih penghargaan percontohan antikorupsi.",
+     "Desa di Bangli meraih penghargaan percontohan antikorupsi.",
+     "Desa di Bangli meraih penghargaan percontohan antikorupsi. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12080802/slide_01.jpg",
+    "public/12080802/slide_02.jpg",
+    "public/12080802/slide_03.jpg",
+    "public/12080802/slide_04.jpg",
+    "public/12080802/slide_05.jpg",
+    "public/12080802/slide_06.jpg"
+   ],
+   "sources": [
+    "https://bali.antaranews.com/berita/421127/desa-sekardadi-di-bangli-jadi-percontohan-desa-antikorupsi",
+    "https://www.detik.com/bali/berita/d-8787563/dua-desa-di-denpasar-raih-penghargaan-percontohan-desa-antikorupsi-2026"
+   ],
+   "scheduled_at": "2026-12-08T08:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgqkI9ol42J/",
+    "fb": "https://facebook.com/468307299696116_122228520104589464"
+   },
+   "published_at": "2026-12-08T08:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12080635 dikirim ke Bos",
-   "at": "2026-12-08 06:35"
+   "last": "Berita #12080802 dikirim ke Bos",
+   "at": "2026-12-08 08:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-08 06:33"
+   "last": "Berita: \"Desa Sekardadi di Bangli jadi percontohan desa antikorupsi -\" (2 sumber, 6 foto)",
+   "at": "2026-12-08 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"5 Kesalahan Excel Bikin Laporan Kantor Amburadul\"",
-   "at": "2026-12-08 06:34"
+   "last": "Rangkuman: \"Desa Percontohan Antikorupsi Bertambah di Bali\"",
+   "at": "2026-12-08 08:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-08 06:35"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-08 08:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "8 slide gaya merah siap",
-   "at": "2026-12-08 06:35"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-08 08:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12080635 dikirim ke Bos",
-   "at": "2026-12-08 06:38"
+   "last": "Paket TikTok #12080802 dikirim ke Bos",
+   "at": "2026-12-08 08:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -13001,6 +13057,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-08 08:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12080802 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-08 08:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12080802..."
+  },
+  {
+   "at": "2026-12-08 08:03",
+   "agent": "humas",
+   "msg": "#12080802 → ig, fb"
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12080802 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "kepala",
+   "msg": "Berita #12080802 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Desa Percontohan Antikorupsi Bertambah di Bali\""
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "riset",
+   "msg": "Berita: \"Desa Sekardadi di Bangli jadi percontohan desa antikorupsi -\" (2 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-08 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-08 06:38",
    "agent": "humas",
@@ -13225,88 +13356,13 @@
    "at": "2026-12-07 17:05",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-07 17:05",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final\""
-  },
-  {
-   "at": "2026-12-07 17:04",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-07 17:04",
-   "agent": "riset",
-   "msg": "Berita: \"Bupati Subang pastikan hasil Pilkades serentak di 165 desa t\" (1 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-07 17:03",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-07 17:03",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-07 17:03",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-07 15:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12071532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-07 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12071532..."
-  },
-  {
-   "at": "2026-12-07 15:33",
-   "agent": "humas",
-   "msg": "#12071532 → ig, fb"
-  },
-  {
-   "at": "2026-12-07 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12071532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-07 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12071532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-07 15:32",
-   "agent": "desain",
-   "msg": "6 slide gaya ungu siap"
-  },
-  {
-   "at": "2026-12-07 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya ungu/berita/kartu/angka..."
-  },
-  {
-   "at": "2026-12-07 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-07 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 142,
-  "drafts": 180
+  "published": 143,
+  "drafts": 181
  },
- "updated": "2026-12-08T06:38+09:00",
+ "updated": "2026-12-08T08:04+09:00",
  "cuan_rot": 126,
  "last_followers": 130,
  "style_hist": [
@@ -13532,7 +13588,6 @@
   }
  ],
  "recent_hooks": [
-  "Data Kantor Aman dengan TTE dan AI",
   "Mitos Bikin SK Kades dan Perdes Ribet?",
   "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran",
   "Optimalkan Layanan Desa Agar Lebih Cepat dan Efisien",
@@ -13571,7 +13626,8 @@
   "Awas Bocor! Ini Batas Aman Pakai AI Kantor",
   "Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final",
   "Cara AI Bantu Kepala Desa Menjadi Pemimpin Digital",
-  "Kesalahan Excel Ini Bikin Laporan Kantor Amburadul"
+  "Kesalahan Excel Ini Bikin Laporan Kantor Amburadul",
+  "Desa Percontohan Antikorupsi Bertambah di Bali"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -13658,7 +13714,9 @@
   "pmd lebong siapkan pelantikan 78 kades hasil pilkades serent",
   "polres subang kerahkan 885 personel kawal pilkades serentak ",
   "patroli pilkades  bupati subang jamin hasil pilkades tidak b",
-  "bupati subang pastikan hasil pilkades serentak di 165 desa t"
+  "bupati subang pastikan hasil pilkades serentak di 165 desa t",
+  "desa sekardadi di bangli jadi percontohan desa antikorupsi",
+  "dua desa di denpasar raih penghargaan percontohan desa antik"
  ],
  "slot_log": {
   "2026-12-01": {
@@ -13960,12 +14018,17 @@
     "did": "12080635",
     "status": "proses",
     "at": "2026-12-08T06:35+09:00"
+   },
+   "1": {
+    "did": "12080802",
+    "status": "proses",
+    "at": "2026-12-08T08:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-08",
-  "dibuat": "2026-12-08T06:38+09:00",
+  "dibuat": "2026-12-08T08:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -13984,9 +14047,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Desa Percontohan Antikorupsi Bertambah di Bali",
+    "id": "12080802",
+    "status": "terbit",
+    "terbit": "08:03"
    },
    {
     "slot": 2,
@@ -13996,7 +14060,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
