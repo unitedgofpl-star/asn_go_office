@@ -12667,44 +12667,97 @@
    },
    "published_at": "2026-12-07T15:33+09:00",
    "errors": []
+  },
+  "12071705": {
+   "id": "12071705",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-07T17:05+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Bupati Subang pastikan hasil Pilkades serentak di 165 desa tidak bisa diubah - ANTARA News Megapolitan",
+   "format": "berita",
+   "content": {
+    "hook": "Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final",
+    "caption": "Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final\n\nPelaksanaan Pemilihan Kepala Desa serentak secara digital di 165 desa yang tersebar di 28 kecamatan Kabupaten Subang berjalan dengan lancar. Bupati Subang Reynaldy Putra Andita menyampaikan bahwa situasi di lapangan terpantau aman dan terkendali, termasuk di wilayah yang sebelumnya dinilai memiliki tingkat kerawanan. Sistem digital yang diterapkan juga dijamin memiliki keamanan tinggi sehingga hasilnya tidak dapat dimanipulasi. Meskipun demikian, pemerintah daerah tetap akan melakukan evaluasi menyeluruh karena ditemukan adanya keterlambatan waktu pencoblosan di beberapa lokasi.\n\n💡 Artinya bagi kita: Penerapan sistem digital pada pemilihan kepala desa menunjukkan pentingnya keandalan teknologi untuk menjaga kemurnian suara.\n\n📰 Sumber:\n• ANTARA News Megapolitan: https://megapolitan.antaranews.com/berita/567795/bupati-subang-pastikan-hasil-pilkades-serentak-di-165-desa-tidak-bisa-diubah\n📷 Foto: ANTARA News Megapolitan\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#PilkadesDigital",
+     "#PemerintahanDesa",
+     "#Subang",
+     "#DigitalisasiDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Ada beberapa klaim dalam poin dan caption yang sudah sesuai dengan sumber, tetapi perlu dipastikan struktur JSON valid dan tidak ada kalimat yang melanggar aturan."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final. Bupati Subang pastikan hasil Pilkades digital di ratusan desa aman serta tidak bisa diubah.",
+     "Bupati Subang pastikan hasil Pilkades digital di ratusan desa aman serta tidak bisa diubah.",
+     "Bupati Subang pastikan hasil Pilkades digital di ratusan desa aman serta tidak bisa diubah.",
+     "Bupati Subang pastikan hasil Pilkades digital di ratusan desa aman serta tidak bisa diubah.",
+     "Bupati Subang pastikan hasil Pilkades digital di ratusan desa aman serta tidak bisa diubah.",
+     "Bupati Subang pastikan hasil Pilkades digital di ratusan desa aman serta tidak bisa diubah. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12071705/slide_01.jpg",
+    "public/12071705/slide_02.jpg",
+    "public/12071705/slide_03.jpg",
+    "public/12071705/slide_04.jpg",
+    "public/12071705/slide_05.jpg",
+    "public/12071705/slide_06.jpg"
+   ],
+   "sources": [
+    "https://megapolitan.antaranews.com/berita/567795/bupati-subang-pastikan-hasil-pilkades-serentak-di-165-desa-tidak-bisa-diubah"
+   ],
+   "scheduled_at": "2026-12-07T17:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgo9hAbjyO4/",
+    "fb": "https://facebook.com/468307299696116_122228425064589464"
+   },
+   "published_at": "2026-12-07T17:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12071532 dikirim ke Bos",
-   "at": "2026-12-07 15:32"
+   "last": "Berita #12071705 dikirim ke Bos",
+   "at": "2026-12-07 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-07 15:32"
+   "last": "Berita: \"Bupati Subang pastikan hasil Pilkades serentak di 165 desa t\" (1 sumber, 6 foto)",
+   "at": "2026-12-07 17:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Awas Bocor! Ini Batas Aman Pakai AI Kantor\"",
-   "at": "2026-12-07 15:32"
+   "last": "Rangkuman: \"Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final\"",
+   "at": "2026-12-07 17:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-07 15:32"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-07 17:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya ungu siap",
-   "at": "2026-12-07 15:32"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-07 17:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12071532 dikirim ke Bos",
-   "at": "2026-12-07 15:34"
+   "last": "Paket TikTok #12071705 dikirim ke Bos",
+   "at": "2026-12-07 17:07"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -12720,6 +12773,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-07 17:07",
+   "agent": "humas",
+   "msg": "Paket TikTok #12071705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-07 17:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12071705..."
+  },
+  {
+   "at": "2026-12-07 17:06",
+   "agent": "humas",
+   "msg": "#12071705 → ig, fb"
+  },
+  {
+   "at": "2026-12-07 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12071705 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-07 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12071705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-07 17:05",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-07 17:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-07 17:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-07 17:05",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-07 17:05",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final\""
+  },
+  {
+   "at": "2026-12-07 17:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-07 17:04",
+   "agent": "riset",
+   "msg": "Berita: \"Bupati Subang pastikan hasil Pilkades serentak di 165 desa t\" (1 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-07 17:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-07 17:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-07 17:03",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-07 15:34",
    "agent": "humas",
@@ -12944,88 +13072,13 @@
    "at": "2026-12-07 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-07 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-07 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-07 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12070803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-07 08:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12070803..."
-  },
-  {
-   "at": "2026-12-07 08:04",
-   "agent": "humas",
-   "msg": "#12070803 → ig, fb"
-  },
-  {
-   "at": "2026-12-07 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12070803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-07 08:03",
-   "agent": "kepala",
-   "msg": "Berita #12070803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-07 08:03",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-07 08:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-07 08:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-07 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-07 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Update Pilkades Serentak di Lebong dan Subang\""
-  },
-  {
-   "at": "2026-12-07 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-07 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"PMD Lebong siapkan pelantikan 78 kades hasil Pilkades serent\" (2 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-07 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 139,
-  "drafts": 176
+  "published": 140,
+  "drafts": 177
  },
- "updated": "2026-12-07T15:34+09:00",
+ "updated": "2026-12-07T17:07+09:00",
  "cuan_rot": 123,
  "last_followers": 130,
  "style_hist": [
@@ -13251,7 +13304,6 @@
   }
  ],
  "recent_hooks": [
-  "Awas Website Instansi Tumbang! Amankan Data Kantor Anda",
   "Potensi Ekonomi AI Indonesia Ditargetkan Capai US$400 Miliar",
   "Jangan sembarang copy paste ke AI kantor!",
   "Data Kantor Aman dengan TTE dan AI",
@@ -13290,7 +13342,8 @@
   "Update Pilkades Serentak di Lebong dan Subang",
   "Mau lolos CAT CPNS dan PPPK tahun ini?",
   "Kesalahan Fatal Administrasi Desa yang Sering Terjadi",
-  "Awas Bocor! Ini Batas Aman Pakai AI Kantor"
+  "Awas Bocor! Ini Batas Aman Pakai AI Kantor",
+  "Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -13375,7 +13428,9 @@
   "ahmad luthfi bakal kaji penempatan guru pppk  upayakan lebih",
   "pemprov jateng kaji penempatan lokasi mengajar guru pppk leb",
   "pmd lebong siapkan pelantikan 78 kades hasil pilkades serent",
-  "polres subang kerahkan 885 personel kawal pilkades serentak "
+  "polres subang kerahkan 885 personel kawal pilkades serentak ",
+  "patroli pilkades  bupati subang jamin hasil pilkades tidak b",
+  "bupati subang pastikan hasil pilkades serentak di 165 desa t"
  ],
  "slot_log": {
   "2026-11-30": {
@@ -13697,12 +13752,17 @@
     "did": "12071532",
     "status": "proses",
     "at": "2026-12-07T15:32+09:00"
+   },
+   "5": {
+    "did": "12071705",
+    "status": "proses",
+    "at": "2026-12-07T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-07",
-  "dibuat": "2026-12-07T15:34+09:00",
+  "dibuat": "2026-12-07T17:07+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -13765,9 +13825,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final",
+    "id": "12071705",
+    "status": "terbit",
+    "terbit": "17:06"
    },
    {
     "slot": 6,
@@ -13777,7 +13838,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
