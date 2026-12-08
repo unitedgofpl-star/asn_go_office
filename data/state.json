@@ -13067,50 +13067,131 @@
    },
    "published_at": "2026-12-08T09:04+09:00",
    "errors": []
+  },
+  "12081202": {
+   "id": "12081202",
+   "status": "published",
+   "created": "2026-12-08T12:02+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD (TWK, TIU, TKP), strategi waktu ujian CAT",
+   "format": "carousel_prompt",
+   "product": "cpns",
+   "content": {
+    "hook": "Simpan Dulu! Prompt AI Pejuang CPNS & PPPK",
+    "subtitle": "Contek strategi jitu taklukkan CAT tanpa pusing",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Bikin Jadwal Belajar",
+      "sub": "Atur waktu harian efektif",
+      "icon": "📅"
+     },
+     {
+      "title": "Bedah Materi TWK",
+      "sub": "Pahami logika kebangsaan",
+      "icon": "🇮🇩"
+     },
+     {
+      "title": "Simulasi Waktu CAT",
+      "sub": "Strategi atur menit ujian",
+      "icon": "⏱️"
+     }
+    ],
+    "details": [
+     {
+      "title": "Bikin Jadwal Belajar",
+      "body": "Prompt: 'Bertindaklah sebagai mentor CPNS. Buatkan saya jadwal belajar intensif 30 hari untuk persiapan SKD, bagi per materi TWK, TIU, TKP, lengkap dengan waktu istirahat dan evaluasi harian.'",
+      "icon": "📅"
+     },
+     {
+      "title": "Bedah Materi TWK",
+      "body": "Prompt: 'Bertindaklah sebagai penguji tes ASN. Berikan 5 contoh soal TWK HOTS penalaran Pancasila dan UUD 1945, lengkap dengan kunci jawaban dan analisis mendalam kenapa opsi tersebut benar.'",
+      "icon": "🇮🇩"
+     },
+     {
+      "title": "Simulasi Waktu CAT",
+      "body": "Prompt: 'Bertindaklah sebagai ahli manajemen waktu ujian. Berikan strategi alokasi waktu terbaik saat ujian CAT SKD agar tidak kehabisan waktu di akhir.'",
+      "icon": "⏱️"
+     }
+    ],
+    "note": "Gunakan AI sebagai alat bantu latihan, konsistensi belajar tetap kunci utama.",
+    "cta": "Ketik 'SIAP' di komentar kalau kamu pejuang NIP tahun ini!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Persiapan seleksi CPNS dan PPPK butuh strategi yang pas, bukan sekadar Sistem Kebut Semalam. Biar belajarmu makin terarah dan tidak gampang lelah, yuk manfaatkan AI buat bikin kisi-kisi dan simulasi latihan! Kami sudah siapkan contekan prompt praktis di atas yang bisa langsung kamu salin.\n\nJangan lupa SIMPAN postingan ini biar gampang dicari, dan BAGIKAN ke rekan sesama pejuang NIP ya! Materi SKD mana nih yang paling bikin kamu deg-degan?\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#asn",
+     "#cpns",
+     "#pppk",
+     "#tipsasn",
+     "#catbkn",
+     "#pejuangnip"
+    ],
+    "_qc": {
+     "issues": [
+      "Terdapat ketidaksesuaian tahun pada hashtag (#pppk2027) dan tahun seleksi.",
+      "Perlu memastikan sapaan dan nada bahasa sesuai dengan standar komunikasi publik instansi/ASN."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12081202/slide_01.jpg",
+    "public/12081202/slide_02.jpg",
+    "public/12081202/slide_03.jpg",
+    "public/12081202/slide_04.jpg",
+    "public/12081202/slide_05.jpg",
+    "public/12081202/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-08T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgq_nLFGpZi/",
+    "fb": "https://facebook.com/468307299696116_122228551604589464"
+   },
+   "published_at": "2026-12-08T12:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12080902 dikirim ke Bos",
-   "at": "2026-12-08 09:03"
+   "last": "Draft #12081202 dikirim ke Bos",
+   "at": "2026-12-08 12:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-08 09:02"
+   "at": "2026-12-08 12:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Bikin surat dinas dan notulen cuma 10 detik!\"",
-   "at": "2026-12-08 09:02"
+   "last": "Draft selesai: \"Simpan Dulu! Prompt AI Pejuang CPNS & PPPK 2026\"",
+   "at": "2026-12-08 12:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-08 08:02"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-08 12:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 46 detik siap (gaya kertas)",
-   "at": "2026-12-08 09:03"
+   "last": "6 slide gaya berita siap",
+   "at": "2026-12-08 12:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12080902 dikirim ke Bos",
-   "at": "2026-12-08 09:04"
+   "last": "Paket TikTok #12081202 dikirim ke Bos",
+   "at": "2026-12-08 12:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-08 09:02"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-08 12:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -13120,6 +13201,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-08 12:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12081202 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-08 12:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12081202..."
+  },
+  {
+   "at": "2026-12-08 12:03",
+   "agent": "humas",
+   "msg": "#12081202 → ig, fb"
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12081202 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "kepala",
+   "msg": "Draft #12081202 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "desain",
+   "msg": "6 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kiri/grid/chat..."
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Simpan Dulu! Prompt AI Pejuang CPNS & PPPK 2026\""
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-08 12:02",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-08 09:04",
    "agent": "humas",
@@ -13339,107 +13500,16 @@
    "at": "2026-12-08 06:33",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-08 06:33",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-08 06:33",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-08 06:33",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12080633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 06:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: Google Workspace / Excel untuk laporan kantor"
-  },
-  {
-   "at": "2026-12-08 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-07 20:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12072003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-07 20:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12072003..."
-  },
-  {
-   "at": "2026-12-07 20:04",
-   "agent": "humas",
-   "msg": "#12072003 → ig, fb"
-  },
-  {
-   "at": "2026-12-07 20:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12072003 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-07 20:03",
-   "agent": "kepala",
-   "msg": "Draft #12072003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-07 20:03",
-   "agent": "desain",
-   "msg": "6 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-07 20:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/kanan/grid/chat..."
-  },
-  {
-   "at": "2026-12-07 20:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko sedang, 4 catatan"
-  },
-  {
-   "at": "2026-12-07 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-07 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"3 Cara AI Bantu Kepala Desa Jadi Pemimpin Digital\""
-  },
-  {
-   "at": "2026-12-07 20:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: AI untuk membuat bahan paparan, ringkasan regulasi"
   }
  ],
  "stats": {
-  "published": 144,
-  "drafts": 182
+  "published": 145,
+  "drafts": 183
  },
- "updated": "2026-12-08T09:04+09:00",
+ "updated": "2026-12-08T12:04+09:00",
  "cuan_rot": 126,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "ceklis",
-   "detail": "chat",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "ceria",
    "expr": "tertawa",
@@ -13648,10 +13718,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "berita",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Dana Desa Terbatas, Kades di Batang Keluhkan Sisa Anggaran",
   "Optimalkan Layanan Desa Agar Lebih Cepat dan Efisien",
   "Bikin Bahan Paparan Kantor Cuma 5 Menit Pakai AI",
   "Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum",
@@ -13690,7 +13770,8 @@
   "Cara AI Bantu Kepala Desa Menjadi Pemimpin Digital",
   "Kesalahan Excel Ini Bikin Laporan Kantor Amburadul",
   "Desa Percontohan Antikorupsi Bertambah di Bali",
-  "Bikin surat dinas dan notulen cuma 10 detik!"
+  "Bikin surat dinas dan notulen cuma 10 detik!",
+  "Simpan Dulu! Prompt AI Pejuang CPNS & PPPK"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -14091,12 +14172,17 @@
     "did": "12080902",
     "status": "proses",
     "at": "2026-12-08T09:03+09:00"
+   },
+   "3": {
+    "did": "12081202",
+    "status": "proses",
+    "at": "2026-12-08T12:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-08",
-  "dibuat": "2026-12-08T09:04+09:00",
+  "dibuat": "2026-12-08T12:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -14137,9 +14223,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Contekan Prompt",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Simpan Dulu! Prompt AI Pejuang CPNS & PPPK",
+    "id": "12081202",
+    "status": "terbit",
+    "terbit": "12:03"
    },
    {
     "slot": 4,
@@ -14149,7 +14236,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
