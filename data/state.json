@@ -13277,50 +13277,132 @@
    },
    "published_at": "2026-12-08T17:05+09:00",
    "errors": []
+  },
+  "12082002": {
+   "id": "12082002",
+   "status": "published",
+   "created": "2026-12-08T20:02+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_promo",
+   "product": "kantor",
+   "content": {
+    "hook": "Dana Desa Kian Terbatas? Ini Trik Laporannya!",
+    "subtitle": "Kelola administrasi lebih efisien dengan bantuan teknologi.",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Pangkas Waktu Naskah",
+      "sub": "Dokumen desa selesai dalam waktu lebih singkat.",
+      "icon": "⏱️"
+     },
+     {
+      "title": "Fokus Substansi Desa",
+      "sub": "Kurangi waktu koreksi format administrasi berulang.",
+      "icon": "🎯"
+     },
+     {
+      "title": "Transparansi Tetap Aman",
+      "sub": "Pertanggungjawaban APBDes rapi dan mudah dicek.",
+      "icon": "📊"
+     }
+    ],
+    "details": [
+     {
+      "title": "Pangkas Waktu Naskah",
+      "body": "Rekan ASN dan Sobat Desa, anggaran boleh ketat tapi laporan tidak boleh terlambat. Gunakan templat standar untuk mempercepat pembuatan surat resmi kantor.",
+      "icon": "⏱️"
+     },
+     {
+      "title": "Fokus Substansi Desa",
+      "body": "Alihkan energi perangkat desa untuk kegiatan lapangan dan pemberdayaan masyarakat. Urusan draf surat dan administrasi biarkan teknologi membantu meringankan.",
+      "icon": "🎯"
+     },
+     {
+      "title": "Transparansi Tetap Aman",
+      "body": "Dokumen yang rapi memudahkan tim kecamatan melakukan monitoring dan evaluasi. Pastikan selalu merujuk pada regulasi terbaru dalam pengelolaan keuangan desa.",
+      "icon": "📊"
+     }
+    ],
+    "note": "Selalu cek regulasi terbaru di instansi masing-masing.",
+    "cta": "Waktunya kerja lebih cerdas. Simpan dan bagikan postingan ini!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Di tengah tantangan fiskal dan anggaran yang makin ketat, perangkat desa dituntut tetap sat-set menyusun laporan pertanggungjawaban. Jangan biarkan waktu habis hanya untuk mengetik surat bolak-balik!\n\nMulai manfaatkan teknologi untuk meringankan beban administrasi kantor desa Anda. Pekerjaan beres, transparansi terjaga, dan dana desa terserap optimal untuk warga.\n\nSimpan postingan ini dan bagikan ke rekan sesama perangkat desa ya!\n\nBagaimana pengalaman kantor Anda mengelola laporan tahun ini? Tulis di kolom komentar!",
+    "hashtags": [
+     "#asn",
+     "#pemerintahandesa",
+     "#danadesa",
+     "#perangkatdesa",
+     "#digitalisasidesa",
+     "#administrasidesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus kata-kata promosi penjualan produk berbayar (Generator Naskah Dinas Rp149.000) pada caption agar sesuai dengan kaidah edukasi ASN yang netral dan tidak melakukan komersialisasi langsung di akun edukasi pemerintahan.",
+      "Memperbaiki beberapa kesalahan ketik dan memastikan jumlah kata per slide di bawah 45 kata sesuai batas maksimum.",
+      "Memastikan tidak ada klaim angka regulasi yang dikarang."
+     ],
+     "risk": "sedang"
+    }
+   },
+   "images": [
+    "public/12082002/slide_01.jpg",
+    "public/12082002/slide_02.jpg",
+    "public/12082002/slide_03.jpg",
+    "public/12082002/slide_04.jpg",
+    "public/12082002/slide_05.jpg",
+    "public/12082002/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-09T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgr2iv7nI-t/",
+    "fb": "https://facebook.com/468307299696116_122228595584589464"
+   },
+   "published_at": "2026-12-08T20:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels asn",
-   "at": "2026-12-08 18:32"
+   "last": "Draft #12082002 dikirim ke Bos",
+   "at": "2026-12-08 20:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Desa Tambak Sirang Baru Raih Peringkat Pertama Lomba Website\" (1 sumber, 1 foto)",
-   "at": "2026-12-08 17:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-08 20:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Desa Tambak Sirang Baru Juara 1 Website Desa\"",
-   "at": "2026-12-08 17:04"
+   "last": "Draft selesai: \"Dana Desa Kian Terbatas? Ini Trik Laporannya!\"",
+   "at": "2026-12-08 20:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-08 17:04"
+   "last": "QC selesai — risiko sedang, 3 catatan",
+   "at": "2026-12-08 20:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-08 17:04"
+   "last": "6 slide gaya berita siap",
+   "at": "2026-12-08 20:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12081704 dikirim ke Bos",
-   "at": "2026-12-08 17:06"
+   "last": "Paket TikTok #12082002 dikirim ke Bos",
+   "at": "2026-12-08 20:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-08 15:32"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-08 20:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -13330,6 +13412,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-08 20:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12082002 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-08 20:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12082002..."
+  },
+  {
+   "at": "2026-12-08 20:03",
+   "agent": "humas",
+   "msg": "#12082002 → ig, fb"
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12082002 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "kepala",
+   "msg": "Draft #12082002 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "desain",
+   "msg": "6 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kiri/grid/kartu..."
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "qc",
+   "msg": "QC selesai — risiko sedang, 3 catatan"
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Dana Desa Kian Terbatas? Ini Trik Laporannya!\""
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-08 20:02",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-08 18:32",
    "agent": "kepala",
@@ -13549,107 +13711,16 @@
    "at": "2026-12-08 12:02",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-08 12:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-08 12:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-08 12:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-08 12:02",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-08 09:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12080902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 09:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12080902..."
-  },
-  {
-   "at": "2026-12-08 09:04",
-   "agent": "humas",
-   "msg": "#12080902 → ig, fb"
-  },
-  {
-   "at": "2026-12-08 09:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12080902 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-08 09:03",
-   "agent": "kepala",
-   "msg": "Reels #12080902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 09:03",
-   "agent": "desain",
-   "msg": "Reels 46 detik siap (gaya kertas)"
-  },
-  {
-   "at": "2026-12-08 09:02",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-08 09:02",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya kertas..."
-  },
-  {
-   "at": "2026-12-08 09:02",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Bikin surat dinas dan notulen cuma 10 detik!\""
-  },
-  {
-   "at": "2026-12-08 09:02",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: prompt ChatGPT/Claude/Gemini untuk surat dina"
-  },
-  {
-   "at": "2026-12-08 09:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-08 09:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 147,
-  "drafts": 185
+  "published": 148,
+  "drafts": 186
  },
- "updated": "2026-12-08T18:32+09:00",
- "cuan_rot": 127,
+ "updated": "2026-12-08T20:04+09:00",
+ "cuan_rot": 128,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "ceklis",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "ceria",
@@ -13858,10 +13929,20 @@
    "pose": "menjelaskan__presentasi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "ceria",
+   "theme": "berita",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "kartu",
+   "pose": "menjelaskan__tangan_terbuka",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum",
   "Pusing kejar deadline RPJMDes dan Siskeudes?",
   "Bikin Surat Dinas Anti-Revisi Pakai 3 Prompt AI Ini!",
   "Tools Gratis Ini Bikin Kerja ASN Makin Cepat!",
@@ -13900,7 +13981,8 @@
   "Bikin surat dinas dan notulen cuma 10 detik!",
   "Simpan Dulu! Prompt AI Pejuang CPNS & PPPK",
   "Bikin Website Desa Ribet? Ini Mitos vs Faktanya!",
-  "Desa Tambak Sirang Baru Juara 1 Website Desa"
+  "Desa Tambak Sirang Baru Juara 1 Website Desa",
+  "Dana Desa Kian Terbatas? Ini Trik Laporannya!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -14322,12 +14404,17 @@
     "did": "F12080633",
     "status": "proses",
     "at": "2026-12-08T18:32+09:00"
+   },
+   "7": {
+    "did": "12082002",
+    "status": "proses",
+    "at": "2026-12-08T20:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-08",
-  "dibuat": "2026-12-08T18:32+09:00",
+  "dibuat": "2026-12-08T20:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -14411,9 +14498,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Soft-selling",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Dana Desa Kian Terbatas? Ini Trik Laporannya!",
+    "id": "12082002",
+    "status": "terbit",
+    "terbit": "20:03"
    }
   ],
   "manual": [],
