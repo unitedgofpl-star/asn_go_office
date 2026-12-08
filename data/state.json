@@ -13231,44 +13231,90 @@
    },
    "published_at": "2026-12-08T15:34+09:00",
    "errors": []
+  },
+  "12081704": {
+   "id": "12081704",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-08T17:04+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Desa Tambak Sirang Baru Raih Peringkat Pertama Lomba Website Desa Tingkat Provinsi",
+   "format": "berita",
+   "content": {
+    "hook": "Desa Tambak Sirang Baru Juara 1 Website Desa",
+    "caption": "Desa Tambak Sirang Baru Juara 1 Website Desa\n\nHalo Rekan ASN & Sobat Desa! Ada kabar membanggakan datang dari Kabupaten Banjar, Kalimantan Selatan. Pemerintah Desa Tambak Sirang Baru sukses meraih peringkat pertama dalam seleksi Lomba Website Desa tingkat Provinsi Kalimantan Selatan. Website resmi desa ini mencatatkan nilai sempurna 100,00. Camat Gambut, Ramdani, menyampaikan apresiasi atas kerja keras perangkat desa dan masyarakat dalam membangun transparansi digital. Berkat prestasi ini, Desa Tambak Sirang Baru berhak melaju untuk mewakili Provinsi Kalimantan Selatan pada tahapan seleksi tingkat nasional. Capaian ini tentu menjadi inspirasi bagi desa-desa lainnya untuk terus berinovasi dalam memberikan layanan informasi terbaik kepada masyarakat. Bagaimana dengan kondisi website di desa Sobat sekalian? Yuk, ceritakan pengalaman dan inovasi digital di desa masing-masing pada kolom komentar!\n\n💡 Artinya bagi kita: Prestasi ini menunjukkan pentingnya pemanfaatan teknologi dan keterbukaan informasi dalam tata kelola pemerintahan desa.\n\n📰 Sumber:\n• INFOPUBLIK KABUPATEN BANJAR: https://infopublik.banjarkab.go.id/post/26404/camat-gambut-apresiasi-prestasi-desa-tambak-sirang-baru-raih-peringkat-pertama-lomba-website-desa-tingkat-provinsi\n📷 Foto: INFOPUBLIK KABUPATEN BANJAR\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#SobatDesa",
+     "#WebsiteDesa",
+     "#KeterbukaanInformasi",
+     "#PemerintahanDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Tanggal 'Senin (7/12/2026)' di caption tidak ada di dalam sumber.",
+      "Tahun ajang lomba 'Lomba Website Desa Nasional Tahun 2027' pada sumber belum dimasukkan ke ringkasan sebelumnya, dan tahun 2026 di caption tidak akurat terhadap sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Desa Tambak Sirang Baru Juara 1 Website Desa. Website desa raih nilai sempurna dan wakili provinsi ke tingkat nasional.",
+     "Poin pentingnya. Website Desa Tambak Sirang Baru meraih peringkat pertama seleksi tingkat Provinsi Kalimantan Selatan.. Memperoleh nilai sempurna 100,00 dari penilaian yang ada.. Berhasil maju untuk mewakili Provinsi Kalimantan Selatan pada seleksi tingkat nasional.. Capaian ini dinilai sebagai wujud kerja keras dan komitmen keterbukaan informasi publik berbasis digital.. Prestasi ini menunjukkan pentingnya pemanfaatan teknologi dan keterbukaan informasi dalam tata kelola pemerintahan desa. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12081704/slide_01.jpg",
+    "public/12081704/slide_02.jpg"
+   ],
+   "sources": [
+    "https://infopublik.banjarkab.go.id/post/26404/camat-gambut-apresiasi-prestasi-desa-tambak-sirang-baru-raih-peringkat-pertama-lomba-website-desa-tingkat-provinsi"
+   ],
+   "scheduled_at": "2026-12-08T17:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgriKKBjJ3D/",
+    "fb": "https://facebook.com/468307299696116_122228577662589464"
+   },
+   "published_at": "2026-12-08T17:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12081533 dikirim ke Bos",
-   "at": "2026-12-08 15:33"
+   "last": "Berita #12081704 dikirim ke Bos",
+   "at": "2026-12-08 17:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-08 15:32"
+   "last": "Berita: \"Desa Tambak Sirang Baru Raih Peringkat Pertama Lomba Website\" (1 sumber, 1 foto)",
+   "at": "2026-12-08 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Website Desa Ribet? Ini Mitos vs Faktanya!\"",
-   "at": "2026-12-08 15:33"
+   "last": "Rangkuman: \"Desa Tambak Sirang Baru Juara 1 Website Desa\"",
+   "at": "2026-12-08 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-08 15:33"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-08 17:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2026-12-08 15:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-08 17:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12081533 dikirim ke Bos",
-   "at": "2026-12-08 15:35"
+   "last": "Paket TikTok #12081704 dikirim ke Bos",
+   "at": "2026-12-08 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -13284,6 +13330,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-08 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12081704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-08 17:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12081704..."
+  },
+  {
+   "at": "2026-12-08 17:05",
+   "agent": "humas",
+   "msg": "#12081704 → ig, fb"
+  },
+  {
+   "at": "2026-12-08 17:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12081704 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-08 17:04",
+   "agent": "kepala",
+   "msg": "Berita #12081704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-08 17:04",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-08 17:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-08 17:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-08 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-08 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Desa Tambak Sirang Baru Juara 1 Website Desa\""
+  },
+  {
+   "at": "2026-12-08 17:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-08 17:02",
+   "agent": "riset",
+   "msg": "Berita: \"Desa Tambak Sirang Baru Raih Peringkat Pertama Lomba Website\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-08 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-08 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-08 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-08 15:35",
    "agent": "humas",
@@ -13508,88 +13629,13 @@
    "at": "2026-12-08 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-08 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-08 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-08 08:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12080802 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 08:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12080802..."
-  },
-  {
-   "at": "2026-12-08 08:03",
-   "agent": "humas",
-   "msg": "#12080802 → ig, fb"
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12080802 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "kepala",
-   "msg": "Berita #12080802 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Desa Percontohan Antikorupsi Bertambah di Bali\""
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"Desa Sekardadi di Bangli jadi percontohan desa antikorupsi -\" (2 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-08 08:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 146,
-  "drafts": 184
+  "published": 147,
+  "drafts": 185
  },
- "updated": "2026-12-08T15:35+09:00",
+ "updated": "2026-12-08T17:06+09:00",
  "cuan_rot": 127,
  "last_followers": 130,
  "style_hist": [
@@ -13815,7 +13861,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin Bahan Paparan Kantor Cuma 5 Menit Pakai AI",
   "Pemprov Maluku Utara Genjot Kapasitas ASN Susun Produk Hukum",
   "Pusing kejar deadline RPJMDes dan Siskeudes?",
   "Bikin Surat Dinas Anti-Revisi Pakai 3 Prompt AI Ini!",
@@ -13854,7 +13899,8 @@
   "Desa Percontohan Antikorupsi Bertambah di Bali",
   "Bikin surat dinas dan notulen cuma 10 detik!",
   "Simpan Dulu! Prompt AI Pejuang CPNS & PPPK",
-  "Bikin Website Desa Ribet? Ini Mitos vs Faktanya!"
+  "Bikin Website Desa Ribet? Ini Mitos vs Faktanya!",
+  "Desa Tambak Sirang Baru Juara 1 Website Desa"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -13943,7 +13989,8 @@
   "patroli pilkades  bupati subang jamin hasil pilkades tidak b",
   "bupati subang pastikan hasil pilkades serentak di 165 desa t",
   "desa sekardadi di bangli jadi percontohan desa antikorupsi",
-  "dua desa di denpasar raih penghargaan percontohan desa antik"
+  "dua desa di denpasar raih penghargaan percontohan desa antik",
+  "desa tambak sirang baru raih peringkat pertama lomba website"
  ],
  "slot_log": {
   "2026-12-01": {
@@ -14265,12 +14312,17 @@
     "did": "12081533",
     "status": "proses",
     "at": "2026-12-08T15:33+09:00"
+   },
+   "5": {
+    "did": "12081704",
+    "status": "proses",
+    "at": "2026-12-08T17:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-08",
-  "dibuat": "2026-12-08T15:35+09:00",
+  "dibuat": "2026-12-08T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -14333,9 +14385,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Desa Tambak Sirang Baru Juara 1 Website Desa",
+    "id": "12081704",
+    "status": "terbit",
+    "terbit": "17:05"
    },
    {
     "slot": 6,
@@ -14345,7 +14398,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
