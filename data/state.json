@@ -13491,44 +13491,95 @@
    },
    "published_at": "2026-12-09T06:33+09:00",
    "errors": []
+  },
+  "12090804": {
+   "id": "12090804",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-09T08:04+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Kemendes PDT bantah isu pungutan Rp80 juta untuk beasiswa ke Jepang - ANTARA News",
+   "format": "berita",
+   "content": {
+    "hook": "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya",
+    "caption": "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya\n\nHalo Rekan ASN dan Sobat Desa! Mari simak informasi penting dari Kementerian Desa dan Pembangunan Daerah Tertinggal terkait isu beasiswa ke Jepang. Kepala BPSDM Kemendes PDT, Agustomi Masik, membantah isu pungutan yang sempat diperbincangkan di media sosial terkait program Beasiswa Pemuda Bangun Desa Bangun Indonesia ke Jepang. Beliau menegaskan kementerian tidak memungut biaya dari peserta. Bagaimana tanggapan Sobat Desa menyikapi informasi di media sosial saat ini?\n\n💡 Artinya bagi kita: Perangkat desa dan rekan ASN perlu lebih cermat menyaring informasi yang beredar di media sosial.\n\n📰 Sumber:\n• ANTARA News: https://www.antaranews.com/video/5908087/kemendes-pdt-bantah-isu-pungutan-rp80-juta-untuk-beasiswa-ke-jepang\n• ANTARA News: https://m.antaranews.com/amp/berita/5907347/kemendes-pdt-tegaskan-program-beasiswa-ke-jepang-bebas-pungutan-biaya\n• detikcom: https://www.detik.com/edu/beasiswa/d-8788728/kemendesa-pdt-bantah-isu-pungutan-rp-80-juta-beasiswa-ke-jepang-tidak-benar\n📷 Foto: ANTARA News, detikcom\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#pemerintahandesa",
+     "#kemendes",
+     "#informasipenting",
+     "#asnberakhlak"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim permintaan bukti konkret pada slide foto ketiga karena tidak ditemukan di sumber.",
+      "Memperbaiki tahun pada tanggal di sumber (Selasa, 8/12/2026) yang sebelumnya tidak ada tahunnya di rangkuman.",
+      "Menyesuaikan beberapa kalimat agar tidak menyalin kalimat panjang dari sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya. Kementerian Desa dan PDT membantah tegas isu pungutan rupiah untuk program beasiswa.",
+     "Kepala BPSDM Kemendes PDT menyatakan program beasiswa ke Jepang bebas pungutan biaya.",
+     "Pemerintah menegaskan program beasiswa diselenggarakan tanpa ada pungutan dari peserta. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12090804/slide_01.jpg",
+    "public/12090804/slide_02.jpg",
+    "public/12090804/slide_03.jpg"
+   ],
+   "sources": [
+    "https://www.antaranews.com/video/5908087/kemendes-pdt-bantah-isu-pungutan-rp80-juta-untuk-beasiswa-ke-jepang",
+    "https://m.antaranews.com/amp/berita/5907347/kemendes-pdt-tegaskan-program-beasiswa-ke-jepang-bebas-pungutan-biaya",
+    "https://www.detik.com/edu/beasiswa/d-8788728/kemendesa-pdt-bantah-isu-pungutan-rp-80-juta-beasiswa-ke-jepang-tidak-benar"
+   ],
+   "scheduled_at": "2026-12-09T08:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgtJIDmIDzT/",
+    "fb": "https://facebook.com/468307299696116_122228671346589464"
+   },
+   "published_at": "2026-12-09T08:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12090632 dikirim ke Bos",
-   "at": "2026-12-09 06:32"
+   "last": "Berita #12090804 dikirim ke Bos",
+   "at": "2026-12-09 08:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-09 06:32"
+   "last": "Berita: \"Kemendes PDT bantah isu pungutan Rp80 juta untuk beasiswa ke\" (3 sumber, 3 foto)",
+   "at": "2026-12-09 08:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bahan Paparan Kantor Kelar 5 Menit Pakai AI\"",
-   "at": "2026-12-09 06:32"
+   "last": "Rangkuman: \"Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya\"",
+   "at": "2026-12-09 08:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-09 06:32"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-09 08:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya ungu siap",
-   "at": "2026-12-09 06:32"
+   "last": "Berita 3 slide siap",
+   "at": "2026-12-09 08:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12090632 dikirim ke Bos",
-   "at": "2026-12-09 06:34"
+   "last": "Paket TikTok #12090804 dikirim ke Bos",
+   "at": "2026-12-09 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -13544,6 +13595,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-09 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12090804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-09 08:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12090804..."
+  },
+  {
+   "at": "2026-12-09 08:05",
+   "agent": "humas",
+   "msg": "#12090804 → ig, fb"
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12090804 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "kepala",
+   "msg": "Berita #12090804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "desain",
+   "msg": "Berita 3 slide siap"
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (3 foto)..."
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya\""
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 3 sumber..."
+  },
+  {
+   "at": "2026-12-09 08:04",
+   "agent": "riset",
+   "msg": "Berita: \"Kemendes PDT bantah isu pungutan Rp80 juta untuk beasiswa ke\" (3 sumber, 3 foto)"
+  },
+  {
+   "at": "2026-12-09 08:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-09 08:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-09 08:03",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-09 06:34",
    "agent": "humas",
@@ -13768,88 +13894,13 @@
    "at": "2026-12-08 17:04",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-08 17:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Desa Tambak Sirang Baru Juara 1 Website Desa\""
-  },
-  {
-   "at": "2026-12-08 17:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-08 17:02",
-   "agent": "riset",
-   "msg": "Berita: \"Desa Tambak Sirang Baru Raih Peringkat Pertama Lomba Website\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-08 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-08 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-08 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-12-08 15:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12081533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 15:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12081533..."
-  },
-  {
-   "at": "2026-12-08 15:34",
-   "agent": "humas",
-   "msg": "#12081533 → ig, fb"
-  },
-  {
-   "at": "2026-12-08 15:33",
-   "agent": "humas",
-   "msg": "Menerbitkan #12081533 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-08 15:33",
-   "agent": "kepala",
-   "msg": "Draft #12081533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 15:33",
-   "agent": "desain",
-   "msg": "6 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-08 15:33",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/potret/kartu/versus..."
-  },
-  {
-   "at": "2026-12-08 15:33",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-08 15:33",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 149,
-  "drafts": 188
+  "published": 150,
+  "drafts": 189
  },
- "updated": "2026-12-09T06:34+09:00",
+ "updated": "2026-12-09T08:05+09:00",
  "cuan_rot": 130,
  "last_followers": 130,
  "style_hist": [
@@ -14075,7 +14126,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin Surat Dinas Anti-Revisi Pakai 3 Prompt AI Ini!",
   "Tools Gratis Ini Bikin Kerja ASN Makin Cepat!",
   "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN",
   "Cara Gampang Tanda Tangan Elektronik Resmi BSrE",
@@ -14114,7 +14164,8 @@
   "Bikin Website Desa Ribet? Ini Mitos vs Faktanya!",
   "Desa Tambak Sirang Baru Juara 1 Website Desa",
   "Dana Desa Kian Terbatas? Ini Trik Laporannya!",
-  "Bahan Paparan Kantor Kelar 5 Menit Pakai AI"
+  "Bahan Paparan Kantor Kelar 5 Menit Pakai AI",
+  "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -14204,7 +14255,10 @@
   "bupati subang pastikan hasil pilkades serentak di 165 desa t",
   "desa sekardadi di bangli jadi percontohan desa antikorupsi",
   "dua desa di denpasar raih penghargaan percontohan desa antik",
-  "desa tambak sirang baru raih peringkat pertama lomba website"
+  "desa tambak sirang baru raih peringkat pertama lomba website",
+  "kemendes pdt bantah isu pungutan rp80 juta untuk beasiswa ke",
+  "kemendes pdt tegaskan program beasiswa ke jepang bebas pungu",
+  "kemendesa pdt bantah isu pungutan rp 80 juta beasiswa ke jep"
  ],
  "slot_log": {
   "2026-12-02": {
@@ -14506,12 +14560,17 @@
     "did": "12090632",
     "status": "proses",
     "at": "2026-12-09T06:32+09:00"
+   },
+   "1": {
+    "did": "12090804",
+    "status": "proses",
+    "at": "2026-12-09T08:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-09",
-  "dibuat": "2026-12-09T06:34+09:00",
+  "dibuat": "2026-12-09T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -14530,9 +14589,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya",
+    "id": "12090804",
+    "status": "terbit",
+    "terbit": "08:05"
    },
    {
     "slot": 2,
@@ -14542,7 +14602,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
