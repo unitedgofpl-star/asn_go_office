@@ -13786,44 +13786,92 @@
    },
    "published_at": "2026-12-09T15:33+09:00",
    "errors": []
+  },
+  "12091706": {
+   "id": "12091706",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-09T17:06+09:00",
+   "pillar": "ASN",
+   "topic": "Kakanwil Kemenag Aceh Ajak ASN Perkuat Integritas dan Tolak Segala Bentuk Korupsi",
+   "format": "berita",
+   "content": {
+    "hook": "Komitmen Integritas ASN di Hakordia",
+    "caption": "Komitmen Integritas ASN di Hakordia\n\nPeringatan Hari Antikorupsi Sedunia menjadi momentum bagi ASN untuk memperkuat integritas dalam menjalankan tugas. Berdasarkan sumber, pemberantasan korupsi adalah tanggung jawab bersama yang dimulai dari diri sendiri dan lingkungan kerja untuk menolak gratifikasi dan menjaga transparansi.\n\n💡 Artinya bagi kita: Mendorong ASN menjaga pelayanan publik yang bersih.\n\n📰 Sumber:\n• Kantor Wilayah Kementerian Agama Provinsi Aceh: https://aceh.kemenag.go.id/baca/kakanwil-kemenag-aceh-ajak-asn-perkuat-integritas-dan-tolak-segala-bentuk-korupsi\n• Pemprov Kepri: https://kepriprov.go.id/berita/sekretariat-daerah/sekda-misni-ajak-asn-perkuat-integritas-dalam-momentum-hakordia-2026\n📷 Foto: Kantor Wilayah Kementerian Agama Provinsi Aceh, Pemprov Kepri\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNBerintegritas",
+     "#Hakordia",
+     "#PemerintahanBersih",
+     "#ReformasiBirokrasi"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus referensi perangkat daerah yang tidak spesifik karena sumber hanya menyebut Kemenag Aceh dan Pemprov Kepri.",
+      "Menghapus klaim tentang perencanaan hingga pengadaan karena tidak ada secara eksplisit di dalam teks sumber Kemenag dan Kepri."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Komitmen Integritas ASN di Hakordia. Peringatan Hari Antikorupsi Sedunia mendorong penguatan budaya kerja bersih.",
+     "Suasana peringatan Hari Antikorupsi Sedunia di lingkungan kerja.",
+     "Sekda Kepri Misni mengikuti Puncak Peringatan Hakordia secara daring bersama KPK. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12091706/slide_01.jpg",
+    "public/12091706/slide_02.jpg",
+    "public/12091706/slide_03.jpg"
+   ],
+   "sources": [
+    "https://aceh.kemenag.go.id/baca/kakanwil-kemenag-aceh-ajak-asn-perkuat-integritas-dan-tolak-segala-bentuk-korupsi",
+    "https://kepriprov.go.id/berita/sekretariat-daerah/sekda-misni-ajak-asn-perkuat-integritas-dalam-momentum-hakordia-2026"
+   ],
+   "scheduled_at": "2026-12-09T17:06+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DguHHdPISzo/",
+    "fb": "https://facebook.com/468307299696116_122228734520589464"
+   },
+   "published_at": "2026-12-09T17:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12091532 dikirim ke Bos",
-   "at": "2026-12-09 15:32"
+   "last": "Berita #12091706 dikirim ke Bos",
+   "at": "2026-12-09 17:06"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-09 15:32"
+   "last": "Berita: \"Kakanwil Kemenag Aceh Ajak ASN Perkuat Integritas dan Tolak \" (2 sumber, 3 foto)",
+   "at": "2026-12-09 17:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"5 Strategi Lolos SKD CPNS 2026 Tanpa Harus Begadang\"",
-   "at": "2026-12-09 15:32"
+   "last": "Rangkuman: \"Komitmen Integritas ASN dan Perangkat Daerah di Hakordia\"",
+   "at": "2026-12-09 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-09 15:32"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-09 17:06"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "8 slide gaya navy siap",
-   "at": "2026-12-09 15:32"
+   "last": "Berita 3 slide siap",
+   "at": "2026-12-09 17:06"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12091532 dikirim ke Bos",
-   "at": "2026-12-09 15:35"
+   "last": "Paket TikTok #12091706 dikirim ke Bos",
+   "at": "2026-12-09 17:07"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -13839,6 +13887,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-09 17:07",
+   "agent": "humas",
+   "msg": "Paket TikTok #12091706 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-09 17:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12091706..."
+  },
+  {
+   "at": "2026-12-09 17:06",
+   "agent": "humas",
+   "msg": "#12091706 → ig, fb"
+  },
+  {
+   "at": "2026-12-09 17:06",
+   "agent": "humas",
+   "msg": "Menerbitkan #12091706 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-09 17:06",
+   "agent": "kepala",
+   "msg": "Berita #12091706 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-09 17:06",
+   "agent": "desain",
+   "msg": "Berita 3 slide siap"
+  },
+  {
+   "at": "2026-12-09 17:06",
+   "agent": "desain",
+   "msg": "Mendesain berita (3 foto)..."
+  },
+  {
+   "at": "2026-12-09 17:06",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-09 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-09 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Komitmen Integritas ASN dan Perangkat Daerah di Hakordia\""
+  },
+  {
+   "at": "2026-12-09 17:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-09 17:03",
+   "agent": "riset",
+   "msg": "Berita: \"Kakanwil Kemenag Aceh Ajak ASN Perkuat Integritas dan Tolak \" (2 sumber, 3 foto)"
+  },
+  {
+   "at": "2026-12-09 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-09 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-09 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-09 15:35",
    "agent": "humas",
@@ -14063,88 +14186,13 @@
    "at": "2026-12-09 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-09 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12090804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 08:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12090804..."
-  },
-  {
-   "at": "2026-12-09 08:05",
-   "agent": "humas",
-   "msg": "#12090804 → ig, fb"
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12090804 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "kepala",
-   "msg": "Berita #12090804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "desain",
-   "msg": "Berita 3 slide siap"
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (3 foto)..."
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya\""
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 3 sumber..."
-  },
-  {
-   "at": "2026-12-09 08:04",
-   "agent": "riset",
-   "msg": "Berita: \"Kemendes PDT bantah isu pungutan Rp80 juta untuk beasiswa ke\" (3 sumber, 3 foto)"
-  },
-  {
-   "at": "2026-12-09 08:03",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 153,
-  "drafts": 192
+  "published": 154,
+  "drafts": 193
  },
- "updated": "2026-12-09T15:35+09:00",
+ "updated": "2026-12-09T17:07+09:00",
  "cuan_rot": 132,
  "last_followers": 130,
  "style_hist": [
@@ -14370,7 +14418,6 @@
   }
  ],
  "recent_hooks": [
-  "Dana Desa Makin Terbatas? Ini Cara Cerdas Perencanaan Desa",
   "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng",
   "Data dinas bocor? Bahaya, segera amankan sekarang!",
   "Langkah Jitu Bikin Perencanaan Desa Anti-Revisi",
@@ -14409,7 +14456,8 @@
   "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya",
   "BUMDes sepi laporan? Ini trik bereskan SPJ!",
   "Pangkas Waktu Kerja Kantor Pakai Trik AI Ini",
-  "Strategi Lolos SKD CPNS Tanpa Harus Begadang"
+  "Strategi Lolos SKD CPNS Tanpa Harus Begadang",
+  "Komitmen Integritas ASN di Hakordia"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -14502,7 +14550,9 @@
   "desa tambak sirang baru raih peringkat pertama lomba website",
   "kemendes pdt bantah isu pungutan rp80 juta untuk beasiswa ke",
   "kemendes pdt tegaskan program beasiswa ke jepang bebas pungu",
-  "kemendesa pdt bantah isu pungutan rp 80 juta beasiswa ke jep"
+  "kemendesa pdt bantah isu pungutan rp 80 juta beasiswa ke jep",
+  "kakanwil kemenag aceh ajak asn perkuat integritas dan tolak ",
+  "sekda misni ajak asn perkuat integritas dalam momentum hakor"
  ],
  "slot_log": {
   "2026-12-02": {
@@ -14824,12 +14874,17 @@
     "did": "12091532",
     "status": "proses",
     "at": "2026-12-09T15:32+09:00"
+   },
+   "5": {
+    "did": "12091706",
+    "status": "proses",
+    "at": "2026-12-09T17:06+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-09",
-  "dibuat": "2026-12-09T15:35+09:00",
+  "dibuat": "2026-12-09T17:07+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -14892,9 +14947,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Komitmen Integritas ASN di Hakordia",
+    "id": "12091706",
+    "status": "terbit",
+    "terbit": "17:06"
    },
    {
     "slot": 6,
@@ -14904,7 +14960,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
