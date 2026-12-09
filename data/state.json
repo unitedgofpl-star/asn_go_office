@@ -13542,26 +13542,84 @@
    },
    "published_at": "2026-12-09T08:05+09:00",
    "errors": []
+  },
+  "12090902": {
+   "id": "12090902",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-09T09:02+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "reels",
+   "product": "naskah",
+   "content": {
+    "hook": "BUMDes sepi laporan? Ini trik bereskan SPJ!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Pertanggungjawaban Dana Desa dan BUMDes sering jadi PR besar kalau manual terus. Yuk, mulai beralih ke cara digital biar transparan dan anti ribet! Simpan video ini dan bagikan ke rekan kerja desa Anda. Bagaimana kondisi laporan di desa Sobat sekarang? Tulis di komentar ya!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#PemerintahanDesa",
+     "#DanaDesa",
+     "#BUMDes",
+     "#TransparansiDesa"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Laporan Dana Desa dan BUMDes bikin pusing?",
+      "icon": "💼"
+     },
+     {
+      "text": "Transparansi kunci utama, jangan sampai salah catat.",
+      "icon": "📊"
+     },
+     {
+      "text": "Gunakan template digital agar rekap data lebih cepat.",
+      "icon": "⚡"
+     },
+     {
+      "text": "Cek regulasi terbaru dan konsultasi ke pendamping desa.",
+      "icon": "🤝"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12090902/cover.jpg"
+   ],
+   "video": "public/12090902/reels.mp4",
+   "scheduled_at": "2026-12-09T09:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DgtP2qoKOwP/",
+    "fb": "https://facebook.com/1863440928326989"
+   },
+   "published_at": "2026-12-09T09:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12090804 dikirim ke Bos",
-   "at": "2026-12-09 08:04"
+   "last": "Reels #12090902 dikirim ke Bos",
+   "at": "2026-12-09 09:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Kemendes PDT bantah isu pungutan Rp80 juta untuk beasiswa ke\" (3 sumber, 3 foto)",
-   "at": "2026-12-09 08:04"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-09 09:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya\"",
-   "at": "2026-12-09 08:04"
+   "last": "Naskah Reels: \"BUMDes sepi laporan? Ini trik bereskan SPJ!\"",
+   "at": "2026-12-09 09:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -13572,20 +13630,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 3 slide siap",
-   "at": "2026-12-09 08:04"
+   "last": "Reels 41 detik siap (gaya navy)",
+   "at": "2026-12-09 09:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12090804 dikirim ke Bos",
-   "at": "2026-12-09 08:05"
+   "last": "Paket TikTok #12090902 dikirim ke Bos",
+   "at": "2026-12-09 09:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-09 06:32"
+   "at": "2026-12-09 09:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -13595,6 +13653,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-09 09:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12090902 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-09 09:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12090902..."
+  },
+  {
+   "at": "2026-12-09 09:04",
+   "agent": "humas",
+   "msg": "#12090902 → ig, fb"
+  },
+  {
+   "at": "2026-12-09 09:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12090902 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-09 09:03",
+   "agent": "kepala",
+   "msg": "Reels #12090902 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "desain",
+   "msg": "Reels 41 detik siap (gaya navy)"
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya navy..."
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"BUMDes sepi laporan? Ini trik bereskan SPJ!\""
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: dana desa, BUMDes, pelaporan & pertanggungjaw"
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-09 09:02",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels desa"
+  },
   {
    "at": "2026-12-09 08:05",
    "agent": "humas",
@@ -13819,102 +13952,16 @@
    "at": "2026-12-08 20:02",
    "agent": "naskah",
    "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
-  },
-  {
-   "at": "2026-12-08 20:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-08 20:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-08 20:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-08 20:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-08 20:02",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-08 18:32",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-08 17:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12081704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 17:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12081704..."
-  },
-  {
-   "at": "2026-12-08 17:05",
-   "agent": "humas",
-   "msg": "#12081704 → ig, fb"
-  },
-  {
-   "at": "2026-12-08 17:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12081704 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-08 17:04",
-   "agent": "kepala",
-   "msg": "Berita #12081704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-08 17:04",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-08 17:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-08 17:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-08 17:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 150,
-  "drafts": 189
+  "published": 151,
+  "drafts": 190
  },
- "updated": "2026-12-09T08:05+09:00",
- "cuan_rot": 130,
+ "updated": "2026-12-09T09:04+09:00",
+ "cuan_rot": 131,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "kertas",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -14123,10 +14170,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "navy",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Tools Gratis Ini Bikin Kerja ASN Makin Cepat!",
   "BKN Hadirkan Simata untuk Permudah Manajemen Talenta ASN",
   "Cara Gampang Tanda Tangan Elektronik Resmi BSrE",
   "Dana Desa Makin Terbatas? Ini Cara Cerdas Perencanaan Desa",
@@ -14165,7 +14222,8 @@
   "Desa Tambak Sirang Baru Juara 1 Website Desa",
   "Dana Desa Kian Terbatas? Ini Trik Laporannya!",
   "Bahan Paparan Kantor Kelar 5 Menit Pakai AI",
-  "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya"
+  "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya",
+  "BUMDes sepi laporan? Ini trik bereskan SPJ!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -14565,12 +14623,17 @@
     "did": "12090804",
     "status": "proses",
     "at": "2026-12-09T08:04+09:00"
+   },
+   "2": {
+    "did": "12090902",
+    "status": "proses",
+    "at": "2026-12-09T09:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-09",
-  "dibuat": "2026-12-09T08:05+09:00",
+  "dibuat": "2026-12-09T09:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -14600,9 +14663,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "BUMDes sepi laporan? Ini trik bereskan SPJ!",
+    "id": "12090902",
+    "status": "terbit",
+    "terbit": "09:04"
    },
    {
     "slot": 3,
@@ -14612,7 +14676,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
