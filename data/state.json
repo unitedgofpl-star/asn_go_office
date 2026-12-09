@@ -14067,44 +14067,99 @@
    },
    "published_at": "2026-12-10T06:36+09:00",
    "errors": []
+  },
+  "12100803": {
+   "id": "12100803",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-10T08:03+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "KPPN Curup salurkan dana desa Rp91,02 miliar untuk tiga kabupaten - ANTARA News Bengkulu",
+   "format": "berita",
+   "content": {
+    "hook": "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
+    "caption": "Perkembangan Penyaluran Dana Desa dan TKD di Daerah\n\nHalo Rekan ASN & Sobat Desa! Kali ini kita intip update penyaluran anggaran dari pusat ke daerah, yuk. Kantor Pelayanan Perbendaharaan Negara (KPPN) Tipe A1 Curup mencatat penyaluran dana desa tahun anggaran 2026 sebesar Rp91,02 miliar atau 99,45 persen dari pagu untuk 318 desa di Rejang Lebong, Kepahiang, dan Lebong. Sementara itu, Direktorat Jenderal Perbendaharaan (DJPb) Kementerian Keuangan telah menyalurkan dana transfer ke daerah (TKD) sebanyak Rp8,66 triliun atau sekitar 81,18 persen dari total pagu untuk delapan pemerintah daerah di Provinsi Papua Barat. Kepala Kanwil DJPb Papua Barat Moch Abdul Kobir menyampaikan bahwa dana transfer dapat dicairkan setelah dokumen persyaratan dari pemda diverifikasi lengkap. Komponen TKD meliputi dana bagi hasil, DAU, dana otonomi khusus, DAK nonfisik, dana desa, hingga DAK fisik. Bagaimana progres penyerapan anggaran di instansi atau desa Rekan-rekan saat ini? Yuk, ceritakan di kolom komentar!\n\n💡 Artinya bagi kita: Penyaluran anggaran yang tepat waktu mendukung optimalisasi pelayanan publik serta pembangunan di tingkat desa dan daerah.\n\n📰 Sumber:\n• ANTARA News Bengkulu: https://bengkulu.antaranews.com/berita/489639/kppn-curup-salurkan-dana-desa-rp9102-miliar-untuk-tiga-kabupaten\n• ANTARA News Papua Tengah: https://papuatengah.antaranews.com/amp/berita/94755/djpb-salurkan-dana-transfer-rp866-triliun-untuk-papua-barat\n📷 Foto: ANTARA News Bengkulu, ANTARA News Papua Tengah\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#PemerintahanDesa",
+     "#DanaDesa",
+     "#Kemenkeu",
+     "#KPPNCurup",
+     "#DJPb"
+    ],
+    "_qc": {
+     "issues": [
+      "Ada beberapa klaim atau angka yang sepenuhnya sudah sesuai dengan sumber, tetapi perlu dipastikan struktur format JSON tetap konsisten dan valid."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Perkembangan Penyaluran Dana Desa dan TKD di Daerah. KPPN Curup dan DJPb Papua Barat melaporkan realisasi penyaluran dana pusat ke berbagai daerah.",
+     "",
+     "",
+     "",
+     "",
+     "DJPb Kementerian Keuangan menyalurkan dana transfer ke daerah untuk delapan pemda di Papua Barat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12100803/slide_01.jpg",
+    "public/12100803/slide_02.jpg",
+    "public/12100803/slide_03.jpg",
+    "public/12100803/slide_04.jpg",
+    "public/12100803/slide_05.jpg",
+    "public/12100803/slide_06.jpg"
+   ],
+   "sources": [
+    "https://bengkulu.antaranews.com/berita/489639/kppn-curup-salurkan-dana-desa-rp9102-miliar-untuk-tiga-kabupaten",
+    "https://papuatengah.antaranews.com/amp/berita/94755/djpb-salurkan-dana-transfer-rp866-triliun-untuk-papua-barat"
+   ],
+   "scheduled_at": "2026-12-10T08:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dgvt01YjQSu/",
+    "fb": "https://facebook.com/468307299696116_122228838392589464"
+   },
+   "published_at": "2026-12-10T08:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12100635 dikirim ke Bos",
-   "at": "2026-12-10 06:35"
+   "last": "Berita #12100803 dikirim ke Bos",
+   "at": "2026-12-10 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-10 06:34"
+   "last": "Berita: \"KPPN Curup salurkan dana desa Rp91,02 miliar untuk tiga kabu\" (2 sumber, 6 foto)",
+   "at": "2026-12-10 08:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"5 Contekan Prompt AI Administrasi Desa Beres Sekejap\"",
-   "at": "2026-12-10 06:34"
+   "last": "Rangkuman: \"Perkembangan Penyaluran Dana Desa dan TKD di Daerah\"",
+   "at": "2026-12-10 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-10 06:35"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-10 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya navy siap",
-   "at": "2026-12-10 06:35"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-10 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12100635 dikirim ke Bos",
-   "at": "2026-12-10 06:37"
+   "last": "Paket TikTok #12100803 dikirim ke Bos",
+   "at": "2026-12-10 08:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -14120,6 +14175,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-10 08:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12100803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-10 08:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12100803..."
+  },
+  {
+   "at": "2026-12-10 08:04",
+   "agent": "humas",
+   "msg": "#12100803 → ig, fb"
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12100803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "kepala",
+   "msg": "Berita #12100803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Perkembangan Penyaluran Dana Desa dan TKD di Daerah\""
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-10 08:03",
+   "agent": "riset",
+   "msg": "Berita: \"KPPN Curup salurkan dana desa Rp91,02 miliar untuk tiga kabu\" (2 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-10 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-10 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-10 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-10 06:37",
    "agent": "humas",
@@ -14344,88 +14474,13 @@
    "at": "2026-12-09 17:04",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-09 17:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Komitmen Integritas ASN dan Perangkat Daerah di Hakordia\""
-  },
-  {
-   "at": "2026-12-09 17:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-09 17:03",
-   "agent": "riset",
-   "msg": "Berita: \"Kakanwil Kemenag Aceh Ajak ASN Perkuat Integritas dan Tolak \" (2 sumber, 3 foto)"
-  },
-  {
-   "at": "2026-12-09 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-09 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-09 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-09 15:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12091532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12091532..."
-  },
-  {
-   "at": "2026-12-09 15:33",
-   "agent": "humas",
-   "msg": "#12091532 → ig, fb"
-  },
-  {
-   "at": "2026-12-09 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12091532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-09 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12091532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 15:32",
-   "agent": "desain",
-   "msg": "8 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-09 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/kanan/ceklis/kartu..."
-  },
-  {
-   "at": "2026-12-09 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-09 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 156,
-  "drafts": 196
+  "published": 157,
+  "drafts": 197
  },
- "updated": "2026-12-10T06:37+09:00",
+ "updated": "2026-12-10T08:04+09:00",
  "cuan_rot": 134,
  "last_followers": 130,
  "style_hist": [
@@ -14651,7 +14706,6 @@
   }
  ],
  "recent_hooks": [
-  "Langkah Jitu Bikin Perencanaan Desa Anti-Revisi",
   "Awas Kebablasan! Ini Batas Aman Pakai AI di Kantor",
   "Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!",
   "Trik Prompt AI Mempercepat Penyusunan Laporan Kedinasan",
@@ -14690,7 +14744,8 @@
   "Strategi Lolos SKD CPNS Tanpa Harus Begadang",
   "Komitmen Integritas ASN di Hakordia",
   "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN",
-  "Contekan Prompt AI Administrasi Desa Beres Sekejap"
+  "Contekan Prompt AI Administrasi Desa Beres Sekejap",
+  "Perkembangan Penyaluran Dana Desa dan TKD di Daerah"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -14785,7 +14840,9 @@
   "kemendes pdt tegaskan program beasiswa ke jepang bebas pungu",
   "kemendesa pdt bantah isu pungutan rp 80 juta beasiswa ke jep",
   "kakanwil kemenag aceh ajak asn perkuat integritas dan tolak ",
-  "sekda misni ajak asn perkuat integritas dalam momentum hakor"
+  "sekda misni ajak asn perkuat integritas dalam momentum hakor",
+  "kppn curup salurkan dana desa rp91 02 miliar untuk tiga kabu",
+  "djpb salurkan dana transfer rp8 66 triliun untuk papua barat"
  ],
  "slot_log": {
   "2026-12-03": {
@@ -15087,12 +15144,17 @@
     "did": "12100635",
     "status": "proses",
     "at": "2026-12-10T06:35+09:00"
+   },
+   "1": {
+    "did": "12100803",
+    "status": "proses",
+    "at": "2026-12-10T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-10",
-  "dibuat": "2026-12-10T06:37+09:00",
+  "dibuat": "2026-12-10T08:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -15111,9 +15173,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
+    "id": "12100803",
+    "status": "terbit",
+    "terbit": "08:04"
    },
    {
     "slot": 2,
@@ -15123,7 +15186,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
