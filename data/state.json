@@ -13834,50 +13834,142 @@
    },
    "published_at": "2026-12-09T17:06+09:00",
    "errors": []
+  },
+  "12092003": {
+   "id": "12092003",
+   "status": "published",
+   "created": "2026-12-09T20:03+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "tips produktivitas ASN pakai tools digital gratis",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN",
+    "subtitle": "Kerja makin cepat dan efisien tanpa keluar biaya ekstra.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Manajemen Tugas Trello",
+      "sub": "Atur daftar kerjaan kantor dalam satu papan.",
+      "icon": "📋"
+     },
+     {
+      "title": "Kolaborasi Dokumen Google",
+      "sub": "Sunting laporan bersama tim secara real-time.",
+      "icon": "✍️"
+     },
+     {
+      "title": "Arsip Pintar Drive",
+      "sub": "Simpan dan cari file kantor dengan cepat.",
+      "icon": "📁"
+     },
+     {
+      "title": "Catatan Cepat Keep",
+      "sub": "Catat ide dan arahan pimpinan anti lupa.",
+      "icon": "💡"
+     }
+    ],
+    "details": [
+     {
+      "title": "Manajemen Tugas Trello",
+      "body": "Gunakan Trello gratis untuk membagi tugas tim menjadi kartu visual. Status 'To Do', 'Doing', dan 'Done' bikin progres laporan kelihatan jelas tanpa bikin pusing.",
+      "icon": "📋"
+     },
+     {
+      "title": "Kolaborasi Dokumen Google",
+      "body": "Lupakan kirim file Word lewat chat yang bikin bingung versi final. Pakai Google Docs atau Sheets agar beberapa pegawai bisa mengetik laporan bersamaan secara real-time.",
+      "icon": "✍️"
+     },
+     {
+      "title": "Arsip Pintar Drive",
+      "body": "Manfaatkan penyimpanan awan gratis untuk merapikan folder SK, surat masuk, dan bahan paparan. Beri nama file seragam agar saat pimpinan minta data, Anda bisa menemukannya cepat.",
+      "icon": "📁"
+     },
+     {
+      "title": "Catatan Cepat Keep",
+      "body": "Saat rapat mendadak atau ada disposisi pimpinan, langsung catat poin penting di aplikasi catatan digital. Bisa disinkronkan ke HP dan laptop kerja Anda dengan mudah.",
+      "icon": "💡"
+     }
+    ],
+    "note": "Selalu jaga kerahasiaan data instansi sesuai ketentuan yang berlaku.",
+    "cta": "Yuk, coba aplikasinya sekarang dan rasakan bedanya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering merasa waktu habis karena tumpukan tugas kantor? Tenang, mari kita manfaatkan 4 tools gratis yang siap memangkas waktu kerja Anda jadi jauh lebih cepat. Dari manajemen tugas hingga arsip pintar, semuanya bisa langsung dipraktikkan tanpa biaya tambahan. Yuk, SIMPAN postingan ini agar tidak lupa saat butuh, dan BAGIKAN ke rekan kerja satu tim Anda! Apa aplikasi digital andalan di kantor Anda saat ini? Coba tulis di kolom komentar ya!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#SobatDesa",
+     "#ProduktivitasASN",
+     "#TipsKantor",
+     "#ASNGoDigital",
+     "#PemerintahanDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Nama persona 'Cicilia' pada caption tidak sesuai dengan identitas editor Kaka Agus.",
+      "Tagar '#ASNGoDigitals' memiliki sedikit typo (seharusnya '#ASNGoDigital')."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12092003/slide_01.jpg",
+    "public/12092003/slide_02.jpg",
+    "public/12092003/slide_03.jpg",
+    "public/12092003/slide_04.jpg",
+    "public/12092003/slide_05.jpg",
+    "public/12092003/slide_06.jpg",
+    "public/12092003/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-10T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgubdZAFZEY/",
+    "fb": "https://facebook.com/468307299696116_122228751878589464"
+   },
+   "published_at": "2026-12-09T20:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2026-12-09 18:32"
+   "last": "Draft #12092003 dikirim ke Bos",
+   "at": "2026-12-09 20:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Kakanwil Kemenag Aceh Ajak ASN Perkuat Integritas dan Tolak \" (2 sumber, 3 foto)",
-   "at": "2026-12-09 17:03"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-09 20:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Komitmen Integritas ASN dan Perangkat Daerah di Hakordia\"",
-   "at": "2026-12-09 17:04"
+   "last": "Draft selesai: \"Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN\"",
+   "at": "2026-12-09 20:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-09 17:06"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-09 20:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 3 slide siap",
-   "at": "2026-12-09 17:06"
+   "last": "7 slide gaya tosca siap",
+   "at": "2026-12-09 20:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12091706 dikirim ke Bos",
-   "at": "2026-12-09 17:07"
+   "last": "Paket TikTok #12092003 dikirim ke Bos",
+   "at": "2026-12-09 20:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-09 15:32"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-09 20:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -13887,6 +13979,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-09 20:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12092003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-09 20:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12092003..."
+  },
+  {
+   "at": "2026-12-09 20:04",
+   "agent": "humas",
+   "msg": "#12092003 → ig, fb"
+  },
+  {
+   "at": "2026-12-09 20:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12092003 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-09 20:03",
+   "agent": "kepala",
+   "msg": "Draft #12092003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-09 20:03",
+   "agent": "desain",
+   "msg": "7 slide gaya tosca siap"
+  },
+  {
+   "at": "2026-12-09 20:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/berita/kartu/angka..."
+  },
+  {
+   "at": "2026-12-09 20:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-09 20:02",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-09 20:02",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN\""
+  },
+  {
+   "at": "2026-12-09 20:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: tips produktivitas ASN pakai tools digital gratis"
+  },
+  {
+   "at": "2026-12-09 20:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-09 20:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-09 20:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-09 20:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-09 20:02",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-09 18:32",
    "agent": "kepala",
@@ -14106,107 +14278,16 @@
    "at": "2026-12-09 12:02",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-09 12:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-09 12:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-09 12:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-09 12:02",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-09 09:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12090902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 09:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12090902..."
-  },
-  {
-   "at": "2026-12-09 09:04",
-   "agent": "humas",
-   "msg": "#12090902 → ig, fb"
-  },
-  {
-   "at": "2026-12-09 09:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12090902 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-09 09:03",
-   "agent": "kepala",
-   "msg": "Reels #12090902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "desain",
-   "msg": "Reels 41 detik siap (gaya navy)"
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya navy..."
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"BUMDes sepi laporan? Ini trik bereskan SPJ!\""
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: dana desa, BUMDes, pelaporan & pertanggungjaw"
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 154,
-  "drafts": 193
+  "published": 155,
+  "drafts": 194
  },
- "updated": "2026-12-09T18:32+09:00",
- "cuan_rot": 132,
+ "updated": "2026-12-09T20:06+09:00",
+ "cuan_rot": 133,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "senang",
-   "theme": "ungu",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "menjelaskan__presentasi",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -14415,10 +14496,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "tosca",
+   "cover": "berita",
+   "list": "kartu",
+   "detail": "angka",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "BKN Beri Penghargaan Penerapan Manajemen Talenta di Sulteng",
   "Data dinas bocor? Bahaya, segera amankan sekarang!",
   "Langkah Jitu Bikin Perencanaan Desa Anti-Revisi",
   "Awas Kebablasan! Ini Batas Aman Pakai AI di Kantor",
@@ -14457,7 +14548,8 @@
   "BUMDes sepi laporan? Ini trik bereskan SPJ!",
   "Pangkas Waktu Kerja Kantor Pakai Trik AI Ini",
   "Strategi Lolos SKD CPNS Tanpa Harus Begadang",
-  "Komitmen Integritas ASN di Hakordia"
+  "Komitmen Integritas ASN di Hakordia",
+  "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -14884,12 +14976,17 @@
     "did": "F12090632",
     "status": "proses",
     "at": "2026-12-09T18:32+09:00"
+   },
+   "7": {
+    "did": "12092003",
+    "status": "proses",
+    "at": "2026-12-09T20:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-09",
-  "dibuat": "2026-12-09T18:32+09:00",
+  "dibuat": "2026-12-09T20:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -14973,9 +15070,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN",
+    "id": "12092003",
+    "status": "terbit",
+    "terbit": "20:04"
    }
   ],
   "manual": [],
