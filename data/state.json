@@ -13840,8 +13840,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12091706 dikirim ke Bos",
-   "at": "2026-12-09 17:06"
+   "last": "Jadwal 18:30 WIT: reels ai",
+   "at": "2026-12-09 18:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -13887,6 +13887,11 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-09 18:32",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels ai"
+  },
   {
    "at": "2026-12-09 17:07",
    "agent": "humas",
@@ -14181,18 +14186,13 @@
    "at": "2026-12-09 09:02",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-09 09:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
   "published": 154,
   "drafts": 193
  },
- "updated": "2026-12-09T17:07+09:00",
+ "updated": "2026-12-09T18:32+09:00",
  "cuan_rot": 132,
  "last_followers": 130,
  "style_hist": [
@@ -14879,12 +14879,17 @@
     "did": "12091706",
     "status": "proses",
     "at": "2026-12-09T17:06+09:00"
+   },
+   "6": {
+    "did": "F12090632",
+    "status": "proses",
+    "at": "2026-12-09T18:32+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-09",
-  "dibuat": "2026-12-09T17:07+09:00",
+  "dibuat": "2026-12-09T18:32+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -14958,9 +14963,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kerja ASN Lebih Cepat Pakai AI Gratis",
+    "id": "F12090632",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -14970,18 +14975,10 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
-  "manual": [
-   {
-    "jam": "06:32",
-    "id": "F12090632",
-    "jenis": "Carousel",
-    "judul": "Kerja ASN Lebih Cepat Pakai AI Gratis",
-    "status": "proses"
-   }
-  ],
+  "manual": [],
   "besok_tanggal": "2026-12-10",
   "besok": [
    {
