@@ -14122,26 +14122,85 @@
    },
    "published_at": "2026-12-10T08:04+09:00",
    "errors": []
+  },
+  "12100903": {
+   "id": "12100903",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-10T09:03+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD (TWK, TIU, TKP), strategi waktu ujian CAT",
+   "format": "reels",
+   "product": "cpns",
+   "content": {
+    "hook": "Jangan kerjakan soal CAT urut nomor!",
+    "caption": "Halo Rekan ASN! Banyak pejuang seleksi gugur bukan karena kurang pintar, tapi kalah manajemen waktu di sistem CAT. Kuncinya: amankan poin TKP dulu, selesaikan TWK, baru tuntaskan hitungan TIU. Latih ritme kecepatanmu sekarang lewat Simulasi CAT CPNS 2026/2027 cuma Rp49.000 sekali bayar untuk 1 perangkat, klik link di bio ya! Simpan dan bagikan video ini ke rekan seperjuanganmu. Kamu paling sering keteteran di materi apa nih?\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#TipsSKD",
+     "#CPNS2026",
+     "#PPPK2026",
+     "#SimulasiCAT",
+     "#ASNGoDigital",
+     "#PejuangNIP"
+    ],
+    "beats": [
+     {
+      "text": "Mulai dari TKP duluan, baca cepat, pilih opsi paling solutif dan profesional.",
+      "icon": "⏱️"
+     },
+     {
+      "text": "Lanjut gaspol ke TWK, kalau ragu langsung tandai dan lewati dulu.",
+      "icon": "🇮🇩"
+     },
+     {
+      "text": "Simpan TIU hitungan rumit di akhir biar energimu nggak habis duluan.",
+      "icon": "🧮"
+     },
+     {
+      "text": "Patok maksimal 50 detik per soal, jangan terjebak penasaran sama angka.",
+      "icon": "⚡"
+     },
+     {
+      "text": "Latihan pakai timer sistem CAT riil biar jemari terbiasa gerak cepat.",
+      "icon": "💻"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12100903/cover.jpg"
+   ],
+   "video": "public/12100903/reels.mp4",
+   "scheduled_at": "2026-12-10T09:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/Dgv0soXv-ls/",
+    "fb": "https://facebook.com/1544334137601345"
+   },
+   "published_at": "2026-12-10T09:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12100803 dikirim ke Bos",
-   "at": "2026-12-10 08:03"
+   "last": "Reels #12100903 dikirim ke Bos",
+   "at": "2026-12-10 09:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"KPPN Curup salurkan dana desa Rp91,02 miliar untuk tiga kabu\" (2 sumber, 6 foto)",
-   "at": "2026-12-10 08:03"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-10 09:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Perkembangan Penyaluran Dana Desa dan TKD di Daerah\"",
-   "at": "2026-12-10 08:03"
+   "last": "Naskah Reels: \"Jangan kerjakan soal CAT urut nomor!\"",
+   "at": "2026-12-10 09:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -14152,20 +14211,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 6 slide siap",
-   "at": "2026-12-10 08:03"
+   "last": "Reels 46 detik siap (gaya tosca)",
+   "at": "2026-12-10 09:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12100803 dikirim ke Bos",
-   "at": "2026-12-10 08:04"
+   "last": "Paket TikTok #12100903 dikirim ke Bos",
+   "at": "2026-12-10 09:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-10 06:34"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-10 09:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -14175,6 +14234,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-10 09:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12100903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-10 09:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12100903..."
+  },
+  {
+   "at": "2026-12-10 09:04",
+   "agent": "humas",
+   "msg": "#12100903 → ig, fb"
+  },
+  {
+   "at": "2026-12-10 09:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12100903 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-10 09:03",
+   "agent": "kepala",
+   "msg": "Reels #12100903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-10 09:03",
+   "agent": "desain",
+   "msg": "Reels 46 detik siap (gaya tosca)"
+  },
+  {
+   "at": "2026-12-10 09:03",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-10 09:03",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya tosca..."
+  },
+  {
+   "at": "2026-12-10 09:03",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Jangan kerjakan soal CAT urut nomor!\""
+  },
+  {
+   "at": "2026-12-10 09:02",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: persiapan seleksi CPNS/PPPK 2026/2027 — tips "
+  },
+  {
+   "at": "2026-12-10 09:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-10 09:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-10 09:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-10 09:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-10 09:02",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels asn"
+  },
   {
    "at": "2026-12-10 08:04",
    "agent": "humas",
@@ -14399,102 +14533,16 @@
    "at": "2026-12-09 20:02",
    "agent": "naskah",
    "msg": "Menulis carousel: tips produktivitas ASN pakai tools digital gratis"
-  },
-  {
-   "at": "2026-12-09 20:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-09 20:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-09 20:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-09 20:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-09 20:02",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-09 18:32",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-09 17:07",
-   "agent": "humas",
-   "msg": "Paket TikTok #12091706 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 17:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12091706..."
-  },
-  {
-   "at": "2026-12-09 17:06",
-   "agent": "humas",
-   "msg": "#12091706 → ig, fb"
-  },
-  {
-   "at": "2026-12-09 17:06",
-   "agent": "humas",
-   "msg": "Menerbitkan #12091706 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-09 17:06",
-   "agent": "kepala",
-   "msg": "Berita #12091706 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 17:06",
-   "agent": "desain",
-   "msg": "Berita 3 slide siap"
-  },
-  {
-   "at": "2026-12-09 17:06",
-   "agent": "desain",
-   "msg": "Mendesain berita (3 foto)..."
-  },
-  {
-   "at": "2026-12-09 17:06",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-09 17:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 157,
-  "drafts": 197
+  "published": 158,
+  "drafts": 198
  },
- "updated": "2026-12-10T08:04+09:00",
+ "updated": "2026-12-10T09:04+09:00",
  "cuan_rot": 134,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "navy",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "senang",
@@ -14703,10 +14751,20 @@
    "pose": "menjelaskan__presentasi",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "tosca",
+   "cover": "berita",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Awas Kebablasan! Ini Batas Aman Pakai AI di Kantor",
   "Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!",
   "Trik Prompt AI Mempercepat Penyusunan Laporan Kedinasan",
   "Lolos Seleksi ASN: Strategi Jitu Taklukkan Soal SKD",
@@ -14745,7 +14803,8 @@
   "Komitmen Integritas ASN di Hakordia",
   "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN",
   "Contekan Prompt AI Administrasi Desa Beres Sekejap",
-  "Perkembangan Penyaluran Dana Desa dan TKD di Daerah"
+  "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
+  "Jangan kerjakan soal CAT urut nomor!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -15149,12 +15208,17 @@
     "did": "12100803",
     "status": "proses",
     "at": "2026-12-10T08:03+09:00"
+   },
+   "2": {
+    "did": "12100903",
+    "status": "proses",
+    "at": "2026-12-10T09:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-10",
-  "dibuat": "2026-12-10T08:04+09:00",
+  "dibuat": "2026-12-10T09:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -15184,9 +15248,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Jangan kerjakan soal CAT urut nomor!",
+    "id": "12100903",
+    "status": "terbit",
+    "terbit": "09:04"
    },
    {
     "slot": 3,
@@ -15196,7 +15261,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
