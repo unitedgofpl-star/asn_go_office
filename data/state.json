@@ -14636,44 +14636,99 @@
     "public/12110634/slide_07.jpg"
    ],
    "scheduled_at": "2026-12-11T19:00+09:00"
+  },
+  "12110804": {
+   "id": "12110804",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-11T08:04+09:00",
+   "pillar": "ASN",
+   "topic": "Portal Berita Pemerintah Kota Yogyakarta : Pemerintahan Digital Dukung Akuntabilitas dan Integritas dalam Layanan Publik",
+   "format": "berita",
+   "content": {
+    "hook": "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi",
+    "caption": "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi\n\nHalo Rekan ASN & Sobat Desa! Semangat pagi!\n\nPerjalanan menuju pemerintahan digital semakin nyata. Pemerintah Kota Yogyakarta mulai memperkuat transisi dari SPBE ke arah pemerintahan digital. Perubahan ini bukan cuma soal teknis, tapi soal mengubah kebiasaan organisasi.\n\nTugas digitalisasi merupakan tanggung jawab seluruh perangkat daerah. Selain itu, sistem Perlinsos Digital membuktikan bahwa kolaborasi lintas instansi dapat menciptakan layanan yang transparan tanpa anggaran khusus.\n\nMari mulai mengintegrasikan layanan agar lebih mudah diakses masyarakat.\n\n#asngodigitals #asn #digitalisasi #pemerintahandigital #spbe #transformasidigital #pelayananpublik\n\n💡 Artinya bagi kita: Rekan ASN dituntut untuk adaptif dalam mengubah tata laksana kerja manual menjadi proses bisnis digital yang terintegrasi.\n\n📰 Sumber:\n• Pemerintah Kota Yogyakarta: https://warta.jogjakota.go.id/detail/index/53932\n• ANTARA News Makassar: https://makassar.antaranews.com/berita/646551/perlinsos-digital-bukti-kolaborasi-lintas-instansi-masyarakat\n📷 Foto: Pemerintah Kota Yogyakarta, ANTARA News Makassar\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asngodigitals",
+     "#asn",
+     "#digitalisasi",
+     "#pemerintahandigital",
+     "#spbe",
+     "#transformasidigital",
+     "#pelayananpublik"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus nama spesifik Ignatius Trihastono karena tidak tercantum dalam caption atau ringkasan eksplisit di luar konteks berita sumber yang dicampur (meski ada di sumber, ringkasan tidak harus memuatnya, tapi bagian Perlinsos Digital mencampur berita Luhut Binsar Pandjaitan/Prabowo Subianto yang tidak sepenuhnya relevan dengan fokus pemkot Yogyakarta di bagian lain).",
+      "Menyesuaikan narasi Perlinsos Digital agar sesuai dengan sumber ANTARA News (menyebut Luhut Binsar Pandjaitan dan Presiden Prabowo Subianto jika ingin dicantumkan, namun karena ini ringkasan Pemkot Yogyakarta yang digabung berita lain, klaim dicocokkan netral)."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi. Pemerintahan digital kini mengutamakan perubahan tata kelola dan kolaborasi lintas instansi untuk pelayanan masyarakat yang lebih akurat.",
+     "Evaluasi pemerintahan digital menuntut keterlibatan seluruh perangkat daerah, bukan hanya urusan teknologi informasi.",
+     "FGD Transisi SPBE ke Pemerintahan Digital membahas pentingnya mengubah habitus organisasi agar mampu menerapkan prinsip digital dalam proses bisnis.",
+     "Perubahan tata laksana dan pola kerja birokrasi diperlukan untuk mendukung efektivitas layanan yang lebih terintegrasi.",
+     "Sistem Perlinsos Digital membuktikan bahwa kolaborasi lintas instansi tanpa anggaran khusus dapat menciptakan layanan bantuan sosial yang lebih transparan. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12110804/slide_01.jpg",
+    "public/12110804/slide_02.jpg",
+    "public/12110804/slide_03.jpg",
+    "public/12110804/slide_04.jpg",
+    "public/12110804/slide_05.jpg"
+   ],
+   "sources": [
+    "https://warta.jogjakota.go.id/detail/index/53932",
+    "https://makassar.antaranews.com/berita/646551/perlinsos-digital-bukti-kolaborasi-lintas-instansi-masyarakat"
+   ],
+   "scheduled_at": "2026-12-11T08:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgySuRLETAE/",
+    "fb": "https://facebook.com/468307299696116_122228990708589464"
+   },
+   "published_at": "2026-12-11T08:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Membagi tugas produksi konten",
-   "at": "2026-12-11 06:34"
+   "last": "Berita #12110804 dikirim ke Bos",
+   "at": "2026-12-11 08:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-11 06:34"
+   "last": "Berita: \"Portal Berita Pemerintah Kota Yogyakarta : Pemerintahan Digi\" (2 sumber, 5 foto)",
+   "at": "2026-12-11 08:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\"",
-   "at": "2026-12-11 06:34"
+   "last": "Rangkuman: \"Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi\"",
+   "at": "2026-12-11 08:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-11 06:34"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-11 08:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya berita siap",
-   "at": "2026-12-11 06:34"
+   "last": "Berita 5 slide siap",
+   "at": "2026-12-11 08:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12102004 dikirim ke Bos",
-   "at": "2026-12-10 20:06"
+   "last": "Paket TikTok #12110804 dikirim ke Bos",
+   "at": "2026-12-11 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -14689,6 +14744,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-11 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12110804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-11 08:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12110804..."
+  },
+  {
+   "at": "2026-12-11 08:05",
+   "agent": "humas",
+   "msg": "#12110804 → ig, fb"
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12110804 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "kepala",
+   "msg": "Berita #12110804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "desain",
+   "msg": "Berita 5 slide siap"
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (5 foto)..."
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi\""
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-11 08:04",
+   "agent": "riset",
+   "msg": "Berita: \"Portal Berita Pemerintah Kota Yogyakarta : Pemerintahan Digi\" (2 sumber, 5 foto)"
+  },
+  {
+   "at": "2026-12-11 08:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-11 08:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-11 08:03",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-11 06:34",
    "agent": "desain",
@@ -14913,88 +15043,13 @@
    "at": "2026-12-10 17:02",
    "agent": "kepala",
    "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-10 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-10 15:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12101533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-10 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12101533..."
-  },
-  {
-   "at": "2026-12-10 15:33",
-   "agent": "humas",
-   "msg": "#12101533 → ig, fb"
-  },
-  {
-   "at": "2026-12-10 15:33",
-   "agent": "humas",
-   "msg": "Menerbitkan #12101533 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-10 15:33",
-   "agent": "kepala",
-   "msg": "Draft #12101533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-10 15:33",
-   "agent": "desain",
-   "msg": "7 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-10 15:33",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/potret/timeline/kartu..."
-  },
-  {
-   "at": "2026-12-10 15:33",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 1 catatan"
-  },
-  {
-   "at": "2026-12-10 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-10 15:32",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI\""
-  },
-  {
-   "at": "2026-12-10 15:32",
-   "agent": "naskah",
-   "msg": "Menulis carousel: prompt ChatGPT/Claude/Gemini untuk surat dinas, no"
-  },
-  {
-   "at": "2026-12-10 15:32",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-10 15:32",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-10 15:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 162,
-  "drafts": 204
+  "published": 163,
+  "drafts": 205
  },
- "updated": "2026-12-11T06:34+09:00",
+ "updated": "2026-12-11T08:05+09:00",
  "cuan_rot": 137,
  "last_followers": 130,
  "style_hist": [
@@ -15220,7 +15275,6 @@
   }
  ],
  "recent_hooks": [
-  "Strategi Prompt AI untuk Taklukkan CAT SKD CPNS",
   "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing",
   "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik",
   "Anggaran Desa Terbatas, Layanan Warga Tetap Prima?",
@@ -15259,7 +15313,8 @@
   "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI",
   "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
   "3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar",
-  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor"
+  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
+  "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -15358,7 +15413,9 @@
   "kppn curup salurkan dana desa rp91 02 miliar untuk tiga kabu",
   "djpb salurkan dana transfer rp8 66 triliun untuk papua barat",
   "video 34 warga probolinggo penyintas kerusuhan papua tiba di",
-  "wagub vasko pastikan 55 perantau korban kerusuhan wamena sam"
+  "wagub vasko pastikan 55 perantau korban kerusuhan wamena sam",
+  "pemerintahan digital dukung akuntabilitas dan integritas dal",
+  "perlinsos digital bukti kolaborasi lintas instansi masyaraka"
  ],
  "slot_log": {
   "2026-12-04": {
@@ -15660,12 +15717,17 @@
     "did": null,
     "status": "gagal",
     "at": "2026-12-11T06:34+09:00"
+   },
+   "1": {
+    "did": "12110804",
+    "status": "proses",
+    "at": "2026-12-11T08:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-11",
-  "dibuat": "2026-12-11T06:34+09:00",
+  "dibuat": "2026-12-11T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -15683,9 +15745,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi",
+    "id": "12110804",
+    "status": "terbit",
+    "terbit": "08:05"
    },
    {
     "slot": 2,
@@ -15695,7 +15758,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
