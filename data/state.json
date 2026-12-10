@@ -14372,44 +14372,89 @@
    },
    "published_at": "2026-12-10T15:33+09:00",
    "errors": []
+  },
+  "12101703": {
+   "id": "12101703",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-10T17:03+09:00",
+   "pillar": "ASN",
+   "topic": "Wagub Vasko pastikan 55 perantau korban kerusuhan Wamena sampai di kampung halaman",
+   "format": "berita",
+   "content": {
+    "hook": "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
+    "caption": "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua\n\nHalo Rekan ASN & Sobat Desa! Pemerintah Provinsi Sumatera Barat telah memfasilitasi pemulangan 55 perantau Minang yang terdampak konflik di Papua hingga tiba di kampung halaman. Kedatangan gelombang kedua ini melengkapi total 126 perantau yang sudah berhasil dipulangkan dari Papua. Pemerintah daerah juga menyiapkan transportasi lanjutan untuk mengantar warga langsung ke daerah asal masing-masing, serta berkomitmen membantu pengurusan administrasi kependudukan dan akses pendidikan bagi anak-anak mereka. Koordinasi lintas instansi turut dilakukan untuk menjamin kelancaran seluruh proses pemulangan ini. Bagaimana langkah koordinasi pelayanan warga di wilayah Rekan ASN bertugas saat menghadapi situasi darurat? Yuk, bagikan pengalamannya di kolom komentar!\n\n💡 Artinya bagi kita: Peristiwa ini menunjukkan pentingnya kehadiran pemerintah daerah dalam melindungi serta melayani warga yang menghadapi situasi darurat.\n\n📰 Sumber:\n• ANTARA News: https://sumbar.antaranews.com/berita/794679/wagub-vasko-pastikan-55-perantau-korban-kerusuhan-wamena-sampai-di-kampung-halaman\n📷 Foto: ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#pemprovsumbar",
+     "#infopemerintahan",
+     "#pelayanandasar",
+     "#asnberakhlak"
+    ],
+    "_qc": {
+     "issues": [
+      "Ada sedikit penyesuaian pada kalimat dampak dan caption agar lebih selaras dengan fakta sumber tanpa menyalin utuh."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua. Sebanyak 55 perantau Minang korban kerusuhan Wamena tiba kembali di kampung halaman.",
+     "Poin pentingnya. Pemprov Sumatera Barat memfasilitasi pemulangan 55 perantau Minang korban konflik Papua pada kedatangan gelombang kedua.. Total perantau yang sudah dipulangkan mencapai 126 orang dari keseluruhan rencana 188 orang.. Pemerintah daerah menyiapkan transportasi lanjutan dan bus khusus menuju daerah asal para perantau.. Pemprov Sumbar memfasilitasi pengurusan administrasi kependudukan dan akses pendidikan bagi perantau yang menetap.. Peristiwa ini menunjukkan pentingnya kehadiran pemerintah daerah dalam melindungi serta melayani warga yang menghadapi situasi darurat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12101703/slide_01.jpg",
+    "public/12101703/slide_02.jpg"
+   ],
+   "sources": [
+    "https://sumbar.antaranews.com/berita/794679/wagub-vasko-pastikan-55-perantau-korban-kerusuhan-wamena-sampai-di-kampung-halaman"
+   ],
+   "scheduled_at": "2026-12-10T17:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgwroioFOMX/",
+    "fb": "https://facebook.com/468307299696116_122228899388589464"
+   },
+   "published_at": "2026-12-10T17:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12101533 dikirim ke Bos",
-   "at": "2026-12-10 15:33"
+   "last": "Berita #12101703 dikirim ke Bos",
+   "at": "2026-12-10 17:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-10 15:32"
+   "last": "Berita: \"Wagub Vasko pastikan 55 perantau korban kerusuhan Wamena sam\" (1 sumber, 1 foto)",
+   "at": "2026-12-10 17:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI\"",
-   "at": "2026-12-10 15:32"
+   "last": "Rangkuman: \"Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua\"",
+   "at": "2026-12-10 17:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 1 catatan",
-   "at": "2026-12-10 15:33"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-10 17:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya berita siap",
-   "at": "2026-12-10 15:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-10 17:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12101533 dikirim ke Bos",
-   "at": "2026-12-10 15:35"
+   "last": "Paket TikTok #12101703 dikirim ke Bos",
+   "at": "2026-12-10 17:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -14425,6 +14470,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-10 17:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12101703 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-10 17:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12101703..."
+  },
+  {
+   "at": "2026-12-10 17:04",
+   "agent": "humas",
+   "msg": "#12101703 → ig, fb"
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12101703 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "kepala",
+   "msg": "Berita #12101703 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua\""
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-10 17:03",
+   "agent": "riset",
+   "msg": "Berita: \"Wagub Vasko pastikan 55 perantau korban kerusuhan Wamena sam\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-10 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-10 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-10 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-10 15:35",
    "agent": "humas",
@@ -14649,88 +14769,13 @@
    "at": "2026-12-10 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-10 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-10 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-10 08:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12100803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-10 08:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12100803..."
-  },
-  {
-   "at": "2026-12-10 08:04",
-   "agent": "humas",
-   "msg": "#12100803 → ig, fb"
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12100803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "kepala",
-   "msg": "Berita #12100803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Perkembangan Penyaluran Dana Desa dan TKD di Daerah\""
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-10 08:03",
-   "agent": "riset",
-   "msg": "Berita: \"KPPN Curup salurkan dana desa Rp91,02 miliar untuk tiga kabu\" (2 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-10 08:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 160,
-  "drafts": 200
+  "published": 161,
+  "drafts": 201
  },
- "updated": "2026-12-10T15:35+09:00",
+ "updated": "2026-12-10T17:05+09:00",
  "cuan_rot": 135,
  "last_followers": 130,
  "style_hist": [
@@ -14956,7 +15001,6 @@
   }
  ],
  "recent_hooks": [
-  "Lolos Seleksi ASN: Strategi Jitu Taklukkan Soal SKD",
   "Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas",
   "Bikin paparan kantor cuma dua menit?",
   "Strategi Prompt AI untuk Taklukkan CAT SKD CPNS",
@@ -14995,7 +15039,8 @@
   "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
   "Jangan kerjakan soal CAT urut nomor!",
   "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
-  "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI"
+  "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI",
+  "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -15092,7 +15137,9 @@
   "kakanwil kemenag aceh ajak asn perkuat integritas dan tolak ",
   "sekda misni ajak asn perkuat integritas dalam momentum hakor",
   "kppn curup salurkan dana desa rp91 02 miliar untuk tiga kabu",
-  "djpb salurkan dana transfer rp8 66 triliun untuk papua barat"
+  "djpb salurkan dana transfer rp8 66 triliun untuk papua barat",
+  "video 34 warga probolinggo penyintas kerusuhan papua tiba di",
+  "wagub vasko pastikan 55 perantau korban kerusuhan wamena sam"
  ],
  "slot_log": {
   "2026-12-03": {
@@ -15414,12 +15461,17 @@
     "did": "12101533",
     "status": "proses",
     "at": "2026-12-10T15:33+09:00"
+   },
+   "5": {
+    "did": "12101703",
+    "status": "proses",
+    "at": "2026-12-10T17:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-10",
-  "dibuat": "2026-12-10T15:35+09:00",
+  "dibuat": "2026-12-10T17:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -15482,9 +15534,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
+    "id": "12101703",
+    "status": "terbit",
+    "terbit": "17:04"
    },
    {
     "slot": 6,
@@ -15494,7 +15547,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
