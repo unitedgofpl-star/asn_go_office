@@ -14500,38 +14500,174 @@
    },
    "published_at": "2026-12-10T20:05+09:00",
    "errors": []
+  },
+  "F12110634": {
+   "id": "F12110634",
+   "type": "flow",
+   "status": "menunggu_video",
+   "created": "2026-12-11T06:34+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Office",
+   "format": "flow_edukasi",
+   "product": "naskah",
+   "promo": false,
+   "slot_jam": "18:30",
+   "content": {
+    "hook": "Bikin SKP Digital Tanpa Ribet",
+    "caption": "Halo Rekan ASN & Sobat Desa! Siapa nih yang sering gemas sendiri kalau pas buka MyASN atau e-Kinerja malah loading lama? Padahal tenggat waktu pengumpulan bukti dukung makin dekat.\n\nSebenarnya ada trik kecil buat ngakalin server padat. Coba biasakan input data di luar jam sibuk kantor, misalnya pagi banget sebelum jam absensi atau pas jam istirahat sore. Pastikan juga cache browser sudah dibersihkan ya.\n\nYuk, bagikan trik ini ke rekan sekantor biar tidak ada lagi drama lembur gara-gara sistem eror. Jangan lupa klik tombol simpan dan follow @asn_go_digitals untuk tips digitalisasi kerja lainnya!",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#EKinerja",
+     "#MyASN",
+     "#PNS",
+     "#PPPK",
+     "#AparaturNegara",
+     "#TipsASN"
+    ],
+    "konsep": "Cicilia membagikan trik praktis menyelesaikan input e-Kinerja ASN langsung dari meja kerja tanpa drama error sistem.",
+    "lokasi": "Ruang kerja terbuka kantor dinas perumahan rakyat dengan meja sekat rendah",
+    "klip": [
+     {
+      "adegan": "Medium shot of Cicilia sitting at her office desk, looking stressed at her laptop screen before smiling and turning the screen slightly toward the camera. Camera slowly pushes in.",
+      "dialog": "Halo Rekan ASN dan Sobat Desa! Pusing [kejar target] e-Kinerja yang muter-muter terus? Tenang.",
+      "teks": "Pusing Kejar Target SKP?",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. Medium shot of Cicilia sitting at her office desk, looking stressed at her laptop screen before smiling and turning the screen slightly toward the camera. Camera slowly pushes in. She says in Indonesian: \"Halo Rekan ASN dan Sobat Desa! Pusing kejar target e-Kinerja yang muter-muter terus? Tenang.\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     },
+     {
+      "adegan": "Close up of Cicilia typing smoothly on her laptop keyboard, then looking up with a friendly, assuring expression while nodding. Camera static.",
+      "dialog": "Gunakan [shortcut browser] dan login pas jam sepi agar input SKP langsung [lancar jaya]!",
+      "teks": "Trik Input SKP Lancar",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. Close up of Cicilia typing smoothly on her laptop keyboard, then looking up with a friendly, assuring expression while nodding. Camera static. She says in Indonesian: \"Gunakan shortcut browser dan login pas jam sepi agar input SKP langsung lancar jaya!\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [],
+   "klip_masuk": []
+  },
+  "12110634": {
+   "id": "12110634",
+   "status": "draft",
+   "created": "2026-12-11T06:34+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "keamanan data & tanda tangan elektronik (TTE/BSrE)",
+   "format": "carousel_listicle",
+   "product": "cpns",
+   "content": {
+    "hook": "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
+    "subtitle": "Awas dokumen palsu dan kebocoran data instansi!",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "Pakai TTE Asal-Asalan",
+      "sub": "Tanda tangan tempel sangat mudah dipalsukan.",
+      "icon": "⚠️"
+     },
+     {
+      "title": "Lupa Verifikasi Dokumen",
+      "sub": "Sertifikat elektronik tidak dicek keasliannya.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Bagi Kata Sandi Akun",
+      "sub": "Memberikan akun TTE resmi ke rekan kerja.",
+      "icon": "🔑"
+     },
+     {
+      "title": "Abaikan Regulasi Sandi",
+      "sub": "Tidak mengikuti aturan pengamanan dokumen.",
+      "icon": "📄"
+     }
+    ],
+    "details": [
+     {
+      "title": "Pakai TTE Asal-Asalan",
+      "body": "Banyak yang menyalin gambar tanda tangan lalu ditempel ke PDF. Ini sangat berbahaya karena mudah diedit. Gunakan TTE resmi tersertifikasi yang dilengkapi enkripsi untuk menjamin keaslian dokumen kedinasan.",
+      "icon": "⚠️"
+     },
+     {
+      "title": "Lupa Verifikasi Dokumen",
+      "body": "Menerima surat penting tapi langsung diarsipkan tanpa dicek? Pastikan selalu memindai QR code TTE atau unggah file ke portal verifikasi resmi untuk memastikan tanda tangan tersebut valid.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Bagi Kata Sandi Akun",
+      "body": "Kata sandi akun TTE bersifat rahasia mutlak milik pribadi. Jangan pernah meminjamkan akun atau passphrase Anda ke staf lain untuk menghindari penyalahgunaan wewenang.",
+      "icon": "🔑"
+     },
+     {
+      "title": "Abaikan Regulasi Sandi",
+      "body": "Selalu perbarui wawasan terkait pedoman tata naskah dinas dan keamanan informasi. Mengabaikan standar pengamanan siber berisiko pada kebocoran data rahasia instansi tempat bertugas.",
+      "icon": "📄"
+     }
+    ],
+    "note": "Cek pedoman teknis terbaru di instansi Anda",
+    "cta": "Bagikan info penting ini ke grup WhatsApp kantor!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Urusan persuratan kini makin praktis berkat Tanda Tangan Elektronik (TTE). Namun, masih banyak yang keliru dalam penggunaannya, mulai dari menempel gambar tanda tangan biasa hingga membagikan kata sandi akun.\n\nPadahal, keamanan data adalah hal utama bagi pelayan publik. Yuk, simak kesalahan fatal TTE yang harus dihindari agar dokumen kantor tetap aman dan legal!\n\nSimpan postingan ini dan bagikan ke rekan kerja atau perangkat desa lainnya. Apa tantangan tersulit Anda saat migrasi ke TTE?\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#ASN",
+     "#TTE",
+     "#BSrE",
+     "#KeamananData",
+     "#DigitalisasiASN",
+     "#PemerintahanDesa",
+     "#InovasiASN",
+     "#AdministrasiPerkantoran"
+    ],
+    "_qc": {
+     "issues": [
+      "Memuat rincian pasal atau nomor spesifik terkait regulasi persandian yang perlu dibuat umum.",
+      "Ada sedikit perbaikan tanda baca dan EYD agar sesuai kaidah bahasa Indonesia yang baik dan benar.",
+      "Memastikan jumlah kata per slide di bawah 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12110634/slide_01.jpg",
+    "public/12110634/slide_02.jpg",
+    "public/12110634/slide_03.jpg",
+    "public/12110634/slide_04.jpg",
+    "public/12110634/slide_05.jpg",
+    "public/12110634/slide_06.jpg",
+    "public/12110634/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-11T19:00+09:00"
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12102004 dikirim ke Bos",
-   "at": "2026-12-10 20:04"
+   "last": "Membagi tugas produksi konten",
+   "at": "2026-12-11 06:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-10 20:04"
+   "at": "2026-12-11 06:34"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar\"",
-   "at": "2026-12-10 20:04"
+   "last": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\"",
+   "at": "2026-12-11 06:34"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-10 20:04"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-11 06:34"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-12-10 20:04"
+   "last": "7 slide gaya berita siap",
+   "at": "2026-12-11 06:34"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
@@ -14542,8 +14678,8 @@
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-10 20:03"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-11 06:34"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -14553,6 +14689,76 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "desain",
+   "msg": "7 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/berita/kartu/chat..."
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\""
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "naskah",
+   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "kepala",
+   "msg": "Jadwal 06:30 WIT: carousel asn"
+  },
+  {
+   "at": "2026-12-11 06:34",
+   "agent": "naskah",
+   "msg": "Brief video Flow #F12110634 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-11 06:32",
+   "agent": "naskah",
+   "msg": "Menulis brief video Flow: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-"
+  },
+  {
+   "at": "2026-12-11 06:32",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
   {
    "at": "2026-12-10 20:06",
    "agent": "humas",
@@ -14782,97 +14988,16 @@
    "at": "2026-12-10 15:32",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-10 15:32",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-10 15:32",
-   "agent": "kepala",
-   "msg": "Jadwal 15:30 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-10 12:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12101202 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-10 12:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12101202..."
-  },
-  {
-   "at": "2026-12-10 12:03",
-   "agent": "humas",
-   "msg": "#12101202 → fb"
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12101202 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "kepala",
-   "msg": "Draft #12101202 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "desain",
-   "msg": "7 slide gaya kertas siap"
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "desain",
-   "msg": "Mendesain gaya kertas/kiri/grid/chat..."
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Cara Bebas Pusing Susun RPJMDes hingga APBDes\""
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
-  },
-  {
-   "at": "2026-12-10 12:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
   "published": 162,
-  "drafts": 202
+  "drafts": 204
  },
- "updated": "2026-12-10T20:06+09:00",
- "cuan_rot": 135,
+ "updated": "2026-12-11T06:34+09:00",
+ "cuan_rot": 137,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "kertas",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "chat",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -15081,10 +15206,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "berita",
+   "cover": "berita",
+   "list": "kartu",
+   "detail": "chat",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Bikin paparan kantor cuma dua menit?",
   "Strategi Prompt AI untuk Taklukkan CAT SKD CPNS",
   "Bongkar Mitos Digitalisasi Desa yang Sering Bikin Pusing",
   "Tujuh Kepala Desa PAW di Lampung Selatan Resmi Dilantik",
@@ -15123,7 +15258,8 @@
   "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
   "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI",
   "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
-  "3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar"
+  "3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar",
+  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -15225,48 +15361,6 @@
   "wagub vasko pastikan 55 perantau korban kerusuhan wamena sam"
  ],
  "slot_log": {
-  "2026-12-03": {
-   "0": {
-    "did": "12030631",
-    "status": "proses",
-    "at": "2026-12-03T06:31+09:00"
-   },
-   "1": {
-    "did": "12030801",
-    "status": "proses",
-    "at": "2026-12-03T08:01+09:00"
-   },
-   "2": {
-    "did": "12030901",
-    "status": "proses",
-    "at": "2026-12-03T09:02+09:00"
-   },
-   "3": {
-    "did": "12031201",
-    "status": "proses",
-    "at": "2026-12-03T12:01+09:00"
-   },
-   "4": {
-    "did": "12031535",
-    "status": "proses",
-    "at": "2026-12-03T15:36+09:00"
-   },
-   "5": {
-    "did": "12031702",
-    "status": "proses",
-    "at": "2026-12-03T17:02+09:00"
-   },
-   "6": {
-    "did": "F12030631",
-    "status": "proses",
-    "at": "2026-12-03T18:31+09:00"
-   },
-   "7": {
-    "did": "12032003",
-    "status": "proses",
-    "at": "2026-12-03T20:03+09:00"
-   }
-  },
   "2026-12-04": {
    "0": {
     "did": "12040632",
@@ -15560,112 +15654,28 @@
     "status": "proses",
     "at": "2026-12-10T20:04+09:00"
    }
+  },
+  "2026-12-11": {
+   "0": {
+    "did": null,
+    "status": "gagal",
+    "at": "2026-12-11T06:34+09:00"
+   }
   }
  },
  "jadwal": {
-  "tanggal": "2026-12-10",
-  "dibuat": "2026-12-10T20:06+09:00",
+  "tanggal": "2026-12-11",
+  "dibuat": "2026-12-11T06:34+09:00",
   "hari_ini": [
    {
     "slot": 0,
     "jam": "06:30",
     "tipe": "carousel",
-    "jenis": "Carousel Contekan Prompt",
-    "pilar": "Pemerintahan Desa",
-    "judul": "Contekan Prompt AI Administrasi Desa Beres Sekejap",
-    "id": "12100635",
-    "status": "terbit",
-    "terbit": "06:36"
-   },
-   {
-    "slot": 1,
-    "jam": "08:00",
-    "tipe": "berita",
-    "jenis": "Berita Terkini",
-    "pilar": "Berita pilihan",
-    "judul": "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
-    "id": "12100803",
-    "status": "terbit",
-    "terbit": "08:04"
-   },
-   {
-    "slot": 2,
-    "jam": "09:00",
-    "tipe": "reels",
-    "jenis": "Video Edukasi",
-    "pilar": "Digitalisasi ASN",
-    "judul": "Jangan kerjakan soal CAT urut nomor!",
-    "id": "12100903",
-    "status": "terbit",
-    "terbit": "09:04"
-   },
-   {
-    "slot": 3,
-    "jam": "12:00",
-    "tipe": "carousel",
-    "jenis": "Carousel Listicle",
-    "pilar": "Pemerintahan Desa",
-    "judul": "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
-    "id": "12101202",
-    "status": "terbit",
-    "terbit": "12:03"
-   },
-   {
-    "slot": 4,
-    "jam": "15:30",
-    "tipe": "carousel",
-    "jenis": "Carousel Tutorial",
-    "pilar": "AI untuk Kerja Kantor",
-    "judul": "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI",
-    "id": "12101533",
-    "status": "terbit",
-    "terbit": "15:33"
-   },
-   {
-    "slot": 5,
-    "jam": "17:00",
-    "tipe": "berita",
-    "jenis": "Berita Terkini",
-    "pilar": "Berita pilihan",
-    "judul": "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
-    "id": "12101703",
-    "status": "terbit",
-    "terbit": "17:04"
-   },
-   {
-    "slot": 6,
-    "jam": "18:30",
-    "tipe": "reels",
-    "jenis": "Video Flow",
-    "pilar": "Pemerintahan Desa",
-    "judul": "Solusi Naskah Dinas Seragam Satu Kantor",
-    "id": "F12100634",
-    "status": "menunggu"
-   },
-   {
-    "slot": 7,
-    "jam": "20:00",
-    "tipe": "carousel",
-    "jenis": "Carousel Listicle",
-    "pilar": "AI untuk Kerja Kantor",
-    "judul": "3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar",
-    "id": "12102004",
-    "status": "terbit",
-    "terbit": "20:05"
-   }
-  ],
-  "manual": [],
-  "besok_tanggal": "2026-12-11",
-  "besok": [
-   {
-    "slot": 0,
-    "jam": "06:30",
-    "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "gagal"
    },
    {
     "slot": 1,
@@ -15675,7 +15685,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 2,
@@ -15738,11 +15748,110 @@
     "status": "akan"
    }
   ],
+  "manual": [
+   {
+    "jam": "06:34",
+    "id": "F12110634",
+    "jenis": "Carousel",
+    "judul": "Bikin SKP Digital Tanpa Ribet",
+    "status": "proses"
+   },
+   {
+    "jam": "19:00",
+    "id": "12110634",
+    "jenis": "Carousel",
+    "judul": "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
+    "status": "menunggu"
+   }
+  ],
+  "besok_tanggal": "2026-12-12",
+  "besok": [
+   {
+    "slot": 0,
+    "jam": "06:30",
+    "tipe": "carousel",
+    "jenis": "Carousel Tutorial",
+    "pilar": "AI untuk Kerja Kantor",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 1,
+    "jam": "08:00",
+    "tipe": "berita",
+    "jenis": "Berita Terkini",
+    "pilar": "Berita pilihan",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 2,
+    "jam": "09:00",
+    "tipe": "reels",
+    "jenis": "Video Edukasi",
+    "pilar": "Pemerintahan Desa",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 3,
+    "jam": "12:00",
+    "tipe": "carousel",
+    "jenis": "Carousel Tutorial",
+    "pilar": "AI untuk Kerja Kantor",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 4,
+    "jam": "15:30",
+    "tipe": "carousel",
+    "jenis": "Carousel Listicle",
+    "pilar": "Digitalisasi ASN",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 5,
+    "jam": "17:00",
+    "tipe": "berita",
+    "jenis": "Berita Terkini",
+    "pilar": "Berita pilihan",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 6,
+    "jam": "18:30",
+    "tipe": "reels",
+    "jenis": "Video Flow",
+    "pilar": "AI untuk Kerja Kantor",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 7,
+    "jam": "20:00",
+    "tipe": "carousel",
+    "jenis": "Carousel Tutorial",
+    "pilar": "Digitalisasi ASN",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   }
+  ],
   "otomatis": true
  },
  "harga": {
   "sync": {
-   "at": "2026-12-10T06:32+09:00",
+   "at": "2026-12-11T06:32+09:00",
    "hasil": "halaman terbuka tapi harga tidak terbaca"
   }
  },
@@ -15763,7 +15872,8 @@
   "Ruang pelayanan administrasi kependuduka",
   "Pantry kantor dinas saat jam istirahat",
   "Ruang rapat terbuka kantor dinas dengan ",
-  "Kantin kantor pemda saat sarapan pagi"
+  "Kantin kantor pemda saat sarapan pagi",
+  "Ruang kerja terbuka kantor dinas perumah"
  ],
  "menu_v": 3
 }
