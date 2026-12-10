@@ -14181,50 +14181,149 @@
    },
    "published_at": "2026-12-10T09:04+09:00",
    "errors": []
+  },
+  "12101202": {
+   "id": "12101202",
+   "status": "published",
+   "created": "2026-12-10T12:02+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "carousel_listicle",
+   "product": "naskah",
+   "content": {
+    "hook": "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
+    "subtitle": "Wujudkan perencanaan desa yang cepat dan akurat!",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Gunakan Template Terpadu",
+      "sub": "Sinkronkan data RPJMDes, RKPDes, dan APBDes secara otomatis.",
+      "icon": "📊"
+     },
+     {
+      "title": "Optimalkan Siskeudes",
+      "sub": "Input data keuangan desa secara berkala tanpa panik.",
+      "icon": "💻"
+     },
+     {
+      "title": "Bedah Program Lewat Musdes",
+      "sub": "Validasi usulan warga agar tepat sasaran anggaran.",
+      "icon": "👥"
+     },
+     {
+      "title": "Arsipkan Dokumen Digital",
+      "sub": "Cari file perencanaan lama dengan cepat dan mudah.",
+      "icon": "📁"
+     }
+    ],
+    "details": [
+     {
+      "title": "Gunakan Template Terpadu",
+      "body": "Gunakan dokumen master terpadu yang rumus perhitungannya sudah saling terhubung dari RPJMDes, RKPDes, hingga APBDes. Hal ini membantu perangkat desa menghindari kesalahan hitung manual saat pagu anggaran berubah.",
+      "icon": "📊"
+     },
+     {
+      "title": "Optimalkan Siskeudes",
+      "sub": "Input data keuangan desa secara berkala tanpa panik.",
+      "body": "Lakukan cicil input data keuangan desa setiap minggu, bukan menumpuknya menjelang batas akhir. Langkah ini membantu operator desa terhindar dari kendala sistem akibat lonjakan akses data.",
+      "icon": "💻"
+     },
+     {
+      "title": "Bedah Program Lewat Musdes",
+      "sub": "Validasi usulan warga agar tepat sasaran anggaran.",
+      "icon": "👥",
+      "body": "Musyawarah Desa harus berjalan optimal dengan menggunakan matriks prioritas. Pastikan program prioritas seperti penanganan stunting dan ketahanan pangan masuk ke dalam RKPDes secara transparan."
+     },
+     {
+      "title": "Arsipkan Dokumen Digital",
+      "sub": "Cari file perencanaan lama dengan cepat dan mudah.",
+      "icon": "📁",
+      "body": "Simpan dokumen perencanaan dan APBDes dalam format digital di penyimpanan awan instansi. Hal ini memudahkan pencarian data saat dibutuhkan untuk keperluan evaluasi dan monitoring."
+     }
+    ],
+    "note": "Selalu sesuaikan tahapan perencanaan dengan Permendagri dan regulasi daerah terbaru.",
+    "cta": "Bagikan trik ini kepada rekan kerja dan operator desa lainnya!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Urusan perencanaan desa mulai dari RPJMDes, RKPDes, hingga APBDes melalui Siskeudes memang membutuhkan ketelitian tinggi agar selesai tepat waktu.\n\nMari terapkan langkah praktis ini di kantor atau desa masing-masing agar administrasi pemerintahan semakin tertib, transparan, dan akuntabel.\n\nSimpan postingan ini sebagai panduan kerja dan bagikan kepada rekan sesama perangkat desa. Apa tantangan tersulit dalam menyusun APBDes tahun ini? Tulis di kolom komentar!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asngodigital",
+     "#pemerintahandesa",
+     "#siskeudes",
+     "#apbdes",
+     "#perencanaanpembangunan",
+     "#perangkatdesa",
+     "#asnberakhlak",
+     "#digitalisasidesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki typo dan singkatan non-baku agar sesuai kaidah EYD.",
+      "Menyesuaikan gaya bahasa agar lebih profesional sesuai standar komunikasi ASN.",
+      "Memastikan panjang teks pada setiap slide tetap ringkas dan di bawah batas maksimal 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12101202/slide_01.jpg",
+    "public/12101202/slide_02.jpg",
+    "public/12101202/slide_03.jpg",
+    "public/12101202/slide_04.jpg",
+    "public/12101202/slide_05.jpg",
+    "public/12101202/slide_06.jpg",
+    "public/12101202/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-10T19:00+09:00",
+   "published": {
+    "fb": "https://facebook.com/468307299696116_122228871020589464"
+   },
+   "published_at": "2026-12-10T12:03+09:00",
+   "errors": [
+    "IG: Meta API: Media ID is not available"
+   ]
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12100903 dikirim ke Bos",
-   "at": "2026-12-10 09:03"
+   "last": "Draft #12101202 dikirim ke Bos",
+   "at": "2026-12-10 12:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-10 09:02"
+   "at": "2026-12-10 12:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Jangan kerjakan soal CAT urut nomor!\"",
-   "at": "2026-12-10 09:03"
+   "last": "Draft selesai: \"4 Cara Bebas Pusing Susun RPJMDes hingga APBDes\"",
+   "at": "2026-12-10 12:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-10 08:03"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-10 12:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 46 detik siap (gaya tosca)",
-   "at": "2026-12-10 09:03"
+   "last": "7 slide gaya kertas siap",
+   "at": "2026-12-10 12:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12100903 dikirim ke Bos",
-   "at": "2026-12-10 09:04"
+   "last": "Paket TikTok #12101202 dikirim ke Bos",
+   "at": "2026-12-10 12:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-10 09:02"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-10 12:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -14234,6 +14333,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-10 12:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12101202 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-10 12:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12101202..."
+  },
+  {
+   "at": "2026-12-10 12:03",
+   "agent": "humas",
+   "msg": "#12101202 → fb"
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12101202 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "kepala",
+   "msg": "Draft #12101202 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "desain",
+   "msg": "7 slide gaya kertas siap"
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "desain",
+   "msg": "Mendesain gaya kertas/kiri/grid/chat..."
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Cara Bebas Pusing Susun RPJMDes hingga APBDes\""
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-10 12:02",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-10 09:04",
    "agent": "humas",
@@ -14453,107 +14632,16 @@
    "at": "2026-12-10 06:34",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-10 06:34",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-10 06:34",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-10 06:34",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12100634 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-10 06:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
-  },
-  {
-   "at": "2026-12-10 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-09 20:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12092003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 20:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12092003..."
-  },
-  {
-   "at": "2026-12-09 20:04",
-   "agent": "humas",
-   "msg": "#12092003 → ig, fb"
-  },
-  {
-   "at": "2026-12-09 20:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12092003 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-09 20:03",
-   "agent": "kepala",
-   "msg": "Draft #12092003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-09 20:03",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-09 20:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/berita/kartu/angka..."
-  },
-  {
-   "at": "2026-12-09 20:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-09 20:02",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-09 20:02",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN\""
-  },
-  {
-   "at": "2026-12-09 20:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tips produktivitas ASN pakai tools digital gratis"
   }
  ],
  "stats": {
-  "published": 158,
-  "drafts": 198
+  "published": 159,
+  "drafts": 199
  },
- "updated": "2026-12-10T09:04+09:00",
- "cuan_rot": 134,
+ "updated": "2026-12-10T12:04+09:00",
+ "cuan_rot": 135,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "senang",
-   "theme": "berita",
-   "cover": "angka",
-   "list": "timeline",
-   "detail": "angka",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -14762,10 +14850,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "kertas",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Awas Website Pemerintah Tumbang, Amankan Data Kantor Sekarang!",
   "Trik Prompt AI Mempercepat Penyusunan Laporan Kedinasan",
   "Lolos Seleksi ASN: Strategi Jitu Taklukkan Soal SKD",
   "Strategi Efektif Kelola Dana Desa Saat Anggaran Terbatas",
@@ -14804,7 +14902,8 @@
   "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN",
   "Contekan Prompt AI Administrasi Desa Beres Sekejap",
   "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
-  "Jangan kerjakan soal CAT urut nomor!"
+  "Jangan kerjakan soal CAT urut nomor!",
+  "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -15213,12 +15312,17 @@
     "did": "12100903",
     "status": "proses",
     "at": "2026-12-10T09:03+09:00"
+   },
+   "3": {
+    "did": "12101202",
+    "status": "proses",
+    "at": "2026-12-10T12:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-10",
-  "dibuat": "2026-12-10T09:04+09:00",
+  "dibuat": "2026-12-10T12:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -15259,9 +15363,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
+    "id": "12101202",
+    "status": "terbit",
+    "terbit": "12:03"
    },
    {
     "slot": 4,
@@ -15271,7 +15376,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
