@@ -15184,44 +15184,99 @@
    },
    "published_at": "2026-12-12T06:36+09:00",
    "errors": []
+  },
+  "12120803": {
+   "id": "12120803",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-12T08:03+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Google resmi jadi partner teknologi pencarian dan AI Timnas Indonesia",
+   "format": "berita",
+   "content": {
+    "hook": "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia",
+    "caption": "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia\n\nGoogle resmi mengumumkan kemitraan strategis selama tiga tahun dengan PT Garuda Sepak Bola Indonesia untuk menjadi partner resmi teknologi pencarian dan kecerdasan buatan Timnas Indonesia. Kerja sama ini berfokus pada penguatan kapabilitas digital federasi, memperluas pemanfaatan AI, serta menghadirkan pengalaman baru bagi para penggemar sepak bola. Pada tahun pertama, program ini diisi dengan lokakarya bagi departemen terkait untuk membantu tugas administrasi, perencanaan logistik, hingga pengelolaan dokumen menggunakan perangkat kolaborasi digital.\n\n💡 Artinya bagi kita: Pemanfaatan kecerdasan buatan dalam organisasi menunjukkan dukungan teknologi untuk pengembangan federasi sepak bola secara efektif.\n\n📰 Sumber:\n• ANTARA News Sulteng: https://sulteng.antaranews.com/berita/404363/google-resmi-jadi-partner-teknologi-pencarian-dan-ai-timnas-indonesia\n• ANTARA News Megapolitan: https://megapolitan.antaranews.com/berita/569031/google-resmi-jadi-mitra-teknologi-ai-dan-pencarian-timnas-indonesia\n📷 Foto: ANTARA News Sulteng, ANTARA News Megapolitan\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#TimnasIndonesia",
+     "#PSSI",
+     "#Google",
+     "#KecerdasanBuatan",
+     "#InovasiDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus detail spesifik pada slide foto tentang Gemini dan Google Search untuk skenario pertandingan karena tidak ada di teks sumber.",
+      "Menyesuaikan caption yang membawa konteks ASN/Sega Desa karena tidak sesuai dengan fokus berita asli."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia. Google menjalin kemitraan strategis tiga tahun dengan PT Garuda Sepak Bola Indonesia untuk mendukung kapabilitas digital Timnas.",
+     "Kolaborasi ini diumumkan di Jakarta dengan fokus memperkuat kapabilitas digital federasi.",
+     "Teknologi AI dari Google diterapkan untuk membantu tugas administrasi dan pengelolaan logistik.",
+     "Pada tahun pertama, Google dan PSSI memulai lokakarya pengenalan perangkat kolaborasi digital dan dasar AI.",
+     "Tahun kedua dan ketiga kerja sama mencakup perluasan pelatihan dan optimalisasi.",
+     "Penggemar sepak bola mendapatkan pengalaman baru untuk mengikuti perjalanan Timnas. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12120803/slide_01.jpg",
+    "public/12120803/slide_02.jpg",
+    "public/12120803/slide_03.jpg",
+    "public/12120803/slide_04.jpg",
+    "public/12120803/slide_05.jpg",
+    "public/12120803/slide_06.jpg"
+   ],
+   "sources": [
+    "https://sulteng.antaranews.com/berita/404363/google-resmi-jadi-partner-teknologi-pencarian-dan-ai-timnas-indonesia",
+    "https://megapolitan.antaranews.com/berita/569031/google-resmi-jadi-mitra-teknologi-ai-dan-pencarian-timnas-indonesia"
+   ],
+   "scheduled_at": "2026-12-12T08:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg03c2mDGXO/",
+    "fb": "https://facebook.com/468307299696116_122229146906589464"
+   },
+   "published_at": "2026-12-12T08:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12120635 dikirim ke Bos",
-   "at": "2026-12-12 06:35"
+   "last": "Berita #12120803 dikirim ke Bos",
+   "at": "2026-12-12 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-12 06:34"
+   "last": "Berita: \"Google resmi jadi partner teknologi pencarian dan AI Timnas \" (2 sumber, 6 foto)",
+   "at": "2026-12-12 08:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini\"",
-   "at": "2026-12-12 06:35"
+   "last": "Rangkuman: \"Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia\"",
+   "at": "2026-12-12 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-12 06:35"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-12 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-12-12 06:35"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-12 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12120635 dikirim ke Bos",
-   "at": "2026-12-12 06:38"
+   "last": "Paket TikTok #12120803 dikirim ke Bos",
+   "at": "2026-12-12 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -15237,6 +15292,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-12 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12120803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 08:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12120803..."
+  },
+  {
+   "at": "2026-12-12 08:04",
+   "agent": "humas",
+   "msg": "#12120803 → ig, fb"
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12120803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "kepala",
+   "msg": "Berita #12120803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia\""
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-12 08:03",
+   "agent": "riset",
+   "msg": "Berita: \"Google resmi jadi partner teknologi pencarian dan AI Timnas \" (2 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-12 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-12 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-12 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-12 06:38",
    "agent": "humas",
@@ -15461,88 +15591,13 @@
    "at": "2026-12-11 17:05",
    "agent": "qc",
    "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-11 17:05",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-11 17:05",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua\""
-  },
-  {
-   "at": "2026-12-11 17:04",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 3 sumber..."
-  },
-  {
-   "at": "2026-12-11 17:04",
-   "agent": "riset",
-   "msg": "Berita: \"Pemprov Jateng pulangkan 65 warga dari Papua - ANTARA News J\" (3 sumber, 3 foto)"
-  },
-  {
-   "at": "2026-12-11 17:03",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-11 17:03",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-11 17:03",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-12-11 15:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12111532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-11 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12111532..."
-  },
-  {
-   "at": "2026-12-11 15:33",
-   "agent": "humas",
-   "msg": "#12111532 → ig, fb"
-  },
-  {
-   "at": "2026-12-11 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12111532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-11 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12111532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-11 15:32",
-   "agent": "desain",
-   "msg": "6 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-11 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/berita/ceklis/versus..."
-  },
-  {
-   "at": "2026-12-11 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
   }
  ],
  "stats": {
-  "published": 168,
-  "drafts": 212
+  "published": 169,
+  "drafts": 213
  },
- "updated": "2026-12-12T06:38+09:00",
+ "updated": "2026-12-12T08:05+09:00",
  "cuan_rot": 143,
  "last_followers": 130,
  "style_hist": [
@@ -15768,7 +15823,6 @@
   }
  ],
  "recent_hooks": [
-  "4 Langkah Praktis Pakai AI Kedinasan Tetap Aman",
   "Strategi CAT SKD ASN Biar Tak Keteteran",
   "Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal",
   "Biar SKP Digital MyASN Tidak Bikin Pusing Lagi",
@@ -15807,7 +15861,8 @@
   "Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah",
   "Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua",
   "Desa Digital Terbaik: Layanan Cepat Warga Puas",
-  "Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini"
+  "Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini",
+  "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -15911,7 +15966,10 @@
   "perlinsos digital bukti kolaborasi lintas instansi masyaraka",
   "pemprov jateng pulangkan 65 warga dari papua",
   "pemprov sumut pulangkan 198 pengungsi wamena ke kampung hala",
-  "tangis haru sambut kepulangan 34 warga probolinggo dari papu"
+  "tangis haru sambut kepulangan 34 warga probolinggo dari papu",
+  "google resmi jadi partner teknologi pencarian dan ai timnas ",
+  "google resmi jadi mitra teknologi ai dan pencarian timnas in",
+  "google resmi jadi partner teknologi pencarian dan ai timnas "
  ],
  "slot_log": {
   "2026-12-05": {
@@ -16213,12 +16271,17 @@
     "did": "12120635",
     "status": "proses",
     "at": "2026-12-12T06:35+09:00"
+   },
+   "1": {
+    "did": "12120803",
+    "status": "proses",
+    "at": "2026-12-12T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-12",
-  "dibuat": "2026-12-12T06:38+09:00",
+  "dibuat": "2026-12-12T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -16237,9 +16300,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia",
+    "id": "12120803",
+    "status": "terbit",
+    "terbit": "08:04"
    },
    {
     "slot": 2,
@@ -16249,7 +16313,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
