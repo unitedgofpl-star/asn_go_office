@@ -14843,50 +14843,130 @@
    },
    "published_at": "2026-12-11T12:04+09:00",
    "errors": []
+  },
+  "12111532": {
+   "id": "12111532",
+   "status": "published",
+   "created": "2026-12-11T15:32+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_mitos",
+   "product": "kantor",
+   "content": {
+    "hook": "Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah",
+    "subtitle": "Sobat Desa wajib tahu fakta hukum dan tata kelolanya!",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "MITOS: Dana Desa Bebas Dipakai",
+      "sub": "Faktanya ada prioritas regulasi ketat.",
+      "icon": "💸"
+     },
+     {
+      "title": "MITOS: BUMDes Wajib Setor PADes",
+      "sub": "Faktanya fokus pada kemandirian dan bagi hasil.",
+      "icon": "📈"
+     },
+     {
+      "title": "MITOS: Laporan Cukup Formalitas",
+      "sub": "Faktanya pengawasan monev kini makin transparan.",
+      "icon": "📊"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: Dana Desa Bebas Dipakai",
+      "body": "FAKTA: Penggunaan Dana Desa wajib mengacu pada prioritas nasional sesuai regulasi terbaru. Pastikan selalu merujuk pada aturan perundang-undangan yang berlaku agar tidak salah langkah.",
+      "icon": "💸"
+     },
+     {
+      "title": "MITOS: BUMDes Wajib Setor PADes",
+      "body": "FAKTA: BUMDes dibentuk untuk menggerakkan ekonomi lokal dan meningkatkan kesejahteraan warga. Kontribusi utamanya berupa Pendapatan Asli Desa dari hasil usaha, bukan sekadar setoran tanpa dasar.",
+      "icon": "📈"
+     },
+     {
+      "title": "MITOS: Laporan Cukup Formalitas",
+      "body": "FAKTA: Tim monitoring dan evaluasi kecamatan kini rutin meninjau pelaksanaan APBDes demi menjaga akuntabilitas. Laporan pertanggungjawaban harus disusun transparan sesuai kondisi riil.",
+      "icon": "📊"
+     }
+    ],
+    "note": "Selalu perbarui informasi mengenai regulasi terbaru.",
+    "cta": "Bagikan info ini ke rekan perangkat desa lainnya!",
+    "caption": "Halo Sobat Desa! Sering dengar mitos seputar pengelolaan Dana Desa dan BUMDes? Jangan sampai salah kaprah ya! Mari kita luruskan agar tata kelola pemerintahan desa makin akuntabel. Yuk, simpan postingan ini dan bagikan ke rekan sesama perangkat desa!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#PemerintahanDesa",
+     "#DanaDesa",
+     "#BUMDes",
+     "#AparaturDesa",
+     "#AdministrasiDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Memeriksa klaim regulasi agar tetap umum dan akurat sesuai ketentuan perundang-undangan yang berlaku.",
+      "Memastikan tata bahasa sesuai EYD dan membatasi panjang teks per slide di bawah 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12111532/slide_01.jpg",
+    "public/12111532/slide_02.jpg",
+    "public/12111532/slide_03.jpg",
+    "public/12111532/slide_04.jpg",
+    "public/12111532/slide_05.jpg",
+    "public/12111532/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-11T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgzGB0vIdGx/",
+    "fb": "https://facebook.com/468307299696116_122229038840589464"
+   },
+   "published_at": "2026-12-11T15:33+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12111203 dikirim ke Bos",
-   "at": "2026-12-11 12:03"
+   "last": "Draft #12111532 dikirim ke Bos",
+   "at": "2026-12-11 15:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-11 12:02"
+   "at": "2026-12-11 15:32"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Laporan Kinerja Menumpuk? Ini 4 Prompt AI Penyelamat ASN\"",
-   "at": "2026-12-11 12:02"
+   "last": "Draft selesai: \"Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah\"",
+   "at": "2026-12-11 15:32"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-11 12:03"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-11 15:32"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-11 12:03"
+   "last": "6 slide gaya navy siap",
+   "at": "2026-12-11 15:32"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12111203 dikirim ke Bos",
-   "at": "2026-12-11 12:05"
+   "last": "Paket TikTok #12111532 dikirim ke Bos",
+   "at": "2026-12-11 15:34"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-11 12:02"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-11 15:32"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -14896,6 +14976,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-11 15:34",
+   "agent": "humas",
+   "msg": "Paket TikTok #12111532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-11 15:33",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12111532..."
+  },
+  {
+   "at": "2026-12-11 15:33",
+   "agent": "humas",
+   "msg": "#12111532 → ig, fb"
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "humas",
+   "msg": "Menerbitkan #12111532 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "kepala",
+   "msg": "Draft #12111532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "desain",
+   "msg": "6 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/berita/ceklis/versus..."
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah\""
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-11 15:32",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel desa"
+  },
   {
    "at": "2026-12-11 12:05",
    "agent": "humas",
@@ -15115,107 +15275,16 @@
    "at": "2026-12-11 08:03",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-11 08:03",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-11 08:03",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "desain",
-   "msg": "7 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/berita/kartu/chat..."
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\""
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "naskah",
-   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-11 06:34",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12110634 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-11 06:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-"
-  },
-  {
-   "at": "2026-12-11 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 165,
-  "drafts": 207
+  "published": 166,
+  "drafts": 208
  },
- "updated": "2026-12-11T12:05+09:00",
- "cuan_rot": 139,
+ "updated": "2026-12-11T15:34+09:00",
+ "cuan_rot": 140,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "ungu",
-   "cover": "berita",
-   "list": "kartu",
-   "detail": "angka",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -15424,10 +15493,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "navy",
+   "cover": "berita",
+   "list": "ceklis",
+   "detail": "versus",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Anggaran Desa Terbatas, Layanan Warga Tetap Prima?",
   "Bikin Surat Dinas dan Laporan Cuma 2 Menit Pakai AI",
   "Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik",
   "BUMDes mandek dan laporan keuangan pusing?",
@@ -15466,7 +15545,8 @@
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi",
   "Biar nggak lembur, ini 3 AI gratis wajib ASN!",
-  "Laporan Kinerja Menumpuk? Ini 4 Prompt AI Penyelamat ASN"
+  "Laporan Kinerja Menumpuk? Ini 4 Prompt AI Penyelamat ASN",
+  "Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -15884,12 +15964,17 @@
     "did": "12111203",
     "status": "proses",
     "at": "2026-12-11T12:03+09:00"
+   },
+   "4": {
+    "did": "12111532",
+    "status": "proses",
+    "at": "2026-12-11T15:32+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-11",
-  "dibuat": "2026-12-11T12:05+09:00",
+  "dibuat": "2026-12-11T15:34+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -15940,9 +16025,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Mitos vs Fakta",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah",
+    "id": "12111532",
+    "status": "terbit",
+    "terbit": "15:33"
    },
    {
     "slot": 5,
@@ -15952,7 +16038,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
