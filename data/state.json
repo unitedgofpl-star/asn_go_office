@@ -14923,44 +14923,94 @@
    },
    "published_at": "2026-12-11T15:33+09:00",
    "errors": []
+  },
+  "12111705": {
+   "id": "12111705",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-11T17:05+09:00",
+   "pillar": "ASN",
+   "topic": "Pemprov Jateng pulangkan 65 warga dari Papua - ANTARA News Jateng",
+   "format": "berita",
+   "content": {
+    "hook": "Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua",
+    "caption": "Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua\n\nHalo Rekan ASN & Sobat Desa!\n\nPemerintah daerah bergerak memfasilitasi kepulangan ratusan perantau dari Papua kembali ke kampung halaman. Pemprov Jateng memulangkan 65 warga dan menyiapkan pemulangan lanjutan, Pemprov Sumut telah menerbangkan 198 pengungsi via Bandara Silangit, serta Pemkab Probolinggo menyambut warganya yang telah tiba.\n\nPelayanan tidak berhenti pada transportasi penjemputan. Di tingkat daerah, koordinasi lintas sektor langsung berjalan. Selain pemeriksaan kesehatan dan santunan seperti di Probolinggo, instansi terkait seperti Disdukcapil disiagakan untuk menangani warga yang kehilangan dokumen kependudukan atau hendak mengurus perpindahan domisili secara resmi.\n\nBagi aparatur sipil dan perangkat daerah, penanganan situasi ini memperlihatkan pentingnya kesiapan pemutakhiran data kependudukan, koordinasi cepat antarwilayah, serta kesiapsiagaan layanan sosial di lapangan.\n\nBagaimana pengalaman Rekan ASN dan Sobat Desa dalam menangani administrasi kependudukan darurat di daerah masing-masing? Bagikan ceritamu di kolom komentar ya!\n\n💡 Artinya bagi kita: ASN dan perangkat daerah dituntut sigap memperbarui data kependudukan warga yang kembali serta menyiapkan integrasi jaring pengaman sosial di tingkat wilayah.\n\n📰 Sumber:\n• ANTARA News Jateng: https://jateng.antaranews.com/berita/658511/pemprov-jateng-pulangkan-65-warga-dari-papua\n• ANTARA News: https://www.antaranews.com/berita/5912871/pemprov-sumut-pulangkan-198-pengungsi-wamena-ke-kampung-halaman\n• detikcom: https://www.detik.com/jatim/berita/d-8791325/tangis-haru-sambut-kepulangan-34-warga-probolinggo-dari-papua/amp\n📷 Foto: ANTARA News Jateng, ANTARA News, detikcom\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNInformatif",
+     "#PelayananPublik",
+     "#PemerintahDaerah",
+     "#Disdukcapil",
+     "#AparaturNegara"
+    ],
+    "_qc": {
+     "issues": [
+      "Poin 2 menggeneralisasi prioritas pemulangan bagi perempuan, anak-anak, dan warga sakit seolah berlaku untuk semua pemda, padahal keterangan tersebut spesifik berasal dari Pemprov Sumatera Utara.",
+      "Poin 3 dan 4 menggeneralisasi pemberian santunan tunai dan kesiagaan Disdukcapil seolah dilakukan di seluruh pemda, padahal di dalam sumber hanya secara spesifik disebutkan oleh Pemkab Probolinggo."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua. Berbagai pemerintah daerah memfasilitasi kepulangan warganya serta menyiapkan pemulihan administrasi kependudukan dan kesehatan.",
+     "Sebanyak 198 pengungsi asal Sumatera Utara diterbangkan ke Bandara Silangit, memprioritaskan kepulangan perempuan, anak-anak, dan warga yang mengalami gangguan kesehatan.",
+     "Pemkab Probolinggo menyambut kedatangan puluhan warganya dengan santunan tunai, layanan kesehatan gratis, dan penyiapan dokumen kependudukan melalui Disdukcapil. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12111705/slide_01.jpg",
+    "public/12111705/slide_02.jpg",
+    "public/12111705/slide_03.jpg"
+   ],
+   "sources": [
+    "https://jateng.antaranews.com/berita/658511/pemprov-jateng-pulangkan-65-warga-dari-papua",
+    "https://www.antaranews.com/berita/5912871/pemprov-sumut-pulangkan-198-pengungsi-wamena-ke-kampung-halaman",
+    "https://www.detik.com/jatim/berita/d-8791325/tangis-haru-sambut-kepulangan-34-warga-probolinggo-dari-papua/amp"
+   ],
+   "scheduled_at": "2026-12-11T17:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DgzQnZejCsu/",
+    "fb": "https://facebook.com/468307299696116_122229047192589464"
+   },
+   "published_at": "2026-12-11T17:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12111532 dikirim ke Bos",
-   "at": "2026-12-11 15:32"
+   "last": "Berita #12111705 dikirim ke Bos",
+   "at": "2026-12-11 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-11 15:32"
+   "last": "Berita: \"Pemprov Jateng pulangkan 65 warga dari Papua - ANTARA News J\" (3 sumber, 3 foto)",
+   "at": "2026-12-11 17:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah\"",
-   "at": "2026-12-11 15:32"
+   "last": "Rangkuman: \"Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua\"",
+   "at": "2026-12-11 17:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-11 15:32"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-11 17:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2026-12-11 15:32"
+   "last": "Berita 3 slide siap",
+   "at": "2026-12-11 17:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12111532 dikirim ke Bos",
-   "at": "2026-12-11 15:34"
+   "last": "Paket TikTok #12111705 dikirim ke Bos",
+   "at": "2026-12-11 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -14976,6 +15026,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-11 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12111705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-11 17:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12111705..."
+  },
+  {
+   "at": "2026-12-11 17:06",
+   "agent": "humas",
+   "msg": "#12111705 → ig, fb"
+  },
+  {
+   "at": "2026-12-11 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12111705 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-11 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12111705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-11 17:05",
+   "agent": "desain",
+   "msg": "Berita 3 slide siap"
+  },
+  {
+   "at": "2026-12-11 17:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (3 foto)..."
+  },
+  {
+   "at": "2026-12-11 17:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-11 17:05",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-11 17:05",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua\""
+  },
+  {
+   "at": "2026-12-11 17:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 3 sumber..."
+  },
+  {
+   "at": "2026-12-11 17:04",
+   "agent": "riset",
+   "msg": "Berita: \"Pemprov Jateng pulangkan 65 warga dari Papua - ANTARA News J\" (3 sumber, 3 foto)"
+  },
+  {
+   "at": "2026-12-11 17:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-11 17:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-11 17:03",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-11 15:34",
    "agent": "humas",
@@ -15200,88 +15325,13 @@
    "at": "2026-12-11 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-11 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-11 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-11 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12110804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-11 08:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12110804..."
-  },
-  {
-   "at": "2026-12-11 08:05",
-   "agent": "humas",
-   "msg": "#12110804 → ig, fb"
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12110804 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "kepala",
-   "msg": "Berita #12110804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "desain",
-   "msg": "Berita 5 slide siap"
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (5 foto)..."
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi\""
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-11 08:04",
-   "agent": "riset",
-   "msg": "Berita: \"Portal Berita Pemerintah Kota Yogyakarta : Pemerintahan Digi\" (2 sumber, 5 foto)"
-  },
-  {
-   "at": "2026-12-11 08:03",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 166,
-  "drafts": 208
+  "published": 167,
+  "drafts": 209
  },
- "updated": "2026-12-11T15:34+09:00",
+ "updated": "2026-12-11T17:06+09:00",
  "cuan_rot": 140,
  "last_followers": 130,
  "style_hist": [
@@ -15507,7 +15557,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin Surat Dinas dan Laporan Cuma 2 Menit Pakai AI",
   "Pemkot Bogor Perkuat Digitalisasi Transaksi dan Layanan Publik",
   "BUMDes mandek dan laporan keuangan pusing?",
   "4 Langkah Praktis Pakai AI Kedinasan Tetap Aman",
@@ -15546,7 +15595,8 @@
   "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi",
   "Biar nggak lembur, ini 3 AI gratis wajib ASN!",
   "Laporan Kinerja Menumpuk? Ini 4 Prompt AI Penyelamat ASN",
-  "Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah"
+  "Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah",
+  "Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -15647,7 +15697,10 @@
   "video 34 warga probolinggo penyintas kerusuhan papua tiba di",
   "wagub vasko pastikan 55 perantau korban kerusuhan wamena sam",
   "pemerintahan digital dukung akuntabilitas dan integritas dal",
-  "perlinsos digital bukti kolaborasi lintas instansi masyaraka"
+  "perlinsos digital bukti kolaborasi lintas instansi masyaraka",
+  "pemprov jateng pulangkan 65 warga dari papua",
+  "pemprov sumut pulangkan 198 pengungsi wamena ke kampung hala",
+  "tangis haru sambut kepulangan 34 warga probolinggo dari papu"
  ],
  "slot_log": {
   "2026-12-04": {
@@ -15969,12 +16022,17 @@
     "did": "12111532",
     "status": "proses",
     "at": "2026-12-11T15:32+09:00"
+   },
+   "5": {
+    "did": "12111705",
+    "status": "proses",
+    "at": "2026-12-11T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-11",
-  "dibuat": "2026-12-11T15:34+09:00",
+  "dibuat": "2026-12-11T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -16036,9 +16094,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua",
+    "id": "12111705",
+    "status": "terbit",
+    "terbit": "17:06"
    },
    {
     "slot": 6,
@@ -16048,7 +16107,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
