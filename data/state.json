@@ -15239,26 +15239,90 @@
    },
    "published_at": "2026-12-12T08:04+09:00",
    "errors": []
+  },
+  "12120903": {
+   "id": "12120903",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-12T09:04+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "reels",
+   "product": "kantor",
+   "content": {
+    "hook": "Urus data desa masih serba manual?",
+    "caption": "Halo Rekan ASN & Sobat Desa! Siapa bilang kelola Prodeskel, IDM, dan website desa harus bikin lembur terus-terusan? Kuncinya ada di integrasi data dan form layanan mandiri untuk warga. Sekali disiapkan, kerjaan kantor desa beres sat-set dan akuntabel! Simpan video ini buat referensi kerja bareng tim desa, dan bagikan ke rekan operator lainnya ya. Di desa Sobat, layanan administrasi warganya sudah bisa lewat online belum nih?\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#PemerintahanDesa",
+     "#DesaDigital",
+     "#SobatDesa",
+     "#Prodeskel",
+     "#IndeksDesaMembangun",
+     "#RekanASN",
+     "#InovasiDesa"
+    ],
+    "beats": [
+     {
+      "text": "Tahun ini transparansi dan akuntabilitas data desa jadi sorotan utama!",
+      "icon": "📊"
+     },
+     {
+      "text": "Pertama, rapikan data profil Prodeskel langsung via spreadsheet terintegrasi.",
+      "icon": "📁"
+     },
+     {
+      "text": "Kedua, pantau indikator IDM berkala biar status desa cepat naik.",
+      "icon": "📈"
+     },
+     {
+      "text": "Ketiga, pasang form permohonan surat online di website desa Sobat!",
+      "icon": "🌐"
+     },
+     {
+      "text": "Warga tinggal isi dari HP, operator kantor desa anti pusing!",
+      "icon": "📱"
+     },
+     {
+      "text": "Mau naskah dinas kilat? Cek Generator Naskah Dinas di bio!",
+      "icon": "⚡"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12120903/cover.jpg"
+   ],
+   "video": "public/12120903/reels.mp4",
+   "scheduled_at": "2026-12-12T09:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/Dg0-Uclho4X/",
+    "fb": "https://facebook.com/29298142686521732"
+   },
+   "published_at": "2026-12-12T09:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12120803 dikirim ke Bos",
-   "at": "2026-12-12 08:03"
+   "last": "Reels #12120903 dikirim ke Bos",
+   "at": "2026-12-12 09:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Google resmi jadi partner teknologi pencarian dan AI Timnas \" (2 sumber, 6 foto)",
-   "at": "2026-12-12 08:03"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-12 09:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia\"",
-   "at": "2026-12-12 08:03"
+   "last": "Naskah Reels: \"Urus data desa masih serba manual?\"",
+   "at": "2026-12-12 09:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -15269,20 +15333,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 6 slide siap",
-   "at": "2026-12-12 08:03"
+   "last": "Reels 52 detik siap (gaya tosca)",
+   "at": "2026-12-12 09:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12120803 dikirim ke Bos",
-   "at": "2026-12-12 08:05"
+   "last": "Paket TikTok #12120903 dikirim ke Bos",
+   "at": "2026-12-12 09:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-12 06:34"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-12 09:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -15292,6 +15356,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-12 09:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12120903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 09:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12120903..."
+  },
+  {
+   "at": "2026-12-12 09:05",
+   "agent": "humas",
+   "msg": "#12120903 → ig, fb"
+  },
+  {
+   "at": "2026-12-12 09:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12120903 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-12 09:04",
+   "agent": "kepala",
+   "msg": "Reels #12120903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 09:04",
+   "agent": "desain",
+   "msg": "Reels 52 detik siap (gaya tosca)"
+  },
+  {
+   "at": "2026-12-12 09:03",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-12 09:03",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya tosca..."
+  },
+  {
+   "at": "2026-12-12 09:03",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Urus data desa masih serba manual?\""
+  },
+  {
+   "at": "2026-12-12 09:02",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: digitalisasi layanan desa, website desa, Prod"
+  },
+  {
+   "at": "2026-12-12 09:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-12 09:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-12 09:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-12 09:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-12 09:02",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels desa"
+  },
   {
    "at": "2026-12-12 08:05",
    "agent": "humas",
@@ -15516,102 +15655,16 @@
    "at": "2026-12-11 20:03",
    "agent": "kepala",
    "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-11 20:03",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-11 19:14",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-12-11 19:14",
-   "agent": "riset",
-   "msg": "Belum ada berita baru yang cocok"
-  },
-  {
-   "at": "2026-12-11 19:14",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-11 19:14",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-11 19:14",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-12-11 18:32",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-11 17:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12111705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-11 17:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12111705..."
-  },
-  {
-   "at": "2026-12-11 17:06",
-   "agent": "humas",
-   "msg": "#12111705 → ig, fb"
-  },
-  {
-   "at": "2026-12-11 17:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #12111705 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-11 17:05",
-   "agent": "kepala",
-   "msg": "Berita #12111705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-11 17:05",
-   "agent": "desain",
-   "msg": "Berita 3 slide siap"
-  },
-  {
-   "at": "2026-12-11 17:05",
-   "agent": "desain",
-   "msg": "Mendesain berita (3 foto)..."
-  },
-  {
-   "at": "2026-12-11 17:05",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
   }
  ],
  "stats": {
-  "published": 169,
-  "drafts": 213
+  "published": 170,
+  "drafts": 214
  },
- "updated": "2026-12-12T08:05+09:00",
- "cuan_rot": 143,
+ "updated": "2026-12-12T09:05+09:00",
+ "cuan_rot": 144,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "kertas",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -15820,10 +15873,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "tosca",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Strategi CAT SKD ASN Biar Tak Keteteran",
   "Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal",
   "Biar SKP Digital MyASN Tidak Bikin Pusing Lagi",
   "Ngebut Perencanaan Desa: Contekan Prompt AI Siskeudes",
@@ -15862,7 +15925,8 @@
   "Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua",
   "Desa Digital Terbaik: Layanan Cepat Warga Puas",
   "Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini",
-  "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia"
+  "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia",
+  "Urus data desa masih serba manual?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16276,12 +16340,17 @@
     "did": "12120803",
     "status": "proses",
     "at": "2026-12-12T08:03+09:00"
+   },
+   "2": {
+    "did": "12120903",
+    "status": "proses",
+    "at": "2026-12-12T09:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-12",
-  "dibuat": "2026-12-12T08:05+09:00",
+  "dibuat": "2026-12-12T09:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -16311,9 +16380,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Urus data desa masih serba manual?",
+    "id": "12120903",
+    "status": "terbit",
+    "terbit": "09:05"
    },
    {
     "slot": 3,
@@ -16323,7 +16393,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
