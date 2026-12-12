@@ -15396,50 +15396,144 @@
    },
    "published_at": "2026-12-12T12:04+09:00",
    "errors": []
+  },
+  "12121534": {
+   "id": "12121534",
+   "status": "published",
+   "created": "2026-12-12T15:34+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "Google Workspace / Excel untuk laporan kantor",
+   "format": "carousel_listicle",
+   "product": "cpns",
+   "content": {
+    "hook": "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set",
+    "subtitle": "Kerja cepat tanpa lembur pakai fitur gratis bawaan komputer",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Formula XLOOKUP Tarik Data Otomatis",
+      "sub": "Gabungkan data pegawai tanpa salin-tempel manual",
+      "icon": "🔍"
+     },
+     {
+      "title": "Menu Dropdown Validasi Data",
+      "sub": "Cegah salah ketik status SPJ kegiatan",
+      "icon": "📋"
+     },
+     {
+      "title": "Integrasi Form Laporan Real-Time",
+      "sub": "Kumpul data absen dan kegiatan langsung rekap",
+      "icon": "⚡"
+     },
+     {
+      "title": "Pewarnaan Otomatis Tenggat Waktu",
+      "sub": "Pantau disposisi surat yang hampir kedaluwarsa",
+      "icon": "🎨"
+     }
+    ],
+    "details": [
+     {
+      "title": "Formula XLOOKUP Tarik Data Otomatis",
+      "body": "Tinggalkan VLOOKUP yang kaku. Gunakan XLOOKUP untuk mencocokkan NIP dengan nama jabatan atau unit kerja. Cukup satu rumus, data puluhan pegawai langsung terisi otomatis tanpa risiko salah baris atau bergeser.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Menu Dropdown Validasi Data",
+      "body": "Gunakan Data Validation untuk membuat pilihan baku seperti 'Selesai', 'Revisi', atau 'Proses SPJ'. Rekan kerja tinggal memilih opsi tanpa mengetik manual, sehingga rekap akhir bebas salah ketik dan rapi terstandarisasi.",
+      "icon": "📋"
+     },
+     {
+      "title": "Integrasi Form Laporan Real-Time",
+      "body": "Hubungkan formulir digital ke lembar kerja untuk rekap kehadiran atau usulan kegiatan unit. Setiap kali staf mengisi formulir, data langsung masuk ke tabel rekapitulasi tanpa perlu entri ulang secara manual.",
+      "icon": "⚡"
+     },
+     {
+      "title": "Pewarnaan Otomatis Tenggat Waktu",
+      "body": "Gunakan Conditional Formatting untuk memberi warna merah otomatis pada baris disposisi surat atau berkas SPJ yang mendekati batas waktu. Pengawasan administrasi dan pimpinan jadi jauh lebih responsif.",
+      "icon": "🎨"
+     }
+    ],
+    "note": "Gunakan akun resmi instansi dan hindari mengunggah data rahasia ke cloud publik.",
+    "cta": "Simpan postingan ini dan coba terapkan di laporan bulanan besok!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering pusing tiap akhir bulan gara-gara harus menyusun laporan SPJ dan kinerja yang berceceran? Jangan buru-buru minta aplikasi baru yang mahal kalau fitur bawaan spreadsheet belum kita maksimalkan!\n\nDi postingan ini, kami rangkum 4 trik praktis spreadsheet yang bikin kerjaan rekap data selesai dua kali lebih cepat. Mulai dari tarik data otomatis pakai XLOOKUP sampai bikin status disposisi berwarna otomatis.\n\nYuk, SIMPAN postingan ini biar nggak hilang saat butuh, dan BAGIKAN ke grup rekan kerja satu ruangan! Di kantor Anda, rumus apa yang paling sering bikin pusing?\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#SobatDesa",
+     "#SmartASN",
+     "#TipsExcelASN",
+     "#GoogleWorkspace",
+     "#EfisiensiBirokrasi",
+     "#SPBE"
+    ],
+    "_qc": {
+     "issues": [
+      "Keamanan Data Pribadi (UU PDP): Contoh pencocokan rekening penerima bantuan dan usulan bansos warga di cloud publik berisiko jika tautan tidak terproteksi. Contoh dialihkan ke data kegiatan dan administrasi internal kantor.",
+      "Istilah Asing & EYD: Kata 'copy-paste' diganti dengan padanan baku 'salin-tempel', dan 'input' disesuaikan menjadi 'entri'.",
+      "Konsistensi Narasi: Frasa 'Cicilia rangkum' pada takarir (caption) diubah menjadi 'kami rangkum' agar selaras dengan identitas akun edukasi ASN/desa."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12121534/slide_01.jpg",
+    "public/12121534/slide_02.jpg",
+    "public/12121534/slide_03.jpg",
+    "public/12121534/slide_04.jpg",
+    "public/12121534/slide_05.jpg",
+    "public/12121534/slide_06.jpg",
+    "public/12121534/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-12T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg1rEudjCIg/",
+    "fb": "https://facebook.com/468307299696116_122229192566589464"
+   },
+   "published_at": "2026-12-12T15:35+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12121203 dikirim ke Bos",
-   "at": "2026-12-12 12:03"
+   "last": "Draft #12121534 dikirim ke Bos",
+   "at": "2026-12-12 15:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-12 12:02"
+   "at": "2026-12-12 15:33"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan\"",
-   "at": "2026-12-12 12:03"
+   "last": "Draft selesai: \"4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set\"",
+   "at": "2026-12-12 15:33"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-12 12:03"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-12 15:34"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya berita siap",
-   "at": "2026-12-12 12:03"
+   "last": "7 slide gaya tosca siap",
+   "at": "2026-12-12 15:34"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12121203 dikirim ke Bos",
-   "at": "2026-12-12 12:05"
+   "last": "Paket TikTok #12121534 dikirim ke Bos",
+   "at": "2026-12-12 15:37"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-12 12:02"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-12 15:33"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -15449,6 +15543,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-12 15:37",
+   "agent": "humas",
+   "msg": "Paket TikTok #12121534 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 15:35",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12121534..."
+  },
+  {
+   "at": "2026-12-12 15:35",
+   "agent": "humas",
+   "msg": "#12121534 → ig, fb"
+  },
+  {
+   "at": "2026-12-12 15:34",
+   "agent": "humas",
+   "msg": "Menerbitkan #12121534 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-12 15:34",
+   "agent": "kepala",
+   "msg": "Draft #12121534 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 15:34",
+   "agent": "desain",
+   "msg": "7 slide gaya tosca siap"
+  },
+  {
+   "at": "2026-12-12 15:34",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/potret/kartu/kartu..."
+  },
+  {
+   "at": "2026-12-12 15:34",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-12 15:33",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-12 15:33",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set\""
+  },
+  {
+   "at": "2026-12-12 15:33",
+   "agent": "naskah",
+   "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
+  },
+  {
+   "at": "2026-12-12 15:33",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-12 15:33",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-12 15:33",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-12 15:33",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-12 15:33",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel asn"
+  },
   {
    "at": "2026-12-12 12:05",
    "agent": "humas",
@@ -15668,107 +15842,16 @@
    "at": "2026-12-12 08:02",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-12 08:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-12 08:02",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-12 06:38",
-   "agent": "humas",
-   "msg": "Paket TikTok #12120635 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 06:36",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12120635..."
-  },
-  {
-   "at": "2026-12-12 06:36",
-   "agent": "humas",
-   "msg": "#12120635 → ig, fb"
-  },
-  {
-   "at": "2026-12-12 06:35",
-   "agent": "humas",
-   "msg": "Menerbitkan #12120635 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-12 06:35",
-   "agent": "kepala",
-   "msg": "Draft #12120635 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 06:35",
-   "agent": "desain",
-   "msg": "6 slide gaya kertas siap"
-  },
-  {
-   "at": "2026-12-12 06:35",
-   "agent": "desain",
-   "msg": "Mendesain gaya kertas/kiri/timeline/angka..."
-  },
-  {
-   "at": "2026-12-12 06:35",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-12 06:35",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-12 06:35",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini\""
-  },
-  {
-   "at": "2026-12-12 06:34",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-12 06:34",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-12 06:34",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-12 06:34",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 171,
-  "drafts": 215
+  "published": 172,
+  "drafts": 216
  },
- "updated": "2026-12-12T12:05+09:00",
- "cuan_rot": 145,
+ "updated": "2026-12-12T15:37+09:00",
+ "cuan_rot": 146,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "senang",
-   "theme": "navy",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "versus",
-   "pose": "menjelaskan__presentasi",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "ceria",
@@ -15977,10 +16060,20 @@
    "pose": "menjelaskan__tangan_terbuka",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "tosca",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "menjelaskan__presentasi",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Biar SKP Digital MyASN Tidak Bikin Pusing Lagi",
   "Ngebut Perencanaan Desa: Contekan Prompt AI Siskeudes",
   "Update Pilkades Serentak di Lebong dan Subang",
   "Mau lolos CAT CPNS dan PPPK tahun ini?",
@@ -16019,7 +16112,8 @@
   "Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini",
   "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia",
   "Urus data desa masih serba manual?",
-  "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan"
+  "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan",
+  "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16443,12 +16537,17 @@
     "did": "12121203",
     "status": "proses",
     "at": "2026-12-12T12:03+09:00"
+   },
+   "4": {
+    "did": "12121534",
+    "status": "proses",
+    "at": "2026-12-12T15:34+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-12",
-  "dibuat": "2026-12-12T12:05+09:00",
+  "dibuat": "2026-12-12T15:37+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -16500,9 +16599,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set",
+    "id": "12121534",
+    "status": "terbit",
+    "terbit": "15:35"
    },
    {
     "slot": 5,
@@ -16512,7 +16612,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
