@@ -15490,44 +15490,102 @@
    },
    "published_at": "2026-12-12T15:35+09:00",
    "errors": []
+  },
+  "12121704": {
+   "id": "12121704",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-12T17:04+09:00",
+   "pillar": "ASN",
+   "topic": "Kemenkum Malut raih predikat WBBM, Kakanwil hadiri SAKIP dan ZI Award Kemenpanrb - ANTARA News Ambon, Maluku",
+   "format": "berita",
+   "content": {
+    "hook": "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026",
+    "caption": "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026\n\nHalo Rekan ASN! Ada kabar membanggakan dari Maluku Utara.\n\nKanwil Kemenkum Malut resmi meraih predikat Wilayah Birokrasi Bersih dan Melayani (WBBM) Tahun 2026. Capaian ini disampaikan dalam agenda SAKIP dan ZI Award 2026 yang digelar di Aula KemenPANRB pada Kamis (10/12), yang turut dihadiri langsung oleh Kakanwil Topan Sopuan.\n\nMenteri PAN-RB, Rini Widyantini, menegaskan bahwa pencapaian Zona Integritas jangan hanya berhenti pada predikat semata. Hal paling esensial adalah perubahan budaya kerja dan peningkatan mutu pelayanan yang benar-benar dirasakan dampaknya oleh masyarakat luas. Kakanwil Kemenkum Malut juga menegaskan predikat ini menjadi tanggung jawab moral untuk menjaga integritas serta akuntabilitas kinerja.\n\nBagi kita para pelayan publik, keberhasilan ini adalah pengingat bahwa tata kelola akuntabel dan pelayanan prima bisa dicapai lewat kerja bersama yang solid.\n\nBagaimana persiapan unit kerja Rekan ASN dalam membangun Zona Integritas tahun ini? Yuk, diskusi santai di kolom komentar!\n\n💡 Artinya bagi kita: Menjadi dorongan positif bagi aparatur di instansi daerah untuk terus memperkuat integritas kerja. Keberhasilan ini membuktikan bahwa birokrasi bersih dan pelayanan publik berkualitas tinggi dapat diwujudkan di mana saja.\n\n📰 Sumber:\n• ANTARA News: https://ambon.antaranews.com/berita/358747/kemenkum-malut-raih-predikat-wbbm-kakanwil-hadiri-sakip-dan-zi-award-kemenpanrb\n📷 Foto: ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNBerAKHLAK",
+     "#ZonaIntegritas",
+     "#WBBM",
+     "#ReformasiBirokrasi",
+     "#SAKIP",
+     "#PelayananPublik",
+     "#KemenPANRB",
+     "#Kemenkum"
+    ],
+    "_qc": {
+     "issues": [
+      "Lokasi kota 'di Jakarta' pada caption tidak disebutkan secara eksplisit di dalam teks sumber (hanya tertulis 'di Aula KemenPANRB').",
+      "Frasa 'diterima langsung' dan 'tidak berpuas diri' tidak tertulis secara eksplisit dalam sumber; sumber menyebut Kakanwil hadir dan menegaskan predikat tersebut adalah tanggung jawab untuk menjaga integritas dan akuntabilitas kinerja.",
+      "Tagar '#Kemenkumham' kurang tepat karena instansi di dalam teks sumber menggunakan nomenklatur baru 'Kementerian Hukum' (Kemenkum)."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026. KemenPAN-RB umumkan predikat WBBM untuk Kemenkum Malut sebagai komitmen birokrasi berintegritas dan pelayanan prima.",
+     "MenPAN-RB Rini Widyantini menegaskan pembangunan Zona Integritas tidak boleh berhenti pada predikat, melainkan wajib menghadirkan perbaikan budaya kerja yang nyata.",
+     "Capaian WBBM membuktikan komitmen Kanwil Kemenkum Malut dalam meningkatkan mutu pelayanan hukum dan birokrasi bagi masyarakat.",
+     "Ajang evaluasi SAKIP dan Zona Integritas 2026 mendorong instansi pemerintah menjaga akuntabilitas kerja serta integritas pelayanan publik.",
+     "Kakanwil Kemenkum Malut Topan Sopuan mengingatkan predikat WBBM merupakan tanggung jawab moral untuk senantiasa mengutamakan kemanfaatan bagi warga penerima layanan.",
+     "Reformasi birokrasi yang konsisten terus dipacu agar pelayanan hukum berkualitas dapat dirasakan secara nyata oleh masyarakat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12121704/slide_01.jpg",
+    "public/12121704/slide_02.jpg",
+    "public/12121704/slide_03.jpg",
+    "public/12121704/slide_04.jpg",
+    "public/12121704/slide_05.jpg",
+    "public/12121704/slide_06.jpg"
+   ],
+   "sources": [
+    "https://ambon.antaranews.com/berita/358747/kemenkum-malut-raih-predikat-wbbm-kakanwil-hadiri-sakip-dan-zi-award-kemenpanrb"
+   ],
+   "scheduled_at": "2026-12-12T17:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg11VyYDTP2/",
+    "fb": "https://facebook.com/468307299696116_122229200468589464"
+   },
+   "published_at": "2026-12-12T17:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12121534 dikirim ke Bos",
-   "at": "2026-12-12 15:34"
+   "last": "Berita #12121704 dikirim ke Bos",
+   "at": "2026-12-12 17:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-12 15:33"
+   "last": "Berita: \"Kemenkum Malut raih predikat WBBM, Kakanwil hadiri SAKIP dan\" (1 sumber, 6 foto)",
+   "at": "2026-12-12 17:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set\"",
-   "at": "2026-12-12 15:33"
+   "last": "Rangkuman: \"Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026\"",
+   "at": "2026-12-12 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-12 15:34"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-12 17:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya tosca siap",
-   "at": "2026-12-12 15:34"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-12 17:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12121534 dikirim ke Bos",
-   "at": "2026-12-12 15:37"
+   "last": "Paket TikTok #12121704 dikirim ke Bos",
+   "at": "2026-12-12 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -15543,6 +15601,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-12 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12121704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 17:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12121704..."
+  },
+  {
+   "at": "2026-12-12 17:05",
+   "agent": "humas",
+   "msg": "#12121704 → ig, fb"
+  },
+  {
+   "at": "2026-12-12 17:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12121704 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-12 17:04",
+   "agent": "kepala",
+   "msg": "Berita #12121704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 17:04",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-12 17:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-12 17:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-12 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-12 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026\""
+  },
+  {
+   "at": "2026-12-12 17:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-12 17:03",
+   "agent": "riset",
+   "msg": "Berita: \"Kemenkum Malut raih predikat WBBM, Kakanwil hadiri SAKIP dan\" (1 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-12 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-12 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-12 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-12 15:37",
    "agent": "humas",
@@ -15767,88 +15900,13 @@
    "at": "2026-12-12 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-12 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-12 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-12 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12120803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 08:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12120803..."
-  },
-  {
-   "at": "2026-12-12 08:04",
-   "agent": "humas",
-   "msg": "#12120803 → ig, fb"
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12120803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "kepala",
-   "msg": "Berita #12120803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia\""
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-12 08:03",
-   "agent": "riset",
-   "msg": "Berita: \"Google resmi jadi partner teknologi pencarian dan AI Timnas \" (2 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-12 08:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 172,
-  "drafts": 216
+  "published": 173,
+  "drafts": 217
  },
- "updated": "2026-12-12T15:37+09:00",
+ "updated": "2026-12-12T17:06+09:00",
  "cuan_rot": 146,
  "last_followers": 130,
  "style_hist": [
@@ -16074,7 +16132,6 @@
   }
  ],
  "recent_hooks": [
-  "Ngebut Perencanaan Desa: Contekan Prompt AI Siskeudes",
   "Update Pilkades Serentak di Lebong dan Subang",
   "Mau lolos CAT CPNS dan PPPK tahun ini?",
   "Kesalahan Fatal Administrasi Desa yang Sering Terjadi",
@@ -16113,7 +16170,8 @@
   "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia",
   "Urus data desa masih serba manual?",
   "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan",
-  "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set"
+  "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set",
+  "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16220,7 +16278,9 @@
   "tangis haru sambut kepulangan 34 warga probolinggo dari papu",
   "google resmi jadi partner teknologi pencarian dan ai timnas ",
   "google resmi jadi mitra teknologi ai dan pencarian timnas in",
-  "google resmi jadi partner teknologi pencarian dan ai timnas "
+  "google resmi jadi partner teknologi pencarian dan ai timnas ",
+  "kemenkum malut raih predikat wbbm  kakanwil hadiri sakip dan",
+  "disdukcapil balangan raih predikat wbbm pertama dari kemenpa"
  ],
  "slot_log": {
   "2026-12-05": {
@@ -16542,12 +16602,17 @@
     "did": "12121534",
     "status": "proses",
     "at": "2026-12-12T15:34+09:00"
+   },
+   "5": {
+    "did": "12121704",
+    "status": "proses",
+    "at": "2026-12-12T17:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-12",
-  "dibuat": "2026-12-12T15:37+09:00",
+  "dibuat": "2026-12-12T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -16610,9 +16675,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026",
+    "id": "12121704",
+    "status": "terbit",
+    "terbit": "17:05"
    },
    {
     "slot": 6,
@@ -16622,7 +16688,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
