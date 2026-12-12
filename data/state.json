@@ -15875,44 +15875,102 @@
    },
    "published_at": "2026-12-13T06:35+09:00",
    "errors": []
+  },
+  "12130815": {
+   "id": "12130815",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-13T08:15+09:00",
+   "pillar": "ASN",
+   "topic": "Pemprov pulangkan 268 pengungsi asal Sultra dari Papua",
+   "format": "berita",
+   "content": {
+    "hook": "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua",
+    "caption": "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua\n\nHalo Rekan ASN & Sobat Desa! Pemerintah Provinsi Sulawesi Tenggara dan Jawa Timur memfasilitasi pemulangan warganya dari Papua kembali ke daerah asal.\n\nPemprov Sultra memberangkatkan warga menggunakan KM Sinabung menuju Baubau, sementara Pemprov Jatim memulangkan warga menggunakan pesawat khusus menuju Bandara Juanda.\n\nSelain transportasi, pemerintah juga menyediakan pemeriksaan medis, paket bingkisan, hingga transportasi darat gratis ke daerah tujuan. Kerja sama lintas instansi penting untuk memastikan validitas pendataan dan pelayanan bagi warga.\n\nBagaimana alur koordinasi tanggap darurat di instansi rekan sekalian? Yuk, kita bahas di kolom komentar!\n\n💡 Artinya bagi kita: Kesiapan aparatur pemerintah diuji dalam verifikasi data kependudukan dan penyediaan layanan. Kolaborasi lintas instansi mendukung kelancaran pemulangan warga.\n\n📰 Sumber:\n• ANTARA News Sultra: https://sultra.antaranews.com/berita/549983/pemprov-pulangkan-268-pengungsi-asal-sultra-dari-papua\n• Antara News jatim: https://jatim.antaranews.com/berita/1130387/pemprov-kembali-pulangkan-174-warga-jatim-dari-papua\n• ANTARA News: https://m.antaranews.com/berita/5917643/pemprov-jatim-kembali-pulangkan-174-warga-dari-papua?utm_source=antaranews&utm_medium=mobile&utm_campaign=latest_category\n📷 Foto: ANTARA News Sultra, Antara News jatim\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#RekanASN",
+     "#SobatDesa",
+     "#PelayananPublik",
+     "#BirokrasiBerdampak",
+     "#PemprovJatim",
+     "#PemprovSultra"
+    ],
+    "_qc": {
+     "issues": [
+      "Total angka 598 warga pada poin dan caption tidak disebutkan dalam sumber (hanya ada 268 untuk Sultra dan 174 untuk Jatim).",
+      "Tanggal 16 Desember 2026 tidak sesuai atau tidak ada dalam sumber (sumber menyebut tanggal 16 Desember tanpa tahun 2026, atau lebih tepatnya tidak perlu mencantumkan tahun jika tidak ada).",
+      "Kalimat-kalimat pada rangkuman, slide, dan poin perlu disesuaikan agar tidak terlalu panjang menyalin sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Pemprov Sultra dan Jatim Pulangkan Warga dari Papua. Pemerintah daerah memfasilitasi pemulangan warga dari Papua menuju kampung halaman secara bertahap.",
+     "Pemprov Jawa Timur memulangkan warga lewat Bandara Juanda Sidoarjo menggunakan pesawat khusus.",
+     "Setibanya di bandara, warga Jawa Timur menerima pemeriksaan kesehatan, makanan, bingkisan, dan transportasi darat gratis.",
+     "Pemerintah daerah menyiapkan bantuan pengobatan dan tempat tinggal sementara serta berkoordinasi dengan pemerintah kabupaten dan kota.",
+     "Pendataan dan verifikasi data warga terus dilakukan karena kondisinya yang dinamis.",
+     "Bantuan dan pendampingan khusus diberikan kepada kelompok rentan termasuk yang membutuhkan perawatan medis. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12130815/slide_01.jpg",
+    "public/12130815/slide_02.jpg",
+    "public/12130815/slide_03.jpg",
+    "public/12130815/slide_04.jpg",
+    "public/12130815/slide_05.jpg",
+    "public/12130815/slide_06.jpg"
+   ],
+   "sources": [
+    "https://sultra.antaranews.com/berita/549983/pemprov-pulangkan-268-pengungsi-asal-sultra-dari-papua",
+    "https://jatim.antaranews.com/berita/1130387/pemprov-kembali-pulangkan-174-warga-jatim-dari-papua",
+    "https://m.antaranews.com/berita/5917643/pemprov-jatim-kembali-pulangkan-174-warga-dari-papua?utm_source=antaranews&utm_medium=mobile&utm_campaign=latest_category"
+   ],
+   "scheduled_at": "2026-12-13T08:15+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg3dnjhDsOl/",
+    "fb": "https://facebook.com/468307299696116_122229303188589464"
+   },
+   "published_at": "2026-12-13T08:16+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12130634 dikirim ke Bos",
-   "at": "2026-12-13 06:34"
+   "last": "Berita #12130815 dikirim ke Bos",
+   "at": "2026-12-13 08:15"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-13 06:33"
+   "last": "Berita: \"Pemprov pulangkan 268 pengungsi asal Sultra dari Papua\" (3 sumber, 6 foto)",
+   "at": "2026-12-13 08:14"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Contekan Prompt AI Perencanaan Desa Langsung Pakai\"",
-   "at": "2026-12-13 06:33"
+   "last": "Rangkuman: \"Pemprov Sultra dan Jatim Pulangkan Ratusan Warga dari Papua\"",
+   "at": "2026-12-13 08:15"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko sedang, 3 catatan",
-   "at": "2026-12-13 06:34"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-13 08:15"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya kertas siap",
-   "at": "2026-12-13 06:34"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-13 08:15"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12130634 dikirim ke Bos",
-   "at": "2026-12-13 06:37"
+   "last": "Paket TikTok #12130815 dikirim ke Bos",
+   "at": "2026-12-13 08:17"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -15928,6 +15986,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-13 08:17",
+   "agent": "humas",
+   "msg": "Paket TikTok #12130815 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-13 08:16",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12130815..."
+  },
+  {
+   "at": "2026-12-13 08:16",
+   "agent": "humas",
+   "msg": "#12130815 → ig, fb"
+  },
+  {
+   "at": "2026-12-13 08:15",
+   "agent": "humas",
+   "msg": "Menerbitkan #12130815 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-13 08:15",
+   "agent": "kepala",
+   "msg": "Berita #12130815 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-13 08:15",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-13 08:15",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-13 08:15",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-13 08:15",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-13 08:15",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemprov Sultra dan Jatim Pulangkan Ratusan Warga dari Papua\""
+  },
+  {
+   "at": "2026-12-13 08:14",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 3 sumber..."
+  },
+  {
+   "at": "2026-12-13 08:14",
+   "agent": "riset",
+   "msg": "Berita: \"Pemprov pulangkan 268 pengungsi asal Sultra dari Papua\" (3 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-13 08:14",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-13 08:14",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-13 08:14",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-13 06:37",
    "agent": "humas",
@@ -16152,88 +16285,13 @@
    "at": "2026-12-12 20:02",
    "agent": "naskah",
    "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
-  },
-  {
-   "at": "2026-12-12 20:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-12 20:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-12 20:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-12 20:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-12 20:02",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-12 18:33",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-12 17:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12121704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 17:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12121704..."
-  },
-  {
-   "at": "2026-12-12 17:05",
-   "agent": "humas",
-   "msg": "#12121704 → ig, fb"
-  },
-  {
-   "at": "2026-12-12 17:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12121704 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-12 17:04",
-   "agent": "kepala",
-   "msg": "Berita #12121704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 17:04",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-12 17:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-12 17:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-12 17:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 175,
-  "drafts": 221
+  "published": 176,
+  "drafts": 222
  },
- "updated": "2026-12-13T06:37+09:00",
+ "updated": "2026-12-13T08:17+09:00",
  "cuan_rot": 150,
  "last_followers": 130,
  "style_hist": [
@@ -16459,7 +16517,6 @@
   }
  ],
  "recent_hooks": [
-  "Awas Bocor! Ini Batas Aman Pakai AI Kantor",
   "Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final",
   "Cara AI Bantu Kepala Desa Menjadi Pemimpin Digital",
   "Kesalahan Excel Ini Bikin Laporan Kantor Amburadul",
@@ -16498,7 +16555,8 @@
   "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026",
   "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi",
   "Bongkar Mitos Penggunaan Dana Desa, Jangan Keliru!",
-  "4 Contekan Prompt AI Perencanaan Desa Langsung Pakai"
+  "4 Contekan Prompt AI Perencanaan Desa Langsung Pakai",
+  "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16607,7 +16665,10 @@
   "google resmi jadi mitra teknologi ai dan pencarian timnas in",
   "google resmi jadi partner teknologi pencarian dan ai timnas ",
   "kemenkum malut raih predikat wbbm  kakanwil hadiri sakip dan",
-  "disdukcapil balangan raih predikat wbbm pertama dari kemenpa"
+  "disdukcapil balangan raih predikat wbbm pertama dari kemenpa",
+  "pemprov pulangkan 268 pengungsi asal sultra dari papua",
+  "pemprov kembali pulangkan 174 warga jatim dari papua",
+  "pemprov jatim kembali pulangkan 174 warga dari papua"
  ],
  "slot_log": {
   "2026-12-06": {
@@ -16909,12 +16970,17 @@
     "did": "12130634",
     "status": "proses",
     "at": "2026-12-13T06:34+09:00"
+   },
+   "1": {
+    "did": "12130815",
+    "status": "proses",
+    "at": "2026-12-13T08:15+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-13",
-  "dibuat": "2026-12-13T06:37+09:00",
+  "dibuat": "2026-12-13T08:17+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -16933,9 +16999,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua",
+    "id": "12130815",
+    "status": "terbit",
+    "terbit": "08:16"
    },
    {
     "slot": 2,
@@ -16945,7 +17012,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
