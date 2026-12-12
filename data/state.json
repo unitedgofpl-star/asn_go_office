@@ -15303,50 +15303,143 @@
    },
    "published_at": "2026-12-12T09:05+09:00",
    "errors": []
+  },
+  "12121203": {
+   "id": "12121203",
+   "status": "published",
+   "created": "2026-12-12T12:03+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "AI untuk membuat bahan paparan, ringkasan regulasi, analisis data",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan",
+    "subtitle": "Trik praktis siapkan bahan paparan pimpinan tanpa pusing dan lembur.",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Unggah Dokumen Regulasi ke AI",
+      "sub": "Ekstrak pokok perubahan aturan dengan cepat",
+      "icon": "📄"
+     },
+     {
+      "title": "Petakan Dampak ke Unit Kerja",
+      "sub": "Temukan konsekuensi teknis bagi instansi Anda",
+      "icon": "🎯"
+     },
+     {
+      "title": "Susun Struktur Slide Paparan",
+      "sub": "Bikin kerangka presentasi rapat pimpinan terstruktur",
+      "icon": "📊"
+     },
+     {
+      "title": "Generate Naskah Poin Bicara",
+      "sub": "Siapkan panduan bicara pimpinan yang lugas",
+      "icon": "🗣️"
+     }
+    ],
+    "details": [
+     {
+      "title": "Unggah Dokumen Regulasi ke AI",
+      "body": "Unggah berkas PDF regulasi atau draf kebijakan ke AI terpercaya. Gunakan perintah: 'Rangkum poin-poin perubahan penting dari regulasi ini beserta rujukan bagian utamanya dalam bentuk tabel singkat.'",
+      "icon": "📄"
+     },
+     {
+      "title": "Petakan Dampak ke Unit Kerja",
+      "body": "Perintahkan AI menganalisis kewajiban baru: 'Identifikasi dampak operasional aturan ini terhadap unit kerja pelayanan publik atau tata kelola internal kami, lengkap dengan solusi antisipasinya.'",
+      "icon": "🎯"
+     },
+     {
+      "title": "Susun Struktur Slide Paparan",
+      "body": "Minta AI membuat outline paparan: 'Buatkan kerangka paparan ringkas untuk rapat pimpinan, mencakup latar belakang, poin kunci aturan, implikasi teknis, dan rekomendasi aksi tindak lanjut.'",
+      "icon": "📊"
+     },
+     {
+      "title": "Generate Naskah Poin Bicara",
+      "body": "Ketik instruksi: 'Tuliskan poin-poin naskah bicara pengantar pimpinan berdurasi singkat berdasarkan kerangka slide tadi dengan gaya bahasa tegas, taktis, dan mudah dipahami.'",
+      "icon": "🗣️"
+     }
+    ],
+    "note": "Pastikan cek kembali draf terhadap regulasi resmi yang berlaku di instansi Anda serta jaga kerahasiaan data.",
+    "cta": "Simpan tutorial ini dan bagikan ke grup kerja instansi Anda sekarang!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering mendadak diminta pimpinan menyiapkan slide paparan dari regulasi puluhan halaman yang baru rilis? Tenang, jangan panik dulu!\n\nDi era birokrasi digital, kita bisa memanfaatkan bantuan AI sebagai asisten riset pribadi di kantor secara bijak. Cukup 4 langkah sat-set: unggah dokumen publik, petakan implikasi ke unit kerja, susun kerangka slide paparan, lalu buatkan poin bicara pimpinan. Hasil paparan jadi rapi, terstruktur, dan siap dipresentasikan dalam hitungan menit tanpa begadang.\n\nYuk, SIMPAN postingan ini agar tidak hilang saat dibutuhkan dan BAGIKAN ke rekan kerja lainnya!\n\nRekan ASN biasanya butuh berapa jam untuk bikin slide rapat pimpinan? Cerita di kolom komentar, ya!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNGoDigital",
+     "#TipsASN",
+     "#TransformasiDigital",
+     "#BirokrasiDigital",
+     "#EfisiensiKerja",
+     "#SobatDesa",
+     "#KinerjaASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus angka spesifik '5 perubahan pokok' dan '3 dampak operasional' pada prompt AI agar lebih umum dan fleksibel, menghindari asumsi hasil AI yang kaku.",
+      "Memastikan instruksi penggunaan AI tetap mematuhi prinsip keamanan informasi dan tidak membocorkan data rahasia/terbatas instansi."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12121203/slide_01.jpg",
+    "public/12121203/slide_02.jpg",
+    "public/12121203/slide_03.jpg",
+    "public/12121203/slide_04.jpg",
+    "public/12121203/slide_05.jpg",
+    "public/12121203/slide_06.jpg",
+    "public/12121203/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-12T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg1S2Isja1y/",
+    "fb": "https://facebook.com/468307299696116_122229174446589464"
+   },
+   "published_at": "2026-12-12T12:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12120903 dikirim ke Bos",
-   "at": "2026-12-12 09:04"
+   "last": "Draft #12121203 dikirim ke Bos",
+   "at": "2026-12-12 12:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-12 09:02"
+   "at": "2026-12-12 12:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Urus data desa masih serba manual?\"",
-   "at": "2026-12-12 09:03"
+   "last": "Draft selesai: \"Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan\"",
+   "at": "2026-12-12 12:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-12 08:03"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-12 12:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 52 detik siap (gaya tosca)",
-   "at": "2026-12-12 09:04"
+   "last": "7 slide gaya berita siap",
+   "at": "2026-12-12 12:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12120903 dikirim ke Bos",
-   "at": "2026-12-12 09:05"
+   "last": "Paket TikTok #12121203 dikirim ke Bos",
+   "at": "2026-12-12 12:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-12 09:02"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-12 12:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -15356,6 +15449,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-12 12:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12121203 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 12:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12121203..."
+  },
+  {
+   "at": "2026-12-12 12:04",
+   "agent": "humas",
+   "msg": "#12121203 → ig, fb"
+  },
+  {
+   "at": "2026-12-12 12:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12121203 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-12 12:03",
+   "agent": "kepala",
+   "msg": "Draft #12121203 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 12:03",
+   "agent": "desain",
+   "msg": "7 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-12 12:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kiri/timeline/angka..."
+  },
+  {
+   "at": "2026-12-12 12:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-12 12:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-12 12:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan\""
+  },
+  {
+   "at": "2026-12-12 12:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: AI untuk membuat bahan paparan, ringkasan regulasi"
+  },
+  {
+   "at": "2026-12-12 12:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-12 12:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-12 12:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-12 12:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-12 12:02",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel ai"
+  },
   {
    "at": "2026-12-12 09:05",
    "agent": "humas",
@@ -15575,107 +15748,16 @@
    "at": "2026-12-12 06:34",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-12 06:34",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-12 06:34",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-12 06:34",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12120634 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 06:33",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-12 06:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-11 20:04",
-   "agent": "kepala",
-   "msg": "Draft #12112004 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-11 20:04",
-   "agent": "desain",
-   "msg": "6 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-11 20:04",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/kanan/kartu/chat..."
-  },
-  {
-   "at": "2026-12-11 20:04",
-   "agent": "qc",
-   "msg": "QC selesai — risiko tinggi, 2 catatan"
-  },
-  {
-   "at": "2026-12-11 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-11 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Desa Digital Terbaik: Layanan Cepat Warga Puas\""
-  },
-  {
-   "at": "2026-12-11 20:03",
-   "agent": "naskah",
-   "msg": "Menulis carousel: digitalisasi layanan desa, website desa, Prodeskel"
-  },
-  {
-   "at": "2026-12-11 20:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-11 20:03",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-11 20:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-11 20:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
   }
  ],
  "stats": {
-  "published": 170,
-  "drafts": 214
+  "published": 171,
+  "drafts": 215
  },
- "updated": "2026-12-12T09:05+09:00",
- "cuan_rot": 144,
+ "updated": "2026-12-12T12:05+09:00",
+ "cuan_rot": 145,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "berita",
-   "cover": "kiri",
-   "list": "grid",
-   "detail": "chat",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "senang",
@@ -15884,10 +15966,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "berita",
+   "cover": "kiri",
+   "list": "timeline",
+   "detail": "angka",
+   "pose": "menjelaskan__tangan_terbuka",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Pemprov Jateng Kaji Penempatan Guru PPPK Dekat Tempat Tinggal",
   "Biar SKP Digital MyASN Tidak Bikin Pusing Lagi",
   "Ngebut Perencanaan Desa: Contekan Prompt AI Siskeudes",
   "Update Pilkades Serentak di Lebong dan Subang",
@@ -15926,7 +16018,8 @@
   "Desa Digital Terbaik: Layanan Cepat Warga Puas",
   "Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini",
   "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia",
-  "Urus data desa masih serba manual?"
+  "Urus data desa masih serba manual?",
+  "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16345,12 +16438,17 @@
     "did": "12120903",
     "status": "proses",
     "at": "2026-12-12T09:04+09:00"
+   },
+   "3": {
+    "did": "12121203",
+    "status": "proses",
+    "at": "2026-12-12T12:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-12",
-  "dibuat": "2026-12-12T09:05+09:00",
+  "dibuat": "2026-12-12T12:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -16391,9 +16489,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan",
+    "id": "12121203",
+    "status": "terbit",
+    "terbit": "12:04"
    },
    {
     "slot": 4,
@@ -16403,7 +16502,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
