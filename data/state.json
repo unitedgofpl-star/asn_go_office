@@ -15642,38 +15642,126 @@
    },
    "published_at": "2026-12-12T20:04+09:00",
    "errors": []
+  },
+  "12122134": {
+   "id": "12122134",
+   "status": "draft",
+   "created": "2026-12-12T21:34+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "caraousel baru tentang Prioritas Penggunaan Dana Desa T.A 2027",
+   "format": "carousel_mitos",
+   "product": "naskah",
+   "content": {
+    "hook": "Bongkar Mitos Penggunaan Dana Desa, Jangan Keliru!",
+    "subtitle": "Pahami arah prioritas pembangunan dan digitalisasi desa sesuai aturan terbaru.",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "MITOS: Hanya untuk Bangun Fisik",
+      "sub": "Fokus bukan cuma aspal dan semen",
+      "icon": "🏗️"
+     },
+     {
+      "title": "MITOS: Belanja Digital Itu Dilarang",
+      "sub": "Digitalisasi layanan desa justru didorong pusat",
+      "icon": "💻"
+     },
+     {
+      "title": "MITOS: Kades Bebas Tentukan Sendiri",
+      "sub": "Musdes tetap penentu sah alokasi anggaran",
+      "icon": "👥"
+     },
+     {
+      "title": "MITOS: SPJ Digital Tidak Sah",
+      "sub": "Siskeudes daring dan arsip digital diakui regulasi",
+      "icon": "📂"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: Hanya untuk Bangun Fisik",
+      "body": "FAKTA: Pemanfaatan anggaran desa mencakup ketahanan pangan, penanganan stunting, pemberdayaan ekonomi, serta infrastruktur digital demi percepatan layanan masyarakat desa.",
+      "icon": "🏗️"
+     },
+     {
+      "title": "MITOS: Belanja Digital Itu Dilarang",
+      "body": "FAKTA: Pengadaan sistem informasi desa, anjungan mandiri, dan jaringan internet desa diperbolehkan demi mendukung tata kelola berbasis elektronik serta keterbukaan informasi publik.",
+      "icon": "💻"
+     },
+     {
+      "title": "MITOS: Kades Bebas Tentukan Sendiri",
+      "body": "FAKTA: Perencanaan wajib melalui Musyawarah Desa bersama BPD dan perwakilan warga. Alokasi wajib mengacu pada prioritas nasional serta kewenangan lokal berskala desa.",
+      "icon": "👥"
+     },
+     {
+      "title": "MITOS: SPJ Digital Tidak Sah",
+      "body": "FAKTA: Siskeudes daring dan transaksi nontunai resmi diakui. Sistem digital mempermudah audit akuntabilitas, dengan tetap menyimpan dokumen bukti dukung sesuai regulasi.",
+      "icon": "📂"
+     }
+    ],
+    "note": "Pelajari regulasi prioritas penggunaan dana desa terbaru sebelum menetapkan dokumen APBDes.",
+    "cta": "Simpan postingan ini untuk bahan diskusi penyusunan APBDes mendatang!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Masih sering dengar anggapan kalau Dana Desa cuma boleh dipakai buat cor jalan dan proyek semen? Eits, jangan sampai salah kaprah lagi ya. Memasuki era pemerintahan digital, pemanfaatan anggaran desa diarahkan makin adaptif, mulai dari layanan publik digital, ketahanan pangan, hingga kemandirian ekonomi warga. Kuncinya ada pada kepatuhan asas musyawarah dan keselarasan dengan pedoman prioritas nasional. Yuk, edukasi tim penyusun anggaran desa kita agar tidak ragu berinovasi demi kemajuan warga. SIMPAN & BAGIKAN konten ini ke grup perangkat desa Anda! Inovasi digital apa yang paling mendesak dianggarkan di desa Rekan saat ini?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DanaDesa",
+     "#PemerintahanDesa",
+     "#SobatDesa",
+     "#RekanASN",
+     "#DesaDigital",
+     "#APBDes",
+     "#TataKelolaDesa",
+     "#DigitalisasiDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Pencantuman tahun '2027' pada hook tidak realistis dan spekulatif karena Permendesa PDTT tentang Prioritas Penggunaan Dana Desa diterbitkan secara berkala setiap tahun anggaran. Diubah menjadi formulasi umum.",
+      "Pernyataan 'SPJ Digital Tidak Sah' perlu diperjelas agar perangkat desa tidak salah paham dan mengabaikan pengarsipan bukti fisik (kuitansi/nota riil) yang masih diwajibkan oleh APIP/Inspektorat daerah berdampingan dengan CMS dan Siskeudes daring."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12122134/slide_01.jpg",
+    "public/12122134/slide_02.jpg",
+    "public/12122134/slide_03.jpg",
+    "public/12122134/slide_04.jpg",
+    "public/12122134/slide_05.jpg",
+    "public/12122134/slide_06.jpg",
+    "public/12122134/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-13T19:00+09:00"
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12122003 dikirim ke Bos",
-   "at": "2026-12-12 20:03"
+   "last": "Perintah selesai diproses",
+   "at": "2026-12-12 21:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-12 20:02"
+   "at": "2026-12-12 21:33"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi\"",
-   "at": "2026-12-12 20:03"
+   "last": "Draft selesai: \"Bongkar Mitos Penggunaan Dana Desa 2027, Jangan Keliru!\"",
+   "at": "2026-12-12 21:33"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-12 20:03"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-12 21:34"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-12 20:03"
+   "last": "7 slide gaya navy siap",
+   "at": "2026-12-12 21:34"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
@@ -15684,8 +15772,8 @@
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-12 20:02"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-12 21:33"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -15695,6 +15783,71 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-12 21:34",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-12-12 21:34",
+   "agent": "kepala",
+   "msg": "Draft #12122134 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 21:34",
+   "agent": "desain",
+   "msg": "7 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-12 21:34",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/berita/ceklis/versus..."
+  },
+  {
+   "at": "2026-12-12 21:34",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-12 21:33",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-12 21:33",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bongkar Mitos Penggunaan Dana Desa 2027, Jangan Keliru!\""
+  },
+  {
+   "at": "2026-12-12 21:33",
+   "agent": "naskah",
+   "msg": "Menulis carousel: caraousel baru tentang Prioritas Penggunaan Dana D"
+  },
+  {
+   "at": "2026-12-12 21:33",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-12 21:33",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-12 21:33",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-12 21:33",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-12 21:33",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-12-12 20:06",
    "agent": "humas",
@@ -15929,92 +16082,16 @@
    "at": "2026-12-12 15:33",
    "agent": "kepala",
    "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-12 15:33",
-   "agent": "kepala",
-   "msg": "Jadwal 15:30 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-12 12:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12121203 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 12:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12121203..."
-  },
-  {
-   "at": "2026-12-12 12:04",
-   "agent": "humas",
-   "msg": "#12121203 → ig, fb"
-  },
-  {
-   "at": "2026-12-12 12:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12121203 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-12 12:03",
-   "agent": "kepala",
-   "msg": "Draft #12121203 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 12:03",
-   "agent": "desain",
-   "msg": "7 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-12 12:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/kiri/timeline/angka..."
-  },
-  {
-   "at": "2026-12-12 12:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-12 12:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-12 12:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan\""
-  },
-  {
-   "at": "2026-12-12 12:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: AI untuk membuat bahan paparan, ringkasan regulasi"
-  },
-  {
-   "at": "2026-12-12 12:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
   "published": 174,
-  "drafts": 218
+  "drafts": 219
  },
- "updated": "2026-12-12T20:06+09:00",
- "cuan_rot": 147,
+ "updated": "2026-12-12T21:34+09:00",
+ "cuan_rot": 148,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "ungu",
-   "cover": "potret",
-   "list": "timeline",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -16223,10 +16300,20 @@
    "pose": "menjelaskan__tangan_terbuka",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "navy",
+   "cover": "berita",
+   "list": "ceklis",
+   "detail": "versus",
+   "pose": "menjelaskan__presentasi",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Mau lolos CAT CPNS dan PPPK tahun ini?",
   "Kesalahan Fatal Administrasi Desa yang Sering Terjadi",
   "Awas Bocor! Ini Batas Aman Pakai AI Kantor",
   "Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final",
@@ -16265,7 +16352,8 @@
   "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan",
   "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set",
   "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026",
-  "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi"
+  "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi",
+  "Bongkar Mitos Penggunaan Dana Desa, Jangan Keliru!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16716,7 +16804,7 @@
  },
  "jadwal": {
   "tanggal": "2026-12-12",
-  "dibuat": "2026-12-12T20:06+09:00",
+  "dibuat": "2026-12-12T21:34+09:00",
   "hari_ini": [
    {
     "slot": 0,
