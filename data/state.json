@@ -15548,50 +15548,144 @@
    },
    "published_at": "2026-12-12T17:05+09:00",
    "errors": []
+  },
+  "12122003": {
+   "id": "12122003",
+   "status": "published",
+   "created": "2026-12-12T20:03+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "Google Workspace / Excel untuk laporan kantor",
+   "format": "carousel_tutorial",
+   "product": "kantor",
+   "content": {
+    "hook": "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi",
+    "subtitle": "Panduan kolaborasi digital Google Workspace untuk ASN dan Sobat Desa",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Buat Dokumen di Google Drive",
+      "sub": "Simpan di komputasi awan agar mudah diakses tim",
+      "icon": "📁"
+     },
+     {
+      "title": "Kunci Format Pakai Template Baku",
+      "sub": "Cegah susunan tabel berantakan saat diedit bersama",
+      "icon": "🔒"
+     },
+     {
+      "title": "Atur Hak Akses Sesuai Peran",
+      "sub": "Beri izin editor, pengomentar, atau pelihat saja",
+      "icon": "👥"
+     },
+     {
+      "title": "Pantau Jejak Lewat Riwayat Versi",
+      "sub": "Lacak pengisi data dan pulihkan naskah sebelumnya",
+      "icon": "⏱️"
+     }
+    ],
+    "details": [
+     {
+      "title": "Buat Dokumen di Google Drive",
+      "body": "Buka Google Drive kedinasan, lalu buat Google Docs atau Sheets baru. Beri penamaan dokumen yang tertib sesuai tata naskah dinas instansi agar mudah ditelusuri seluruh anggota tim kerja.",
+      "icon": "📁"
+     },
+     {
+      "title": "Kunci Format Pakai Template Baku",
+      "body": "Gunakan fitur proteksi sel di Google Sheets pada bagian judul kolom dan rumus. Langkah ini memastikan rekan kerja hanya mengisi baris data tanpa sengaja merusak susunan laporan utama.",
+      "icon": "🔒"
+     },
+     {
+      "title": "Atur Hak Akses Sesuai Peran",
+      "body": "Pilih menu Bagikan, lalu masukkan surel kedinasan tim. Atur akses Pelihat untuk pimpinan pemantau, Pengomentar untuk korektor naskah, dan Editor hanya untuk staf pengolah data utama.",
+      "icon": "👥"
+     },
+     {
+      "title": "Pantau Jejak Lewat Riwayat Versi",
+      "body": "Buka menu File, lalu pilih Riwayat Versi. Anda dapat memantau kontributor yang mengubah data dan memulihkan draf sebelumnya jika terjadi kekeliruan saat pengisian naskah dinas.",
+      "icon": "⏱️"
+     }
+    ],
+    "note": "Gunakan akun surel dinas resmi dan hindari memproses dokumen berkategori rahasia negara atau data pribadi sensitif di luar pedoman keamanan informasi instansi.",
+    "cta": "Simpan postingan ini dan praktikkan bersama rekan kerja di kantor Anda hari ini!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Masih sering mengirim draf laporan berulang dengan nama file 'Laporan_Final_Revisi_Fix_Beneran.xlsx'?\n\nSaatnya beralih ke cara kerja kolaboratif melalui Google Workspace. Cukup dengan satu tautan dokumen terintegrasi, kita dapat menyusun rekapitulasi data atau laporan kinerja bersama secara langsung (real-time). Tidak ada lagi kendala file tercecer atau salah kirim draf ke pimpinan.\n\nSimak 4 langkah praktisnya pada slide carousel di atas. Jangan lupa SIMPAN postingan ini dan BAGIKAN ke grup kerja kantor agar koordinasi tim semakin efektif!\n\nDi kantor Anda, penyusunan laporan tim masih manual kirim file bolak-balik atau sudah kolaborasi daring?\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#SobatDesa",
+     "#SmartASN",
+     "#GoogleWorkspace",
+     "#ProduktivitasKerja",
+     "#TataKelolaPemerintahan",
+     "#ASNGoDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Penggunaan kosakata tidak baku dan istilah asing yang belum disesuaikan dengan EYD, seperti 'email' (sebaiknya surel kedinasan), 'penginputan' (sebaiknya pengisian data), dan 'link' (sebaiknya tautan).",
+      "Penggunaan kata percakapan informal dalam CTA dan takarir ('bareng', 'nggak', 'biar') yang perlu diselaraskan agar tetap santai namun pantas bagi etika komunikasi publik ASN.",
+      "Perlu penegasan singkat terkait batasan keamanan data bahwa dokumen yang dikolaborasikan bukan dokumen dengan klasifikasi rahasia negara atau data pribadi warga yang sensitif."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12122003/slide_01.jpg",
+    "public/12122003/slide_02.jpg",
+    "public/12122003/slide_03.jpg",
+    "public/12122003/slide_04.jpg",
+    "public/12122003/slide_05.jpg",
+    "public/12122003/slide_06.jpg",
+    "public/12122003/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-13T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg2J3vlDhJX/",
+    "fb": "https://facebook.com/468307299696116_122229218930589464"
+   },
+   "published_at": "2026-12-12T20:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2026-12-12 18:33"
+   "last": "Draft #12122003 dikirim ke Bos",
+   "at": "2026-12-12 20:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Kemenkum Malut raih predikat WBBM, Kakanwil hadiri SAKIP dan\" (1 sumber, 6 foto)",
-   "at": "2026-12-12 17:03"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-12 20:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026\"",
-   "at": "2026-12-12 17:04"
+   "last": "Draft selesai: \"Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi\"",
+   "at": "2026-12-12 20:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-12 17:04"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-12 20:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 6 slide siap",
-   "at": "2026-12-12 17:04"
+   "last": "7 slide gaya merah siap",
+   "at": "2026-12-12 20:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12121704 dikirim ke Bos",
-   "at": "2026-12-12 17:06"
+   "last": "Paket TikTok #12122003 dikirim ke Bos",
+   "at": "2026-12-12 20:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-12 15:33"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-12 20:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -15601,6 +15695,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-12 20:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12122003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 20:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12122003..."
+  },
+  {
+   "at": "2026-12-12 20:04",
+   "agent": "humas",
+   "msg": "#12122003 → ig, fb"
+  },
+  {
+   "at": "2026-12-12 20:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12122003 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-12 20:03",
+   "agent": "kepala",
+   "msg": "Draft #12122003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-12 20:03",
+   "agent": "desain",
+   "msg": "7 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-12 20:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/kanan/timeline/angka..."
+  },
+  {
+   "at": "2026-12-12 20:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-12 20:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-12 20:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi\""
+  },
+  {
+   "at": "2026-12-12 20:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
+  },
+  {
+   "at": "2026-12-12 20:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-12 20:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-12 20:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-12 20:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-12 20:02",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-12 18:33",
    "agent": "kepala",
@@ -15820,107 +15994,16 @@
    "at": "2026-12-12 12:02",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-12 12:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-12 12:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-12 12:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-12 12:02",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-12 09:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12120903 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 09:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12120903..."
-  },
-  {
-   "at": "2026-12-12 09:05",
-   "agent": "humas",
-   "msg": "#12120903 → ig, fb"
-  },
-  {
-   "at": "2026-12-12 09:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12120903 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-12 09:04",
-   "agent": "kepala",
-   "msg": "Reels #12120903 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 09:04",
-   "agent": "desain",
-   "msg": "Reels 52 detik siap (gaya tosca)"
-  },
-  {
-   "at": "2026-12-12 09:03",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-12 09:03",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya tosca..."
-  },
-  {
-   "at": "2026-12-12 09:03",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Urus data desa masih serba manual?\""
-  },
-  {
-   "at": "2026-12-12 09:02",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: digitalisasi layanan desa, website desa, Prod"
-  },
-  {
-   "at": "2026-12-12 09:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-12 09:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 173,
-  "drafts": 217
+  "published": 174,
+  "drafts": 218
  },
- "updated": "2026-12-12T18:33+09:00",
- "cuan_rot": 146,
+ "updated": "2026-12-12T20:06+09:00",
+ "cuan_rot": 147,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "ceria",
-   "theme": "berita",
-   "cover": "kiri",
-   "list": "grid",
-   "detail": "kartu",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -16129,10 +16212,20 @@
    "pose": "menjelaskan__presentasi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "merah",
+   "cover": "kanan",
+   "list": "timeline",
+   "detail": "angka",
+   "pose": "menjelaskan__tangan_terbuka",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Update Pilkades Serentak di Lebong dan Subang",
   "Mau lolos CAT CPNS dan PPPK tahun ini?",
   "Kesalahan Fatal Administrasi Desa yang Sering Terjadi",
   "Awas Bocor! Ini Batas Aman Pakai AI Kantor",
@@ -16171,7 +16264,8 @@
   "Urus data desa masih serba manual?",
   "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan",
   "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set",
-  "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026"
+  "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026",
+  "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16612,12 +16706,17 @@
     "did": "F12120634",
     "status": "proses",
     "at": "2026-12-12T18:33+09:00"
+   },
+   "7": {
+    "did": "12122003",
+    "status": "proses",
+    "at": "2026-12-12T20:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-12",
-  "dibuat": "2026-12-12T18:33+09:00",
+  "dibuat": "2026-12-12T20:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -16701,9 +16800,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi",
+    "id": "12122003",
+    "status": "terbit",
+    "terbit": "20:04"
    }
   ],
   "manual": [
