@@ -15933,26 +15933,85 @@
    },
    "published_at": "2026-12-13T08:16+09:00",
    "errors": []
+  },
+  "12130903": {
+   "id": "12130903",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-13T09:04+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Office",
+   "format": "reels",
+   "product": "naskah",
+   "content": {
+    "hook": "Biar laporan SKP dan SPBE nggak keteteran!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Capek bikin naskah dinas tapi revisi terus? Tenang, Cicilia punya solusinya biar kerjaan makin sat-set dan cepat selesai. Yuk, manfaatkan Generator Naskah Dinas mulai dari Rp49.000 saja (sekali bayar)! Jangan lupa simpan video ini dan bagikan ke rekan kerja ya. Coba komen, apa kendala naskah dinas tersulit minggu ini?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#spbe",
+     "#skp",
+     "#naskahdinas",
+     "#asnberakhlak",
+     "#perangkatdesa"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Kerja kantor makin ketat target digitalisasinya.",
+      "icon": "💻"
+     },
+     {
+      "text": "Jangan biarkan naskah dinas bikin lembur semalaman.",
+      "icon": "⏰"
+     },
+     {
+      "text": "Gunakan Generator Naskah Dinas untuk kerja cepat.",
+      "icon": "⚡"
+     },
+     {
+      "text": "Cukup mulai 49 ribu sekali bayar saja!",
+      "icon": "🏷️"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12130903/cover.jpg"
+   ],
+   "video": "public/12130903/reels.mp4",
+   "scheduled_at": "2026-12-13T09:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/Dg3jIVLvxBQ/",
+    "fb": "https://facebook.com/1105964719140185"
+   },
+   "published_at": "2026-12-13T09:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12130815 dikirim ke Bos",
-   "at": "2026-12-13 08:15"
+   "last": "Reels #12130903 dikirim ke Bos",
+   "at": "2026-12-13 09:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Pemprov pulangkan 268 pengungsi asal Sultra dari Papua\" (3 sumber, 6 foto)",
-   "at": "2026-12-13 08:14"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-13 09:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Pemprov Sultra dan Jatim Pulangkan Ratusan Warga dari Papua\"",
-   "at": "2026-12-13 08:15"
+   "last": "Naskah Reels: \"Biar laporan SKP dan SPBE nggak keteteran!\"",
+   "at": "2026-12-13 09:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -15963,20 +16022,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 6 slide siap",
-   "at": "2026-12-13 08:15"
+   "last": "Reels 39 detik siap (gaya tosca)",
+   "at": "2026-12-13 09:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12130815 dikirim ke Bos",
-   "at": "2026-12-13 08:17"
+   "last": "Paket TikTok #12130903 dikirim ke Bos",
+   "at": "2026-12-13 09:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-13 06:33"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-13 09:03"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -15986,6 +16045,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-13 09:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12130903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-13 09:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12130903..."
+  },
+  {
+   "at": "2026-12-13 09:05",
+   "agent": "humas",
+   "msg": "#12130903 → ig, fb"
+  },
+  {
+   "at": "2026-12-13 09:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12130903 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-13 09:04",
+   "agent": "kepala",
+   "msg": "Reels #12130903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-13 09:04",
+   "agent": "desain",
+   "msg": "Reels 39 detik siap (gaya tosca)"
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya tosca..."
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Biar laporan SKP dan SPBE nggak keteteran!\""
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-"
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-13 09:03",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels asn"
+  },
   {
    "at": "2026-12-13 08:17",
    "agent": "humas",
@@ -16210,102 +16344,16 @@
    "at": "2026-12-12 21:33",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-12 21:33",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-12 21:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-12 21:33",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-12 21:33",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-12-12 20:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12122003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 20:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12122003..."
-  },
-  {
-   "at": "2026-12-12 20:04",
-   "agent": "humas",
-   "msg": "#12122003 → ig, fb"
-  },
-  {
-   "at": "2026-12-12 20:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12122003 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-12 20:03",
-   "agent": "kepala",
-   "msg": "Draft #12122003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 20:03",
-   "agent": "desain",
-   "msg": "7 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-12 20:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/kanan/timeline/angka..."
-  },
-  {
-   "at": "2026-12-12 20:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-12 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-12 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi\""
-  },
-  {
-   "at": "2026-12-12 20:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
   }
  ],
  "stats": {
-  "published": 176,
-  "drafts": 222
+  "published": 177,
+  "drafts": 223
  },
- "updated": "2026-12-13T08:17+09:00",
- "cuan_rot": 150,
+ "updated": "2026-12-13T09:05+09:00",
+ "cuan_rot": 151,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "berita",
-   "cover": "berita",
-   "list": "timeline",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -16514,10 +16562,20 @@
    "pose": "menjelaskan__tangan_terbuka",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "tosca",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Pilkades Serentak Digital Subang Berjalan Aman dan Pastikan Hasil Final",
   "Cara AI Bantu Kepala Desa Menjadi Pemimpin Digital",
   "Kesalahan Excel Ini Bikin Laporan Kantor Amburadul",
   "Desa Percontohan Antikorupsi Bertambah di Bali",
@@ -16556,7 +16614,8 @@
   "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi",
   "Bongkar Mitos Penggunaan Dana Desa, Jangan Keliru!",
   "4 Contekan Prompt AI Perencanaan Desa Langsung Pakai",
-  "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua"
+  "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua",
+  "Biar laporan SKP dan SPBE nggak keteteran!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16975,12 +17034,17 @@
     "did": "12130815",
     "status": "proses",
     "at": "2026-12-13T08:15+09:00"
+   },
+   "2": {
+    "did": "12130903",
+    "status": "proses",
+    "at": "2026-12-13T09:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-13",
-  "dibuat": "2026-12-13T08:17+09:00",
+  "dibuat": "2026-12-13T09:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -17010,9 +17074,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Biar laporan SKP dan SPBE nggak keteteran!",
+    "id": "12130903",
+    "status": "terbit",
+    "terbit": "09:05"
    },
    {
     "slot": 3,
@@ -17022,7 +17087,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
