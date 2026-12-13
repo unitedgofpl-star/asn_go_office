@@ -16450,44 +16450,90 @@
    },
    "published_at": "2026-12-14T06:32+09:00",
    "errors": []
+  },
+  "12140802": {
+   "id": "12140802",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-14T08:02+09:00",
+   "pillar": "ASN",
+   "topic": "Wamendagri Akhmad Wiyagus Dorong Penguatan Kapasitas ASN untuk Tingkatkan Pelayanan Publik",
+   "format": "berita",
+   "content": {
+    "hook": "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik",
+    "caption": "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik\n\nWakil Menteri Dalam Negeri Akhmad Wiyagus menekankan pentingnya penguatan kapasitas aparatur sipil negara untuk mewujudkan pemerintahan daerah yang efektif pada kegiatan APEKSI Komwil III di Tasikmalaya. Aparatur yang kompeten sangat dibutuhkan untuk menghadapi kompleksitas perkotaan serta keterbatasan sumber daya. Keselarasan antara pembuat kebijakan dan pelaksana juga menjadi kunci utama agar pemenuhan pelayanan dasar dapat berjalan optimal.\n\n💡 Artinya bagi kita: Penguatan kapasitas aparatur menjadi dasar penting agar ASN mampu menghadapi keterbatasan sumber daya dan memberikan pelayanan dasar bagi masyarakat.\n\n📰 Sumber:\n• mmckalteng: https://mmc.kalteng.go.id/berita/read/52230/wamendagri-akhmad-wiyagus-dorong-penguatan-kapasitas-asn-untuk-tingkatkan-pelayanan-publik\n📷 Foto: mmckalteng\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn",
+     "#pelayananpublik",
+     "#pemerintahandaerah",
+     "#kapasitasasn"
+    ],
+    "_qc": {
+     "issues": [
+      "Tanggal pada sumber adalah Kamis, 10/12/2026, atau 11 Desember 2026, sedangkan rangkuman tidak menyebutkan tanggal spesifik yang bertentangan tetapi ada klaim tanggal yang perlu diperhatikan.",
+      "Terdapat tagar '#asn_go_digitals' yang tidak bersumber dari teks asli.",
+      "Beberapa kalimat dalam poin dan caption terlalu mirip dengan sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik. Pengembangan kompetensi aparatur penting untuk efektivitas pemerintahan.",
+     "Poin pentingnya. Wamendagri Akhmad Wiyagus mendorong penguatan kapasitas aparatur untuk mewujudkan pemerintahan daerah yang efektif.. Pemerintah kota memerlukan aparatur yang kompeten menghadapi kompleksitas perkotaan dan keterbatasan sumber daya.. Kepemimpinan diukur dari kemampuan mengelola organisasi secara optimal di tengah keterbatasan.. Keselarasan antara pembuat kebijakan dan pelaksana penting untuk pemenuhan pelayanan dasar.. Penguatan kapasitas aparatur menjadi dasar penting agar ASN mampu menghadapi keterbatasan sumber daya dan memberikan pelayanan dasar bagi masyarakat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12140802/slide_01.jpg",
+    "public/12140802/slide_02.jpg"
+   ],
+   "sources": [
+    "https://mmc.kalteng.go.id/berita/read/52230/wamendagri-akhmad-wiyagus-dorong-penguatan-kapasitas-asn-untuk-tingkatkan-pelayanan-publik"
+   ],
+   "scheduled_at": "2026-12-14T08:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg6A1HTHEjc/",
+    "fb": "https://facebook.com/468307299696116_122229443840589464"
+   },
+   "published_at": "2026-12-14T08:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12140631 dikirim ke Bos",
-   "at": "2026-12-14 06:31"
+   "last": "Berita #12140802 dikirim ke Bos",
+   "at": "2026-12-14 08:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-14 06:31"
+   "last": "Berita: \"Wamendagri Akhmad Wiyagus Dorong Penguatan Kapasitas ASN unt\" (1 sumber, 1 foto)",
+   "at": "2026-12-14 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Trik Lolos CAT CPNS dan PPPK\"",
-   "at": "2026-12-14 06:31"
+   "last": "Rangkuman: \"Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik\"",
+   "at": "2026-12-14 08:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 4 catatan",
-   "at": "2026-12-14 06:31"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-14 08:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya berita siap",
-   "at": "2026-12-14 06:31"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-14 08:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12140631 dikirim ke Bos",
-   "at": "2026-12-14 06:33"
+   "last": "Paket TikTok #12140802 dikirim ke Bos",
+   "at": "2026-12-14 08:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -16503,6 +16549,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-14 08:03",
+   "agent": "humas",
+   "msg": "Paket TikTok #12140802 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12140802..."
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "humas",
+   "msg": "#12140802 → ig, fb"
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12140802 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "kepala",
+   "msg": "Berita #12140802 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik\""
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-14 08:02",
+   "agent": "riset",
+   "msg": "Berita: \"Wamendagri Akhmad Wiyagus Dorong Penguatan Kapasitas ASN unt\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-14 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-14 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-14 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-14 06:33",
    "agent": "humas",
@@ -16727,88 +16848,13 @@
    "at": "2026-12-13 17:02",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-13 17:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI\""
-  },
-  {
-   "at": "2026-12-13 17:01",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-13 17:01",
-   "agent": "riset",
-   "msg": "Berita: \"Bapaknya ASN di Ponorogo, Tempatkan Sekda Ugin Ketua Dewan P\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-13 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-13 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-13 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-13 15:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12131532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-13 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12131532..."
-  },
-  {
-   "at": "2026-12-13 15:33",
-   "agent": "humas",
-   "msg": "#12131532 → ig, fb"
-  },
-  {
-   "at": "2026-12-13 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12131532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-13 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12131532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-13 15:32",
-   "agent": "desain",
-   "msg": "7 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-13 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/potret/kartu/kartu..."
-  },
-  {
-   "at": "2026-12-13 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-13 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 182,
-  "drafts": 229
+  "published": 183,
+  "drafts": 230
  },
- "updated": "2026-12-14T06:33+09:00",
+ "updated": "2026-12-14T08:03+09:00",
  "cuan_rot": 155,
  "last_followers": 130,
  "style_hist": [
@@ -17034,7 +17080,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin Website Desa Ribet? Ini Mitos vs Faktanya!",
   "Desa Tambak Sirang Baru Juara 1 Website Desa",
   "Dana Desa Kian Terbatas? Ini Trik Laporannya!",
   "Bahan Paparan Kantor Kelar 5 Menit Pakai AI",
@@ -17073,7 +17118,8 @@
   "Awas Bocor! Langkah Aman Pakai AI di Kantor",
   "Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI",
   "3 Trik AI Bikin Laporan Kantor Sat-Set",
-  "Trik Lolos Seleksi CAT CPNS dan PPPK"
+  "Trik Lolos Seleksi CAT CPNS dan PPPK",
+  "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -17186,7 +17232,8 @@
   "pemprov pulangkan 268 pengungsi asal sultra dari papua",
   "pemprov kembali pulangkan 174 warga jatim dari papua",
   "pemprov jatim kembali pulangkan 174 warga dari papua",
-  "bapaknya asn di ponorogo  tempatkan sekda ugin ketua dewan p"
+  "bapaknya asn di ponorogo  tempatkan sekda ugin ketua dewan p",
+  "wamendagri akhmad wiyagus dorong penguatan kapasitas asn unt"
  ],
  "slot_log": {
   "2026-12-07": {
@@ -17488,12 +17535,17 @@
     "did": "12140631",
     "status": "proses",
     "at": "2026-12-14T06:31+09:00"
+   },
+   "1": {
+    "did": "12140802",
+    "status": "proses",
+    "at": "2026-12-14T08:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-14",
-  "dibuat": "2026-12-14T06:33+09:00",
+  "dibuat": "2026-12-14T08:03+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -17512,9 +17564,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik",
+    "id": "12140802",
+    "status": "terbit",
+    "terbit": "08:02"
    },
    {
     "slot": 2,
@@ -17524,7 +17577,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
