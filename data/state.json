@@ -16178,44 +16178,89 @@
    },
    "published_at": "2026-12-13T15:33+09:00",
    "errors": []
+  },
+  "12131702": {
+   "id": "12131702",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-13T17:02+09:00",
+   "pillar": "ASN",
+   "topic": "Bapaknya ASN di Ponorogo, Tempatkan Sekda Ugin Ketua Dewan Pengurus KORPRI 2026–2031 – Pemerintah Kabupaten Ponorogo",
+   "format": "berita",
+   "content": {
+    "hook": "Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI",
+    "caption": "Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI\n\nHalo Rekan ASN & Sobat Desa! Ada kabar terbaru dari Kabupaten Ponorogo. Bertepatan dengan peringatan HUT ke-55 KORPRI, Plt Bupati Ponorogo Lisdyarita resmi mengukuhkan Sekretaris Daerah Agus Sugiarto sebagai Ketua Dewan Pengurus KORPRI periode 2026–2031.\n\nDalam kesempatan tersebut, Plt Bupati memberikan amanah khusus agar birokrasi yang berbelit segera dipangkas. Prinsipnya, hal yang sudah mudah jangan sampai dipersulit, sedangkan hal yang sulit harus diupayakan agar lebih mudah. Keberhasilan kinerja aparatur tidak lagi hanya dilihat dari laporan struktural, melainkan dari dampak nyata yang dirasakan langsung oleh masyarakat serta keberhasilan menyokong program nasional Asta Cita.\n\nSelain itu, Wakil Ketua III Dewan Pengurus KORPRI Jawa Timur Akhmad Jazuli turut mewanti-wanti jajaran aparatur mengenai pentingnya integritas.\n\nBagaimana upaya pemangkasan alur kerja dan birokrasi di instansi Rekan ASN dan Sobat Desa saat ini? Yuk, diskusikan di kolom komentar!\n\n💡 Artinya bagi kita: ASN dan aparatur di daerah didorong untuk menyederhanakan proses administrasi serta menjaga integritas agar pelayanan publik makin cepat dan berdampak nyata bagi masyarakat.\n\n📰 Sumber:\n• Pemerintah Kabupaten Ponorogo: https://ponorogo.go.id/2026/12/13/bapaknya-asn-di-ponorogo-tempatkan-sekda-ugin-ketua-dewan-pengurus-korpri-2026-2031/\n📷 Foto: Pemerintah Kabupaten Ponorogo\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#KORPRI",
+     "#ASNBerAKHLAK",
+     "#PelayananPublik",
+     "#PemkabPonorogo",
+     "#BirokrasiLincah"
+    ],
+    "_qc": {
+     "issues": [
+      "Klaim bahwa perwakilan KORPRI Jatim Akhmad Jazuli mengingatkan ASN agar bersikap ramah dan memosisikan diri sebagai pelayan bukan atasan tidak tercantum dalam sumber (sumber terpotong pada kata 'integritas da')."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI. Plt Bupati Ponorogo mengukuhkan Sekda Agus Sugiarto sebagai Ketua KORPRI masa bakti 2026–2031.",
+     "Poin pentingnya. Sekda Ponorogo Agus Sugiarto resmi memimpin Dewan Pengurus KORPRI Ponorogo periode 2026–2031.. Plt Bupati Ponorogo Lisdyarita meminta KORPRI memangkas alur birokrasi yang berbelit demi kemudahan warga.. Aparatur ditekankan untuk solid bekerja sama menyukseskan visi daerah dan program nasional Asta Cita.. Wakil Ketua III Dewan Pengurus KORPRI Jawa Timur Akhmad Jazuli turut mewanti-wanti pentingnya integritas bagi para aparatur.. ASN dan aparatur di daerah didorong untuk menyederhanakan proses administrasi serta menjaga integritas agar pelayanan publik makin cepat dan berdampak nyata bagi masyarakat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12131702/slide_01.jpg",
+    "public/12131702/slide_02.jpg"
+   ],
+   "sources": [
+    "https://ponorogo.go.id/2026/12/13/bapaknya-asn-di-ponorogo-tempatkan-sekda-ugin-ketua-dewan-pengurus-korpri-2026-2031/"
+   ],
+   "scheduled_at": "2026-12-13T17:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg4Z44toKFW/",
+    "fb": "https://facebook.com/468307299696116_122229353474589464"
+   },
+   "published_at": "2026-12-13T17:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12131532 dikirim ke Bos",
-   "at": "2026-12-13 15:32"
+   "last": "Berita #12131702 dikirim ke Bos",
+   "at": "2026-12-13 17:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-13 15:31"
+   "last": "Berita: \"Bapaknya ASN di Ponorogo, Tempatkan Sekda Ugin Ketua Dewan P\" (1 sumber, 1 foto)",
+   "at": "2026-12-13 17:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Awas Bocor! 4 Langkah Aman Pakai AI di Kantor\"",
-   "at": "2026-12-13 15:32"
+   "last": "Rangkuman: \"Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI\"",
+   "at": "2026-12-13 17:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-13 15:32"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-13 17:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya berita siap",
-   "at": "2026-12-13 15:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-13 17:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12131532 dikirim ke Bos",
-   "at": "2026-12-13 15:35"
+   "last": "Paket TikTok #12131702 dikirim ke Bos",
+   "at": "2026-12-13 17:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -16231,6 +16276,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-13 17:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12131702 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-13 17:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12131702..."
+  },
+  {
+   "at": "2026-12-13 17:03",
+   "agent": "humas",
+   "msg": "#12131702 → ig, fb"
+  },
+  {
+   "at": "2026-12-13 17:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12131702 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-13 17:02",
+   "agent": "kepala",
+   "msg": "Berita #12131702 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-13 17:02",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-13 17:02",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-13 17:02",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-13 17:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-13 17:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI\""
+  },
+  {
+   "at": "2026-12-13 17:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-13 17:01",
+   "agent": "riset",
+   "msg": "Berita: \"Bapaknya ASN di Ponorogo, Tempatkan Sekda Ugin Ketua Dewan P\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-13 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-13 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-13 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-13 15:35",
    "agent": "humas",
@@ -16455,88 +16575,13 @@
    "at": "2026-12-13 09:03",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-13 09:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-13 09:03",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-13 08:17",
-   "agent": "humas",
-   "msg": "Paket TikTok #12130815 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-13 08:16",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12130815..."
-  },
-  {
-   "at": "2026-12-13 08:16",
-   "agent": "humas",
-   "msg": "#12130815 → ig, fb"
-  },
-  {
-   "at": "2026-12-13 08:15",
-   "agent": "humas",
-   "msg": "Menerbitkan #12130815 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-13 08:15",
-   "agent": "kepala",
-   "msg": "Berita #12130815 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-13 08:15",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-13 08:15",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-13 08:15",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-13 08:15",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-13 08:15",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pemprov Sultra dan Jatim Pulangkan Ratusan Warga dari Papua\""
-  },
-  {
-   "at": "2026-12-13 08:14",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 3 sumber..."
-  },
-  {
-   "at": "2026-12-13 08:14",
-   "agent": "riset",
-   "msg": "Berita: \"Pemprov pulangkan 268 pengungsi asal Sultra dari Papua\" (3 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-13 08:14",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 179,
-  "drafts": 225
+  "published": 180,
+  "drafts": 226
  },
- "updated": "2026-12-13T15:35+09:00",
+ "updated": "2026-12-13T17:04+09:00",
  "cuan_rot": 153,
  "last_followers": 130,
  "style_hist": [
@@ -16762,7 +16807,6 @@
   }
  ],
  "recent_hooks": [
-  "Desa Percontohan Antikorupsi Bertambah di Bali",
   "Bikin surat dinas dan notulen cuma 10 detik!",
   "Simpan Dulu! Prompt AI Pejuang CPNS & PPPK",
   "Bikin Website Desa Ribet? Ini Mitos vs Faktanya!",
@@ -16801,7 +16845,8 @@
   "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua",
   "Biar laporan SKP dan SPBE nggak keteteran!",
   "Kunci Sukses Layanan Digital Desa Bebas Ribet",
-  "Awas Bocor! Langkah Aman Pakai AI di Kantor"
+  "Awas Bocor! Langkah Aman Pakai AI di Kantor",
+  "Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -16913,7 +16958,8 @@
   "disdukcapil balangan raih predikat wbbm pertama dari kemenpa",
   "pemprov pulangkan 268 pengungsi asal sultra dari papua",
   "pemprov kembali pulangkan 174 warga jatim dari papua",
-  "pemprov jatim kembali pulangkan 174 warga dari papua"
+  "pemprov jatim kembali pulangkan 174 warga dari papua",
+  "bapaknya asn di ponorogo  tempatkan sekda ugin ketua dewan p"
  ],
  "slot_log": {
   "2026-12-06": {
@@ -17235,12 +17281,17 @@
     "did": "12131532",
     "status": "proses",
     "at": "2026-12-13T15:32+09:00"
+   },
+   "5": {
+    "did": "12131702",
+    "status": "proses",
+    "at": "2026-12-13T17:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-13",
-  "dibuat": "2026-12-13T15:35+09:00",
+  "dibuat": "2026-12-13T17:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -17303,9 +17354,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI",
+    "id": "12131702",
+    "status": "terbit",
+    "terbit": "17:03"
    },
    {
     "slot": 6,
@@ -17315,7 +17367,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
