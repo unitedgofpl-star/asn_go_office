@@ -15992,50 +15992,143 @@
    },
    "published_at": "2026-12-13T09:05+09:00",
    "errors": []
+  },
+  "12131201": {
+   "id": "12131201",
+   "status": "published",
+   "created": "2026-12-13T12:01+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "carousel_listicle",
+   "product": "kantor",
+   "content": {
+    "hook": "Kunci Sukses Layanan Digital Desa Bebas Ribet",
+    "subtitle": "Trik praktis operator desa kelola data akurat dan transparan",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Integrasi Data Profil Desa",
+      "sub": "Satukan data kependudukan agar tak input berulang kali",
+      "icon": "📊"
+     },
+     {
+      "title": "Website Desa Ramah Warga",
+      "sub": "Publikasikan transparansi APBDes dalam format infografis ringkas",
+      "icon": "🌐"
+     },
+     {
+      "title": "Pemutakhiran Rutin IDM Desa",
+      "sub": "Cicil data indikator berkala cegah lembur akhir tahun",
+      "icon": "📑"
+     },
+     {
+      "title": "Layanan Surat Mandiri Online",
+      "sub": "Pangkas antrean kantor balai desa pakai formulir digital",
+      "icon": "📲"
+     }
+    ],
+    "details": [
+     {
+      "title": "Integrasi Data Profil Desa",
+      "body": "Hindari input berulang dengan merapikan master data kependudukan desa. Format tabel yang rapi memudahkan sinkronisasi ke aplikasi profil desa, sehingga verifikasi laporan kependudukan selesai lebih cepat tanpa selisih data.",
+      "icon": "📊"
+     },
+     {
+      "title": "Website Desa Ramah Warga",
+      "body": "Ubah laporan kegiatan dan realisasi APBDes menjadi infografis sederhana di portal resmi desa. Langkah ini membuat warga paham pembangunan sekaligus memudahkan pertanggungjawaban saat monitoring kecamatan.",
+      "icon": "🌐"
+     },
+     {
+      "title": "Pemutakhiran Rutin IDM Desa",
+      "body": "Cicil pembaruan data Indeks Desa Membangun bersama kader desa secara bertahap. Jangan tunggu batas akhir agar data kesehatan, pendidikan, dan ekonomi terverifikasi valid tanpa kepanikan.",
+      "icon": "📑"
+     },
+     {
+      "title": "Layanan Surat Mandiri Online",
+      "body": "Sediakan pengajuan draf surat keterangan secara digital lewat layanan pesan resmi. Operator tinggal validasi berkas saat warga mengambil surat, memangkas antrean di balai desa secara signifikan.",
+      "icon": "📲"
+     }
+    ],
+    "note": "Konsultasikan selalu alur teknis digitalisasi desa dengan dinas terkait dan regulasi setempat.",
+    "cta": "Simpan postingan ini dan bagikan ke grup perangkat desa rekan-rekan!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Masih sering pusing berkas menumpuk di balai desa saat musim verifikasi? Digitalisasi desa bukan soal aplikasi rumit, melainkan menyederhanakan alur kerja sehari-hari. Mulai dari merapikan basis data warga, memajang transparansi anggaran di web desa, hingga membuka permohonan surat daring. Yuk, simpan postingan ini dan bagikan ke rekan operator desa lainnya!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#PemerintahanDesa",
+     "#SobatDesa",
+     "#DesaDigital",
+     "#RekanASN",
+     "#PelayananPublik",
+     "#TataKelolaDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Mengubah judul hook dari '4 Kunci Sukses' menjadi bentuk umum tanpa angka spesifik sesuai standar pemeriksaan fakta.",
+      "Memastikan semua teks pada items, details, dan caption berada di bawah batas maksimal 45 kata per slide/bagian.",
+      "Memeriksa tata bahasa dan EYD agar sesuai dengan kaidah bahasa Indonesia yang baik dan benar untuk edukasi ASN."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12131201/slide_01.jpg",
+    "public/12131201/slide_02.jpg",
+    "public/12131201/slide_03.jpg",
+    "public/12131201/slide_04.jpg",
+    "public/12131201/slide_05.jpg",
+    "public/12131201/slide_06.jpg",
+    "public/12131201/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-13T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg33gRtjK-t/",
+    "fb": "https://facebook.com/468307299696116_122229327254589464"
+   },
+   "published_at": "2026-12-13T12:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12130903 dikirim ke Bos",
-   "at": "2026-12-13 09:04"
+   "last": "Draft #12131201 dikirim ke Bos",
+   "at": "2026-12-13 12:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-13 09:03"
+   "at": "2026-12-13 12:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Biar laporan SKP dan SPBE nggak keteteran!\"",
-   "at": "2026-12-13 09:03"
+   "last": "Draft selesai: \"4 Kunci Sukses Layanan Digital Desa Bebas Ribet\"",
+   "at": "2026-12-13 12:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-13 08:15"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-13 12:01"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 39 detik siap (gaya tosca)",
-   "at": "2026-12-13 09:04"
+   "last": "7 slide gaya navy siap",
+   "at": "2026-12-13 12:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12130903 dikirim ke Bos",
-   "at": "2026-12-13 09:05"
+   "last": "Paket TikTok #12131201 dikirim ke Bos",
+   "at": "2026-12-13 12:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-13 09:03"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-13 12:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -16045,6 +16138,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-13 12:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12131201 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-13 12:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12131201..."
+  },
+  {
+   "at": "2026-12-13 12:02",
+   "agent": "humas",
+   "msg": "#12131201 → ig, fb"
+  },
+  {
+   "at": "2026-12-13 12:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12131201 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-13 12:02",
+   "agent": "kepala",
+   "msg": "Draft #12131201 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "desain",
+   "msg": "7 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/kiri/grid/angka..."
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Kunci Sukses Layanan Digital Desa Bebas Ribet\""
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: digitalisasi layanan desa, website desa, Prodeskel"
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-13 12:01",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-13 09:05",
    "agent": "humas",
@@ -16264,107 +16437,16 @@
    "at": "2026-12-13 06:33",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-13 06:33",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-13 06:33",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-13 06:33",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12130633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-13 06:33",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
-  },
-  {
-   "at": "2026-12-13 06:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-12 21:37",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-12-12 21:37",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-12-12 21:34",
-   "agent": "kepala",
-   "msg": "Perintah selesai diproses"
-  },
-  {
-   "at": "2026-12-12 21:34",
-   "agent": "kepala",
-   "msg": "Draft #12122134 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-12 21:34",
-   "agent": "desain",
-   "msg": "7 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-12 21:34",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/berita/ceklis/versus..."
-  },
-  {
-   "at": "2026-12-12 21:34",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-12 21:33",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-12 21:33",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bongkar Mitos Penggunaan Dana Desa 2027, Jangan Keliru!\""
-  },
-  {
-   "at": "2026-12-12 21:33",
-   "agent": "naskah",
-   "msg": "Menulis carousel: caraousel baru tentang Prioritas Penggunaan Dana D"
-  },
-  {
-   "at": "2026-12-12 21:33",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
-  "published": 177,
-  "drafts": 223
+  "published": 178,
+  "drafts": 224
  },
- "updated": "2026-12-13T09:05+09:00",
- "cuan_rot": 151,
+ "updated": "2026-12-13T12:04+09:00",
+ "cuan_rot": 152,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "navy",
-   "cover": "kanan",
-   "list": "ceklis",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -16573,10 +16655,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "navy",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "angka",
+   "pose": "menjelaskan__tangan_terbuka",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Cara AI Bantu Kepala Desa Menjadi Pemimpin Digital",
   "Kesalahan Excel Ini Bikin Laporan Kantor Amburadul",
   "Desa Percontohan Antikorupsi Bertambah di Bali",
   "Bikin surat dinas dan notulen cuma 10 detik!",
@@ -16615,7 +16707,8 @@
   "Bongkar Mitos Penggunaan Dana Desa, Jangan Keliru!",
   "4 Contekan Prompt AI Perencanaan Desa Langsung Pakai",
   "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua",
-  "Biar laporan SKP dan SPBE nggak keteteran!"
+  "Biar laporan SKP dan SPBE nggak keteteran!",
+  "Kunci Sukses Layanan Digital Desa Bebas Ribet"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -17039,12 +17132,17 @@
     "did": "12130903",
     "status": "proses",
     "at": "2026-12-13T09:04+09:00"
+   },
+   "3": {
+    "did": "12131201",
+    "status": "proses",
+    "at": "2026-12-13T12:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-13",
-  "dibuat": "2026-12-13T09:05+09:00",
+  "dibuat": "2026-12-13T12:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -17085,9 +17183,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kunci Sukses Layanan Digital Desa Bebas Ribet",
+    "id": "12131201",
+    "status": "terbit",
+    "terbit": "12:02"
    },
    {
     "slot": 4,
@@ -17097,7 +17196,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
