@@ -16726,44 +16726,90 @@
    },
    "published_at": "2026-12-14T15:32+09:00",
    "errors": []
+  },
+  "12141707": {
+   "id": "12141707",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-14T17:07+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Prabowo akan wujudkan hemat anggaran lewat pengadaan terpusat pakai AI",
+   "format": "berita",
+   "content": {
+    "hook": "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran",
+    "caption": "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran\n\nHalo Rekan ASN & Sobat Desa! Ada kabar penting terkait arah kebijakan tata kelola pemerintahan kita nih. Presiden Prabowo Subianto menegaskan komitmen pemerintah dalam mewujudkan pemerintahan yang bersih dan efisien melalui pemanfaatan teknologi digital serta kecerdasan buatan. Langkah utama yang disiapkan adalah pembentukan badan pengadaan barang dan jasa terpusat. Melalui sistem terpusat berbasis teknologi ini, pemerintah menargetkan potensi penghematan anggaran negara hingga 28 miliar dolar AS pada semester pertama 2027. Selain untuk menekan pemborosan, pembenahan sistem ini juga ditujukan untuk memitigasi risiko korupsi dan memperkuat tata kelola pemerintahan yang baik. Bagaimana pandangan Rekan ASN di instansi masing-masing terkait rencana integrasi pengadaan ini? Yuk, bagikan pendapat atau pengalaman seputar proses pengadaan di kolom komentar!\n\n💡 Artinya bagi kita: Kebijakan ini menyoroti pentingnya efisiensi dan transparansi dalam tata kelola pengadaan di instansi pemerintahan ke depan.\n\n📰 Sumber:\n• ANTARA News Manado: https://manado.antaranews.com/berita/329887/prabowo-akan-wujudkan-hemat-anggaran-lewat-pengadaan-terpusat-pakai-ai\n• kontan.co.id: https://nasional.kontan.co.id/news/prabowo-bidik-penghematan-anggaran-us-28-miliar-dari-pengadaan-terpusat-pada-2027\n📷 Foto: ANTARA News Manado\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#DigitalisasiASN",
+     "#PengadaanBarangJasa",
+     "#PemerintahanBersih",
+     "#TransformasiDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim tentang instansi daerah dan harga obat yang beragam karena tidak ditemukan dalam teks sumber yang disediakan secara lengkap."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran. Presiden Prabowo Subianto menargetkan penghematan anggaran negara lewat sistem pengadaan terpusat yang memanfaatkan teknologi kecerdasan buatan.",
+     "Poin pentingnya. Pemerintah akan membentuk badan pengadaan barang dan jasa terpusat yang memanfaatkan teknologi digital dan kecerdasan buatan (AI).. Kebijakan ini bertujuan menekan pemborosan anggaran sekaligus memitigasi praktik korupsi di lingkungan pemerintahan.. Pemerintah memperkirakan langkah reformasi pengadaan ini berpotensi menghemat anggaran hingga 28 miliar dolar AS pada semester pertama 2027.. Kebijakan ini menyoroti pentingnya efisiensi dan transparansi dalam tata kelola pengadaan di instansi pemerintahan ke depan. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12141707/slide_01.jpg",
+    "public/12141707/slide_02.jpg"
+   ],
+   "sources": [
+    "https://manado.antaranews.com/berita/329887/prabowo-akan-wujudkan-hemat-anggaran-lewat-pengadaan-terpusat-pakai-ai",
+    "https://nasional.kontan.co.id/news/prabowo-bidik-penghematan-anggaran-us-28-miliar-dari-pengadaan-terpusat-pada-2027"
+   ],
+   "scheduled_at": "2026-12-14T17:07+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg6_LVimd2U/",
+    "fb": "https://facebook.com/468307299696116_122229488954589464"
+   },
+   "published_at": "2026-12-14T17:07+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12141531 dikirim ke Bos",
-   "at": "2026-12-14 15:31"
+   "last": "Berita #12141707 dikirim ke Bos",
+   "at": "2026-12-14 17:07"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-14 15:31"
+   "last": "Berita: \"Prabowo akan wujudkan hemat anggaran lewat pengadaan terpusa\" (2 sumber, 1 foto)",
+   "at": "2026-12-14 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!\"",
-   "at": "2026-12-14 15:31"
+   "last": "Rangkuman: \"Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran\"",
+   "at": "2026-12-14 17:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-14 15:31"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-14 17:07"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya merah siap",
-   "at": "2026-12-14 15:31"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-14 17:07"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok gagal: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "at": "2026-12-14 15:33"
+   "last": "Paket TikTok #12141707 dikirim ke Bos",
+   "at": "2026-12-14 17:08"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -16779,6 +16825,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-14 17:08",
+   "agent": "humas",
+   "msg": "Paket TikTok #12141707 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 17:07",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12141707..."
+  },
+  {
+   "at": "2026-12-14 17:07",
+   "agent": "humas",
+   "msg": "#12141707 → ig, fb"
+  },
+  {
+   "at": "2026-12-14 17:07",
+   "agent": "humas",
+   "msg": "Menerbitkan #12141707 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-14 17:07",
+   "agent": "kepala",
+   "msg": "Berita #12141707 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 17:07",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-14 17:07",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-14 17:07",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-14 17:05",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-14 17:05",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran\""
+  },
+  {
+   "at": "2026-12-14 17:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-14 17:02",
+   "agent": "riset",
+   "msg": "Berita: \"Prabowo akan wujudkan hemat anggaran lewat pengadaan terpusa\" (2 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-14 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-14 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-14 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-14 15:33",
    "agent": "humas",
@@ -17003,88 +17124,13 @@
    "at": "2026-12-14 09:01",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-14 08:03",
-   "agent": "humas",
-   "msg": "Paket TikTok #12140802 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12140802..."
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "humas",
-   "msg": "#12140802 → ig, fb"
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12140802 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "kepala",
-   "msg": "Berita #12140802 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik\""
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-14 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"Wamendagri Akhmad Wiyagus Dorong Penguatan Kapasitas ASN unt\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-14 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 186,
-  "drafts": 233
+  "published": 187,
+  "drafts": 234
  },
- "updated": "2026-12-14T15:33+09:00",
+ "updated": "2026-12-14T17:08+09:00",
  "cuan_rot": 157,
  "last_followers": 130,
  "style_hist": [
@@ -17310,7 +17356,6 @@
   }
  ],
  "recent_hooks": [
-  "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya",
   "BUMDes sepi laporan? Ini trik bereskan SPJ!",
   "Pangkas Waktu Kerja Kantor Pakai Trik AI Ini",
   "Strategi Lolos SKD CPNS Tanpa Harus Begadang",
@@ -17349,7 +17394,8 @@
   "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik",
   "Bikin surat dinas sepuluh menit? Bisa!",
   "Kerja Kantor Sat-Set Pakai 3 Trik Prompt AI Ini",
-  "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!"
+  "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!",
+  "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -17463,7 +17509,10 @@
   "pemprov kembali pulangkan 174 warga jatim dari papua",
   "pemprov jatim kembali pulangkan 174 warga dari papua",
   "bapaknya asn di ponorogo  tempatkan sekda ugin ketua dewan p",
-  "wamendagri akhmad wiyagus dorong penguatan kapasitas asn unt"
+  "wamendagri akhmad wiyagus dorong penguatan kapasitas asn unt",
+  "prabowo akan wujudkan hemat anggaran lewat pengadaan terpusa",
+  "prabowo bidik penghematan anggaran us  28 miliar dari pengad",
+  "di miami  presiden prabowo targetkan penghematan anggaran me"
  ],
  "slot_log": {
   "2026-12-07": {
@@ -17785,12 +17834,17 @@
     "did": "12141531",
     "status": "proses",
     "at": "2026-12-14T15:31+09:00"
+   },
+   "5": {
+    "did": "12141707",
+    "status": "proses",
+    "at": "2026-12-14T17:07+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-14",
-  "dibuat": "2026-12-14T15:33+09:00",
+  "dibuat": "2026-12-14T17:08+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -17853,9 +17907,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran",
+    "id": "12141707",
+    "status": "terbit",
+    "terbit": "17:07"
    },
    {
     "slot": 6,
@@ -17865,7 +17920,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
