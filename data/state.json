@@ -16996,44 +16996,91 @@
    },
    "published_at": "2026-12-15T06:35+09:00",
    "errors": []
+  },
+  "12150805": {
+   "id": "12150805",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-15T08:05+09:00",
+   "pillar": "ASN",
+   "topic": "Kepala Kankemenag Buol Bina ASN MAN Buol, Tegaskan Pentingnya Teamwork dan Integritas",
+   "format": "berita",
+   "content": {
+    "hook": "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
+    "caption": "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas\n\nHalo Rekan ASN & Sobat Desa! Menjelang akhir tahun, pembinaan aparatur dan orientasi pegawai terus digencarkan di Sulawesi Tengah. Kepala Kemenag Buol, Taufik Abd Aziz, memberikan arahan penting bagi jajaran ASN di MAN Buol pada 14 Desember 2026. Beliau menekankan empat hal esensial: kerja sama tim, loyalitas terhadap pimpinan, integritas, serta kedisiplinan kerja. Keberhasilan instansi dibangun melalui sinergi bersama, bukan kerja individu semata. Sementara itu, Sekda Morowali Yusman Mahbub resmi membuka orientasi PPPK dengan menitikberatkan pentingnya semangat belajar dan menjaga integritas dalam bertugas. Kedua arahan ini menegaskan bahwa profesionalisme birokrasi bertumpu pada komitmen moral dan kekompakan tim. Jadikan penutup tahun ini sebagai momentum evaluasi kinerja di unit kerja masing-masing, ya. Bagaimana cara Rekan ASN menjaga kekompakan dan motivasi tim di kantor? Ceritakan pengalamanmu di kolom komentar!\n\n💡 Artinya bagi kita: Aparatur sipil negara diingatkan untuk terus memelihara disiplin serta integritas agar ritme pelayanan publik tetap optimal dan profesional.\n\n📰 Sumber:\n• Kanwil Kemenag Sulawesi Tengah: https://sulteng.kemenag.go.id/giat/4lonx/14-12-2026-kepala-kankemenag-buol-bina-asn-man-buol-tegaskan-pentingnya-teamwork-dan-integritas\n• Pemerintah Kabupaten Morowali: https://morowalikab.go.id/index.php/news/sekda-morowali-yusman-mahbub-buka-orientasi-pppk-2026-tekankan-pentingnya-belajar-dan-integritas-15573\n📷 Foto: Kanwil Kemenag Sulawesi Tengah, Pemerintah Kabupaten Morowali\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNBerAKHLAK",
+     "#ManajemenASN",
+     "#PPPK",
+     "#IntegritasASN",
+     "#KemenagSulteng",
+     "#PemkabMorowali"
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas. Penguatan nilai integritas, kerja sama, dan disiplin bagi aparatur di Buol serta Morowali.",
+     "Kegiatan pembinaan di Aula Assa'adah MAN Buol dimanfaatkan sebagai ajang evaluasi capaian kerja menjelang penghujung tahun.",
+     "Sekretaris Daerah Morowali membuka kegiatan orientasi PPPK untuk menegaskan pentingnya komitmen integritas dan kemauan belajar bagi aparatur. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12150805/slide_01.jpg",
+    "public/12150805/slide_02.jpg",
+    "public/12150805/slide_03.jpg"
+   ],
+   "sources": [
+    "https://sulteng.kemenag.go.id/giat/4lonx/14-12-2026-kepala-kankemenag-buol-bina-asn-man-buol-tegaskan-pentingnya-teamwork-dan-integritas",
+    "https://morowalikab.go.id/index.php/news/sekda-morowali-yusman-mahbub-buka-orientasi-pppk-2026-tekankan-pentingnya-belajar-dan-integritas-15573"
+   ],
+   "scheduled_at": "2026-12-15T08:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg8l9xsj24J/",
+    "fb": "https://facebook.com/468307299696116_122229585950589464"
+   },
+   "published_at": "2026-12-15T08:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12150634 dikirim ke Bos",
-   "at": "2026-12-15 06:34"
+   "last": "Berita #12150805 dikirim ke Bos",
+   "at": "2026-12-15 08:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-15 06:33"
+   "last": "Berita: \"Kepala Kankemenag Buol Bina ASN MAN Buol, Tegaskan Pentingny\" (2 sumber, 3 foto)",
+   "at": "2026-12-15 08:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set\"",
-   "at": "2026-12-15 06:33"
+   "last": "Rangkuman: \"Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas\"",
+   "at": "2026-12-15 08:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko sedang, 4 catatan",
-   "at": "2026-12-15 06:34"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-15 08:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya ungu siap",
-   "at": "2026-12-15 06:34"
+   "last": "Berita 3 slide siap",
+   "at": "2026-12-15 08:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12150634 dikirim ke Bos",
-   "at": "2026-12-15 06:36"
+   "last": "Paket TikTok #12150805 dikirim ke Bos",
+   "at": "2026-12-15 08:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -17049,6 +17096,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-15 08:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12150805 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 08:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12150805..."
+  },
+  {
+   "at": "2026-12-15 08:05",
+   "agent": "humas",
+   "msg": "#12150805 → ig, fb"
+  },
+  {
+   "at": "2026-12-15 08:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12150805 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-15 08:05",
+   "agent": "kepala",
+   "msg": "Berita #12150805 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 08:05",
+   "agent": "desain",
+   "msg": "Berita 3 slide siap"
+  },
+  {
+   "at": "2026-12-15 08:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (3 foto)..."
+  },
+  {
+   "at": "2026-12-15 08:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-15 08:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-15 08:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas\""
+  },
+  {
+   "at": "2026-12-15 08:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-15 08:03",
+   "agent": "riset",
+   "msg": "Berita: \"Kepala Kankemenag Buol Bina ASN MAN Buol, Tegaskan Pentingny\" (2 sumber, 3 foto)"
+  },
+  {
+   "at": "2026-12-15 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-15 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-15 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-15 06:36",
    "agent": "humas",
@@ -17273,88 +17395,13 @@
    "at": "2026-12-14 17:05",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-14 17:05",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran\""
-  },
-  {
-   "at": "2026-12-14 17:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-14 17:02",
-   "agent": "riset",
-   "msg": "Berita: \"Prabowo akan wujudkan hemat anggaran lewat pengadaan terpusa\" (2 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-14 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-14 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-14 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-12-14 15:33",
-   "agent": "humas",
-   "msg": "Paket TikTok gagal: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  },
-  {
-   "at": "2026-12-14 15:32",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12141531..."
-  },
-  {
-   "at": "2026-12-14 15:32",
-   "agent": "humas",
-   "msg": "#12141531 → ig, fb"
-  },
-  {
-   "at": "2026-12-14 15:31",
-   "agent": "humas",
-   "msg": "Menerbitkan #12141531 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-14 15:31",
-   "agent": "kepala",
-   "msg": "Draft #12141531 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 15:31",
-   "agent": "desain",
-   "msg": "6 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-14 15:31",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/potret/kartu/versus..."
-  },
-  {
-   "at": "2026-12-14 15:31",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-14 15:31",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 189,
-  "drafts": 237
+  "published": 190,
+  "drafts": 238
  },
- "updated": "2026-12-15T06:36+09:00",
+ "updated": "2026-12-15T08:06+09:00",
  "cuan_rot": 159,
  "last_followers": 130,
  "style_hist": [
@@ -17580,7 +17627,6 @@
   }
  ],
  "recent_hooks": [
-  "Strategi Lolos SKD CPNS Tanpa Harus Begadang",
   "Komitmen Integritas ASN di Hakordia",
   "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN",
   "Contekan Prompt AI Administrasi Desa Beres Sekejap",
@@ -17619,7 +17665,8 @@
   "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!",
   "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran",
   "Menyusun SK Kades dan Perdes Bikin Pusing?",
-  "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set"
+  "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set",
+  "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -17736,7 +17783,9 @@
   "wamendagri akhmad wiyagus dorong penguatan kapasitas asn unt",
   "prabowo akan wujudkan hemat anggaran lewat pengadaan terpusa",
   "prabowo bidik penghematan anggaran us  28 miliar dari pengad",
-  "di miami  presiden prabowo targetkan penghematan anggaran me"
+  "di miami  presiden prabowo targetkan penghematan anggaran me",
+  "kepala kankemenag buol bina asn man buol  tegaskan pentingny",
+  "sekda morowali yusman mahbub buka orientasi pppk 2026  tekan"
  ],
  "slot_log": {
   "2026-12-08": {
@@ -18038,12 +18087,17 @@
     "did": "12150634",
     "status": "proses",
     "at": "2026-12-15T06:34+09:00"
+   },
+   "1": {
+    "did": "12150805",
+    "status": "proses",
+    "at": "2026-12-15T08:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-15",
-  "dibuat": "2026-12-15T06:36+09:00",
+  "dibuat": "2026-12-15T08:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18062,9 +18116,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
+    "id": "12150805",
+    "status": "terbit",
+    "terbit": "08:05"
    },
    {
     "slot": 2,
@@ -18074,7 +18129,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
