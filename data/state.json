@@ -16772,50 +16772,147 @@
    },
    "published_at": "2026-12-14T17:07+09:00",
    "errors": []
+  },
+  "12142003": {
+   "id": "12142003",
+   "status": "published",
+   "created": "2026-12-14T20:03+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "administrasi desa, tata naskah dinas desa, SK Kades, Perdes",
+   "format": "carousel_promo",
+   "product": "naskah",
+   "content": {
+    "hook": "Menyusun SK Kades dan Perdes Bikin Pusing?",
+    "subtitle": "Format sering keliru, revisi berulang bikin lembur.",
+    "mood": "sedih",
+    "items": [
+     {
+      "title": "Format Sering Beda",
+      "sub": "Aturan tata naskah dinas kerap luput.",
+      "icon": "📄"
+     },
+     {
+      "title": "Kop Surat Keliru",
+      "sub": "Salah penulisan instansi fatal akibatnya.",
+      "icon": "🏛️"
+     },
+     {
+      "title": "Revisi Bolak-balik",
+      "sub": "Waktu tersita hanya untuk koreksi.",
+      "icon": "⏳"
+     },
+     {
+      "title": "Solusi Sat-Set",
+      "sub": "Gunakan format baku resmi yang teruji.",
+      "icon": "⚡"
+     }
+    ],
+    "details": [
+     {
+      "title": "Format Sering Beda",
+      "body": "Penyusunan SK Kades, Perdes, hingga surat pengantar sering terkendala format baku yang dinamis atau kurang dipahami perangkat desa.",
+      "icon": "📄"
+     },
+     {
+      "title": "Kop Surat Keliru",
+      "body": "Kesalahan penulisan hierarki instansi, lambang daerah, atau kode klasifikasi surat kerap memicu catatan koreksi saat evaluasi kecamatan.",
+      "icon": "🏛️"
+     },
+     {
+      "title": "Revisi Bolak-balik",
+      "body": "Draf dicetak ulang berulang kali hanya karena salah format dan margin, sehingga pelayanan administrasi desa lainnya jadi terbengkalai.",
+      "icon": "⏳"
+     },
+     {
+      "title": "Solusi Sat-Set",
+      "body": "Manfaatkan template dan panduan tata naskah dinas resmi sesuai regulasi terbaru. Praktis, terstruktur, serta aman menjaga kerahasiaan data desa.",
+      "icon": "⚡"
+     }
+    ],
+    "note": "Pastikan selalu mengacu pada pedoman tata naskah dinas daerah terkini.",
+    "cta": "Simak tautan di bio untuk panduan dan format lengkapnya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Pernah draf SK Kades atau Perdes dikembalikan berkali-kali hanya gara-gara format pengetikan atau kop surat yang keliru? Selain menyita waktu, urusan administrasi desa lain bisa ikut tertunda. Kuncinya ada pada pemahaman pedoman tata naskah dinas terbaru dan penggunaan template baku yang terstandarisasi. Yuk, SIMPAN postingan ini dan BAGIKAN ke sesama rekan perangkat desa. Bagian administrasi desa mana yang paling sering bikin pusing? Tulis di kolom komentar, ya!",
+    "hashtags": [
+     "#asn",
+     "#perangkatdesa",
+     "#pemerintahandesa",
+     "#administrasidesa",
+     "#skkades",
+     "#perdes",
+     "#tatanaskahdinas",
+     "#pelayanandesa",
+     "#digitalisasidesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Redundansi kata 'Bikin' dua kali pada hook ('Bikin SK Kades dan Perdes Bikin Pusing?').",
+      "Klaim regulasi 'Sesuai Permendagri' terlalu umum dan promosi fitur 'bantuan AI' berisiko terhadap keamanan data/kerahasiaan dokumen kedinasan jika tidak diberi rambu kehati-hatian.",
+      "Pencantuman harga komersial ('mulai Rp49.000') pada konten edukasi tata naskah dinas berpotensi mengurangi netralitas dan kredibilitas akun edukasi ASN/desa.",
+      "Perbaikan ejaan dan tanda baca sesuai EYD V (seperti penulisan partikel dan kata serapan)."
+     ],
+     "risk": "sedang"
+    }
+   },
+   "images": [
+    "public/12142003/slide_01.jpg",
+    "public/12142003/slide_02.jpg",
+    "public/12142003/slide_03.jpg",
+    "public/12142003/slide_04.jpg",
+    "public/12142003/slide_05.jpg",
+    "public/12142003/slide_06.jpg",
+    "public/12142003/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-15T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg7TdS4jdY4/",
+    "fb": "https://facebook.com/468307299696116_122229506756589464"
+   },
+   "published_at": "2026-12-14T20:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels asn",
-   "at": "2026-12-14 18:31"
+   "last": "Draft #12142003 dikirim ke Bos",
+   "at": "2026-12-14 20:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Prabowo akan wujudkan hemat anggaran lewat pengadaan terpusa\" (2 sumber, 1 foto)",
-   "at": "2026-12-14 17:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-14 20:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran\"",
-   "at": "2026-12-14 17:05"
+   "last": "Draft selesai: \"Bikin SK Kades dan Perdes Bikin Pusing?\"",
+   "at": "2026-12-14 20:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-14 17:07"
+   "last": "QC selesai — risiko sedang, 4 catatan",
+   "at": "2026-12-14 20:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-14 17:07"
+   "last": "7 slide gaya berita siap",
+   "at": "2026-12-14 20:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12141707 dikirim ke Bos",
-   "at": "2026-12-14 17:08"
+   "last": "Paket TikTok #12142003 dikirim ke Bos",
+   "at": "2026-12-14 20:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-14 15:31"
+   "at": "2026-12-14 20:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -16825,6 +16922,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-14 20:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12142003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 20:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12142003..."
+  },
+  {
+   "at": "2026-12-14 20:05",
+   "agent": "humas",
+   "msg": "#12142003 → ig, fb"
+  },
+  {
+   "at": "2026-12-14 20:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12142003 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-14 20:03",
+   "agent": "kepala",
+   "msg": "Draft #12142003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 20:03",
+   "agent": "desain",
+   "msg": "7 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-14 20:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kiri/grid/chat..."
+  },
+  {
+   "at": "2026-12-14 20:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko sedang, 4 catatan"
+  },
+  {
+   "at": "2026-12-14 20:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-14 20:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bikin SK Kades dan Perdes Bikin Pusing?\""
+  },
+  {
+   "at": "2026-12-14 20:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
+  },
+  {
+   "at": "2026-12-14 20:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-14 20:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-14 20:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-14 20:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-14 20:02",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-14 18:31",
    "agent": "kepala",
@@ -17044,107 +17221,16 @@
    "at": "2026-12-14 12:01",
    "agent": "riset",
    "msg": "Menemukan 9 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-14 12:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-14 12:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-14 12:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-14 12:01",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-14 09:02",
-   "agent": "humas",
-   "msg": "Paket TikTok #12140901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 09:02",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12140901..."
-  },
-  {
-   "at": "2026-12-14 09:02",
-   "agent": "humas",
-   "msg": "#12140901 → ig, fb"
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "humas",
-   "msg": "Menerbitkan #12140901 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "kepala",
-   "msg": "Reels #12140901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "desain",
-   "msg": "Reels 44 detik siap (gaya navy)"
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya navy..."
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Bikin surat dinas sepuluh menit? Bisa!\""
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: prompt ChatGPT/Claude/Gemini untuk surat dina"
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-14 09:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 187,
-  "drafts": 234
+  "published": 188,
+  "drafts": 235
  },
- "updated": "2026-12-14T18:31+09:00",
+ "updated": "2026-12-14T20:06+09:00",
  "cuan_rot": 157,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "berita",
-   "cover": "berita",
-   "list": "kartu",
-   "detail": "chat",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -17353,10 +17439,20 @@
    "pose": "terkejut__tangan_di_pipi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "sedih",
+   "expr": "kecewa",
+   "theme": "berita",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "tenang__tangan_bersedekap",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "BUMDes sepi laporan? Ini trik bereskan SPJ!",
   "Pangkas Waktu Kerja Kantor Pakai Trik AI Ini",
   "Strategi Lolos SKD CPNS Tanpa Harus Begadang",
   "Komitmen Integritas ASN di Hakordia",
@@ -17395,7 +17491,8 @@
   "Bikin surat dinas sepuluh menit? Bisa!",
   "Kerja Kantor Sat-Set Pakai 3 Trik Prompt AI Ini",
   "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!",
-  "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran"
+  "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran",
+  "Menyusun SK Kades dan Perdes Bikin Pusing?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -17844,12 +17941,17 @@
     "did": "F12140631",
     "status": "proses",
     "at": "2026-12-14T18:31+09:00"
+   },
+   "7": {
+    "did": "12142003",
+    "status": "proses",
+    "at": "2026-12-14T20:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-14",
-  "dibuat": "2026-12-14T18:31+09:00",
+  "dibuat": "2026-12-14T20:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -17933,9 +18035,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Soft-selling",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Menyusun SK Kades dan Perdes Bikin Pusing?",
+    "id": "12142003",
+    "status": "terbit",
+    "terbit": "20:05"
    }
   ],
   "manual": [],
