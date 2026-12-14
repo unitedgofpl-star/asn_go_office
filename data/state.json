@@ -16496,26 +16496,91 @@
    },
    "published_at": "2026-12-14T08:02+09:00",
    "errors": []
+  },
+  "12140901": {
+   "id": "12140901",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-14T09:01+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "prompt ChatGPT/Claude/Gemini untuk surat dinas, notulen, laporan",
+   "format": "reels",
+   "product": "naskah",
+   "content": {
+    "hook": "Bikin surat dinas sepuluh menit? Bisa!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Capek bolak-balik revisi surat dinas atau notulen rapat? Yuk, manfaatkan AI buat bantu kerjaan kantor jadi sat-set tanpa drama. Tinggal kasih prompt yang pas, draf langsung jadi dalam hitungan detik. Mau akses kumpulan contekan prompt siap pakai? Cek Generator Naskah Dinas mulai Rp49.000 saja di link bio ya! Jangan lupa simpan video ini dan tulis di kolom komentar: apa kendala terberatmu pas bikin laporan?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn",
+     "#perangkatdesa",
+     "#aiuntukkerja",
+     "#suratdinas",
+     "#asnkeren",
+     "#tipsasn",
+     "#pemerintahandesa",
+     "#asngodigitals"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN dan Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Tumpukan konsep surat bikin pusing kepala?",
+      "icon": "🤯"
+     },
+     {
+      "text": "Gunakan ChatGPT atau Claude untuk buat draf instan.",
+      "icon": "🤖"
+     },
+     {
+      "text": "Masukkan prompt: Buatkan draf surat edaran resmi.",
+      "icon": "✍️"
+     },
+     {
+      "text": "Revisi diksi tinggal sekali klik saja.",
+      "icon": "⚡"
+     },
+     {
+      "text": "Kerjaan tuntas, pulang tepat waktu deh!",
+      "icon": "🎉"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12140901/cover.jpg"
+   ],
+   "video": "public/12140901/reels.mp4",
+   "scheduled_at": "2026-12-14T09:01+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/Dg6Ho7yAGeM/",
+    "fb": "https://facebook.com/1008596075207020"
+   },
+   "published_at": "2026-12-14T09:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12140802 dikirim ke Bos",
-   "at": "2026-12-14 08:02"
+   "last": "Reels #12140901 dikirim ke Bos",
+   "at": "2026-12-14 09:01"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Wamendagri Akhmad Wiyagus Dorong Penguatan Kapasitas ASN unt\" (1 sumber, 1 foto)",
-   "at": "2026-12-14 08:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-14 09:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik\"",
-   "at": "2026-12-14 08:02"
+   "last": "Naskah Reels: \"Bikin surat dinas sepuluh menit? Bisa!\"",
+   "at": "2026-12-14 09:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -16526,20 +16591,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-14 08:02"
+   "last": "Reels 44 detik siap (gaya navy)",
+   "at": "2026-12-14 09:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12140802 dikirim ke Bos",
-   "at": "2026-12-14 08:03"
+   "last": "Paket TikTok #12140901 dikirim ke Bos",
+   "at": "2026-12-14 09:02"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-14 06:31"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-14 09:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -16549,6 +16614,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-14 09:02",
+   "agent": "humas",
+   "msg": "Paket TikTok #12140901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 09:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12140901..."
+  },
+  {
+   "at": "2026-12-14 09:02",
+   "agent": "humas",
+   "msg": "#12140901 → ig, fb"
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "humas",
+   "msg": "Menerbitkan #12140901 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "kepala",
+   "msg": "Reels #12140901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "desain",
+   "msg": "Reels 44 detik siap (gaya navy)"
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya navy..."
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Bikin surat dinas sepuluh menit? Bisa!\""
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: prompt ChatGPT/Claude/Gemini untuk surat dina"
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-14 09:01",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels ai"
+  },
   {
    "at": "2026-12-14 08:03",
    "agent": "humas",
@@ -16773,102 +16913,16 @@
    "at": "2026-12-13 20:01",
    "agent": "naskah",
    "msg": "Menulis carousel: AI untuk membuat bahan paparan, ringkasan regulasi"
-  },
-  {
-   "at": "2026-12-13 20:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-13 20:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-13 20:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-13 20:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-13 20:01",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-13 18:31",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-13 17:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12131702 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-13 17:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12131702..."
-  },
-  {
-   "at": "2026-12-13 17:03",
-   "agent": "humas",
-   "msg": "#12131702 → ig, fb"
-  },
-  {
-   "at": "2026-12-13 17:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12131702 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-13 17:02",
-   "agent": "kepala",
-   "msg": "Berita #12131702 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-13 17:02",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-13 17:02",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-13 17:02",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-13 17:02",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 183,
-  "drafts": 230
+  "published": 184,
+  "drafts": 231
  },
- "updated": "2026-12-14T08:03+09:00",
+ "updated": "2026-12-14T09:02+09:00",
  "cuan_rot": 155,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "kertas",
-   "cover": "kiri",
-   "list": "grid",
-   "detail": "chat",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "senang",
@@ -17077,10 +17131,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "navy",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Desa Tambak Sirang Baru Juara 1 Website Desa",
   "Dana Desa Kian Terbatas? Ini Trik Laporannya!",
   "Bahan Paparan Kantor Kelar 5 Menit Pakai AI",
   "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya",
@@ -17119,7 +17183,8 @@
   "Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI",
   "3 Trik AI Bikin Laporan Kantor Sat-Set",
   "Trik Lolos Seleksi CAT CPNS dan PPPK",
-  "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik"
+  "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik",
+  "Bikin surat dinas sepuluh menit? Bisa!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -17540,12 +17605,17 @@
     "did": "12140802",
     "status": "proses",
     "at": "2026-12-14T08:02+09:00"
+   },
+   "2": {
+    "did": "12140901",
+    "status": "proses",
+    "at": "2026-12-14T09:01+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-14",
-  "dibuat": "2026-12-14T08:03+09:00",
+  "dibuat": "2026-12-14T09:02+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -17575,9 +17645,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin surat dinas sepuluh menit? Bisa!",
+    "id": "12140901",
+    "status": "terbit",
+    "terbit": "09:02"
    },
    {
     "slot": 3,
@@ -17587,7 +17658,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
