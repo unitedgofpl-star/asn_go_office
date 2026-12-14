@@ -16644,50 +16644,132 @@
    },
    "published_at": "2026-12-14T12:02+09:00",
    "errors": []
+  },
+  "12141531": {
+   "id": "12141531",
+   "status": "published",
+   "created": "2026-12-14T15:31+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "carousel_mitos",
+   "product": "naskah",
+   "content": {
+    "hook": "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!",
+    "subtitle": "Kupas tuntas seputar RPJMDes, RKPDes, dan Siskeudes agar tidak keliru.",
+    "mood": "terkejut",
+    "items": [
+     {
+      "title": "MITOS: RPJMDes Kaku",
+      "sub": "Tidak bisa diubah sama sekali selama masa jabatan.",
+      "icon": "📋"
+     },
+     {
+      "title": "MITOS: RKPDes Asal Salin",
+      "sub": "Tahun lalu bagus, tinggal salin bulat-bulat tanpa musyawarah.",
+      "icon": "🔄"
+     },
+     {
+      "title": "MITOS: Siskeudes Rumit",
+      "sub": "Aplikasi keuangan desa membuat pusing dan susah diakses.",
+      "icon": "💻"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: RPJMDes Kaku",
+      "body": "FAKTA: RPJMDes boleh diubah jika terjadi perubahan mendasar, bencana alam, atau kebijakan pemerintah, melalui mekanisme musyawarah desa khusus. Selalu cek regulasi terbaru!",
+      "icon": "📋"
+     },
+     {
+      "title": "MITOS: RKPDes Asal Salin",
+      "body": "FAKTA: RKPDes wajib disusun berdasarkan evaluasi tahun sebelumnya dan aspirasi warga melalui musyawarah. Tidak boleh asal salin agar program tepat sasaran.",
+      "icon": "🔄"
+     },
+     {
+      "title": "MITOS: Siskeudes Rumit",
+      "body": "FAKTA: Siskeudes diciptakan untuk mempermudah tata kelola keuangan desa agar akuntabel. Dengan latihan rutin, pengelolaan anggaran jadi cepat dan transparan.",
+      "icon": "💻"
+     }
+    ],
+    "note": "Cek regulasi terbaru di instansi dan pedoman daerah masing-masing.",
+    "cta": "Ketik 'SIAP' di komentar kalau Sobat Desa sudah paham!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Sering dengar selentingan keliru soal perencanaan desa? Mulai dari RPJMDes yang dibilang kaku sampai aplikasi Siskeudes yang dianggap rumit. Padahal, jika dipahami aturan mainnya, proses perencanaan dan pelaporan dana desa bisa berjalan jauh lebih lancar dan transparan. Yuk, luruskan mitos ini agar kinerja pemerintahan desa makin optimal dan akuntabel! Simpan postingan ini dan bagikan ke rekan sesama perangkat desa.\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asnindonesia",
+     "#pemerintahandesa",
+     "#siskeudes",
+     "#rpjmdes",
+     "#rkpdes",
+     "#perangkatdesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki beberapa kata tidak baku dan singkatan agar sesuai kaidah EYD (misal: 'gak' menjadi 'tidak', 'copas' menjadi 'salin').",
+      "Memastikan tidak ada klaim pasal spesifik, sehingga aman dari potensi kesalahan rujukan regulasi.",
+      "Memastikan panjang teks pada setiap slide dan detail di bawah 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12141531/slide_01.jpg",
+    "public/12141531/slide_02.jpg",
+    "public/12141531/slide_03.jpg",
+    "public/12141531/slide_04.jpg",
+    "public/12141531/slide_05.jpg",
+    "public/12141531/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-14T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg60QBzDR-j/",
+    "fb": "https://facebook.com/468307299696116_122229476912589464"
+   },
+   "published_at": "2026-12-14T15:32+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12141201 dikirim ke Bos",
-   "at": "2026-12-14 12:01"
+   "last": "Draft #12141531 dikirim ke Bos",
+   "at": "2026-12-14 15:31"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 9 berita tren minggu ini",
-   "at": "2026-12-14 12:01"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-14 15:31"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Kerja Kantor Sat-Set Pakai 4 Contekan Prompt AI Ini\"",
-   "at": "2026-12-14 12:01"
+   "last": "Draft selesai: \"Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!\"",
+   "at": "2026-12-14 15:31"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko sedang, 3 catatan",
-   "at": "2026-12-14 12:01"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-14 15:31"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya tosca siap",
-   "at": "2026-12-14 12:01"
+   "last": "6 slide gaya merah siap",
+   "at": "2026-12-14 15:31"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12141201 dikirim ke Bos",
-   "at": "2026-12-14 12:03"
+   "last": "Paket TikTok gagal: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "at": "2026-12-14 15:33"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-14 12:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-14 15:31"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -16697,6 +16779,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-14 15:33",
+   "agent": "humas",
+   "msg": "Paket TikTok gagal: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "at": "2026-12-14 15:32",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12141531..."
+  },
+  {
+   "at": "2026-12-14 15:32",
+   "agent": "humas",
+   "msg": "#12141531 → ig, fb"
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "humas",
+   "msg": "Menerbitkan #12141531 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "kepala",
+   "msg": "Draft #12141531 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "desain",
+   "msg": "6 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/potret/kartu/versus..."
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!\""
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "naskah",
+   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-14 15:31",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel desa"
+  },
   {
    "at": "2026-12-14 12:03",
    "agent": "humas",
@@ -16916,107 +17078,16 @@
    "at": "2026-12-14 08:01",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-14 08:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-14 08:01",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-14 06:33",
-   "agent": "humas",
-   "msg": "Paket TikTok #12140631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 06:32",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12140631..."
-  },
-  {
-   "at": "2026-12-14 06:32",
-   "agent": "humas",
-   "msg": "#12140631 → ig, fb"
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "humas",
-   "msg": "Menerbitkan #12140631 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "kepala",
-   "msg": "Draft #12140631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "desain",
-   "msg": "7 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/potret/ceklis/angka..."
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 4 catatan"
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Trik Lolos CAT CPNS dan PPPK\""
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-14 06:31",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
   }
  ],
  "stats": {
-  "published": 185,
-  "drafts": 232
+  "published": 186,
+  "drafts": 233
  },
- "updated": "2026-12-14T12:03+09:00",
- "cuan_rot": 156,
+ "updated": "2026-12-14T15:33+09:00",
+ "cuan_rot": 157,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "kertas",
-   "cover": "kiri",
-   "list": "grid",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -17225,10 +17296,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "terkejut",
+   "expr": "terkejut",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "versus",
+   "pose": "terkejut__tangan_di_pipi",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Bahan Paparan Kantor Kelar 5 Menit Pakai AI",
   "Kemendes PDT Tegaskan Beasiswa ke Jepang Bebas Pungutan Biaya",
   "BUMDes sepi laporan? Ini trik bereskan SPJ!",
   "Pangkas Waktu Kerja Kantor Pakai Trik AI Ini",
@@ -17267,7 +17348,8 @@
   "Trik Lolos Seleksi CAT CPNS dan PPPK",
   "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik",
   "Bikin surat dinas sepuluh menit? Bisa!",
-  "Kerja Kantor Sat-Set Pakai 3 Trik Prompt AI Ini"
+  "Kerja Kantor Sat-Set Pakai 3 Trik Prompt AI Ini",
+  "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -17698,12 +17780,17 @@
     "did": "12141201",
     "status": "proses",
     "at": "2026-12-14T12:01+09:00"
+   },
+   "4": {
+    "did": "12141531",
+    "status": "proses",
+    "at": "2026-12-14T15:31+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-14",
-  "dibuat": "2026-12-14T12:03+09:00",
+  "dibuat": "2026-12-14T15:33+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -17755,9 +17842,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Mitos vs Fakta",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!",
+    "id": "12141531",
+    "status": "terbit",
+    "terbit": "15:32"
    },
    {
     "slot": 5,
@@ -17767,7 +17855,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
