@@ -17292,44 +17292,83 @@
    },
    "published_at": "2026-12-15T15:33+09:00",
    "errors": []
+  },
+  "12151703": {
+   "id": "12151703",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-15T17:03+09:00",
+   "pillar": "ASN",
+   "topic": "Peralihan PPPK Paruh Waktu, Rahman: Pemda Masih Tunggu Regulasi Resmi dari Pusat",
+   "format": "berita",
+   "content": {
+    "hook": "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
+    "caption": "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat\n\nPemerintah daerah masih menantikan regulasi resmi dari pusat terkait peralihan status PPPK paruh waktu, sebagaimana disampaikan Rahman. Pegawai diimbau tetap fokus menjalankan tugas pelayanan publik dan merujuk pada informasi resmi.\n\n💡 Artinya bagi kita: Pemda menahan diri dan menunggu arahan lebih lanjut.\n\n📰 Sumber:\n• JPNN.com: https://www.jpnn.com/news/peralihan-pppk-paruh-waktu-rahman-pemda-masih-tunggu-regulasi-resmi-dari-pusat\n📷 Foto: JPNN.com\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [],
+    "_qc": {
+     "issues": [
+      "Nama 'Rahman' muncul dalam caption, namun dalam sumber tidak ada keterangan lengkap mengenai siapa Rahman selain disebut di judul dan kalimat awal. (Tetapi karena ada di sumber, nama ini valid, namun klaim yang terlalu panjang di caption harus diringkas agar netral dan tidak menyalin kalimat sumber secara berlebihan)."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat. Pemerintah daerah masih menantikan regulasi teknis pusat terkait peralihan status.",
+     "Poin pentingnya. Peralihan status menjadi perhatian daerah.. Pemda menanti aturan resmi dari pusat.. Regulasi menjadi acuan teknis instansi.. Pegawai diimbau tetap fokus bekerja.. Pemda menahan diri dan menunggu arahan lebih lanjut. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12151703/slide_01.jpg",
+    "public/12151703/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.jpnn.com/news/peralihan-pppk-paruh-waktu-rahman-pemda-masih-tunggu-regulasi-resmi-dari-pusat"
+   ],
+   "scheduled_at": "2026-12-15T17:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg9jhVnGGA8/",
+    "fb": "https://facebook.com/468307299696116_122229643646589464"
+   },
+   "published_at": "2026-12-15T17:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12151532 dikirim ke Bos",
-   "at": "2026-12-15 15:32"
+   "last": "Berita #12151703 dikirim ke Bos",
+   "at": "2026-12-15 17:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-15 15:31"
+   "last": "Berita: \"Peralihan PPPK Paruh Waktu, Rahman: Pemda Masih Tunggu Regul\" (1 sumber, 1 foto)",
+   "at": "2026-12-15 17:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\"",
-   "at": "2026-12-15 15:32"
+   "last": "Rangkuman: \"Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat\"",
+   "at": "2026-12-15 17:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-15 15:32"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-15 17:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-15 15:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-15 17:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12151532 dikirim ke Bos",
-   "at": "2026-12-15 15:34"
+   "last": "Paket TikTok #12151703 dikirim ke Bos",
+   "at": "2026-12-15 17:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -17345,6 +17384,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-15 17:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12151703 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 17:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12151703..."
+  },
+  {
+   "at": "2026-12-15 17:03",
+   "agent": "humas",
+   "msg": "#12151703 → ig, fb"
+  },
+  {
+   "at": "2026-12-15 17:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12151703 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-15 17:03",
+   "agent": "kepala",
+   "msg": "Berita #12151703 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 17:03",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-15 17:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-15 17:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-15 17:01",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-15 17:01",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat\""
+  },
+  {
+   "at": "2026-12-15 17:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-15 17:01",
+   "agent": "riset",
+   "msg": "Berita: \"Peralihan PPPK Paruh Waktu, Rahman: Pemda Masih Tunggu Regul\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-15 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-15 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-15 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-15 15:34",
    "agent": "humas",
@@ -17569,88 +17683,13 @@
    "at": "2026-12-15 09:01",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-15 08:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12150805 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 08:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12150805..."
-  },
-  {
-   "at": "2026-12-15 08:05",
-   "agent": "humas",
-   "msg": "#12150805 → ig, fb"
-  },
-  {
-   "at": "2026-12-15 08:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #12150805 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-15 08:05",
-   "agent": "kepala",
-   "msg": "Berita #12150805 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 08:05",
-   "agent": "desain",
-   "msg": "Berita 3 slide siap"
-  },
-  {
-   "at": "2026-12-15 08:05",
-   "agent": "desain",
-   "msg": "Mendesain berita (3 foto)..."
-  },
-  {
-   "at": "2026-12-15 08:05",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-15 08:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-15 08:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas\""
-  },
-  {
-   "at": "2026-12-15 08:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-15 08:03",
-   "agent": "riset",
-   "msg": "Berita: \"Kepala Kankemenag Buol Bina ASN MAN Buol, Tegaskan Pentingny\" (2 sumber, 3 foto)"
-  },
-  {
-   "at": "2026-12-15 08:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 193,
-  "drafts": 241
+  "published": 194,
+  "drafts": 242
  },
- "updated": "2026-12-15T15:34+09:00",
+ "updated": "2026-12-15T17:04+09:00",
  "cuan_rot": 162,
  "last_followers": 130,
  "style_hist": [
@@ -17876,7 +17915,6 @@
   }
  ],
  "recent_hooks": [
-  "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
   "Jangan kerjakan soal CAT urut nomor!",
   "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
   "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI",
@@ -17915,7 +17953,8 @@
   "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
   "Desa dapat Rp5 miliar? Ini cara aturnya!",
   "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
-  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor"
+  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
+  "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18034,7 +18073,9 @@
   "prabowo bidik penghematan anggaran us  28 miliar dari pengad",
   "di miami  presiden prabowo targetkan penghematan anggaran me",
   "kepala kankemenag buol bina asn man buol  tegaskan pentingny",
-  "sekda morowali yusman mahbub buka orientasi pppk 2026  tekan"
+  "sekda morowali yusman mahbub buka orientasi pppk 2026  tekan",
+  "peralihan pppk paruh waktu tunggu regulasi pusat untuk kota ",
+  "peralihan pppk paruh waktu  rahman  pemda masih tunggu regul"
  ],
  "slot_log": {
   "2026-12-08": {
@@ -18356,12 +18397,17 @@
     "did": "12151532",
     "status": "proses",
     "at": "2026-12-15T15:32+09:00"
+   },
+   "5": {
+    "did": "12151703",
+    "status": "proses",
+    "at": "2026-12-15T17:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-15",
-  "dibuat": "2026-12-15T15:34+09:00",
+  "dibuat": "2026-12-15T17:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18424,9 +18470,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
+    "id": "12151703",
+    "status": "terbit",
+    "terbit": "17:03"
    },
    {
     "slot": 6,
@@ -18436,7 +18483,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
