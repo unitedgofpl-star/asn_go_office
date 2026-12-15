@@ -17043,26 +17043,90 @@
    },
    "published_at": "2026-12-15T08:05+09:00",
    "errors": []
+  },
+  "12150901": {
+   "id": "12150901",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-15T09:02+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "reels",
+   "product": "kantor",
+   "content": {
+    "hook": "Desa dapat Rp5 miliar? Ini cara aturnya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Dana desa makin besar, tanggung jawab perencanaan juga makin ketat. Pastikan alur RPJMDes, RKPDes, hingga APBDes sinkron dan bebas salah catat di Siskeudes. Yuk, simpan video ini agar tidak lupa dan share ke rekan pemdes lainnya. Gimana persiapan perencanaan di desamu tahun ini? Cerita di komentar ya!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#AsnGoDigitals",
+     "#PemerintahanDesa",
+     "#Siskeudes",
+     "#DesaMaju",
+     "#DanaDesa",
+     "#AparaturDesa",
+     "#TipsKantor"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Mulai dari RPJMDes, susun visi jangka panjang desa.",
+      "icon": "📋"
+     },
+     {
+      "text": "Turunkan ke RKPDes untuk program prioritas tahunan.",
+      "icon": "🎯"
+     },
+     {
+      "text": "Eksekusi anggaran transparan lewat APBDes.",
+      "icon": "💰"
+     },
+     {
+      "text": "Catat semuanya secara akurat di Siskeudes.",
+      "icon": "💻"
+     },
+     {
+      "text": "Perencanaan beres, desa makin maju!",
+      "icon": "🚀"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12150901/cover.jpg"
+   ],
+   "video": "public/12150901/reels.mp4",
+   "scheduled_at": "2026-12-15T09:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/Dg8smYghnhL/",
+    "fb": "https://facebook.com/1341988434721726"
+   },
+   "published_at": "2026-12-15T09:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12150805 dikirim ke Bos",
-   "at": "2026-12-15 08:05"
+   "last": "Reels #12150901 dikirim ke Bos",
+   "at": "2026-12-15 09:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Kepala Kankemenag Buol Bina ASN MAN Buol, Tegaskan Pentingny\" (2 sumber, 3 foto)",
-   "at": "2026-12-15 08:03"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-15 09:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas\"",
-   "at": "2026-12-15 08:04"
+   "last": "Naskah Reels: \"Desa dapat Rp5 miliar? Ini cara aturnya!\"",
+   "at": "2026-12-15 09:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -17073,20 +17137,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 3 slide siap",
-   "at": "2026-12-15 08:05"
+   "last": "Reels 47 detik siap (gaya navy)",
+   "at": "2026-12-15 09:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12150805 dikirim ke Bos",
-   "at": "2026-12-15 08:06"
+   "last": "Paket TikTok #12150901 dikirim ke Bos",
+   "at": "2026-12-15 09:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-15 06:33"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-15 09:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -17096,6 +17160,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-15 09:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12150901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 09:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12150901..."
+  },
+  {
+   "at": "2026-12-15 09:04",
+   "agent": "humas",
+   "msg": "#12150901 → ig, fb"
+  },
+  {
+   "at": "2026-12-15 09:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12150901 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-15 09:02",
+   "agent": "kepala",
+   "msg": "Reels #12150901 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 09:02",
+   "agent": "desain",
+   "msg": "Reels 47 detik siap (gaya navy)"
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya navy..."
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Desa dapat Rp5 miliar? Ini cara aturnya!\""
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-15 09:01",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels desa"
+  },
   {
    "at": "2026-12-15 08:06",
    "agent": "humas",
@@ -17320,102 +17459,16 @@
    "at": "2026-12-14 20:02",
    "agent": "naskah",
    "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
-  },
-  {
-   "at": "2026-12-14 20:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-14 20:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-14 20:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-14 20:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-14 20:02",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-14 18:31",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-14 17:08",
-   "agent": "humas",
-   "msg": "Paket TikTok #12141707 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 17:07",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12141707..."
-  },
-  {
-   "at": "2026-12-14 17:07",
-   "agent": "humas",
-   "msg": "#12141707 → ig, fb"
-  },
-  {
-   "at": "2026-12-14 17:07",
-   "agent": "humas",
-   "msg": "Menerbitkan #12141707 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-14 17:07",
-   "agent": "kepala",
-   "msg": "Berita #12141707 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 17:07",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-14 17:07",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-14 17:07",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-14 17:05",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 190,
-  "drafts": 238
+  "published": 191,
+  "drafts": 239
  },
- "updated": "2026-12-15T08:06+09:00",
- "cuan_rot": 159,
+ "updated": "2026-12-15T09:04+09:00",
+ "cuan_rot": 160,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "merah",
-   "cover": "kanan",
-   "list": "grid",
-   "detail": "chat",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -17624,10 +17677,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "navy",
+   "cover": "angka",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Komitmen Integritas ASN di Hakordia",
   "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN",
   "Contekan Prompt AI Administrasi Desa Beres Sekejap",
   "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
@@ -17666,7 +17729,8 @@
   "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran",
   "Menyusun SK Kades dan Perdes Bikin Pusing?",
   "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set",
-  "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas"
+  "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
+  "Desa dapat Rp5 miliar? Ini cara aturnya!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18092,12 +18156,17 @@
     "did": "12150805",
     "status": "proses",
     "at": "2026-12-15T08:05+09:00"
+   },
+   "2": {
+    "did": "12150901",
+    "status": "proses",
+    "at": "2026-12-15T09:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-15",
-  "dibuat": "2026-12-15T08:06+09:00",
+  "dibuat": "2026-12-15T09:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18127,9 +18196,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Desa dapat Rp5 miliar? Ini cara aturnya!",
+    "id": "12150901",
+    "status": "terbit",
+    "terbit": "09:04"
    },
    {
     "slot": 3,
@@ -18139,7 +18209,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
