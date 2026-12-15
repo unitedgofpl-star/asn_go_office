@@ -17337,8 +17337,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12151703 dikirim ke Bos",
-   "at": "2026-12-15 17:03"
+   "last": "Jadwal 18:30 WIT: reels ai",
+   "at": "2026-12-15 18:31"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -17384,6 +17384,11 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-15 18:31",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels ai"
+  },
   {
    "at": "2026-12-15 17:04",
    "agent": "humas",
@@ -17678,18 +17683,13 @@
    "at": "2026-12-15 09:01",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
   }
  ],
  "stats": {
   "published": 194,
   "drafts": 242
  },
- "updated": "2026-12-15T17:04+09:00",
+ "updated": "2026-12-15T18:31+09:00",
  "cuan_rot": 162,
  "last_followers": 130,
  "style_hist": [
@@ -18402,12 +18402,17 @@
     "did": "12151703",
     "status": "proses",
     "at": "2026-12-15T17:03+09:00"
+   },
+   "6": {
+    "did": "F12150633",
+    "status": "proses",
+    "at": "2026-12-15T18:31+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-15",
-  "dibuat": "2026-12-15T17:04+09:00",
+  "dibuat": "2026-12-15T18:31+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18481,9 +18486,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Aman Pakai AI di Kantor",
+    "id": "F12150633",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -18493,18 +18498,10 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
-  "manual": [
-   {
-    "jam": "06:33",
-    "id": "F12150633",
-    "jenis": "Carousel",
-    "judul": "Aman Pakai AI di Kantor",
-    "status": "proses"
-   }
-  ],
+  "manual": [],
   "besok_tanggal": "2026-12-16",
   "besok": [
    {
