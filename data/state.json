@@ -17199,50 +17199,143 @@
    },
    "published_at": "2026-12-15T12:03+09:00",
    "errors": []
+  },
+  "12151532": {
+   "id": "12151532",
+   "status": "published",
+   "created": "2026-12-15T15:32+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "keamanan data & tanda tangan elektronik (TTE/BSrE)",
+   "format": "carousel_listicle",
+   "product": "kantor",
+   "content": {
+    "hook": "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
+    "subtitle": "Jangan sepelekan keamanan data dokumen pemerintahan dan desa!",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "TTE Tanpa Verifikasi",
+      "sub": "Asal menempel gambar tanda tangan pada dokumen PDF.",
+      "icon": "⚠️"
+     },
+     {
+      "title": "Membagikan Passphrase",
+      "sub": "Kata sandi rahasia TTE dipinjamkan kepada rekan kerja.",
+      "icon": "🔑"
+     },
+     {
+      "title": "Abai Cek Keaslian",
+      "sub": "Tidak memindai kode QR pada sertifikat elektronik.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Penyimpanan Sembarangan",
+      "sub": "Menyimpan berkas bertanda tangan di folder publik.",
+      "icon": "📁"
+     }
+    ],
+    "details": [
+     {
+      "title": "TTE Tanpa Verifikasi",
+      "body": "Rekan ASN, menempel gambar tanda tangan biasa pada PDF tidak sah dan rentan dipalsukan. Gunakan TTE resmi yang tersertifikasi agar keabsahan hukum dokumen instansi terlindungi.",
+      "icon": "⚠️"
+     },
+     {
+      "title": "Membagikan Passphrase",
+      "body": "Sobat Desa, kata sandi TTE bersifat pribadi. Jangan pernah meminjamkannya kepada staf kantor dengan dalih mempercepat pengesahan surat.",
+      "icon": "🔑"
+     },
+     {
+      "title": "Abai Cek Keaslian",
+      "body": "Sebelum mengarsipkan surat, biasakan memindai kode QR pada dokumen ber-TTE untuk memastikan statusnya valid dan terhubung dengan sistem resmi.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Penyimpanan Sembarangan",
+      "body": "Dokumen penting yang sudah ditandatangani secara elektronik harus diamankan pada folder khusus atau penyimpanan resmi instansi, bukan di media penyimpanan pribadi.",
+      "icon": "📁"
+     }
+    ],
+    "note": "Selalu terapkan standar pengamanan data sesuai ketentuan instansi.",
+    "cta": "Bagikan informasi ini ke grup WhatsApp kantor sekarang!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Digitalisasi pemerintahan kini semakin masif, termasuk penggunaan TTE resmi untuk percepatan layanan. Sayangnya, masih ada kebiasaan lama yang terbawa ke sistem digital, seperti passphrase yang dipinjamkan atau asal menempel gambar tanda tangan. Keamanan data dokumen negara adalah tanggung jawab kita bersama. Yuk, simak ulasan di atas agar kita makin bijak dalam bertugas! Rekan ASN ada yang pernah menemui kasus serupa? Ceritakan di kolom komentar. Jangan lupa simpan dan bagikan postingan ini.\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#PemerintahanDesa",
+     "#TTE",
+     "#BSrE",
+     "#KeamananData",
+     "#ASNGoDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperhalus hook agar tidak menggunakan angka pasti agar lebih aman secara redaksional.",
+      "Memastikan seluruh teks per slide di bawah 45 kata sesuai ketentuan.",
+      "Memperbaiki beberapa istilah agar sesuai dengan kaidah bahasa Indonesia yang baku dan etika ASN."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12151532/slide_01.jpg",
+    "public/12151532/slide_02.jpg",
+    "public/12151532/slide_03.jpg",
+    "public/12151532/slide_04.jpg",
+    "public/12151532/slide_05.jpg",
+    "public/12151532/slide_06.jpg",
+    "public/12151532/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-15T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg9ZMMul7nN/",
+    "fb": "https://facebook.com/468307299696116_122229632750589464"
+   },
+   "published_at": "2026-12-15T15:33+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12151201 dikirim ke Bos",
-   "at": "2026-12-15 12:01"
+   "last": "Draft #12151532 dikirim ke Bos",
+   "at": "2026-12-15 15:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-15 12:01"
+   "at": "2026-12-15 15:31"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet\"",
-   "at": "2026-12-15 12:01"
+   "last": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\"",
+   "at": "2026-12-15 15:32"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 1 catatan",
-   "at": "2026-12-15 12:01"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-15 15:32"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya berita siap",
-   "at": "2026-12-15 12:01"
+   "last": "7 slide gaya merah siap",
+   "at": "2026-12-15 15:32"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12151201 dikirim ke Bos",
-   "at": "2026-12-15 12:04"
+   "last": "Paket TikTok #12151532 dikirim ke Bos",
+   "at": "2026-12-15 15:34"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-15 12:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-15 15:31"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -17252,6 +17345,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-15 15:34",
+   "agent": "humas",
+   "msg": "Paket TikTok #12151532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 15:33",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12151532..."
+  },
+  {
+   "at": "2026-12-15 15:33",
+   "agent": "humas",
+   "msg": "#12151532 → ig, fb"
+  },
+  {
+   "at": "2026-12-15 15:32",
+   "agent": "humas",
+   "msg": "Menerbitkan #12151532 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-15 15:32",
+   "agent": "kepala",
+   "msg": "Draft #12151532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 15:32",
+   "agent": "desain",
+   "msg": "7 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-15 15:32",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/potret/kartu/kartu..."
+  },
+  {
+   "at": "2026-12-15 15:32",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-15 15:32",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-15 15:32",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\""
+  },
+  {
+   "at": "2026-12-15 15:31",
+   "agent": "naskah",
+   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
+  },
+  {
+   "at": "2026-12-15 15:31",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-15 15:31",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-15 15:31",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-15 15:31",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-15 15:31",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel asn"
+  },
   {
    "at": "2026-12-15 12:04",
    "agent": "humas",
@@ -17471,107 +17644,16 @@
    "at": "2026-12-15 08:02",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-15 08:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-15 08:02",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-15 06:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12150634 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 06:35",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12150634..."
-  },
-  {
-   "at": "2026-12-15 06:35",
-   "agent": "humas",
-   "msg": "#12150634 → ig, fb"
-  },
-  {
-   "at": "2026-12-15 06:34",
-   "agent": "humas",
-   "msg": "Menerbitkan #12150634 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-15 06:34",
-   "agent": "kepala",
-   "msg": "Draft #12150634 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 06:34",
-   "agent": "desain",
-   "msg": "6 slide gaya ungu siap"
-  },
-  {
-   "at": "2026-12-15 06:34",
-   "agent": "desain",
-   "msg": "Mendesain gaya ungu/potret/kartu/angka..."
-  },
-  {
-   "at": "2026-12-15 06:34",
-   "agent": "qc",
-   "msg": "QC selesai — risiko sedang, 4 catatan"
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set\""
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 192,
-  "drafts": 240
+  "published": 193,
+  "drafts": 241
  },
- "updated": "2026-12-15T12:04+09:00",
- "cuan_rot": 161,
+ "updated": "2026-12-15T15:34+09:00",
+ "cuan_rot": 162,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "berita",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "chat",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -17780,10 +17862,20 @@
    "pose": "menjelaskan__presentasi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Contekan Prompt AI Administrasi Desa Beres Sekejap",
   "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
   "Jangan kerjakan soal CAT urut nomor!",
   "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
@@ -17822,7 +17914,8 @@
   "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set",
   "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
   "Desa dapat Rp5 miliar? Ini cara aturnya!",
-  "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet"
+  "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
+  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18258,12 +18351,17 @@
     "did": "12151201",
     "status": "proses",
     "at": "2026-12-15T12:01+09:00"
+   },
+   "4": {
+    "did": "12151532",
+    "status": "proses",
+    "at": "2026-12-15T15:32+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-15",
-  "dibuat": "2026-12-15T12:04+09:00",
+  "dibuat": "2026-12-15T15:34+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18315,9 +18413,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
+    "id": "12151532",
+    "status": "terbit",
+    "terbit": "15:33"
    },
    {
     "slot": 5,
@@ -18327,7 +18426,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
