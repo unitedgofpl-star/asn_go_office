@@ -17107,50 +17107,142 @@
    },
    "published_at": "2026-12-15T09:04+09:00",
    "errors": []
+  },
+  "12151201": {
+   "id": "12151201",
+   "status": "published",
+   "created": "2026-12-15T12:01+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "tools AI gratis untuk ASN dan perangkat desa",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
+    "subtitle": "Trik praktis selesaikan tugas harian dinas dan desa lebih cepat",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Langkah 1: Siapkan Bahan Mentah",
+      "sub": "Rapikan poin penting sebelum masuk AI",
+      "icon": "📝"
+     },
+     {
+      "title": "Langkah 2: Riset di Perplexity",
+      "sub": "Cari referensi regulasi dan konsep umum",
+      "icon": "🔍"
+     },
+     {
+      "title": "Langkah 3: Poles Bahasa di Claude",
+      "sub": "Sesuaikan gaya bahasa formal naskah dinas",
+      "icon": "✍️"
+     },
+     {
+      "title": "Langkah 4: Validasi Manual Akhir",
+      "sub": "Pastikan akurasi data dan tanggung jawab",
+      "icon": "✅"
+     }
+    ],
+    "details": [
+     {
+      "title": "Langkah 1: Siapkan Bahan Mentah",
+      "body": "Kumpulkan draf kasar, catatan rapat, atau pokok pikiran. Jangan pernah mengunggah data rahasia seperti NIK warga atau anggaran sensitif ke sistem AI publik demi menjaga keamanan data kantor.",
+      "icon": "📝"
+     },
+     {
+      "title": "Langkah 2: Riset di Perplexity",
+      "body": "Gunakan Perplexity gratis untuk menelusuri dasar pertimbangan umum atau aturan terkait. Mesin ini menyertakan tautan sumber sehingga Anda lebih mudah memverifikasi kebenaran informasi sebelum dikutip ke dalam laporan.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Langkah 3: Poles Bahasa di Claude",
+      "body": "Salin draf ke Claude gratis untuk menghaluskan struktur kalimat. Minta AI merapikan tata bahasa agar sesuai kaidah tata naskah dinas, ringkas, mudah dipahami pimpinan, serta bebas dari salah ketik.",
+      "icon": "✍️"
+     },
+     {
+      "title": "Langkah 4: Validasi Manual Akhir",
+      "body": "Selalu baca ulang hasil akhir secara teliti. Ingat, AI sekadar asisten penyusun draf. Validitas angka, tanggal, dan substansi surat mutlak menjadi tanggung jawab kita sebagai aparatur pemerintah.",
+      "icon": "✅"
+     }
+    ],
+    "note": "Selalu lindungi data pribadi dan patuhi pedoman keamanan informasi instansi.",
+    "cta": "Simpan panduan ini dan coba terapkan untuk tugas dinas besok!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering merasa waktu kerja habis cuma buat menyusun format draf surat dan laporan dari nol?\n\nPadahal sekarang kita bisa memanfaatkan tools AI gratis seperti Perplexity dan Claude untuk mempercepat tugas administratif harian. Kuncinya ada di alur kerja yang teratur: siapkan bahan mentah tanpa data rahasia, cari referensi yang kredibel, poles gaya bahasa naskah dinas, dan selalu lakukan validasi manual di akhir. Kerjaan beres sat-set, pimpinan puas, dan akurasi tetap terjaga!\n\nYuk, SIMPAN postingan ini untuk panduan harian dan BAGIKAN ke rekan kerja satu ruangan Anda!\n\nDi antara 4 langkah di atas, tahap mana yang biasanya paling memakan waktu Anda?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#AparaturSipilNegara",
+     "#PerangkatDesa",
+     "#KerjaSatSet",
+     "#AIKantor",
+     "#TataNaskahDinas",
+     "#ASNGoDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Tidak ada masalah substansial yang ditemukan. Semua teks mematuhi kaidah EYD, memuat langkah-langkah etis tanpa melanggar keamanan data, serta jumlah kata per slide berada di bawah batas maksimal 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12151201/slide_01.jpg",
+    "public/12151201/slide_02.jpg",
+    "public/12151201/slide_03.jpg",
+    "public/12151201/slide_04.jpg",
+    "public/12151201/slide_05.jpg",
+    "public/12151201/slide_06.jpg",
+    "public/12151201/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-15T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg9BGMooDS-/",
+    "fb": "https://facebook.com/468307299696116_122229615464589464"
+   },
+   "published_at": "2026-12-15T12:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12150901 dikirim ke Bos",
-   "at": "2026-12-15 09:02"
+   "last": "Draft #12151201 dikirim ke Bos",
+   "at": "2026-12-15 12:01"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-15 09:01"
+   "at": "2026-12-15 12:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Desa dapat Rp5 miliar? Ini cara aturnya!\"",
-   "at": "2026-12-15 09:01"
+   "last": "Draft selesai: \"Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet\"",
+   "at": "2026-12-15 12:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-15 08:05"
+   "last": "QC selesai — risiko rendah, 1 catatan",
+   "at": "2026-12-15 12:01"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 47 detik siap (gaya navy)",
-   "at": "2026-12-15 09:02"
+   "last": "7 slide gaya berita siap",
+   "at": "2026-12-15 12:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12150901 dikirim ke Bos",
-   "at": "2026-12-15 09:04"
+   "last": "Paket TikTok #12151201 dikirim ke Bos",
+   "at": "2026-12-15 12:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-15 09:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-15 12:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -17160,6 +17252,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-15 12:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12151201 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 12:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12151201..."
+  },
+  {
+   "at": "2026-12-15 12:03",
+   "agent": "humas",
+   "msg": "#12151201 → ig, fb"
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "humas",
+   "msg": "Menerbitkan #12151201 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "kepala",
+   "msg": "Draft #12151201 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "desain",
+   "msg": "7 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kiri/timeline/angka..."
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 1 catatan"
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet\""
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-15 12:01",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel ai"
+  },
   {
    "at": "2026-12-15 09:04",
    "agent": "humas",
@@ -17379,107 +17551,16 @@
    "at": "2026-12-15 06:33",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-15 06:33",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12150633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 06:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: etika & keamanan data saat pakai AI di instan"
-  },
-  {
-   "at": "2026-12-15 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-14 20:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12142003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 20:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12142003..."
-  },
-  {
-   "at": "2026-12-14 20:05",
-   "agent": "humas",
-   "msg": "#12142003 → ig, fb"
-  },
-  {
-   "at": "2026-12-14 20:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12142003 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-14 20:03",
-   "agent": "kepala",
-   "msg": "Draft #12142003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-14 20:03",
-   "agent": "desain",
-   "msg": "7 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-14 20:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/kiri/grid/chat..."
-  },
-  {
-   "at": "2026-12-14 20:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko sedang, 4 catatan"
-  },
-  {
-   "at": "2026-12-14 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-14 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bikin SK Kades dan Perdes Bikin Pusing?\""
-  },
-  {
-   "at": "2026-12-14 20:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
   }
  ],
  "stats": {
-  "published": 191,
-  "drafts": 239
+  "published": 192,
+  "drafts": 240
  },
- "updated": "2026-12-15T09:04+09:00",
- "cuan_rot": 160,
+ "updated": "2026-12-15T12:04+09:00",
+ "cuan_rot": 161,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "navy",
-   "cover": "berita",
-   "list": "ceklis",
-   "detail": "versus",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -17688,10 +17769,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "berita",
+   "cover": "kiri",
+   "list": "timeline",
+   "detail": "angka",
+   "pose": "menjelaskan__presentasi",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Biar Nggak Lembur, Ini 4 Tools Gratis Andalan ASN",
   "Contekan Prompt AI Administrasi Desa Beres Sekejap",
   "Perkembangan Penyaluran Dana Desa dan TKD di Daerah",
   "Jangan kerjakan soal CAT urut nomor!",
@@ -17730,7 +17821,8 @@
   "Menyusun SK Kades dan Perdes Bikin Pusing?",
   "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set",
   "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
-  "Desa dapat Rp5 miliar? Ini cara aturnya!"
+  "Desa dapat Rp5 miliar? Ini cara aturnya!",
+  "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18161,12 +18253,17 @@
     "did": "12150901",
     "status": "proses",
     "at": "2026-12-15T09:02+09:00"
+   },
+   "3": {
+    "did": "12151201",
+    "status": "proses",
+    "at": "2026-12-15T12:01+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-15",
-  "dibuat": "2026-12-15T09:04+09:00",
+  "dibuat": "2026-12-15T12:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18207,9 +18304,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
+    "id": "12151201",
+    "status": "terbit",
+    "terbit": "12:03"
    },
    {
     "slot": 4,
@@ -18219,7 +18317,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
