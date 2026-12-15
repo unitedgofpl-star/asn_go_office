@@ -17331,50 +17331,146 @@
    },
    "published_at": "2026-12-15T17:03+09:00",
    "errors": []
+  },
+  "12152002": {
+   "id": "12152002",
+   "status": "published",
+   "created": "2026-12-15T20:02+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD (TWK, TIU, TKP), strategi waktu ujian CAT",
+   "format": "carousel_tutorial",
+   "product": "cpns",
+   "content": {
+    "hook": "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
+    "subtitle": "Persiapan matang hadapi TWK, TIU, dan TKP agar lulus",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Pahami Silabus Ujian",
+      "sub": "Pelajari kisi-kisi resmi TWK, TIU, dan TKP",
+      "icon": "📚"
+     },
+     {
+      "title": "Manajemen Waktu CAT",
+      "sub": "Atur durasi pengerjaan secara efektif",
+      "icon": "⏱️"
+     },
+     {
+      "title": "Metode Eliminasi Soal",
+      "sub": "Singkirkan pilihan yang tidak relevan",
+      "icon": "🎯"
+     },
+     {
+      "title": "Evaluasi Tryout Rutin",
+      "sub": "Analisis kesalahan untuk tingkatkan skor",
+      "icon": "📊"
+     }
+    ],
+    "details": [
+     {
+      "title": "Pahami Silabus Ujian",
+      "body": "Baca kisi-kisi terbaru. Fokuskan belajar pada materi dasar negara untuk TWK, logika matematika untuk TIU, serta studi kasus integritas dan pelayanan publik untuk TKP.",
+      "icon": "📚"
+     },
+     {
+      "title": "Manajemen Waktu CAT",
+      "body": "Jangan habiskan waktu di satu soal sulit. Kerjakan yang mudah terlebih dahulu, tandai soal yang ragu, dan sisakan waktu 10 menit terakhir untuk memeriksa kembali seluruh jawaban.",
+      "icon": "⏱️"
+     },
+     {
+      "title": "Metode Eliminasi Soal",
+      "sub": "",
+      "body": "Saat ragu pada soal TIU atau TWK, coret pilihan jawaban yang jelas salah. Langkah ini membantu mempersempit pilihan dan meningkatkan peluang memilih jawaban yang tepat.",
+      "icon": "🎯"
+     },
+     {
+      "title": "Evaluasi Tryout Rutin",
+      "sub": "",
+      "body": "Ikuti tryout berbasis CAT secara berkala. Catat jenis soal yang sering salah, lalu pelajari kembali teorinya agar kesalahan yang sama tidak terulang saat hari pelaksanaan ujian.",
+      "icon": "📊"
+     }
+    ],
+    "note": "Selalu rujuk pada pedoman resmi instansi penyelenggara seleksi.",
+    "cta": "Bagikan trik ini ke rekan yang sedang berjuang!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Persiapan seleksi CASN butuh strategi cerdas. Mulai dari mengatur durasi pengerjaan soal CAT hingga teknik eliminasi, semua bisa dilatih agar skor melewati ambang batas.\n\nSIMPAN postingan ini agar mudah diakses saat belajar nanti, dan BAGIKAN ke rekan yang sedang bersiap. Apa bagian soal CAT yang paling menantang? Tulis di komentar ya!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#cpns",
+     "#pppk",
+     "#tipsasn",
+     "#catbkn",
+     "#rekrutmensasn"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus penyebutan angka persentase peluang menebak agar tidak memberikan kesan spekulatif kepada peserta ujian.",
+      "Perbaikan ejaan 'Fahami' menjadi 'Pahami' sesuai KBBI.",
+      "Memperbaiki penulisan istilah 'hari-H' menjadi 'hari pelaksanaan' untuk menjaga profesionalisme.",
+      "Revisi tahun hashtag #cpns2026 menjadi #cpns2024 atau umum agar relevan dengan siklus rekrutmen saat ini."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12152002/slide_01.jpg",
+    "public/12152002/slide_02.jpg",
+    "public/12152002/slide_03.jpg",
+    "public/12152002/slide_04.jpg",
+    "public/12152002/slide_05.jpg",
+    "public/12152002/slide_06.jpg",
+    "public/12152002/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-16T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dg94GqNjruo/",
+    "fb": "https://facebook.com/468307299696116_122229663884589464"
+   },
+   "published_at": "2026-12-15T20:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2026-12-15 18:31"
+   "last": "Draft #12152002 dikirim ke Bos",
+   "at": "2026-12-15 20:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Peralihan PPPK Paruh Waktu, Rahman: Pemda Masih Tunggu Regul\" (1 sumber, 1 foto)",
-   "at": "2026-12-15 17:01"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-15 20:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat\"",
-   "at": "2026-12-15 17:01"
+   "last": "Draft selesai: \"Strategi Jitu Taklukkan CAT CPNS dan PPPK\"",
+   "at": "2026-12-15 20:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-15 17:03"
+   "last": "QC selesai — risiko rendah, 4 catatan",
+   "at": "2026-12-15 20:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-15 17:03"
+   "last": "7 slide gaya tosca siap",
+   "at": "2026-12-15 20:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12151703 dikirim ke Bos",
-   "at": "2026-12-15 17:04"
+   "last": "Paket TikTok #12152002 dikirim ke Bos",
+   "at": "2026-12-15 20:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-15 15:31"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-15 20:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -17384,6 +17480,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-15 20:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12152002 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 20:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12152002..."
+  },
+  {
+   "at": "2026-12-15 20:03",
+   "agent": "humas",
+   "msg": "#12152002 → ig, fb"
+  },
+  {
+   "at": "2026-12-15 20:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12152002 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-15 20:02",
+   "agent": "kepala",
+   "msg": "Draft #12152002 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-15 20:02",
+   "agent": "desain",
+   "msg": "7 slide gaya tosca siap"
+  },
+  {
+   "at": "2026-12-15 20:02",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/kanan/timeline/angka..."
+  },
+  {
+   "at": "2026-12-15 20:02",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 4 catatan"
+  },
+  {
+   "at": "2026-12-15 20:01",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-15 20:01",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Strategi Jitu Taklukkan CAT CPNS dan PPPK\""
+  },
+  {
+   "at": "2026-12-15 20:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
+  },
+  {
+   "at": "2026-12-15 20:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-15 20:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-15 20:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-15 20:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-15 20:01",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-15 18:31",
    "agent": "kepala",
@@ -17603,107 +17779,16 @@
    "at": "2026-12-15 12:01",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-15 09:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12150901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 09:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12150901..."
-  },
-  {
-   "at": "2026-12-15 09:04",
-   "agent": "humas",
-   "msg": "#12150901 → ig, fb"
-  },
-  {
-   "at": "2026-12-15 09:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12150901 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-15 09:02",
-   "agent": "kepala",
-   "msg": "Reels #12150901 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 09:02",
-   "agent": "desain",
-   "msg": "Reels 47 detik siap (gaya navy)"
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya navy..."
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Desa dapat Rp5 miliar? Ini cara aturnya!\""
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-15 09:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 194,
-  "drafts": 242
+  "published": 195,
+  "drafts": 243
  },
- "updated": "2026-12-15T18:31+09:00",
+ "updated": "2026-12-15T20:05+09:00",
  "cuan_rot": 162,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "kertas",
-   "cover": "kiri",
-   "list": "timeline",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -17912,10 +17997,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "tosca",
+   "cover": "kanan",
+   "list": "timeline",
+   "detail": "angka",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Jangan kerjakan soal CAT urut nomor!",
   "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
   "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI",
   "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
@@ -17954,7 +18049,8 @@
   "Desa dapat Rp5 miliar? Ini cara aturnya!",
   "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
-  "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat"
+  "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
+  "Strategi Jitu Taklukkan CAT CPNS dan PPPK"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18407,12 +18503,17 @@
     "did": "F12150633",
     "status": "proses",
     "at": "2026-12-15T18:31+09:00"
+   },
+   "7": {
+    "did": "12152002",
+    "status": "proses",
+    "at": "2026-12-15T20:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-15",
-  "dibuat": "2026-12-15T18:31+09:00",
+  "dibuat": "2026-12-15T20:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18496,9 +18597,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
+    "id": "12152002",
+    "status": "terbit",
+    "terbit": "20:03"
    }
   ],
   "manual": [],
