@@ -17785,7 +17785,7 @@
   "published": 195,
   "drafts": 243
  },
- "updated": "2026-12-15T20:05+09:00",
+ "updated": "2026-12-18T21:44+09:00",
  "cuan_rot": 162,
  "last_followers": 130,
  "style_hist": [
@@ -18512,8 +18512,8 @@
   }
  },
  "jadwal": {
-  "tanggal": "2026-12-15",
-  "dibuat": "2026-12-15T20:05+09:00",
+  "tanggal": "2026-12-18",
+  "dibuat": "2026-12-18T21:44+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18521,10 +18521,9 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set",
-    "id": "12150634",
-    "status": "terbit",
-    "terbit": "06:35"
+    "judul": "",
+    "id": "",
+    "status": "terlewat"
    },
    {
     "slot": 1,
@@ -18532,10 +18531,9 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
-    "id": "12150805",
-    "status": "terbit",
-    "terbit": "08:05"
+    "judul": "",
+    "id": "",
+    "status": "terlewat"
    },
    {
     "slot": 2,
@@ -18543,10 +18541,9 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "Desa dapat Rp5 miliar? Ini cara aturnya!",
-    "id": "12150901",
-    "status": "terbit",
-    "terbit": "09:04"
+    "judul": "",
+    "id": "",
+    "status": "terlewat"
    },
    {
     "slot": 3,
@@ -18554,10 +18551,9 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
-    "id": "12151201",
-    "status": "terbit",
-    "terbit": "12:03"
+    "judul": "",
+    "id": "",
+    "status": "terlewat"
    },
    {
     "slot": 4,
@@ -18565,10 +18561,9 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Digitalisasi ASN",
-    "judul": "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
-    "id": "12151532",
-    "status": "terbit",
-    "terbit": "15:33"
+    "judul": "",
+    "id": "",
+    "status": "terlewat"
    },
    {
     "slot": 5,
@@ -18576,10 +18571,9 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
-    "id": "12151703",
-    "status": "terbit",
-    "terbit": "17:03"
+    "judul": "",
+    "id": "",
+    "status": "terlewat"
    },
    {
     "slot": 6,
@@ -18587,9 +18581,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "Aman Pakai AI di Kantor",
-    "id": "F12150633",
-    "status": "menunggu"
+    "judul": "",
+    "id": "",
+    "status": "terlewat"
    },
    {
     "slot": 7,
@@ -18597,14 +18591,13 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
-    "id": "12152002",
-    "status": "terbit",
-    "terbit": "20:03"
+    "judul": "",
+    "id": "",
+    "status": "terlewat"
    }
   ],
   "manual": [],
-  "besok_tanggal": "2026-12-16",
+  "besok_tanggal": "2026-12-19",
   "besok": [
    {
     "slot": 0,
