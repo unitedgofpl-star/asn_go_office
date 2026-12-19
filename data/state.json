@@ -17490,38 +17490,78 @@
    },
    "published_at": "2026-12-19T09:06+09:00",
    "errors": []
+  },
+  "12190909": {
+   "id": "12190909",
+   "type": "berita",
+   "status": "draft",
+   "created": "2026-12-19T09:09+09:00",
+   "pillar": "ASN",
+   "topic": "Kapolri Naikkan Pangkat 86 Pati dan 2 PNS Polri, Ada Kadivkum Polri",
+   "format": "berita",
+   "content": {
+    "hook": "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri",
+    "caption": "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri\n\nHalo Rekan ASN & Sobat Desa! Ada kabar terbaru seputar dinamika karier aparatur di lingkungan kepolisian.\n\nKapolri Jenderal Pol. Suyudi Ario Seto secara resmi menaikkan pangkat 86 Perwira Tinggi (Pati) dan dua orang PNS Polri melalui upacara di Gedung Rupatama Mabes Polri, Jakarta. Rinciannya, sebanyak 26 personel naik menjadi Inspektur Jenderal, 60 personel menjadi Brigadir Jenderal, serta dua PNS Polri resmi menduduki jenjang Pembina Utama Madya.\n\nKadiv Humas Polri Irjen Pol. Johnny Eddizon Isir menjelaskan bahwa promosi ini merupakan wujud apresiasi pimpinan terhadap dedikasi, integritas, dan loyalitas tugas. Kenaikan pangkat ini sekaligus menjadi amanah baru untuk meningkatkan kapasitas dan kualitas pelayanan kepada masyarakat luas.\n\nBagi kita sesama pelayan publik, pencapaian rekan-rekan aparatur ini menjadi dorongan semangat bahwa pengabdian yang konsisten akan selalu membawa hasil positif bagi kemajuan instansi.\n\nBagaimana tanggapan Rekan ASN dan Sobat Desa melihat apresiasi jenjang karier ini? Tulis pendapat kalian di kolom komentar, ya!\n\n💡 Artinya bagi kita: Peristiwa ini menjadi pengingat bagi seluruh aparatur sipil bahwa kenaikan jenjang karier selalu berbanding lurus dengan amanah peningkatan kompetensi dan mutu pelayanan publik.\n\n📰 Sumber:\n• CNN Indonesia: https://www.cnnindonesia.com/nasional/20261218195839-12-1440672/kapolri-naikkan-pangkat-86-pati-dan-2-pns-polri-ada-kadivkum-polri\n• ANTARA News: https://www.antaranews.com/berita/5927804/kapolri-naikkan-pangkat-86-pati-dan-2-pns-polri\n📷 Foto: CNN Indonesia, ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASN",
+     "#PNS",
+     "#KarierASN",
+     "#AbdiNegara",
+     "#PelayananPublik"
+    ],
+    "_qc": {
+     "issues": [
+      "Tidak ada isu berat, seluruh angka, nama pejabat, dan jabatan sesuai dengan sumber yang disediakan."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri. Sebanyak 86 perwira tinggi dan dua aparatur sipil negara di Polri menerima kenaikan pangkat resmi.",
+     "Kenaikan pangkat ini mencakup 26 Irjen, 60 Brigjen, serta dua PNS Polri yang kini resmi menyandang jenjang Pembina Utama Madya atas dedikasi mereka. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12190909/slide_01.jpg",
+    "public/12190909/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.cnnindonesia.com/nasional/20261218195839-12-1440672/kapolri-naikkan-pangkat-86-pati-dan-2-pns-polri-ada-kadivkum-polri",
+    "https://www.antaranews.com/berita/5927804/kapolri-naikkan-pangkat-86-pati-dan-2-pns-polri"
+   ],
+   "scheduled_at": "2026-12-19T09:09+09:00"
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12190904 dikirim ke Bos",
-   "at": "2026-12-19 09:04"
+   "last": "Perintah selesai diproses",
+   "at": "2026-12-19 09:09"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-19 09:04"
+   "last": "Berita: \"Kapolri Naikkan Pangkat 86 Pati dan 2 PNS Polri, Ada Kadivku\" (2 sumber, 2 foto)",
+   "at": "2026-12-19 09:08"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Bikin laporan kerja desa sat-set pakai gratisan!\"",
-   "at": "2026-12-19 09:04"
+   "last": "Rangkuman: \"Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri\"",
+   "at": "2026-12-19 09:09"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 4 catatan",
-   "at": "2026-12-15 20:02"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-19 09:09"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 53 detik siap (gaya berita)",
-   "at": "2026-12-19 09:04"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-19 09:09"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
@@ -17543,6 +17583,66 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-19 09:09",
+   "agent": "kepala",
+   "msg": "Perintah selesai diproses"
+  },
+  {
+   "at": "2026-12-19 09:09",
+   "agent": "kepala",
+   "msg": "Berita #12190909 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 09:09",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-19 09:09",
+   "agent": "desain",
+   "msg": "Mendesain berita (2 foto)..."
+  },
+  {
+   "at": "2026-12-19 09:09",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-19 09:09",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-19 09:09",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri\""
+  },
+  {
+   "at": "2026-12-19 09:08",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-19 09:08",
+   "agent": "riset",
+   "msg": "Berita: \"Kapolri Naikkan Pangkat 86 Pati dan 2 PNS Polri, Ada Kadivku\" (2 sumber, 2 foto)"
+  },
+  {
+   "at": "2026-12-19 09:07",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-19 09:07",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-19 09:07",
+   "agent": "kepala",
+   "msg": "Menerima perintah dari Bos"
+  },
   {
    "at": "2026-12-19 09:06",
    "agent": "humas",
@@ -17782,73 +17882,13 @@
    "at": "2026-12-15 15:34",
    "agent": "humas",
    "msg": "Paket TikTok #12151532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12151532..."
-  },
-  {
-   "at": "2026-12-15 15:33",
-   "agent": "humas",
-   "msg": "#12151532 → ig, fb"
-  },
-  {
-   "at": "2026-12-15 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12151532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-15 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12151532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 15:32",
-   "agent": "desain",
-   "msg": "7 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-15 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/potret/kartu/kartu..."
-  },
-  {
-   "at": "2026-12-15 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-15 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-15 15:32",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\""
-  },
-  {
-   "at": "2026-12-15 15:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
-  },
-  {
-   "at": "2026-12-15 15:31",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-15 15:31",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
   "published": 196,
-  "drafts": 244
+  "drafts": 245
  },
- "updated": "2026-12-19T09:06+09:00",
+ "updated": "2026-12-19T09:09+09:00",
  "cuan_rot": 163,
  "last_followers": 130,
  "style_hist": [
@@ -18074,7 +18114,6 @@
   }
  ],
  "recent_hooks": [
-  "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI",
   "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
   "3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
@@ -18113,7 +18152,8 @@
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
   "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
-  "Bikin laporan kerja desa sat-set pakai gratisan!"
+  "Bikin laporan kerja desa sat-set pakai gratisan!",
+  "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18234,7 +18274,11 @@
   "kepala kankemenag buol bina asn man buol  tegaskan pentingny",
   "sekda morowali yusman mahbub buka orientasi pppk 2026  tekan",
   "peralihan pppk paruh waktu tunggu regulasi pusat untuk kota ",
-  "peralihan pppk paruh waktu  rahman  pemda masih tunggu regul"
+  "peralihan pppk paruh waktu  rahman  pemda masih tunggu regul",
+  "kapolri pimpin korprapot  86 pati dan 2 pns polri naik pangk",
+  "kapolri naikkan pangkat 86 pati dan 2 pns polri  ada kadivku",
+  "kapolri naikkan pangkat 86 pati dan 2 pns polri",
+  "kapolri pimpin korprapot  86 pati dan 2 pns polri naik pangk"
  ],
  "slot_log": {
   "2026-12-12": {
@@ -18415,7 +18459,7 @@
  },
  "jadwal": {
   "tanggal": "2026-12-19",
-  "dibuat": "2026-12-19T09:06+09:00",
+  "dibuat": "2026-12-19T09:09+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18499,7 +18543,15 @@
     "status": "akan"
    }
   ],
-  "manual": [],
+  "manual": [
+   {
+    "jam": "09:09",
+    "id": "12190909",
+    "jenis": "Berita Terkini",
+    "judul": "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri",
+    "status": "menunggu"
+   }
+  ],
   "besok_tanggal": "2026-12-20",
   "besok": [
    {
