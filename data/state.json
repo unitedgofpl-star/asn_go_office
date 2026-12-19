@@ -17626,50 +17626,142 @@
    },
    "published_at": "2026-12-19T12:02+09:00",
    "errors": []
+  },
+  "12191534": {
+   "id": "12191534",
+   "status": "published",
+   "created": "2026-12-19T15:34+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "etika & keamanan data saat pakai AI di instansi",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "Cara Aman Pakai AI Tanpa Bocorkan Data Instansi",
+    "subtitle": "Panduan praktis etika dan privasi data untuk aparatur pemerintah",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "Hapus NIK dan Data Pribadi",
+      "sub": "Jangan masukkan identitas sensitif warga ke AI",
+      "icon": "🛡️"
+     },
+     {
+      "title": "Matikan Riwayat Pelatihan Model",
+      "sub": "Cegah data kantor jadi bahan latihan AI",
+      "icon": "⚙️"
+     },
+     {
+      "title": "Cek Ulang Fakta dan Regulasi",
+      "sub": "AI sering halusinasi pasal dan nomor naskah",
+      "icon": "🔍"
+     },
+     {
+      "title": "Batasi Hanya untuk Draf Konsep",
+      "sub": "Keputusan akhir tetap tanggung jawab ASN seutuhnya",
+      "icon": "✍️"
+     }
+    ],
+    "details": [
+     {
+      "title": "Hapus NIK dan Data Pribadi",
+      "body": "Selalu samarkan NIK, nama lengkap warga, nomor rekening, atau alamat rumah sebelum memasukkan teks ke prompt AI. Ubah identitas menjadi nama samaran umum seperti Warga A demi melindungi privasi publik.",
+      "icon": "🛡️"
+     },
+     {
+      "title": "Matikan Riwayat Pelatihan Model",
+      "body": "Buka menu pengaturan pada akun AI Anda, lalu nonaktifkan izin pelatihan data atau riwayat obrolan. Langkah sederhana ini mencegah draf internal kantor tersimpan di peladen publik penyedia layanan AI.",
+      "icon": "⚙️"
+     },
+     {
+      "title": "Cek Ulang Fakta dan Regulasi",
+      "body": "Jangan telan mentah-mentah hasil ketikan AI. Selalu verifikasi kebenaran nomor regulasi, tanggal, serta substansi teknis ke dokumen hukum resmi instansi sebelum dijadikan laporan dinas.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Batasi Hanya untuk Draf Konsep",
+      "body": "Posisikan AI sebatas asisten penyusun kerangka atau perapian kalimat. Seluruh substansi kebijakan, validasi akhir, dan pertanggungjawaban administratif tetap melekat penuh pada integritas Rekan ASN.",
+      "icon": "✍️"
+     }
+    ],
+    "note": "Patuhi aturan perlindungan data pribadi dan pedoman tata kelola teknologi di instansi Anda.",
+    "cta": "Simpan panduan ini dan bagikan ke rekan kantor agar data terlindungi!",
+    "caption": "Kerja sat-set pakai AI memang bikin urusan kantor cepat kelar, tapi jangan sampai data dinas bocor ke pihak luar!\n\nHalo Rekan ASN & Sobat Desa! Di tengah dorongan peningkatan tata kelola birokrasi digital, kecakapan teknologi harus selalu sejalan dengan kehati-hatian etika. AI adalah alat bantu, bukan penanggung jawab kerja kita. Selalu pastikan identitas warga dan dokumen rahasia internal tetap aman.\n\nTerapkan 4 langkah penting ini setiap kali memanfaatkan AI untuk membantu menyusun draf naskah atau laporan dinas.\n\nYuk, SIMPAN panduan ini agar kerja tetap tenang dan BAGIKAN ke grup rekan kerja kantor!\n\nDi instansi Rekan ASN dan Sobat Desa, sudah ada pedoman khusus pemanfaatan AI belum? Tulis di kolom komentar ya!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#EtikaAI",
+     "#KeamananData",
+     "#TransformasiDigital",
+     "#PNSIndonesia",
+     "#PPPK",
+     "#TataKelolaSPBE"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus tahun spesifik #PPPK2026 menjadi umum karena mengandung proyeksi waktu yang tidak pasti."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12191534/slide_01.jpg",
+    "public/12191534/slide_02.jpg",
+    "public/12191534/slide_03.jpg",
+    "public/12191534/slide_04.jpg",
+    "public/12191534/slide_05.jpg",
+    "public/12191534/slide_06.jpg",
+    "public/12191534/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-19T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhHsjAfjUAB/",
+    "fb": "https://facebook.com/468307299696116_122230252040589464"
+   },
+   "published_at": "2026-12-19T15:35+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12191201 dikirim ke Bos",
-   "at": "2026-12-19 12:01"
+   "last": "Draft #12191534 dikirim ke Bos",
+   "at": "2026-12-19 15:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-19 12:01"
+   "at": "2026-12-19 15:32"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!\"",
-   "at": "2026-12-19 12:01"
+   "last": "Draft selesai: \"Cara Aman Pakai AI Tanpa Bocorkan Data Instansi\"",
+   "at": "2026-12-19 15:32"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-19 12:01"
+   "last": "QC selesai — risiko rendah, 1 catatan",
+   "at": "2026-12-19 15:34"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-19 12:01"
+   "last": "7 slide gaya navy siap",
+   "at": "2026-12-19 15:34"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12191201 dikirim ke Bos",
-   "at": "2026-12-19 12:03"
+   "last": "Paket TikTok #12191534 dikirim ke Bos",
+   "at": "2026-12-19 15:36"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-19 12:01"
+   "at": "2026-12-19 15:32"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -17679,6 +17771,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-19 15:36",
+   "agent": "humas",
+   "msg": "Paket TikTok #12191534 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 15:35",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12191534..."
+  },
+  {
+   "at": "2026-12-19 15:35",
+   "agent": "humas",
+   "msg": "#12191534 → ig, fb"
+  },
+  {
+   "at": "2026-12-19 15:34",
+   "agent": "humas",
+   "msg": "Menerbitkan #12191534 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-19 15:34",
+   "agent": "kepala",
+   "msg": "Draft #12191534 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 15:34",
+   "agent": "desain",
+   "msg": "7 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-19 15:34",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/kiri/kartu/kartu..."
+  },
+  {
+   "at": "2026-12-19 15:34",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 1 catatan"
+  },
+  {
+   "at": "2026-12-19 15:32",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-19 15:32",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Cara Aman Pakai AI Tanpa Bocorkan Data Instansi\""
+  },
+  {
+   "at": "2026-12-19 15:32",
+   "agent": "naskah",
+   "msg": "Menulis carousel: etika & keamanan data saat pakai AI di instansi"
+  },
+  {
+   "at": "2026-12-19 15:32",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-19 15:32",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-19 15:32",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-19 15:32",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-19 15:32",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel ai"
+  },
   {
    "at": "2026-12-19 12:03",
    "agent": "humas",
@@ -17898,107 +18070,16 @@
    "at": "2026-12-15 20:05",
    "agent": "humas",
    "msg": "Paket TikTok #12152002 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 20:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12152002..."
-  },
-  {
-   "at": "2026-12-15 20:03",
-   "agent": "humas",
-   "msg": "#12152002 → ig, fb"
-  },
-  {
-   "at": "2026-12-15 20:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12152002 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-15 20:02",
-   "agent": "kepala",
-   "msg": "Draft #12152002 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 20:02",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-15 20:02",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/kanan/timeline/angka..."
-  },
-  {
-   "at": "2026-12-15 20:02",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 4 catatan"
-  },
-  {
-   "at": "2026-12-15 20:01",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-15 20:01",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Strategi Jitu Taklukkan CAT CPNS dan PPPK\""
-  },
-  {
-   "at": "2026-12-15 20:01",
-   "agent": "naskah",
-   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
-  },
-  {
-   "at": "2026-12-15 20:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-15 20:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-15 20:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-15 20:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-15 20:01",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-15 18:31",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels ai"
   }
  ],
  "stats": {
-  "published": 197,
-  "drafts": 246
+  "published": 198,
+  "drafts": 247
  },
- "updated": "2026-12-19T12:03+09:00",
- "cuan_rot": 163,
+ "updated": "2026-12-19T15:36+09:00",
+ "cuan_rot": 164,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "senang",
-   "theme": "tosca",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "menjelaskan__presentasi",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "senang",
@@ -18207,10 +18288,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "navy",
+   "cover": "kiri",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi",
   "Biar nggak lembur, ini 3 AI gratis wajib ASN!",
@@ -18249,7 +18340,8 @@
   "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
   "Bikin laporan kerja desa sat-set pakai gratisan!",
   "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri",
-  "Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!"
+  "Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!",
+  "Cara Aman Pakai AI Tanpa Bocorkan Data Instansi"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18555,12 +18647,17 @@
     "did": "12191201",
     "status": "proses",
     "at": "2026-12-19T12:01+09:00"
+   },
+   "4": {
+    "did": "12191534",
+    "status": "proses",
+    "at": "2026-12-19T15:34+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-19",
-  "dibuat": "2026-12-19T12:03+09:00",
+  "dibuat": "2026-12-19T15:36+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18610,9 +18707,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Cara Aman Pakai AI Tanpa Bocorkan Data Instansi",
+    "id": "12191534",
+    "status": "terbit",
+    "terbit": "15:35"
    },
    {
     "slot": 5,
@@ -18622,7 +18720,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
