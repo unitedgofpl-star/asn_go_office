@@ -17427,26 +17427,89 @@
    },
    "published_at": "2026-12-15T20:03+09:00",
    "errors": []
+  },
+  "12190904": {
+   "id": "12190904",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-19T09:04+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "tips produktivitas ASN pakai tools digital gratis",
+   "format": "reels",
+   "product": "naskah",
+   "content": {
+    "hook": "Bikin laporan kerja desa sat-set pakai gratisan!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Capek kerja lembur mulu gara-gara dokumen kantor numpuk? Tenang, Cicilia punya trik gampang pakai tools digital gratisan yang ada di HP atau komputermu. Dijamin kerjaan kantor jadi sat-set dan makin produktif tiap hari. Yuk, simpan video ini dan bagikan ke rekan kerja kamu ya! Apa nih tools digital andalanmu di kantor? Tulis di komentar yuk!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#AsnGoDigitals",
+     "#DigitalisasiAsn",
+     "#PemerintahanDesa",
+     "#ProduktivitasKerja",
+     "#TipsAsn",
+     "#SobatDesa"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa! Tumpukan tugas bikin pusing?",
+      "icon": "☕"
+     },
+     {
+      "text": "Pertama, pakai Google Keep untuk catat ide cepat di HP.",
+      "icon": "📱"
+     },
+     {
+      "text": "Kedua, manfaatkan Canva gratis buat desain infografis laporan kegiatan.",
+      "icon": "🎨"
+     },
+     {
+      "text": "Ketiga, andalkan AI gratis untuk merangkum draf laporan panjang.",
+      "icon": "🤖"
+     },
+     {
+      "text": "Keempat, simpan semua file di Google Drive agar aman.",
+      "icon": "☁️"
+     },
+     {
+      "text": "Kerja beres, pulang tepat waktu, hati pun tenang!",
+      "icon": "✨"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12190904/cover.jpg"
+   ],
+   "video": "public/12190904/reels.mp4",
+   "scheduled_at": "2026-12-19T09:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DhHACkcNl2s/",
+    "fb": "https://facebook.com/1515503600463426"
+   },
+   "published_at": "2026-12-19T09:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12152002 dikirim ke Bos",
-   "at": "2026-12-15 20:02"
+   "last": "Reels #12190904 dikirim ke Bos",
+   "at": "2026-12-19 09:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-15 20:01"
+   "at": "2026-12-19 09:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Strategi Jitu Taklukkan CAT CPNS dan PPPK\"",
-   "at": "2026-12-15 20:01"
+   "last": "Naskah Reels: \"Bikin laporan kerja desa sat-set pakai gratisan!\"",
+   "at": "2026-12-19 09:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -17457,20 +17520,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya tosca siap",
-   "at": "2026-12-15 20:02"
+   "last": "Reels 53 detik siap (gaya berita)",
+   "at": "2026-12-19 09:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12152002 dikirim ke Bos",
-   "at": "2026-12-15 20:05"
+   "last": "Paket TikTok #12190904 dikirim ke Bos",
+   "at": "2026-12-19 09:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-15 20:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-19 09:04"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -17480,6 +17543,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-19 09:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12190904 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 09:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12190904..."
+  },
+  {
+   "at": "2026-12-19 09:06",
+   "agent": "humas",
+   "msg": "#12190904 → ig, fb"
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12190904 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "kepala",
+   "msg": "Reels #12190904 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "desain",
+   "msg": "Reels 53 detik siap (gaya berita)"
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya berita..."
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Bikin laporan kerja desa sat-set pakai gratisan!\""
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: tips produktivitas ASN pakai tools digital gr"
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-19 09:04",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels asn"
+  },
   {
    "at": "2026-12-15 20:05",
    "agent": "humas",
@@ -17704,102 +17842,16 @@
    "at": "2026-12-15 15:31",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-15 15:31",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-15 15:31",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-15 15:31",
-   "agent": "kepala",
-   "msg": "Jadwal 15:30 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-15 12:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12151201 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 12:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12151201..."
-  },
-  {
-   "at": "2026-12-15 12:03",
-   "agent": "humas",
-   "msg": "#12151201 → ig, fb"
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "humas",
-   "msg": "Menerbitkan #12151201 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "kepala",
-   "msg": "Draft #12151201 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "desain",
-   "msg": "7 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/kiri/timeline/angka..."
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 1 catatan"
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet\""
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-15 12:01",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
-  "published": 195,
-  "drafts": 243
+  "published": 196,
+  "drafts": 244
  },
- "updated": "2026-12-19T09:02+09:00",
- "cuan_rot": 162,
+ "updated": "2026-12-19T09:06+09:00",
+ "cuan_rot": 163,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "tosca",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "senang",
@@ -18008,10 +18060,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "berita",
+   "cover": "berita",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Cara Bebas Pusing Menyusun RPJMDes hingga APBDes",
   "Langkah Praktis Bikin Naskah Dinas Sekejap Pakai AI",
   "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
   "3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar",
@@ -18050,7 +18112,8 @@
   "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
-  "Strategi Jitu Taklukkan CAT CPNS dan PPPK"
+  "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
+  "Bikin laporan kerja desa sat-set pakai gratisan!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18174,174 +18237,6 @@
   "peralihan pppk paruh waktu  rahman  pemda masih tunggu regul"
  ],
  "slot_log": {
-  "2026-12-08": {
-   "0": {
-    "did": "12080635",
-    "status": "proses",
-    "at": "2026-12-08T06:35+09:00"
-   },
-   "1": {
-    "did": "12080802",
-    "status": "proses",
-    "at": "2026-12-08T08:02+09:00"
-   },
-   "2": {
-    "did": "12080902",
-    "status": "proses",
-    "at": "2026-12-08T09:03+09:00"
-   },
-   "3": {
-    "did": "12081202",
-    "status": "proses",
-    "at": "2026-12-08T12:02+09:00"
-   },
-   "4": {
-    "did": "12081533",
-    "status": "proses",
-    "at": "2026-12-08T15:33+09:00"
-   },
-   "5": {
-    "did": "12081704",
-    "status": "proses",
-    "at": "2026-12-08T17:04+09:00"
-   },
-   "6": {
-    "did": "F12080633",
-    "status": "proses",
-    "at": "2026-12-08T18:32+09:00"
-   },
-   "7": {
-    "did": "12082002",
-    "status": "proses",
-    "at": "2026-12-08T20:02+09:00"
-   }
-  },
-  "2026-12-09": {
-   "0": {
-    "did": "12090632",
-    "status": "proses",
-    "at": "2026-12-09T06:32+09:00"
-   },
-   "1": {
-    "did": "12090804",
-    "status": "proses",
-    "at": "2026-12-09T08:04+09:00"
-   },
-   "2": {
-    "did": "12090902",
-    "status": "proses",
-    "at": "2026-12-09T09:03+09:00"
-   },
-   "3": {
-    "did": "12091203",
-    "status": "proses",
-    "at": "2026-12-09T12:03+09:00"
-   },
-   "4": {
-    "did": "12091532",
-    "status": "proses",
-    "at": "2026-12-09T15:32+09:00"
-   },
-   "5": {
-    "did": "12091706",
-    "status": "proses",
-    "at": "2026-12-09T17:06+09:00"
-   },
-   "6": {
-    "did": "F12090632",
-    "status": "proses",
-    "at": "2026-12-09T18:32+09:00"
-   },
-   "7": {
-    "did": "12092003",
-    "status": "proses",
-    "at": "2026-12-09T20:03+09:00"
-   }
-  },
-  "2026-12-10": {
-   "0": {
-    "did": "12100635",
-    "status": "proses",
-    "at": "2026-12-10T06:35+09:00"
-   },
-   "1": {
-    "did": "12100803",
-    "status": "proses",
-    "at": "2026-12-10T08:03+09:00"
-   },
-   "2": {
-    "did": "12100903",
-    "status": "proses",
-    "at": "2026-12-10T09:03+09:00"
-   },
-   "3": {
-    "did": "12101202",
-    "status": "proses",
-    "at": "2026-12-10T12:02+09:00"
-   },
-   "4": {
-    "did": "12101533",
-    "status": "proses",
-    "at": "2026-12-10T15:33+09:00"
-   },
-   "5": {
-    "did": "12101703",
-    "status": "proses",
-    "at": "2026-12-10T17:03+09:00"
-   },
-   "6": {
-    "did": "F12100634",
-    "status": "proses",
-    "at": "2026-12-10T18:33+09:00"
-   },
-   "7": {
-    "did": "12102004",
-    "status": "proses",
-    "at": "2026-12-10T20:04+09:00"
-   }
-  },
-  "2026-12-11": {
-   "0": {
-    "did": null,
-    "status": "gagal",
-    "at": "2026-12-11T06:34+09:00"
-   },
-   "1": {
-    "did": "12110804",
-    "status": "proses",
-    "at": "2026-12-11T08:04+09:00"
-   },
-   "2": {
-    "did": "12110902",
-    "status": "proses",
-    "at": "2026-12-11T09:03+09:00"
-   },
-   "3": {
-    "did": "12111203",
-    "status": "proses",
-    "at": "2026-12-11T12:03+09:00"
-   },
-   "4": {
-    "did": "12111532",
-    "status": "proses",
-    "at": "2026-12-11T15:32+09:00"
-   },
-   "5": {
-    "did": "12111705",
-    "status": "proses",
-    "at": "2026-12-11T17:05+09:00"
-   },
-   "6": {
-    "did": "F12110634",
-    "status": "proses",
-    "at": "2026-12-11T18:32+09:00"
-   },
-   "7": {
-    "did": "12112004",
-    "status": "proses",
-    "at": "2026-12-11T20:04+09:00"
-   }
-  },
   "2026-12-12": {
    "0": {
     "did": "12120635",
@@ -18509,11 +18404,18 @@
     "status": "proses",
     "at": "2026-12-15T20:02+09:00"
    }
+  },
+  "2026-12-19": {
+   "2": {
+    "did": "12190904",
+    "status": "proses",
+    "at": "2026-12-19T09:04+09:00"
+   }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-19",
-  "dibuat": "2026-12-19T09:02+09:00",
+  "dibuat": "2026-12-19T09:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18541,9 +18443,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "proses"
+    "judul": "Bikin laporan kerja desa sat-set pakai gratisan!",
+    "id": "12190904",
+    "status": "terbit",
+    "terbit": "09:06"
    },
    {
     "slot": 3,
