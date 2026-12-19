@@ -17718,44 +17718,88 @@
    },
    "published_at": "2026-12-19T15:35+09:00",
    "errors": []
+  },
+  "12191704": {
+   "id": "12191704",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-19T17:04+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Komdigi Dorong Tata Kelola AI Global Mengapa Klaim Prediksi Mahjong PGSOFT Membutuhkan Bukti",
+   "format": "berita",
+   "content": {
+    "hook": "Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi",
+    "caption": "Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi\n\nPernah dengar klaim aplikasi yang memanfaatkan teknologi untuk hal-hal tertentu? Sebagai warga yang melek digital, kita harus lebih waspada.\n\nPengembangan teknologi mendorong kebutuhan tata kelola agar tetap aman dan transparan bagi masyarakat. Setiap inovasi harus memiliki dasar yang jelas, bukan sekadar janji atau istilah canggih.\n\nSebagai bagian dari masyarakat, penting bagi kita untuk tidak mudah tergiur dengan klaim yang tidak masuk akal. Selalu perhatikan transparansi sistem dan jangan jadikan testimoni sepihak sebagai patokan.\n\n💡 Artinya bagi kita: Masyarakat dan aparatur perlu meningkatkan literasi teknologi agar tidak terjebak oleh aplikasi atau klaim AI yang tidak berdasar.\n\n📰 Sumber:\n• MMC Kabupaten Gunung Mas: https://mmc.gunungmaskab.go.id/2026/12/19/komdigi-dorong-tata-kelola-ai-global-dan-kewaspadaan-klaim-palsu\n📷 Foto: MMC Kabupaten Gunung Mas\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#LiterasiDigital",
+     "#TataKelolaAI",
+     "#Komdigi"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus penyebutan spesifik game judi online (Mahjong PGSOFT, Mahjong Ways, Mahjong Wins 3, dll) dari ringkasan agar tetap netral dan sesuai konteks umum, meskipun ada dalam sumber.",
+      "Memastikan tidak ada klaim atau istilah yang menyimpang dari batasan teks sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi. Tata kelola AI global diperlukan untuk memastikan keamanan, transparansi, dan perlindungan pengguna terhadap klaim teknologi.",
+     "Poin pentingnya. Tata kelola AI penting untuk menjaga keamanan dan kepentingan publik di ruang digital.. Transparansi pengembang adalah kunci agar masyarakat memahami kemampuan dan keterbatasan sebuah sistem.. Klaim berbasis teknologi yang menjanjikan hasil instan wajib dibuktikan dengan data.. Pengguna diimbau untuk tidak mudah percaya pada testimoni atau klaim yang menggunakan jargon teknologi tanpa bukti jelas.. Masyarakat dan aparatur perlu meningkatkan literasi teknologi agar tidak terjebak oleh aplikasi atau klaim AI yang tidak berdasar. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12191704/slide_01.jpg",
+    "public/12191704/slide_02.jpg"
+   ],
+   "sources": [
+    "https://mmc.gunungmaskab.go.id/2026/12/19/komdigi-dorong-tata-kelola-ai-global-dan-kewaspadaan-klaim-palsu"
+   ],
+   "scheduled_at": "2026-12-19T17:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhH26jnD1BE/",
+    "fb": "https://facebook.com/468307299696116_122230259246589464"
+   },
+   "published_at": "2026-12-19T17:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12191534 dikirim ke Bos",
-   "at": "2026-12-19 15:34"
+   "last": "Berita #12191704 dikirim ke Bos",
+   "at": "2026-12-19 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-19 15:32"
+   "last": "Berita: \"Komdigi Dorong Tata Kelola AI Global Mengapa Klaim Prediksi \" (1 sumber, 1 foto)",
+   "at": "2026-12-19 17:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Cara Aman Pakai AI Tanpa Bocorkan Data Instansi\"",
-   "at": "2026-12-19 15:32"
+   "last": "Rangkuman: \"Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi\"",
+   "at": "2026-12-19 17:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 1 catatan",
-   "at": "2026-12-19 15:34"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-19 17:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya navy siap",
-   "at": "2026-12-19 15:34"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-19 17:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12191534 dikirim ke Bos",
-   "at": "2026-12-19 15:36"
+   "last": "Paket TikTok #12191704 dikirim ke Bos",
+   "at": "2026-12-19 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -17771,6 +17815,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-19 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12191704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 17:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12191704..."
+  },
+  {
+   "at": "2026-12-19 17:05",
+   "agent": "humas",
+   "msg": "#12191704 → ig, fb"
+  },
+  {
+   "at": "2026-12-19 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12191704 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-19 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12191704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 17:04",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-19 17:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-19 17:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-19 17:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-19 17:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi\""
+  },
+  {
+   "at": "2026-12-19 17:01",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-19 17:01",
+   "agent": "riset",
+   "msg": "Berita: \"Komdigi Dorong Tata Kelola AI Global Mengapa Klaim Prediksi \" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-19 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-19 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-19 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-19 15:36",
    "agent": "humas",
@@ -17995,88 +18114,13 @@
    "at": "2026-12-19 09:06",
    "agent": "humas",
    "msg": "Paket TikTok #12190904 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-19 09:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12190904..."
-  },
-  {
-   "at": "2026-12-19 09:06",
-   "agent": "humas",
-   "msg": "#12190904 → ig, fb"
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12190904 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "kepala",
-   "msg": "Reels #12190904 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "desain",
-   "msg": "Reels 53 detik siap (gaya berita)"
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya berita..."
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Bikin laporan kerja desa sat-set pakai gratisan!\""
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: tips produktivitas ASN pakai tools digital gr"
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-19 09:04",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-15 20:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12152002 dikirim ke Bos"
   }
  ],
  "stats": {
-  "published": 198,
-  "drafts": 247
+  "published": 199,
+  "drafts": 248
  },
- "updated": "2026-12-19T15:36+09:00",
+ "updated": "2026-12-19T17:06+09:00",
  "cuan_rot": 164,
  "last_followers": 130,
  "style_hist": [
@@ -18302,7 +18346,6 @@
   }
  ],
  "recent_hooks": [
-  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi",
   "Biar nggak lembur, ini 3 AI gratis wajib ASN!",
   "Laporan Kinerja Menumpuk? Ini 4 Prompt AI Penyelamat ASN",
@@ -18341,7 +18384,8 @@
   "Bikin laporan kerja desa sat-set pakai gratisan!",
   "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri",
   "Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!",
-  "Cara Aman Pakai AI Tanpa Bocorkan Data Instansi"
+  "Cara Aman Pakai AI Tanpa Bocorkan Data Instansi",
+  "Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18466,7 +18510,8 @@
   "kapolri pimpin korprapot  86 pati dan 2 pns polri naik pangk",
   "kapolri naikkan pangkat 86 pati dan 2 pns polri  ada kadivku",
   "kapolri naikkan pangkat 86 pati dan 2 pns polri",
-  "kapolri pimpin korprapot  86 pati dan 2 pns polri naik pangk"
+  "kapolri pimpin korprapot  86 pati dan 2 pns polri naik pangk",
+  "komdigi dorong tata kelola ai global mengapa klaim prediksi "
  ],
  "slot_log": {
   "2026-12-12": {
@@ -18652,12 +18697,17 @@
     "did": "12191534",
     "status": "proses",
     "at": "2026-12-19T15:34+09:00"
+   },
+   "5": {
+    "did": "12191704",
+    "status": "proses",
+    "at": "2026-12-19T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-19",
-  "dibuat": "2026-12-19T15:36+09:00",
+  "dibuat": "2026-12-19T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18718,9 +18768,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi",
+    "id": "12191704",
+    "status": "terbit",
+    "terbit": "17:05"
    },
    {
     "slot": 6,
@@ -18730,7 +18781,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
