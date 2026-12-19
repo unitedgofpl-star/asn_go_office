@@ -17785,7 +17785,7 @@
   "published": 195,
   "drafts": 243
  },
- "updated": "2026-12-19T08:55+09:00",
+ "updated": "2026-12-19T09:02+09:00",
  "cuan_rot": 162,
  "last_followers": 130,
  "style_hist": [
@@ -18513,7 +18513,7 @@
  },
  "jadwal": {
   "tanggal": "2026-12-19",
-  "dibuat": "2026-12-19T08:55+09:00",
+  "dibuat": "2026-12-19T09:02+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18543,7 +18543,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "berikutnya"
+    "status": "proses"
    },
    {
     "slot": 3,
@@ -18553,7 +18553,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
