@@ -17762,14 +17762,59 @@
    },
    "published_at": "2026-12-19T17:05+09:00",
    "errors": []
+  },
+  "F12191832": {
+   "id": "F12191832",
+   "type": "flow",
+   "status": "menunggu_video",
+   "created": "2026-12-19T18:32+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "flow_edukasi",
+   "product": "naskah",
+   "promo": false,
+   "slot_jam": "18:30",
+   "content": {
+    "hook": "Solusi Cepat Input Prodeskel dan IDM Desa",
+    "caption": "Halo Rekan ASN & Sobat Desa! Siapa yang operator desanya suka kewalahan tiap musim pemutakhiran data Prodeskel atau IDM tiba? Sering kali waktu habis hanya untuk mengetik ulang lembaran kertas sensus manual ke dalam sistem pusat.\n\nKuncinya ada pada standardisasi database kependudukan dan profil desa digital di tingkat dusun. Jika data dasar per RT/dusun sudah rapi dalam format spreadsheet digital atau website SID desa, penarikan data ke instrumen tahunan tinggal dicocokkan tanpa perlu ketik ulang dari awal.\n\nYuk, mulai bangun kebiasaan kelola data digital yang rapi dan terpusat. Simpan video ini untuk panduan tim desa Anda dan follow akun ini untuk tips kerja cerdas berikutnya!",
+    "hashtags": [
+     "#DigitalisasiDesa",
+     "#Prodeskel",
+     "#SobatDesa",
+     "#RekanASN",
+     "#PemerintahanDesa"
+    ],
+    "konsep": "Tips merapikan database desa digital agar input instrumen Prodeskel dan IDM tahunan tidak berulang dari kertas.",
+    "lokasi": "Ruang sekretariat kantor desa dekat tumpukan berkas sensus",
+    "klip": [
+     {
+      "adegan": "In the village secretariat office, Cicilia sits beside stacked survey binders, looking at the camera with an empathetic, engaging expression. Camera slowly zooms in to a medium close-up.",
+      "dialog": "Tiap tahun pusing lembur input [Prodeskel] dan IDM berulang kali dari tumpukan kertas formulir manual?",
+      "teks": "Pusing Input Data Desa?",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. In the village secretariat office, Cicilia sits beside stacked survey binders, looking at the camera with an empathetic, engaging expression. Camera slowly zooms in to a medium close-up. She says in Indonesian: \"Tiap tahun pusing lembur input Prodeskel dan IDM berulang kali dari tumpukan kertas formulir manual?\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     },
+     {
+      "adegan": "Cicilia points warmly to a clean digital spreadsheet on her laptop screen, then smiles and gestures encouragingly toward the viewer. Medium shot with a subtle handheld camera feel.",
+      "dialog": "Rapikan [database digital] per dusun dulu, lalu simpan video ini dan follow untuk trik kelola website desa!",
+      "teks": "Rapikan Database Digital Dusun",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. Cicilia points warmly to a clean digital spreadsheet on her laptop screen, then smiles and gestures encouragingly toward the viewer. Medium shot with a subtle handheld camera feel. She says in Indonesian: \"Rapikan database digital per dusun dulu, lalu simpan video ini dan follow untuk trik kelola website desa!\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [],
+   "klip_masuk": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12191704 dikirim ke Bos",
-   "at": "2026-12-19 17:05"
+   "last": "Jadwal 18:30 WIT: reels desa",
+   "at": "2026-12-19 18:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -17780,8 +17825,8 @@
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi\"",
-   "at": "2026-12-19 17:02"
+   "last": "Brief video Flow #F12191832 dikirim ke Bos",
+   "at": "2026-12-19 18:33"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -17805,7 +17850,7 @@
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-19 15:32"
+   "at": "2026-12-19 18:32"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -17815,6 +17860,26 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-19 18:33",
+   "agent": "naskah",
+   "msg": "Brief video Flow #F12191832 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 18:32",
+   "agent": "naskah",
+   "msg": "Menulis brief video Flow: digitalisasi layanan desa, website desa, Prod"
+  },
+  {
+   "at": "2026-12-19 18:32",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-19 18:32",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels desa"
+  },
   {
    "at": "2026-12-19 17:06",
    "agent": "humas",
@@ -18094,34 +18159,14 @@
    "at": "2026-12-19 09:08",
    "agent": "riset",
    "msg": "Berita: \"Kapolri Naikkan Pangkat 86 Pati dan 2 PNS Polri, Ada Kadivku\" (2 sumber, 2 foto)"
-  },
-  {
-   "at": "2026-12-19 09:07",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-19 09:07",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-19 09:07",
-   "agent": "kepala",
-   "msg": "Menerima perintah dari Bos"
-  },
-  {
-   "at": "2026-12-19 09:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12190904 dikirim ke Bos"
   }
  ],
  "stats": {
   "published": 199,
-  "drafts": 248
+  "drafts": 249
  },
- "updated": "2026-12-19T17:06+09:00",
- "cuan_rot": 164,
+ "updated": "2026-12-19T18:33+09:00",
+ "cuan_rot": 165,
  "last_followers": 130,
  "style_hist": [
   {
@@ -18702,12 +18747,17 @@
     "did": "12191704",
     "status": "proses",
     "at": "2026-12-19T17:05+09:00"
+   },
+   "6": {
+    "did": "F12191832",
+    "status": "proses",
+    "at": "2026-12-19T18:33+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-19",
-  "dibuat": "2026-12-19T17:06+09:00",
+  "dibuat": "2026-12-19T18:33+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18779,9 +18829,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Solusi Cepat Input Prodeskel dan IDM Desa",
+    "id": "F12191832",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -18791,7 +18841,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
   "manual": [
@@ -18916,7 +18966,8 @@
   "Ruang rapat kantor kecamatan saat persia",
   "Pendopo balai dusun tepi sawah saat pagi",
   "Ruang posyandu desa saat persiapan penyu",
-  "Ruang tunggu bandara saat menunggu jadwa"
+  "Ruang tunggu bandara saat menunggu jadwa",
+  "Ruang sekretariat kantor desa dekat tump"
  ],
  "menu_v": 3
 }
