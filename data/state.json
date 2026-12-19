@@ -17530,50 +17530,146 @@
     "https://www.antaranews.com/berita/5927804/kapolri-naikkan-pangkat-86-pati-dan-2-pns-polri"
    ],
    "scheduled_at": "2026-12-19T09:09+09:00"
+  },
+  "12191201": {
+   "id": "12191201",
+   "status": "published",
+   "created": "2026-12-19T12:01+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "administrasi desa, tata naskah dinas desa, SK Kades, Perdes",
+   "format": "carousel_listicle",
+   "product": "naskah",
+   "content": {
+    "hook": "Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!",
+    "subtitle": "Awas, salah format bisa bikin dokumen tertolak dan harus revisi ulang dari nol.",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "Salah Format Tata Naskah",
+      "sub": "Mengabaikan pedoman resmi naskah dinas.",
+      "icon": "📄"
+     },
+     {
+      "title": "Kop Surat Asal-Asalan",
+      "sub": "Logo atau font tidak sesuai standar pemda.",
+      "icon": "🏛️"
+     },
+     {
+      "title": "Konsiderans Tidak Sinkron",
+      "sub": "Menimbang dan Mengingat tidak nyambung.",
+      "icon": "🔗"
+     },
+     {
+      "title": "Minim Arsip Digital",
+      "sub": "Dokumen penting hanya dicetak tanpa cadangan.",
+      "icon": "💻"
+     }
+    ],
+    "details": [
+     {
+      "title": "Salah Format Tata Naskah",
+      "body": "Format spasi atau margin sering diabaikan. Pastikan selalu merujuk pada pedoman tata naskah dinas agar administrasi desa rapi dan seragam.",
+      "icon": "📄"
+     },
+     {
+      "title": "Kop Surat Asal-Asalan",
+      "sub": "",
+      "body": "Jangan sampai salah lambang daerah atau beda font. Keseragaman kop surat menunjukkan profesionalisme pelayanan publik di kantor desa.",
+      "icon": "🏛️"
+     },
+     {
+      "title": "Konsiderans Tidak Sinkron",
+      "sub": "",
+      "body": "Bagian Menimbang dan Mengingat sering disalin tanpa disesuaikan. Akibatnya, landasan hukum SK atau Perdes menjadi goyah.",
+      "icon": "🔗"
+     },
+     {
+      "title": "Minim Arsip Digital",
+      "sub": "",
+      "body": "Master dokumen sering hilang saat perangkat komputer bermasalah. Mulailah biasakan menyimpan cadangan dokumen di tempat penyimpanan digital yang aman.",
+      "icon": "💻"
+     }
+    ],
+    "note": "Cek regulasi terbaru di instansi Anda",
+    "cta": "Bagikan trik ini ke rekan kerja di kantor desa!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Menyusun SK Kades serta Perdes butuh ketelitian agar tidak bolak-balik direvisi. Yuk, simak poin-poin penting agar administrasi desa makin sat-set dan minim kesalahan. Simpan postingan ini dan bagikan ke rekan sesama perangkat desa!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn",
+     "#perangkatdesa",
+     "#administrasidesa",
+     "#tatanaskahdinas",
+     "#pemerintahandesa",
+     "#asngadigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Mengubah hook dari '4 Kesalahan...' menjadi bentuk umum karena klaim angka spesifik lebih baik dihindari jika tidak merujuk pasal mutlak.",
+      "Memastikan seluruh teks per slide berada di bawah batas maksimal 45 kata.",
+      "Perbaikan beberapa istilah dan penulisan sesuai kaidah EYD yang berlaku."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12191201/slide_01.jpg",
+    "public/12191201/slide_02.jpg",
+    "public/12191201/slide_03.jpg",
+    "public/12191201/slide_04.jpg",
+    "public/12191201/slide_05.jpg",
+    "public/12191201/slide_06.jpg",
+    "public/12191201/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-19T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhHURHIDOQU/",
+    "fb": "https://facebook.com/468307299696116_122230235006589464"
+   },
+   "published_at": "2026-12-19T12:02+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Perintah selesai diproses",
-   "at": "2026-12-19 09:09"
+   "last": "Draft #12191201 dikirim ke Bos",
+   "at": "2026-12-19 12:01"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Kapolri Naikkan Pangkat 86 Pati dan 2 PNS Polri, Ada Kadivku\" (2 sumber, 2 foto)",
-   "at": "2026-12-19 09:08"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-19 12:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri\"",
-   "at": "2026-12-19 09:09"
+   "last": "Draft selesai: \"4 Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!\"",
+   "at": "2026-12-19 12:01"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-19 09:09"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-19 12:01"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-19 09:09"
+   "last": "7 slide gaya merah siap",
+   "at": "2026-12-19 12:01"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12190904 dikirim ke Bos",
-   "at": "2026-12-19 09:06"
+   "last": "Paket TikTok #12191201 dikirim ke Bos",
+   "at": "2026-12-19 12:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-19 09:04"
+   "at": "2026-12-19 12:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -17583,6 +17679,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-19 12:03",
+   "agent": "humas",
+   "msg": "Paket TikTok #12191201 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 12:02",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12191201..."
+  },
+  {
+   "at": "2026-12-19 12:02",
+   "agent": "humas",
+   "msg": "#12191201 → ig, fb"
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "humas",
+   "msg": "Menerbitkan #12191201 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "kepala",
+   "msg": "Draft #12191201 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "desain",
+   "msg": "7 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/potret/ceklis/angka..."
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!\""
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-19 12:01",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-19 09:09",
    "agent": "kepala",
@@ -17802,107 +17978,16 @@
    "at": "2026-12-15 18:31",
    "agent": "kepala",
    "msg": "Jadwal 18:30 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-15 17:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12151703 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 17:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12151703..."
-  },
-  {
-   "at": "2026-12-15 17:03",
-   "agent": "humas",
-   "msg": "#12151703 → ig, fb"
-  },
-  {
-   "at": "2026-12-15 17:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12151703 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-15 17:03",
-   "agent": "kepala",
-   "msg": "Berita #12151703 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-15 17:03",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-15 17:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-15 17:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-15 17:01",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-15 17:01",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat\""
-  },
-  {
-   "at": "2026-12-15 17:01",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-15 17:01",
-   "agent": "riset",
-   "msg": "Berita: \"Peralihan PPPK Paruh Waktu, Rahman: Pemda Masih Tunggu Regul\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-15 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-15 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-15 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-15 15:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12151532 dikirim ke Bos"
   }
  ],
  "stats": {
-  "published": 196,
-  "drafts": 245
+  "published": 197,
+  "drafts": 246
  },
- "updated": "2026-12-19T09:09+09:00",
+ "updated": "2026-12-19T12:03+09:00",
  "cuan_rot": 163,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "senang",
-   "theme": "berita",
-   "cover": "kiri",
-   "list": "timeline",
-   "detail": "angka",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "senang",
@@ -18111,10 +18196,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "ceklis",
+   "detail": "angka",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Pemprov Sumatera Barat Fasilitasi Pemulangan Perantau Korban Konflik Papua",
   "3 Prompt AI Ini Bikin Surat Dinas Cepat Kelar",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Transformasi Pemerintahan Digital: Dari SPBE Menuju Layanan Publik Terintegrasi",
@@ -18153,7 +18248,8 @@
   "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
   "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
   "Bikin laporan kerja desa sat-set pakai gratisan!",
-  "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri"
+  "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri",
+  "Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -18454,12 +18550,17 @@
     "did": "12190904",
     "status": "proses",
     "at": "2026-12-19T09:04+09:00"
+   },
+   "3": {
+    "did": "12191201",
+    "status": "proses",
+    "at": "2026-12-19T12:01+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-19",
-  "dibuat": "2026-12-19T09:09+09:00",
+  "dibuat": "2026-12-19T12:03+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -18498,9 +18599,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!",
+    "id": "12191201",
+    "status": "terbit",
+    "terbit": "12:02"
    },
    {
     "slot": 4,
@@ -18510,7 +18612,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
