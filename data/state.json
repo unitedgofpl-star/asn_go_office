@@ -18235,50 +18235,144 @@
    },
    "published_at": "2026-12-20T12:05+09:00",
    "errors": []
+  },
+  "12201533": {
+   "id": "12201533",
+   "status": "published",
+   "created": "2026-12-20T15:33+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_mitos",
+   "product": "naskah",
+   "content": {
+    "hook": "Bongkar Mitos Pengelolaan Dana Desa yang Sering Bikin Salah Paham",
+    "subtitle": "Pahami faktanya biar laporan LPJ dan BUMDes aman dari temuan audit!",
+    "mood": "terkejut",
+    "items": [
+     {
+      "title": "MITOS: DD Bebas Dipakai Kades",
+      "sub": "Sering dikira dana pribadi pemegang kekuasaan desa.",
+      "icon": "💸"
+     },
+     {
+      "title": "MITOS: BUMDes Pasti Langsung Untung",
+      "sub": "Banyak anggapan BUMDes instan hasilkan PADes berlimpah.",
+      "icon": "🏪"
+     },
+     {
+      "title": "MITOS: LPJ Manual Masih Cukup",
+      "sub": "Mengira kuitansi nota kertas aman tanpa digitalisasi.",
+      "icon": "📑"
+     },
+     {
+      "title": "MITOS: DD Cuma Buat Fisik",
+      "sub": "Dianggap hanya untuk bangun jalan dan saluran air.",
+      "icon": "🏗️"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: DD Bebas Dipakai Kades",
+      "body": "FAKTA: Penggunaan Dana Desa wajib melalui Musdes dan tercantum dalam APBDes. Belanja desa harus patuh pada prioritas nasional serta wajib dipertanggungjawabkan secara transparan.",
+      "icon": "💸"
+     },
+     {
+      "title": "MITOS: BUMDes Pasti Langsung Untung",
+      "body": "FAKTA: BUMDes adalah entitas bisnis berbadan hukum yang memiliki risiko usaha. Penyertaan modal wajib melalui kajian kelayakan matang, bukan sekadar bagi anggaran.",
+      "icon": "🏪"
+     },
+     {
+      "title": "MITOS: LPJ Manual Masih Cukup",
+      "body": "FAKTA: Pengawasan tata kelola kini serba digital dan terpadu. Pelaporan wajib menggunakan aplikasi resmi serta mengoptimalkan transaksi nontunai agar terhindar dari temuan.",
+      "icon": "📑"
+     },
+     {
+      "title": "MITOS: DD Cuma Buat Fisik",
+      "body": "FAKTA: Dana Desa juga diprioritaskan untuk pemberdayaan masyarakat, ketahanan pangan, penanganan stunting, hingga program perlindungan sosial bagi warga.",
+      "icon": "🏗️"
+     }
+    ],
+    "note": "Selalu periksa pedoman dan prioritas penggunaan Dana Desa terbaru dari kementerian terkait.",
+    "cta": "Simpan postingan ini dan bagikan ke grup perangkat desa sekarang!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Masih sering dengar obrolan keliru soal Dana Desa di kantor desa? Yuk, kita luruskan bareng!\n\nBanyak yang mengira Dana Desa bisa dipakai bebas atau BUMDes instan mencetak laba tanpa analisa pasar. Faktanya, pengawasan tata kelola desa kini makin terintegrasi secara digital melalui aplikasi keuangan desa dan transaksi nontunai. Pemanfaatannya pun meluas ke perlindungan sosial dan ketahanan pangan, bukan sekadar proyek fisik.\n\nYuk, SIMPAN postingan ini sebagai bahan edukasi dan BAGIKAN ke rekan perangkat desa lainnya biar pelaporan LPJ makin rapi!\n\nDi desa Rekan sekalian, mitos mana nih yang paling sering muncul?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#PemerintahanDesa",
+     "#DanaDesa",
+     "#BUMDes",
+     "#Siskeudes",
+     "#TataKelolaDesa",
+     "#PerangkatDesa",
+     "#AkuntabilitasDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki panjang teks beberapa slide agar tidak melebihi batas 45 kata per slide.",
+      "Memastikan tidak ada klaim nomor pasal/angka spesifik yang berisiko salah, menggunakan istilah umum sesuai regulasi.",
+      "Penyempurnaan tata bahasa dan ejaan sesuai EYD."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12201533/slide_01.jpg",
+    "public/12201533/slide_02.jpg",
+    "public/12201533/slide_03.jpg",
+    "public/12201533/slide_04.jpg",
+    "public/12201533/slide_05.jpg",
+    "public/12201533/slide_06.jpg",
+    "public/12201533/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-20T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhKRSS0jU7N/",
+    "fb": "https://facebook.com/468307299696116_122230400894589464"
+   },
+   "published_at": "2026-12-20T15:34+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12201203 dikirim ke Bos",
-   "at": "2026-12-20 12:03"
+   "last": "Draft #12201533 dikirim ke Bos",
+   "at": "2026-12-20 15:33"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-20 12:01"
+   "at": "2026-12-20 15:31"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Biar Kerja Sat-Set, Ini 4 Prompt AI Gratisnya!\"",
-   "at": "2026-12-20 12:02"
+   "last": "Draft selesai: \"Bongkar 4 Mitos Dana Desa yang Bikin Pusing\"",
+   "at": "2026-12-20 15:32"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 1 catatan",
-   "at": "2026-12-20 12:03"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-20 15:33"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-20 12:03"
+   "last": "7 slide gaya kertas siap",
+   "at": "2026-12-20 15:33"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12201203 dikirim ke Bos",
-   "at": "2026-12-20 12:06"
+   "last": "Paket TikTok #12201533 dikirim ke Bos",
+   "at": "2026-12-20 15:36"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-20 12:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-20 15:31"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -18288,6 +18382,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-20 15:36",
+   "agent": "humas",
+   "msg": "Paket TikTok #12201533 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-20 15:34",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12201533..."
+  },
+  {
+   "at": "2026-12-20 15:34",
+   "agent": "humas",
+   "msg": "#12201533 → ig, fb"
+  },
+  {
+   "at": "2026-12-20 15:33",
+   "agent": "humas",
+   "msg": "Menerbitkan #12201533 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-20 15:33",
+   "agent": "kepala",
+   "msg": "Draft #12201533 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-20 15:33",
+   "agent": "desain",
+   "msg": "7 slide gaya kertas siap"
+  },
+  {
+   "at": "2026-12-20 15:33",
+   "agent": "desain",
+   "msg": "Mendesain gaya kertas/kiri/ceklis/versus..."
+  },
+  {
+   "at": "2026-12-20 15:33",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-20 15:32",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-20 15:32",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bongkar 4 Mitos Dana Desa yang Bikin Pusing\""
+  },
+  {
+   "at": "2026-12-20 15:31",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2026-12-20 15:31",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-20 15:31",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-20 15:31",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-20 15:31",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-20 15:31",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel desa"
+  },
   {
    "at": "2026-12-20 12:06",
    "agent": "humas",
@@ -18507,107 +18681,16 @@
    "at": "2026-12-20 08:01",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-20 08:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-20 08:01",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-20 06:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12200631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-20 06:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12200631..."
-  },
-  {
-   "at": "2026-12-20 06:33",
-   "agent": "humas",
-   "msg": "#12200631 → ig, fb"
-  },
-  {
-   "at": "2026-12-20 06:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12200631 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-20 06:32",
-   "agent": "kepala",
-   "msg": "Draft #12200631 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "desain",
-   "msg": "7 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/kanan/ceklis/kartu..."
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 1 catatan"
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"5 Kesalahan Pakai e-Office yang Bikin Lembur Terus\""
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Offic"
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-20 06:31",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
   }
  ],
  "stats": {
-  "published": 204,
-  "drafts": 255
+  "published": 205,
+  "drafts": 256
  },
- "updated": "2026-12-20T12:06+09:00",
- "cuan_rot": 170,
+ "updated": "2026-12-20T15:36+09:00",
+ "cuan_rot": 171,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "senang",
-   "theme": "navy",
-   "cover": "kiri",
-   "list": "grid",
-   "detail": "angka",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "ceria",
@@ -18816,10 +18899,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "terkejut",
+   "expr": "terkejut",
+   "theme": "kertas",
+   "cover": "kiri",
+   "list": "ceklis",
+   "detail": "versus",
+   "pose": "terkejut__tangan_di_pipi",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Desa Digital Terbaik: Layanan Cepat Warga Puas",
   "Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini",
   "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia",
   "Urus data desa masih serba manual?",
@@ -18858,7 +18951,8 @@
   "Kesalahan Pakai e-Office yang Bikin Lembur Terus",
   "Polda Papua Bersama BNN Amankan 10 Kg Ganja",
   "Awas! Data rahasia instansi bocor gara-gara AI?",
-  "Biar Kerja Sat-Set, Ini 4 Prompt AI Gratisnya!"
+  "Biar Kerja Sat-Set, Ini 4 Prompt AI Gratisnya!",
+  "Bongkar Mitos Pengelolaan Dana Desa yang Sering Bikin Salah Paham"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -19166,12 +19260,17 @@
     "did": "12201203",
     "status": "proses",
     "at": "2026-12-20T12:03+09:00"
+   },
+   "4": {
+    "did": "12201533",
+    "status": "proses",
+    "at": "2026-12-20T15:33+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-20",
-  "dibuat": "2026-12-20T12:06+09:00",
+  "dibuat": "2026-12-20T15:36+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -19223,9 +19322,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Mitos vs Fakta",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bongkar Mitos Pengelolaan Dana Desa yang Sering Bikin Salah Paham",
+    "id": "12201533",
+    "status": "terbit",
+    "terbit": "15:34"
    },
    {
     "slot": 5,
@@ -19235,7 +19335,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
