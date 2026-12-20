@@ -18082,26 +18082,86 @@
    },
    "published_at": "2026-12-20T08:02+09:00",
    "errors": []
+  },
+  "12200903": {
+   "id": "12200903",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-20T09:03+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "etika & keamanan data saat pakai AI di instansi",
+   "format": "reels",
+   "product": "naskah",
+   "content": {
+    "hook": "Awas! Data rahasia instansi bocor gara-gara AI?",
+    "caption": "Halo Rekan ASN & Sobat Desa! Makin canggih teknologi, makin ketat juga kita harus jaga keamanan data instansi. Jangan sampai dokumen penting dan NIK warga terekspos ke publik gara-gara salah pakai AI. Simpan video ini dan bagikan ke rekan kerja kalian ya! Apa pengalaman seru kalian pakai AI di kantor? Tulis di komentar yuk!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#etikaai",
+     "#keamanandata",
+     "#asnberakhlak",
+     "#pemerintahandesa",
+     "#literasidigital",
+     "#asnupdate"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa! Jangan asal input data kantor ke AI ya.",
+      "icon": "⚠️"
+     },
+     {
+      "text": "Hindari ketik NIK warga, nomor SK, atau anggaran desa di aplikasi AI publik.",
+      "icon": "🛑"
+     },
+     {
+      "text": "Selalu anonimkan dokumen sebelum dianalisis pakai ChatGPT atau Gemini.",
+      "icon": "🔒"
+     },
+     {
+      "text": "Gunakan tools AI berbayar instansi jika ada, yang menjamin privasi data.",
+      "icon": "💼"
+     },
+     {
+      "text": "Yuk jaga kerahasiaan negara sambil tetap kerja sat-set pakai teknologi!",
+      "icon": "✨"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12200903/cover.jpg"
+   ],
+   "video": "public/12200903/reels.mp4",
+   "scheduled_at": "2026-12-20T09:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DhJkrTCBTgv/",
+    "fb": "https://facebook.com/1816351529418814"
+   },
+   "published_at": "2026-12-20T09:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12200802 dikirim ke Bos",
-   "at": "2026-12-20 08:02"
+   "last": "Reels #12200903 dikirim ke Bos",
+   "at": "2026-12-20 09:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Operasi Sarang Narkoba 2026, Polda Papua dan BNN Amankan 10 \" (1 sumber, 1 foto)",
-   "at": "2026-12-20 08:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-20 09:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Polda Papua Bersama BNN Amankan 10 Kg Ganja\"",
-   "at": "2026-12-20 08:02"
+   "last": "Naskah Reels: \"Awas! Data rahasia instansi bocor gara-gara AI?\"",
+   "at": "2026-12-20 09:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -18112,20 +18172,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-20 08:02"
+   "last": "Reels 53 detik siap (gaya kertas)",
+   "at": "2026-12-20 09:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12200802 dikirim ke Bos",
-   "at": "2026-12-20 08:03"
+   "last": "Paket TikTok #12200903 dikirim ke Bos",
+   "at": "2026-12-20 09:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-20 06:31"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-20 09:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -18135,6 +18195,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-20 09:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12200903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-20 09:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12200903..."
+  },
+  {
+   "at": "2026-12-20 09:05",
+   "agent": "humas",
+   "msg": "#12200903 → ig, fb"
+  },
+  {
+   "at": "2026-12-20 09:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12200903 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-20 09:03",
+   "agent": "kepala",
+   "msg": "Reels #12200903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-20 09:03",
+   "agent": "desain",
+   "msg": "Reels 53 detik siap (gaya kertas)"
+  },
+  {
+   "at": "2026-12-20 09:03",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-20 09:03",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya kertas..."
+  },
+  {
+   "at": "2026-12-20 09:03",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Awas! Data rahasia instansi bocor gara-gara AI?\""
+  },
+  {
+   "at": "2026-12-20 09:01",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: etika & keamanan data saat pakai AI di instan"
+  },
+  {
+   "at": "2026-12-20 09:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-20 09:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-20 09:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-20 09:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-20 09:01",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels ai"
+  },
   {
    "at": "2026-12-20 08:03",
    "agent": "humas",
@@ -18359,102 +18494,16 @@
    "at": "2026-12-19 20:02",
    "agent": "naskah",
    "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-19 20:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-19 20:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-19 20:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-19 20:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-19 20:02",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-19 18:33",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12191832 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-19 18:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: digitalisasi layanan desa, website desa, Prod"
-  },
-  {
-   "at": "2026-12-19 18:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-19 18:32",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-19 17:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12191704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-19 17:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12191704..."
-  },
-  {
-   "at": "2026-12-19 17:05",
-   "agent": "humas",
-   "msg": "#12191704 → ig, fb"
-  },
-  {
-   "at": "2026-12-19 17:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #12191704 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-19 17:05",
-   "agent": "kepala",
-   "msg": "Berita #12191704 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-19 17:04",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
   }
  ],
  "stats": {
-  "published": 202,
-  "drafts": 253
+  "published": 203,
+  "drafts": 254
  },
- "updated": "2026-12-20T08:03+09:00",
- "cuan_rot": 168,
+ "updated": "2026-12-20T09:05+09:00",
+ "cuan_rot": 169,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "ceria",
-   "theme": "kertas",
-   "cover": "angka",
-   "list": "kartu",
-   "detail": "chat",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -18663,10 +18712,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "kertas",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Mitos BUMDes & Dana Desa yang Bikin Salah Kaprah",
   "Pemda Bergerak Pulangkan dan Dampingi Warga Terdampak Kerusuhan Papua",
   "Desa Digital Terbaik: Layanan Cepat Warga Puas",
   "Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini",
@@ -18705,7 +18764,8 @@
   "Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi",
   "Tools AI Gratis Ini Bikin Kerja ASN Sat-Set",
   "Kesalahan Pakai e-Office yang Bikin Lembur Terus",
-  "Polda Papua Bersama BNN Amankan 10 Kg Ganja"
+  "Polda Papua Bersama BNN Amankan 10 Kg Ganja",
+  "Awas! Data rahasia instansi bocor gara-gara AI?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -19003,12 +19063,17 @@
     "did": "12200802",
     "status": "proses",
     "at": "2026-12-20T08:02+09:00"
+   },
+   "2": {
+    "did": "12200903",
+    "status": "proses",
+    "at": "2026-12-20T09:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-20",
-  "dibuat": "2026-12-20T08:03+09:00",
+  "dibuat": "2026-12-20T09:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -19038,9 +19103,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Awas! Data rahasia instansi bocor gara-gara AI?",
+    "id": "12200903",
+    "status": "terbit",
+    "terbit": "09:05"
    },
    {
     "slot": 3,
@@ -19050,7 +19116,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
