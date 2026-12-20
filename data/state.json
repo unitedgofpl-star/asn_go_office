@@ -18582,38 +18582,80 @@
    },
    "published_at": "2026-12-21T06:34+09:00",
    "errors": []
+  },
+  "12210804": {
+   "id": "12210804",
+   "type": "berita",
+   "status": "draft",
+   "created": "2026-12-21T08:04+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Indonesia mendorong WAICO untuk memperkuat kolaborasi",
+   "format": "berita",
+   "content": {
+    "hook": "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO",
+    "caption": "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO\n\nHalo Rekan ASN & Sobat Desa! Ada kabar terkini mengenai arah pemanfaatan teknologi di tanah air. Pemerintah melalui Wakil Menteri Komunikasi dan Digital mendorong organisasi WAICO untuk memperkuat kolaborasi global dan ekosistem sumber terbuka.\n\nLangkah ini bertujuan agar negara berkembang tidak sekadar menjadi konsumen, melainkan memiliki kapasitas mandiri dalam mengembangkan kecerdasan buatan. Komitmen Indonesia telah ditegaskan melalui penandatanganan kesepakatan pada Juli 2026 serta penerbitan Perpres Nomor 113 Tahun 2026.\n\nIndonesia juga menekankan pentingnya pengembangan AI yang berpusat pada manusia, bermanfaat bagi masyarakat luas, serta tetap memperhatikan aspek keamanan dan perlindungan kekayaan intelektual.\n\nMenurut pandangan Rekan ASN dan Sobat Desa, bagaimana pemanfaatan teknologi kecerdasan buatan dapat diarahkan agar lebih inklusif dan bermanfaat bagi masyarakat di wilayah Anda? Yuk, kita diskusikan di kolom komentar!\n\n💡 Artinya bagi kita: Bagi Rekan ASN dan Sobat Desa, penguatan ekosistem teknologi terbuka dan inklusif membuka peluang pemanfaatan AI yang lebih merata serta berpusat pada kebutuhan masyarakat.\n\n📰 Sumber:\n• ANTARA News: https://www.antaranews.com/berita/5929931/indonesia-mendorong-waico-untuk-memperkuat-kolaborasi\n📷 Foto: ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#DigitalisasiASN",
+     "#SobatDesa",
+     "#KecerdasanBuatan",
+     "#WAICO",
+     "#InovasiDigital",
+     "#TransformasiDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Klaim sektor pelayanan publik, kesehatan, pendidikan, dan pertanian tidak terdapat di dalam teks sumber.",
+      "Klaim bahwa AI ditujukan untuk memberdayakan tenaga kerja dan tidak menggantikan peran manusia tidak tercantum dalam sumber (sumber hanya menyebut pengembangan AI yang berpusat pada manusia dan bermanfaat bagi masyarakat).",
+      "Fokus judul dan subjudul dialihkan ke layanan publik padahal isi berita berfokus pada penguatan kolaborasi negara berkembang dan ekosistem sumber terbuka melalui WAICO."
+     ],
+     "risk": "tinggi"
+    },
+    "narasi": [
+     "Berita terkini. Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO. Pemerintah mendorong kerja sama kecerdasan buatan global agar negara berkembang memiliki kapasitas menjadi pengembang teknologi.",
+     "Poin pentingnya. Indonesia mendorong WAICO memperkuat ekosistem open source demi mempersempit kesenjangan teknologi antarnegara.. Komitmen resmi diperkuat melalui pengesahan Perpres Nomor 113 Tahun 2026 menyusul penandatanganan kesepakatan pada 16 Juli 2026.. Pengembangan AI diarahkan agar berpusat pada manusia, bermanfaat bagi masyarakat, serta memperhatikan keamanan dan hak kekayaan intelektual.. Indonesia memiliki modal strategis dengan proyeksi nilai ekonomi digital mencapai 40 persen dari total ekonomi digital ASEAN pada 2030.. Bagi Rekan ASN dan Sobat Desa, penguatan ekosistem teknologi terbuka dan inklusif membuka peluang pemanfaatan AI yang lebih merata serta berpusat pada kebutuhan masyarakat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12210804/slide_01.jpg",
+    "public/12210804/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.antaranews.com/berita/5929931/indonesia-mendorong-waico-untuk-memperkuat-kolaborasi"
+   ],
+   "scheduled_at": "2026-12-21T08:04+09:00"
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12210633 dikirim ke Bos",
-   "at": "2026-12-21 06:33"
+   "last": "Berita #12210804 dikirim ke Bos",
+   "at": "2026-12-21 08:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 0 berita tren minggu ini",
-   "at": "2026-12-21 06:32"
+   "last": "Berita: \"Indonesia mendorong WAICO untuk memperkuat kolaborasi\" (1 sumber, 1 foto)",
+   "at": "2026-12-21 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Jangan Asal Input Data ke AI, Rekan ASN!\"",
-   "at": "2026-12-21 06:32"
+   "last": "Rangkuman: \"Indonesia Dorong Kolaborasi AI Global untuk Berdayakan Layanan Publik\"",
+   "at": "2026-12-21 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-21 06:33"
+   "last": "Cek berita selesai — risiko tinggi",
+   "at": "2026-12-21 08:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya berita siap",
-   "at": "2026-12-21 06:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-21 08:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
@@ -18635,6 +18677,61 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-21 08:04",
+   "agent": "kepala",
+   "msg": "Berita #12210804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-21 08:04",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-21 08:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-21 08:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko tinggi"
+  },
+  {
+   "at": "2026-12-21 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-21 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Indonesia Dorong Kolaborasi AI Global untuk Berdayakan Layanan Publik\""
+  },
+  {
+   "at": "2026-12-21 08:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-21 08:02",
+   "agent": "riset",
+   "msg": "Berita: \"Indonesia mendorong WAICO untuk memperkuat kolaborasi\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-21 08:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-21 08:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-21 08:01",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-21 06:35",
    "agent": "humas",
@@ -18879,68 +18976,13 @@
    "at": "2026-12-20 15:34",
    "agent": "humas",
    "msg": "Menyiapkan paket TikTok #12201533..."
-  },
-  {
-   "at": "2026-12-20 15:34",
-   "agent": "humas",
-   "msg": "#12201533 → ig, fb"
-  },
-  {
-   "at": "2026-12-20 15:33",
-   "agent": "humas",
-   "msg": "Menerbitkan #12201533 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-20 15:33",
-   "agent": "kepala",
-   "msg": "Draft #12201533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-20 15:33",
-   "agent": "desain",
-   "msg": "7 slide gaya kertas siap"
-  },
-  {
-   "at": "2026-12-20 15:33",
-   "agent": "desain",
-   "msg": "Mendesain gaya kertas/kiri/ceklis/versus..."
-  },
-  {
-   "at": "2026-12-20 15:33",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-20 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-20 15:32",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bongkar 4 Mitos Dana Desa yang Bikin Pusing\""
-  },
-  {
-   "at": "2026-12-20 15:31",
-   "agent": "naskah",
-   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
-  },
-  {
-   "at": "2026-12-20 15:31",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-20 15:31",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
   "published": 207,
-  "drafts": 260
+  "drafts": 261
  },
- "updated": "2026-12-21T06:35+09:00",
+ "updated": "2026-12-21T08:04+09:00",
  "cuan_rot": 173,
  "last_followers": 130,
  "style_hist": [
@@ -19166,7 +19208,6 @@
   }
  ],
  "recent_hooks": [
-  "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan",
   "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set",
   "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026",
   "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi",
@@ -19205,7 +19246,8 @@
   "Bongkar Mitos Pengelolaan Dana Desa yang Sering Bikin Salah Paham",
   "Diplomasi G20 Buka Peluang Ekosistem AI Nasional",
   "Bikin SK Kades dan Perdes Tanpa Pusing Format",
-  "Jangan Asal Masukkan Data ke AI, Rekan ASN!"
+  "Jangan Asal Masukkan Data ke AI, Rekan ASN!",
+  "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -19334,7 +19376,9 @@
   "komdigi dorong tata kelola ai global mengapa klaim prediksi ",
   "operasi sarang narkoba 2026  polda papua dan bnn amankan 10 ",
   "menkomdigi  diplomasi presiden di g20 buka peluang penguatan",
-  "diplomasi pemerintah di miami buka penguatan industri keaman"
+  "diplomasi pemerintah di miami buka penguatan industri keaman",
+  "indonesia dorong waico perkuat kolaborasi global dan ekosist",
+  "indonesia mendorong waico untuk memperkuat kolaborasi"
  ],
  "slot_log": {
   "2026-12-14": {
@@ -19500,12 +19544,17 @@
     "did": "12210633",
     "status": "proses",
     "at": "2026-12-21T06:33+09:00"
+   },
+   "1": {
+    "did": "12210804",
+    "status": "proses",
+    "at": "2026-12-21T08:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-21",
-  "dibuat": "2026-12-21T06:35+09:00",
+  "dibuat": "2026-12-21T08:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -19524,9 +19573,9 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO",
+    "id": "12210804",
+    "status": "menunggu"
    },
    {
     "slot": 2,
@@ -19536,7 +19585,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
