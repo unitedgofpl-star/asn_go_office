@@ -18329,38 +18329,79 @@
    },
    "published_at": "2026-12-20T15:34+09:00",
    "errors": []
+  },
+  "12201705": {
+   "id": "12201705",
+   "type": "berita",
+   "status": "draft",
+   "created": "2026-12-20T17:05+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Menkomdigi: Diplomasi Presiden di G20 Buka Peluang Penguatan Ekosistem AI Nasional - berita.batangkab.go.id",
+   "format": "berita",
+   "content": {
+    "hook": "Diplomasi G20 Buka Peluang Ekosistem AI Nasional",
+    "caption": "Diplomasi G20 Buka Peluang Ekosistem AI Nasional\n\nHalo Rekan ASN & Sobat Desa! Pemerintah pusat terus mendorong penguatan ekosistem kecerdasan artifisial nasional menyusul hasil diplomasi dalam KTT G20. Menteri Komunikasi dan Digital Meutya Hafid menyampaikan bahwa kerja sama internasional bertujuan memperkuat penguasaan teknologi, kapasitas industri, dan daya saing bangsa. Berbagai langkah konkret diperkuat, mulai dari kesepakatan investasi teknologi bersama Danantara hingga partisipasi pendirian WAICO. Upaya ini ditujukan agar Indonesia tidak hanya menjadi pasar teknologi, melainkan penentu arah perkembangannya. Bagaimana pandangan Rekan ASN mengenai kesiapan pemanfaatan AI di instansi masing-masing? Yuk, tulis di kolom komentar!\n\n💡 Artinya bagi kita: Penguatan ekosistem AI dan kemitraan teknologi global diharapkan dapat memacu kemandirian teknologi serta meningkatkan nilai tambah ekonomi nasional.\n\n📰 Sumber:\n• Pemerintah Kabupaten Batang: https://berita.batangkab.go.id/detail/16546/menkomdigi-diplomasi-presiden-di-g20-buka-peluang-penguatan-ekosistem-ai-nasional\n📷 Foto: Pemerintah Kabupaten Batang\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#AsnGoDigital",
+     "#DigitalisasiASN",
+     "#KecerdasanArtifisial",
+     "#TransformasiDigital",
+     "#TataKelolaAI"
+    ],
+    "_qc": {
+     "issues": [
+      "Klaim mengenai 'pelatihan insinyur semikonduktor', 'Sahabat-AI', dan 'rencana pembangunan AI Factory di Batang' tidak terdapat di dalam teks sumber.",
+      "Klaim mengenai 'Program Digital Talent Scholarship telah menjangkau ratusan ribu peserta hingga September 2026' tidak terdapat di dalam teks sumber.",
+      "Penyebutan AI Factory di Batang dan program Digital Talent Scholarship pada caption tidak didukung oleh teks sumber."
+     ],
+     "risk": "tinggi"
+    },
+    "narasi": [
+     "Berita terkini. Diplomasi G20 Buka Peluang Ekosistem AI Nasional. Pemerintah memperkuat ekosistem kecerdasan artifisial nasional melalui kemitraan internasional dan partisipasi aktif global.",
+     "Poin pentingnya. Indonesia aktif terlibat dalam pembahasan AI global, termasuk Deklarasi Doral dan Carolina Principles di forum G20. Indonesia tercatat menjadi salah satu negara pendiri World Artificial Intelligence Cooperation Organization (WAICO). Kesepakatan kerja sama Danantara dan Palo Alto Networks senilai 100 juta dolar AS mencakup keamanan siber, komputasi awan, dan AI. Pemerintah mendorong akses terhadap riset dan keahlian agar Indonesia tidak sekadar menjadi konsumen teknologi. Penguatan ekosistem AI dan kemitraan teknologi global diharapkan dapat memacu kemandirian teknologi serta meningkatkan nilai tambah ekonomi nasional. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12201705/slide_01.jpg",
+    "public/12201705/slide_02.jpg"
+   ],
+   "sources": [
+    "https://berita.batangkab.go.id/detail/16546/menkomdigi-diplomasi-presiden-di-g20-buka-peluang-penguatan-ekosistem-ai-nasional"
+   ],
+   "scheduled_at": "2026-12-20T17:05+09:00"
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12201533 dikirim ke Bos",
-   "at": "2026-12-20 15:33"
+   "last": "Berita #12201705 dikirim ke Bos",
+   "at": "2026-12-20 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-20 15:31"
+   "last": "Berita: \"Menkomdigi: Diplomasi Presiden di G20 Buka Peluang Penguatan\" (1 sumber, 1 foto)",
+   "at": "2026-12-20 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bongkar 4 Mitos Dana Desa yang Bikin Pusing\"",
-   "at": "2026-12-20 15:32"
+   "last": "Rangkuman: \"Diplomasi G20 Buka Peluang Ekosistem AI Nasional\"",
+   "at": "2026-12-20 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-20 15:33"
+   "last": "Cek berita selesai — risiko tinggi",
+   "at": "2026-12-20 17:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya kertas siap",
-   "at": "2026-12-20 15:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-20 17:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
@@ -18382,6 +18423,61 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-20 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12201705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-20 17:05",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-20 17:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-20 17:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko tinggi"
+  },
+  {
+   "at": "2026-12-20 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-20 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Diplomasi G20 Buka Peluang Ekosistem AI Nasional\""
+  },
+  {
+   "at": "2026-12-20 17:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-20 17:02",
+   "agent": "riset",
+   "msg": "Berita: \"Menkomdigi: Diplomasi Presiden di G20 Buka Peluang Penguatan\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-20 17:01",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-20 17:01",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-20 17:01",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-20 15:36",
    "agent": "humas",
@@ -18626,68 +18722,13 @@
    "at": "2026-12-20 08:02",
    "agent": "humas",
    "msg": "Menyiapkan paket TikTok #12200802..."
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "humas",
-   "msg": "#12200802 → ig, fb"
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12200802 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "kepala",
-   "msg": "Berita #12200802 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Polda Papua Bersama BNN Amankan 10 Kg Ganja\""
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-20 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"Operasi Sarang Narkoba 2026, Polda Papua dan BNN Amankan 10 \" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-20 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
   "published": 205,
-  "drafts": 256
+  "drafts": 257
  },
- "updated": "2026-12-20T15:36+09:00",
+ "updated": "2026-12-20T17:05+09:00",
  "cuan_rot": 171,
  "last_followers": 130,
  "style_hist": [
@@ -18913,7 +18954,6 @@
   }
  ],
  "recent_hooks": [
-  "Birokrasi Makin Sat-Set Berkat Tiga Tools AI Gratis Ini",
   "Google Resmi Jadi Mitra Teknologi Pencarian dan AI Timnas Indonesia",
   "Urus data desa masih serba manual?",
   "Cara Kilat Ubah Regulasi Tebal Jadi Slide Paparan",
@@ -18952,7 +18992,8 @@
   "Polda Papua Bersama BNN Amankan 10 Kg Ganja",
   "Awas! Data rahasia instansi bocor gara-gara AI?",
   "Biar Kerja Sat-Set, Ini 4 Prompt AI Gratisnya!",
-  "Bongkar Mitos Pengelolaan Dana Desa yang Sering Bikin Salah Paham"
+  "Bongkar Mitos Pengelolaan Dana Desa yang Sering Bikin Salah Paham",
+  "Diplomasi G20 Buka Peluang Ekosistem AI Nasional"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -19079,7 +19120,9 @@
   "kapolri naikkan pangkat 86 pati dan 2 pns polri",
   "kapolri pimpin korprapot  86 pati dan 2 pns polri naik pangk",
   "komdigi dorong tata kelola ai global mengapa klaim prediksi ",
-  "operasi sarang narkoba 2026  polda papua dan bnn amankan 10 "
+  "operasi sarang narkoba 2026  polda papua dan bnn amankan 10 ",
+  "menkomdigi  diplomasi presiden di g20 buka peluang penguatan",
+  "diplomasi pemerintah di miami buka penguatan industri keaman"
  ],
  "slot_log": {
   "2026-12-13": {
@@ -19265,12 +19308,17 @@
     "did": "12201533",
     "status": "proses",
     "at": "2026-12-20T15:33+09:00"
+   },
+   "5": {
+    "did": "12201705",
+    "status": "proses",
+    "at": "2026-12-20T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-20",
-  "dibuat": "2026-12-20T15:36+09:00",
+  "dibuat": "2026-12-20T17:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -19333,9 +19381,9 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Diplomasi G20 Buka Peluang Ekosistem AI Nasional",
+    "id": "12201705",
+    "status": "menunggu"
    },
    {
     "slot": 6,
@@ -19345,7 +19393,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
