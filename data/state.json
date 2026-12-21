@@ -18881,44 +18881,90 @@
    },
    "published_at": "2026-12-21T15:33+09:00",
    "errors": []
+  },
+  "12211706": {
+   "id": "12211706",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-21T17:06+09:00",
+   "pillar": "ASN",
+   "topic": "Pimpin Upacara Hari Bela Negara ke-78, Bupati Kampar Ajak ASN Perkuat Integritas dan Pengabdian untuk Bangsa",
+   "format": "berita",
+   "content": {
+    "hook": "Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan",
+    "caption": "Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan\n\nPeringatan Hari Bela Negara ke-78 pada Senin (21/12/2026) membawa pesan penting bagi aparatur negara. Kepala daerah di Kampar dan Kolaka Utara mengingatkan bahwa bela negara bagi ASN bukan soal mengangkat senjata, melainkan bekerja dengan sungguh-sungguh dan menjaga integritas.\n\n💡 Artinya bagi kita: Menunjukkan bahwa peran ASN dalam bela negara bukan fisik, melainkan lewat peningkatan kualitas pelayanan publik dan integritas kerja.\n\n📰 Sumber:\n• Website Media Center Kabupaten Kampar: https://mediacenter.kamparkab.go.id/artikel-detail/7437/pimpin-upacara-hari-bela-negara-ke-78-bupati-kampar-ajak-asn-perkuat-integritas-dan-pengabdian-untuk-bangsa\n• berita kolut: https://berita.kolutkab.go.id/wakil-bupati-pimpin-upacara-hari-bela-negara-ke-78-asn-didorong-perkuat-pelayanan-publik/\n📷 Foto: Website Media Center Kabupaten Kampar, berita kolut\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#HariBelaNegara",
+     "#IntegritasASN",
+     "#PelayananPublik",
+     "#ASNProfesional"
+    ],
+    "_qc": {
+     "issues": [
+      "Ada beberapa klaim dalam poin, caption, dan slide foto yang tidak sepenuhnya tercakup dalam teks sumber tunggal tetapi ada di sumber, namun beberapa detail seperti kalimat panjang yang disalin langsung atau penyesuaian redaksi perlu dipastikan netral dan tidak plagiat.",
+      "Beberapa kalimat pada caption terlalu panjang dan hampir menyalin sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan. Peringatan Hari Bela Negara ke-78 di daerah dorong ASN tingkatkan profesionalisme.",
+     "Wakil Bupati Kolaka Utara H. Jumarding tegaskan ASN wujudkan bela negara lewat pelayanan publik. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12211706/slide_01.jpg",
+    "public/12211706/slide_02.jpg"
+   ],
+   "sources": [
+    "https://mediacenter.kamparkab.go.id/artikel-detail/7437/pimpin-upacara-hari-bela-negara-ke-78-bupati-kampar-ajak-asn-perkuat-integritas-dan-pengabdian-untuk-bangsa",
+    "https://berita.kolutkab.go.id/wakil-bupati-pimpin-upacara-hari-bela-negara-ke-78-asn-didorong-perkuat-pelayanan-publik/"
+   ],
+   "scheduled_at": "2026-12-21T17:06+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhNAuIEGlf-/",
+    "fb": "https://facebook.com/468307299696116_122230551716589464"
+   },
+   "published_at": "2026-12-21T17:07+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12211532 dikirim ke Bos",
-   "at": "2026-12-21 15:32"
+   "last": "Berita #12211706 dikirim ke Bos",
+   "at": "2026-12-21 17:06"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 9 berita tren minggu ini",
-   "at": "2026-12-21 15:32"
+   "last": "Berita: \"Pimpin Upacara Hari Bela Negara ke-78, Bupati Kampar Ajak AS\" (2 sumber, 2 foto)",
+   "at": "2026-12-21 17:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Trik Excel Sat-Set Bikin Laporan Instansi Kilat\"",
-   "at": "2026-12-21 15:32"
+   "last": "Rangkuman: \"Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan\"",
+   "at": "2026-12-21 17:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-21 15:32"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-21 17:06"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-21 15:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-21 17:06"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12211532 dikirim ke Bos",
-   "at": "2026-12-21 15:34"
+   "last": "Paket TikTok #12211706 dikirim ke Bos",
+   "at": "2026-12-21 17:07"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -18934,6 +18980,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-21 17:07",
+   "agent": "humas",
+   "msg": "Paket TikTok #12211706 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-21 17:07",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12211706..."
+  },
+  {
+   "at": "2026-12-21 17:07",
+   "agent": "humas",
+   "msg": "#12211706 → ig, fb"
+  },
+  {
+   "at": "2026-12-21 17:06",
+   "agent": "humas",
+   "msg": "Menerbitkan #12211706 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-21 17:06",
+   "agent": "kepala",
+   "msg": "Berita #12211706 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-21 17:06",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-21 17:06",
+   "agent": "desain",
+   "msg": "Mendesain berita (2 foto)..."
+  },
+  {
+   "at": "2026-12-21 17:06",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-21 17:05",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-21 17:05",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan\""
+  },
+  {
+   "at": "2026-12-21 17:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-21 17:03",
+   "agent": "riset",
+   "msg": "Berita: \"Pimpin Upacara Hari Bela Negara ke-78, Bupati Kampar Ajak AS\" (2 sumber, 2 foto)"
+  },
+  {
+   "at": "2026-12-21 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-21 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-21 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-21 15:34",
    "agent": "humas",
@@ -19158,88 +19279,13 @@
    "at": "2026-12-21 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-21 08:04",
-   "agent": "kepala",
-   "msg": "Berita #12210804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-21 08:04",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-21 08:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-21 08:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko tinggi"
-  },
-  {
-   "at": "2026-12-21 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-21 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Indonesia Dorong Kolaborasi AI Global untuk Berdayakan Layanan Publik\""
-  },
-  {
-   "at": "2026-12-21 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-21 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"Indonesia mendorong WAICO untuk memperkuat kolaborasi\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-21 08:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-21 08:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-21 08:01",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-21 06:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12210633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-21 06:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12210633..."
   }
  ],
  "stats": {
-  "published": 210,
-  "drafts": 264
+  "published": 211,
+  "drafts": 265
  },
- "updated": "2026-12-21T15:34+09:00",
+ "updated": "2026-12-21T17:07+09:00",
  "cuan_rot": 175,
  "last_followers": 130,
  "style_hist": [
@@ -19465,7 +19511,6 @@
   }
  ],
  "recent_hooks": [
-  "Bongkar Mitos Penggunaan Dana Desa, Jangan Keliru!",
   "4 Contekan Prompt AI Perencanaan Desa Langsung Pakai",
   "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua",
   "Biar laporan SKP dan SPBE nggak keteteran!",
@@ -19504,7 +19549,8 @@
   "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO",
   "Pusing susun RPJMDes dan RKPDes bolak-balik?",
   "Bikin Laporan Dinas Cepat Selesai Pakai AI",
-  "Trik Excel Sat-Set Bikin Laporan Instansi Kilat"
+  "Trik Excel Sat-Set Bikin Laporan Instansi Kilat",
+  "Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -19635,7 +19681,9 @@
   "menkomdigi  diplomasi presiden di g20 buka peluang penguatan",
   "diplomasi pemerintah di miami buka penguatan industri keaman",
   "indonesia dorong waico perkuat kolaborasi global dan ekosist",
-  "indonesia mendorong waico untuk memperkuat kolaborasi"
+  "indonesia mendorong waico untuk memperkuat kolaborasi",
+  "pimpin upacara hari bela negara ke 78  bupati kampar ajak as",
+  "wakil bupati pimpin upacara hari bela negara ke 78  asn dido"
  ],
  "slot_log": {
   "2026-12-14": {
@@ -19821,12 +19869,17 @@
     "did": "12211532",
     "status": "proses",
     "at": "2026-12-21T15:32+09:00"
+   },
+   "5": {
+    "did": "12211706",
+    "status": "proses",
+    "at": "2026-12-21T17:06+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-21",
-  "dibuat": "2026-12-21T15:34+09:00",
+  "dibuat": "2026-12-21T17:07+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -19888,9 +19941,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan",
+    "id": "12211706",
+    "status": "terbit",
+    "terbit": "17:07"
    },
    {
     "slot": 6,
@@ -19900,7 +19954,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
