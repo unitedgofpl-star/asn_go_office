@@ -19150,44 +19150,90 @@
    },
    "published_at": "2026-12-22T06:34+09:00",
    "errors": []
+  },
+  "12220802": {
+   "id": "12220802",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-22T08:02+09:00",
+   "pillar": "ASN",
+   "topic": "Libur Nataru, Komdigi Perkuat Jaringan Telekomunikasi di 1.750 Titik",
+   "format": "berita",
+   "content": {
+    "hook": "Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru",
+    "caption": "Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru\n\nHalo Rekan ASN & Sobat Desa! Menjelang libur Natal 2026 dan Tahun Baru 2027, Kementerian Komdigi telah menyiapkan langkah antisipasi untuk memastikan jaringan telekomunikasi tetap stabil. Fokus penguatan dilakukan di 1.750 titik prioritas yang tersebar di berbagai daerah di Indonesia.\n\nMenkomdigi Meutya Hafid menyampaikan bahwa langkah ini penting untuk memitigasi lonjakan trafik yang diprediksi mencapai 14-15 persen. Sebanyak 156 Mobile Base Transceiver Station (MBTS) telah disiapkan, didukung oleh 11 posko nasional yang beroperasi sejak 18 Desember 2026 hingga 6 Januari 2027. Selain itu, pengawasan frekuensi radio juga diperketat untuk menjamin keamanan transportasi umum.\n\nBagi para pelayan publik, stabilitas jaringan ini tentu menjadi kabar baik agar koordinasi kedinasan tetap berjalan lancar meski di tengah periode libur panjang. Tetap siaga dan pastikan komunikasi tetap terjaga!\n\nBagaimana kesiapan jaringan di wilayah Rekan ASN dan Sobat Desa saat ini? Apakah sudah terasa lebih lancar? Ceritakan di kolom komentar ya!\n\n💡 Artinya bagi kita: Kelancaran komunikasi di daerah selama libur Nataru membantu koordinasi pelayanan publik tetap stabil dan responsif meski terjadi lonjakan trafik.\n\n📰 Sumber:\n• CNN Indonesia: https://www.cnnindonesia.com/teknologi/20261221120815-213-1441311/libur-nataru-komdigi-perkuat-jaringan-telekomunikasi-di-1750-titik\n📷 Foto: CNN Indonesia\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNGoDigital",
+     "#InfoASN",
+     "#Komdigi",
+     "#LayananPublik",
+     "#SobatDesa",
+     "#DigitalisasiPemerintahan"
+    ],
+    "_qc": {
+     "issues": [
+      "Tidak ada masalah signifikan karena seluruh angka, tanggal, dan nama pejabat sudah sesuai dengan sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru. Langkah mitigasi lonjakan trafik data di 1.750 titik strategis selama periode libur panjang akhir tahun.",
+     "Poin pentingnya. Penguatan jaringan di 1.750 titik prioritas untuk mengantisipasi kenaikan trafik sebesar 14-15 persen.. Penyediaan 156 Mobile Base Transceiver Station (MBTS) oleh operator seluler di berbagai wilayah.. Operasional 11 posko nasional selama 18 Desember 2026 hingga 6 Januari 2027.. Koordinasi pengawasan frekuensi radio untuk mendukung keamanan operasional transportasi.. Kelancaran komunikasi di daerah selama libur Nataru membantu koordinasi pelayanan publik tetap stabil dan responsif meski terjadi lonjakan trafik. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12220802/slide_01.jpg",
+    "public/12220802/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.cnnindonesia.com/teknologi/20261221120815-213-1441311/libur-nataru-komdigi-perkuat-jaringan-telekomunikasi-di-1750-titik"
+   ],
+   "scheduled_at": "2026-12-22T08:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhOnPmMD0hN/",
+    "fb": "https://facebook.com/468307299696116_122230654406589464"
+   },
+   "published_at": "2026-12-22T08:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12220633 dikirim ke Bos",
-   "at": "2026-12-22 06:33"
+   "last": "Berita #12220802 dikirim ke Bos",
+   "at": "2026-12-22 08:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-22 06:33"
+   "last": "Berita: \"Libur Nataru, Komdigi Perkuat Jaringan Telekomunikasi di 1.7\" (1 sumber, 1 foto)",
+   "at": "2026-12-22 08:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin RPJMDes & APBDes Kilat Pakai Prompt AI Ini\"",
-   "at": "2026-12-22 06:33"
+   "last": "Rangkuman: \"Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru\"",
+   "at": "2026-12-22 08:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko sedang, 4 catatan",
-   "at": "2026-12-22 06:33"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-22 08:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-12-22 06:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-22 08:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12220633 dikirim ke Bos",
-   "at": "2026-12-22 06:36"
+   "last": "Paket TikTok #12220802 dikirim ke Bos",
+   "at": "2026-12-22 08:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -19203,6 +19249,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-22 08:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12220802 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-22 08:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12220802..."
+  },
+  {
+   "at": "2026-12-22 08:03",
+   "agent": "humas",
+   "msg": "#12220802 → ig, fb"
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12220802 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "kepala",
+   "msg": "Berita #12220802 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru\""
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "riset",
+   "msg": "Berita: \"Libur Nataru, Komdigi Perkuat Jaringan Telekomunikasi di 1.7\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-22 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-22 06:36",
    "agent": "humas",
@@ -19427,88 +19548,13 @@
    "at": "2026-12-21 17:05",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-21 17:05",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan\""
-  },
-  {
-   "at": "2026-12-21 17:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-21 17:03",
-   "agent": "riset",
-   "msg": "Berita: \"Pimpin Upacara Hari Bela Negara ke-78, Bupati Kampar Ajak AS\" (2 sumber, 2 foto)"
-  },
-  {
-   "at": "2026-12-21 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-21 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-21 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-21 15:34",
-   "agent": "humas",
-   "msg": "Paket TikTok #12211532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-21 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12211532..."
-  },
-  {
-   "at": "2026-12-21 15:33",
-   "agent": "humas",
-   "msg": "#12211532 → ig, fb"
-  },
-  {
-   "at": "2026-12-21 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12211532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-21 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12211532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-21 15:32",
-   "agent": "desain",
-   "msg": "7 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-21 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/potret/ceklis/chat..."
-  },
-  {
-   "at": "2026-12-21 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-21 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 213,
-  "drafts": 268
+  "published": 214,
+  "drafts": 269
  },
- "updated": "2026-12-22T06:36+09:00",
+ "updated": "2026-12-22T08:04+09:00",
  "cuan_rot": 178,
  "last_followers": 130,
  "style_hist": [
@@ -19734,7 +19780,6 @@
   }
  ],
  "recent_hooks": [
-  "Biar laporan SKP dan SPBE nggak keteteran!",
   "Kunci Sukses Layanan Digital Desa Bebas Ribet",
   "Awas Bocor! Langkah Aman Pakai AI di Kantor",
   "Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI",
@@ -19773,7 +19818,8 @@
   "Trik Excel Sat-Set Bikin Laporan Instansi Kilat",
   "Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan",
   "Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table",
-  "Bikin RPJMDes & APBDes Kilat Pakai Prompt AI Ini"
+  "Bikin RPJMDes & APBDes Kilat Pakai Prompt AI Ini",
+  "Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -19906,7 +19952,10 @@
   "indonesia dorong waico perkuat kolaborasi global dan ekosist",
   "indonesia mendorong waico untuk memperkuat kolaborasi",
   "pimpin upacara hari bela negara ke 78  bupati kampar ajak as",
-  "wakil bupati pimpin upacara hari bela negara ke 78  asn dido"
+  "wakil bupati pimpin upacara hari bela negara ke 78  asn dido",
+  "komdigi perkuat jaringan telekomunikasi di 1 750 titik jelan",
+  "libur nataru  komdigi perkuat jaringan telekomunikasi di 1 7",
+  "komdigi perkuat 1 750 titik jaringan telekomunikasi jelang n"
  ],
  "slot_log": {
   "2026-12-15": {
@@ -20072,12 +20121,17 @@
     "did": "12220633",
     "status": "proses",
     "at": "2026-12-22T06:33+09:00"
+   },
+   "1": {
+    "did": "12220802",
+    "status": "proses",
+    "at": "2026-12-22T08:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-22",
-  "dibuat": "2026-12-22T06:36+09:00",
+  "dibuat": "2026-12-22T08:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -20096,9 +20150,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru",
+    "id": "12220802",
+    "status": "terbit",
+    "terbit": "08:03"
    },
    {
     "slot": 2,
@@ -20108,7 +20163,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
