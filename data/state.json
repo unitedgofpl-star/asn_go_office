@@ -18927,50 +18927,143 @@
    },
    "published_at": "2026-12-21T17:07+09:00",
    "errors": []
+  },
+  "12212005": {
+   "id": "12212005",
+   "status": "published",
+   "created": "2026-12-21T20:05+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "Google Workspace / Excel untuk laporan kantor",
+   "format": "carousel_tutorial",
+   "product": "cpns",
+   "content": {
+    "hook": "Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table",
+    "subtitle": "Bikin rekapitulasi data masyarakat dan anggaran dalam hitungan detik saja",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Siapkan Data Mentah",
+      "sub": "Pastikan tabel data tidak ada baris kosong",
+      "icon": "📁"
+     },
+     {
+      "title": "Aktifkan Pivot Table",
+      "sub": "Blok semua data lalu pilih menu Insert",
+      "icon": "📊"
+     },
+     {
+      "title": "Atur Field Laporan",
+      "sub": "Drag kolom sesuai kategori yang ingin dianalisis",
+      "icon": "🖱️"
+     },
+     {
+      "title": "Analisis Data Instan",
+      "sub": "Dapatkan ringkasan otomatis tanpa rumus manual lagi",
+      "icon": "⚡"
+     }
+    ],
+    "details": [
+     {
+      "title": "Siapkan Data Mentah",
+      "body": "Rekan ASN, pastikan kolom data memiliki header yang jelas seperti 'Nama Program', 'Jenis Anggaran', dan 'Realisasi'. Pastikan tidak ada sel yang kosong agar hasil perhitungan akurat saat diolah nanti.",
+      "icon": "📁"
+     },
+     {
+      "title": "Aktifkan Pivot Table",
+      "body": "Blok seluruh area data, lalu klik menu 'Insert' di bagian atas Excel atau Google Sheets. Pilih 'Pivot Table' dan klik 'OK'. Lembar kerja baru akan terbuka secara otomatis untuk Anda.",
+      "icon": "📊"
+     },
+     {
+      "title": "Atur Field Laporan",
+      "body": "Di panel kanan, seret judul kolom ke dalam kotak 'Rows' untuk kategori, dan ke kotak 'Values' untuk angka atau nominal anggaran. Data akan langsung terangkum dengan sangat rapi.",
+      "icon": "🖱️"
+     },
+     {
+      "title": "Analisis Data Instan",
+      "body": "Sekarang Anda bisa melihat total per program atau per kategori desa dengan cepat. Tidak perlu lagi menghitung satu per satu pakai rumus manual yang sering bikin salah ketik!",
+      "icon": "⚡"
+     }
+    ],
+    "note": "Selalu pastikan data sesuai dengan pedoman tata naskah dinas instansi Anda.",
+    "cta": "Simpan postingan ini agar tidak lupa saat menyusun laporan nanti!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Masih sering pusing rekap data laporan desa atau instansi secara manual satu per satu? Jujur, cara itu bikin waktu kerja jadi habis untuk hal teknis saja. Padahal, kita punya fitur Pivot Table di Excel maupun Google Sheets yang bisa bantu meringkas ribuan baris data cuma dalam hitungan detik! Fitur ini sangat membantu untuk memetakan data masyarakat, realisasi anggaran, atau capaian program desa dengan akurat. Tidak perlu lagi takut salah hitung atau rumus error. Yuk, mulai beralih ke cara yang lebih sat-set supaya pelayanan publik kita makin maksimal. Sudah pernah coba pakai Pivot Table untuk laporan kantor? Share pengalaman Rekan ASN di kolom komentar ya! Jangan lupa SIMPAN postingan ini agar mudah ditemukan saat deadline laporan tiba. Semangat mengabdi untuk negeri!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#ASNDigital",
+     "#DigitalisasiDesa",
+     "#TipsExcel",
+     "#ASNProduktif",
+     "#SobatDesa",
+     "#TransformasiDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Tidak ada pelanggaran regulasi atau etika ASN.",
+      "Tidak ditemukan typo yang signifikan.",
+      "Panjang teks per slide aman (di bawah 45 kata)."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12212005/slide_01.jpg",
+    "public/12212005/slide_02.jpg",
+    "public/12212005/slide_03.jpg",
+    "public/12212005/slide_04.jpg",
+    "public/12212005/slide_05.jpg",
+    "public/12212005/slide_06.jpg",
+    "public/12212005/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-22T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhNVML-pVuV/",
+    "fb": "https://facebook.com/468307299696116_122230568498589464"
+   },
+   "published_at": "2026-12-21T20:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2026-12-21 18:32"
+   "last": "Draft #12212005 dikirim ke Bos",
+   "at": "2026-12-21 20:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Pimpin Upacara Hari Bela Negara ke-78, Bupati Kampar Ajak AS\" (2 sumber, 2 foto)",
-   "at": "2026-12-21 17:03"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-21 20:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan\"",
-   "at": "2026-12-21 17:05"
+   "last": "Draft selesai: \"Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table\"",
+   "at": "2026-12-21 20:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-21 17:06"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-21 20:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-21 17:06"
+   "last": "7 slide gaya navy siap",
+   "at": "2026-12-21 20:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12211706 dikirim ke Bos",
-   "at": "2026-12-21 17:07"
+   "last": "Paket TikTok #12212005 dikirim ke Bos",
+   "at": "2026-12-21 20:07"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-21 15:32"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-21 20:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -18980,6 +19073,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-21 20:07",
+   "agent": "humas",
+   "msg": "Paket TikTok #12212005 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-21 20:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12212005..."
+  },
+  {
+   "at": "2026-12-21 20:06",
+   "agent": "humas",
+   "msg": "#12212005 → ig, fb"
+  },
+  {
+   "at": "2026-12-21 20:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12212005 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-21 20:05",
+   "agent": "kepala",
+   "msg": "Draft #12212005 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-21 20:05",
+   "agent": "desain",
+   "msg": "7 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-21 20:05",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/kanan/kartu/angka..."
+  },
+  {
+   "at": "2026-12-21 20:05",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-21 20:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-21 20:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table\""
+  },
+  {
+   "at": "2026-12-21 20:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
+  },
+  {
+   "at": "2026-12-21 20:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-21 20:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-21 20:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-21 20:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-21 20:02",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-21 18:32",
    "agent": "kepala",
@@ -19199,107 +19372,16 @@
    "at": "2026-12-21 12:01",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-21 12:01",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-21 12:01",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-21 12:01",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-21 12:01",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-21 09:03",
-   "agent": "humas",
-   "msg": "Paket TikTok #12210902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-21 09:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12210902..."
-  },
-  {
-   "at": "2026-12-21 09:03",
-   "agent": "humas",
-   "msg": "#12210902 → ig, fb"
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12210902 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "kepala",
-   "msg": "Reels #12210902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "desain",
-   "msg": "Reels 47 detik siap (gaya kertas)"
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya kertas..."
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Pusing susun RPJMDes dan RKPDes bolak-balik?\""
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-21 09:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 211,
-  "drafts": 265
+  "published": 212,
+  "drafts": 266
  },
- "updated": "2026-12-21T18:32+09:00",
- "cuan_rot": 175,
+ "updated": "2026-12-21T20:07+09:00",
+ "cuan_rot": 176,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "terkejut",
-   "expr": "terkejut",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "versus",
-   "pose": "terkejut__tangan_di_pipi",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "sedih",
    "expr": "kecewa",
@@ -19508,10 +19590,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "navy",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "angka",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "4 Contekan Prompt AI Perencanaan Desa Langsung Pakai",
   "Pemprov Sultra dan Jatim Pulangkan Warga dari Papua",
   "Biar laporan SKP dan SPBE nggak keteteran!",
   "Kunci Sukses Layanan Digital Desa Bebas Ribet",
@@ -19550,7 +19642,8 @@
   "Pusing susun RPJMDes dan RKPDes bolak-balik?",
   "Bikin Laporan Dinas Cepat Selesai Pakai AI",
   "Trik Excel Sat-Set Bikin Laporan Instansi Kilat",
-  "Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan"
+  "Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan",
+  "Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -19879,12 +19972,17 @@
     "did": "F12210632",
     "status": "proses",
     "at": "2026-12-21T18:32+09:00"
+   },
+   "7": {
+    "did": "12212005",
+    "status": "proses",
+    "at": "2026-12-21T20:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-21",
-  "dibuat": "2026-12-21T18:32+09:00",
+  "dibuat": "2026-12-21T20:07+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -19967,9 +20065,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table",
+    "id": "12212005",
+    "status": "terbit",
+    "terbit": "20:06"
    }
   ],
   "manual": [],
