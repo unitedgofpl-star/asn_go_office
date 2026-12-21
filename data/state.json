@@ -18624,26 +18624,91 @@
     "https://www.antaranews.com/berita/5929931/indonesia-mendorong-waico-untuk-memperkuat-kolaborasi"
    ],
    "scheduled_at": "2026-12-21T08:04+09:00"
+  },
+  "12210902": {
+   "id": "12210902",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-21T09:02+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "reels",
+   "product": "kantor",
+   "content": {
+    "hook": "Pusing susun RPJMDes dan RKPDes bolak-balik?",
+    "caption": "Halo Rekan ASN & Sobat Desa! Menyusun perencanaan desa mulai dari RPJMDes, RKPDes, hingga APBDes memang butuh ketelitian ekstra di Siskeudes. Supaya tidak keteteran dan bebas revisi berulang, kuncinya ada pada standarisasi format draf dokumen yang rapi. Yuk, permudah pekerjaan administrasi desa Anda hari ini. Simpan postingan ini dan bagikan ke rekan sesama perangkat desa ya! Bagaimana progres Siskeudes di desa Sobat minggu ini? Tulis di kolom komentar!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiDesa",
+     "#Siskeudes",
+     "#RPJMDes",
+     "#RKPDes",
+     "#APBDes",
+     "#PerangkatDesa",
+     "#PemerintahanDesa",
+     "#AsnGoDigitals"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Mulai dari RPJMDes, RKPDes, sampai APBDes.",
+      "icon": "📊"
+     },
+     {
+      "text": "Pastikan selaras dan input rapi di Siskeudes.",
+      "icon": "💻"
+     },
+     {
+      "text": "Integrasikan juga program ketahanan pangan desa.",
+      "icon": "🌾"
+     },
+     {
+      "text": "Biar cepat, rapikan draf dokumen pakai template.",
+      "icon": "⚡"
+     },
+     {
+      "text": "Yuk, wujudkan perencanaan desa transparan dan akuntabel!",
+      "icon": "🚀"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12210902/cover.jpg"
+   ],
+   "video": "public/12210902/reels.mp4",
+   "scheduled_at": "2026-12-21T09:02+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DhMJUNANCFF/",
+    "fb": "https://facebook.com/1524382352973485"
+   },
+   "published_at": "2026-12-21T09:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12210804 dikirim ke Bos",
-   "at": "2026-12-21 08:04"
+   "last": "Reels #12210902 dikirim ke Bos",
+   "at": "2026-12-21 09:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Indonesia mendorong WAICO untuk memperkuat kolaborasi\" (1 sumber, 1 foto)",
-   "at": "2026-12-21 08:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-21 09:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Indonesia Dorong Kolaborasi AI Global untuk Berdayakan Layanan Publik\"",
-   "at": "2026-12-21 08:03"
+   "last": "Naskah Reels: \"Pusing susun RPJMDes dan RKPDes bolak-balik?\"",
+   "at": "2026-12-21 09:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -18654,20 +18719,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-21 08:04"
+   "last": "Reels 47 detik siap (gaya kertas)",
+   "at": "2026-12-21 09:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12210633 dikirim ke Bos",
-   "at": "2026-12-21 06:35"
+   "last": "Paket TikTok #12210902 dikirim ke Bos",
+   "at": "2026-12-21 09:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-21 06:32"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-21 09:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -18677,6 +18742,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-21 09:03",
+   "agent": "humas",
+   "msg": "Paket TikTok #12210902 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-21 09:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12210902..."
+  },
+  {
+   "at": "2026-12-21 09:03",
+   "agent": "humas",
+   "msg": "#12210902 → ig, fb"
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12210902 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "kepala",
+   "msg": "Reels #12210902 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "desain",
+   "msg": "Reels 47 detik siap (gaya kertas)"
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya kertas..."
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Pusing susun RPJMDes dan RKPDes bolak-balik?\""
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-21 09:02",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels desa"
+  },
   {
    "at": "2026-12-21 08:04",
    "agent": "kepala",
@@ -18901,102 +19041,16 @@
    "at": "2026-12-20 20:02",
    "agent": "kepala",
    "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-20 20:02",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-20 18:32",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-20 17:05",
-   "agent": "kepala",
-   "msg": "Berita #12201705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-20 17:05",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-20 17:05",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-20 17:05",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko tinggi"
-  },
-  {
-   "at": "2026-12-20 17:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-20 17:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Diplomasi G20 Buka Peluang Ekosistem AI Nasional\""
-  },
-  {
-   "at": "2026-12-20 17:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-20 17:02",
-   "agent": "riset",
-   "msg": "Berita: \"Menkomdigi: Diplomasi Presiden di G20 Buka Peluang Penguatan\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-20 17:01",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-20 17:01",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-20 17:01",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-12-20 15:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12201533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-20 15:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12201533..."
   }
  ],
  "stats": {
-  "published": 207,
-  "drafts": 261
+  "published": 208,
+  "drafts": 262
  },
- "updated": "2026-12-21T08:04+09:00",
- "cuan_rot": 173,
+ "updated": "2026-12-21T09:03+09:00",
+ "cuan_rot": 174,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "berita",
-   "cover": "potret",
-   "list": "ceklis",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -19205,10 +19259,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "kertas",
+   "cover": "kiri",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "4 Trik Spreadsheet Rahasia Bikin Laporan Kantor Sat-Set",
   "Kanwil Kemenkum Malut Raih Predikat WBBM di SAKIP Award 2026",
   "Langkah Praktis Bikin Laporan Kantor Tanpa Drama Revisi",
   "Bongkar Mitos Penggunaan Dana Desa, Jangan Keliru!",
@@ -19247,7 +19311,8 @@
   "Diplomasi G20 Buka Peluang Ekosistem AI Nasional",
   "Bikin SK Kades dan Perdes Tanpa Pusing Format",
   "Jangan Asal Masukkan Data ke AI, Rekan ASN!",
-  "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO"
+  "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO",
+  "Pusing susun RPJMDes dan RKPDes bolak-balik?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -19549,12 +19614,17 @@
     "did": "12210804",
     "status": "proses",
     "at": "2026-12-21T08:04+09:00"
+   },
+   "2": {
+    "did": "12210902",
+    "status": "proses",
+    "at": "2026-12-21T09:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-21",
-  "dibuat": "2026-12-21T08:04+09:00",
+  "dibuat": "2026-12-21T09:03+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -19583,9 +19653,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pusing susun RPJMDes dan RKPDes bolak-balik?",
+    "id": "12210902",
+    "status": "terbit",
+    "terbit": "09:03"
    },
    {
     "slot": 3,
@@ -19595,7 +19666,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
