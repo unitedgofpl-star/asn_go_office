@@ -19717,44 +19717,92 @@
    },
    "published_at": "2026-12-23T06:35+09:00",
    "errors": []
+  },
+  "12230803": {
+   "id": "12230803",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-23T08:03+09:00",
+   "pillar": "AI & TEKNOLOGI",
+   "topic": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
+   "format": "berita",
+   "content": {
+    "hook": "Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia",
+    "caption": "Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia\n\nHalo Rekan ASN & Sobat Desa! Isu pemanfaatan teknologi kini tengah menjadi sorotan di tingkat nasional. Komisi I DPR RI mendorong agar Rancangan Undang-Undang tentang Kecerdasan Buatan dapat segera dibahas untuk menekan arus data ke luar negeri. Di sisi lain, Kementerian Komunikasi dan Digital menekankan pentingnya membangun ekosistem AI berbasis data lokal agar kedaulatan data tetap terjaga. Pemerintah juga tengah memikirkan penyediaan infrastruktur pendukung bagi ketahanan AI. Langkah-langkah ini menjadi perhatian penting bagi instansi pemerintahan agar penggunaan teknologi semakin terarah. Bagaimana pandangan Rekan ASN dan Sobat Desa terkait pemanfaatan AI di lingkungan kerja saat ini? Tulis pendapatmu di kolom komentar!\n\n💡 Artinya bagi kita: Perkembangan regulasi dan ekosistem AI ini menuntut pegawai instansi pemerintah untuk semakin siap mengantisipasi kebijakan serta standar pemanfaatan teknologi.\n\n📰 Sumber:\n• CNN Indonesia: https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan\n• Tribratanews: https://tribratanews.polri.go.id/article/kemkomdigi-indonesia-harus-punya-ekosistem-ai-berbasis-data-lokal\n📷 Foto: CNN Indonesia, Tribratanews\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#kecerdasanbuatan",
+     "#kedaulatandata",
+     "#pemerintahandesa",
+     "#asncerdas"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim spesifik kunjungan situs AI mencapai 3,66 miliar dan peringkat karena tidak ada di teks sumber CNN yang terpotong, atau disesuaikan dengan sumber yang hanya menyebut kunjungan sangat tinggi.",
+      "Mengubah klaim tanggal dan waktu pada beberapa poin agar selaras dengan sumber.",
+      "Memastikan tidak ada kalimat panjang yang disalin mentah-mentah dari sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia. Indonesia perlu segera memiliki landasan hukum dan ekosistem kecerdasan buatan berbasis data lokal.",
+     "Kemkomdigi menekankan pentingnya pengembangan teknologi kecerdasan buatan dengan memanfaatkan data lokal. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12230803/slide_01.jpg",
+    "public/12230803/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan",
+    "https://tribratanews.polri.go.id/article/kemkomdigi-indonesia-harus-punya-ekosistem-ai-berbasis-data-lokal"
+   ],
+   "scheduled_at": "2026-12-23T08:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhRMGiWD6Gm/",
+    "fb": "https://facebook.com/468307299696116_122230812308589464"
+   },
+   "published_at": "2026-12-23T08:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12230633 dikirim ke Bos",
-   "at": "2026-12-23 06:33"
+   "last": "Berita #12230803 dikirim ke Bos",
+   "at": "2026-12-23 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-23 06:32"
+   "last": "Berita: \"Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Bua\" (2 sumber, 2 foto)",
+   "at": "2026-12-23 08:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"5 Tools Gratis Ini Bikin Kerja ASN Sat-Set\"",
-   "at": "2026-12-23 06:32"
+   "last": "Rangkuman: \"Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia\"",
+   "at": "2026-12-23 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko sedang, 5 catatan",
-   "at": "2026-12-23 06:33"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-23 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya tosca siap",
-   "at": "2026-12-23 06:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-23 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12230633 dikirim ke Bos",
-   "at": "2026-12-23 06:36"
+   "last": "Paket TikTok #12230803 dikirim ke Bos",
+   "at": "2026-12-23 08:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -19770,6 +19818,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-23 08:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12230803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12230803..."
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "humas",
+   "msg": "#12230803 → ig, fb"
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12230803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "kepala",
+   "msg": "Berita #12230803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (2 foto)..."
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia\""
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-23 08:03",
+   "agent": "riset",
+   "msg": "Berita: \"Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Bua\" (2 sumber, 2 foto)"
+  },
+  {
+   "at": "2026-12-23 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-23 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-23 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-23 06:36",
    "agent": "humas",
@@ -19994,88 +20117,13 @@
    "at": "2026-12-22 17:02",
    "agent": "riset",
    "msg": "Berita: \"Apresiasi Pendampingan BKN, Kepala Daerah se-Kalsel Siap Ter\" (1 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-22 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-22 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-22 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-22 15:37",
-   "agent": "humas",
-   "msg": "Paket TikTok #12221534 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-22 15:36",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12221534..."
-  },
-  {
-   "at": "2026-12-22 15:36",
-   "agent": "humas",
-   "msg": "#12221534 → ig, fb"
-  },
-  {
-   "at": "2026-12-22 15:35",
-   "agent": "humas",
-   "msg": "Menerbitkan #12221534 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-22 15:35",
-   "agent": "kepala",
-   "msg": "Draft #12221534 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-22 15:34",
-   "agent": "desain",
-   "msg": "6 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-22 15:34",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/kiri/kartu/kartu..."
-  },
-  {
-   "at": "2026-12-22 15:34",
-   "agent": "qc",
-   "msg": "QC selesai — risiko sedang, 3 catatan"
-  },
-  {
-   "at": "2026-12-22 15:34",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-22 15:34",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bikin Surat Dinas dan Notulen Secepat Kilat\""
-  },
-  {
-   "at": "2026-12-22 15:33",
-   "agent": "naskah",
-   "msg": "Menulis carousel: prompt ChatGPT/Claude/Gemini untuk surat dinas, no"
-  },
-  {
-   "at": "2026-12-22 15:33",
-   "agent": "riset",
-   "msg": "Menemukan 0 berita tren minggu ini"
   }
  ],
  "stats": {
-  "published": 220,
-  "drafts": 276
+  "published": 221,
+  "drafts": 277
  },
- "updated": "2026-12-23T06:36+09:00",
+ "updated": "2026-12-23T08:04+09:00",
  "cuan_rot": 183,
  "last_followers": 130,
  "style_hist": [
@@ -20301,7 +20349,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin surat dinas sepuluh menit? Bisa!",
   "Kerja Kantor Sat-Set Pakai 3 Trik Prompt AI Ini",
   "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!",
   "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran",
@@ -20340,7 +20387,8 @@
   "Bikin Surat Dinas dan Notulen Lebih Efisien",
   "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN",
   "Tools AI Gratis Bikin Tugas Kantor Sat-Set",
-  "3 Tools Gratis Bikin Kerja ASN Makin Sat-Set"
+  "3 Tools Gratis Bikin Kerja ASN Makin Sat-Set",
+  "Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -20477,7 +20525,9 @@
   "komdigi perkuat jaringan telekomunikasi di 1 750 titik jelan",
   "libur nataru  komdigi perkuat jaringan telekomunikasi di 1 7",
   "komdigi perkuat 1 750 titik jaringan telekomunikasi jelang n",
-  "apresiasi pendampingan bkn  kepala daerah se kalsel siap ter"
+  "apresiasi pendampingan bkn  kepala daerah se kalsel siap ter",
+  "komisi i dpr  indonesia harus segera punya uu kecerdasan bua",
+  "kemkomdigi  indonesia harus punya ekosistem ai berbasis data"
  ],
  "slot_log": {
   "2026-12-19": {
@@ -20643,12 +20693,17 @@
     "did": "12230633",
     "status": "proses",
     "at": "2026-12-23T06:33+09:00"
+   },
+   "1": {
+    "did": "12230803",
+    "status": "proses",
+    "at": "2026-12-23T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-23",
-  "dibuat": "2026-12-23T06:36+09:00",
+  "dibuat": "2026-12-23T08:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -20667,9 +20722,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia",
+    "id": "12230803",
+    "status": "terbit",
+    "terbit": "08:03"
    },
    {
     "slot": 2,
@@ -20679,7 +20735,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
