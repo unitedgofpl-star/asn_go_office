@@ -19433,44 +19433,101 @@
    },
    "published_at": "2026-12-22T15:36+09:00",
    "errors": []
+  },
+  "12221704": {
+   "id": "12221704",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-22T17:04+09:00",
+   "pillar": "ASN",
+   "topic": "Apresiasi Pendampingan BKN, Kepala Daerah se-Kalsel Siap Terapkan Mobilitas Karier ASN - Badan Kepegawaian Negara (BKN RI)",
+   "format": "berita",
+   "content": {
+    "hook": "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN",
+    "caption": "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN\n\nHalo Rekan ASN dan Sobat Desa! Seluruh pemerintah kabupaten, kota, serta Provinsi Kalimantan Selatan berhasil mencatatkan penerapan manajemen talenta hingga seratus persen dengan pendampingan BKN. Gubernur Kalimantan Selatan menyampaikan bahwa sistem ini membuat penilaian pegawai menjadi jauh lebih terukur, objektif, dan berbasis kompetensi. Dalam rapat koordinasi di Banjarbaru, para kepala daerah sepakat memanfaatkan hasil pemetaan talenta untuk membuka peluang mobilitas karier ASN antarwilayah dan antarinstansi. Bagaimana pengalaman Rekan ASN terkait penerapan manajemen talenta di instansi masing-masing?\n\n💡 Artinya bagi kita: Penerapan manajemen talenta yang objektif memberikan kesempatan yang adil bagi ASN potensial untuk mengembangkan karier lintas instansi dan wilayah.\n\n📰 Sumber:\n• Badan Kepegawaian Negara: https://www.bkn.go.id/apresiasi-pendampingan-bkn-kepala-daerah-se-kalsel-siap-terapkan-mobilitas-karier-asn/\n📷 Foto: Badan Kepegawaian Negara\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn",
+     "#manajementalenta",
+     "#bkn",
+     "#pns",
+     "#pppk",
+     "#asnindonesia",
+     "#kinerjaasn",
+     "#birokrasi"
+    ],
+    "_qc": {
+     "issues": [
+      "Slide foto 6 menyebutkan risiko akhir tahun anggaran yang tidak ada di sumber.",
+      "Terdapat kalimat panjang yang disalin langsung dari sumber pada beberapa bagian."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN. Pemda se-Kalimantan Selatan siap terapkan mobilitas karier ASN melalui manajemen talenta.",
+     "Penerapan manajemen talenta di seluruh pemda tingkat kabupaten, kota, dan provinsi di Kalimantan Selatan mencapai seratus persen.",
+     "Sistem ini membantu pemda menilai potensi pegawai secara terukur sehingga promosi karier berjalan objektif.",
+     "Forum koordinasi di Banjarbaru diikuti oleh seratus dua puluh peserta dari instansi pemerintah.",
+     "Hasil pemetaan talenta didorong untuk membuka mobilitas karier ASN antarinstansi dan antarwilayah.",
+     "Pemda se-Kalimantan Selatan siap terapkan mobilitas karier ASN melalui manajemen talenta. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12221704/slide_01.jpg",
+    "public/12221704/slide_02.jpg",
+    "public/12221704/slide_03.jpg",
+    "public/12221704/slide_04.jpg",
+    "public/12221704/slide_05.jpg",
+    "public/12221704/slide_06.jpg"
+   ],
+   "sources": [
+    "https://www.bkn.go.id/apresiasi-pendampingan-bkn-kepala-daerah-se-kalsel-siap-terapkan-mobilitas-karier-asn/"
+   ],
+   "scheduled_at": "2026-12-22T17:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhPlVQWDZe4/",
+    "fb": "https://facebook.com/468307299696116_122230718510589464"
+   },
+   "published_at": "2026-12-22T17:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12221534 dikirim ke Bos",
-   "at": "2026-12-22 15:35"
+   "last": "Berita #12221704 dikirim ke Bos",
+   "at": "2026-12-22 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 0 berita tren minggu ini",
-   "at": "2026-12-22 15:33"
+   "last": "Berita: \"Apresiasi Pendampingan BKN, Kepala Daerah se-Kalsel Siap Ter\" (1 sumber, 6 foto)",
+   "at": "2026-12-22 17:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Surat Dinas dan Notulen Secepat Kilat\"",
-   "at": "2026-12-22 15:34"
+   "last": "Rangkuman: \"Kalsel Capai 100 Persen Penerapan Manajemen Talenta ASN\"",
+   "at": "2026-12-22 17:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko sedang, 3 catatan",
-   "at": "2026-12-22 15:34"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-22 17:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya berita siap",
-   "at": "2026-12-22 15:34"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-22 17:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12221534 dikirim ke Bos",
-   "at": "2026-12-22 15:37"
+   "last": "Paket TikTok #12221704 dikirim ke Bos",
+   "at": "2026-12-22 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -19486,6 +19543,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-22 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12221704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-22 17:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12221704..."
+  },
+  {
+   "at": "2026-12-22 17:05",
+   "agent": "humas",
+   "msg": "#12221704 → ig, fb"
+  },
+  {
+   "at": "2026-12-22 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12221704 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-22 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12221704 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-22 17:04",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-22 17:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-22 17:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-22 17:02",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-22 17:02",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Kalsel Capai 100 Persen Penerapan Manajemen Talenta ASN\""
+  },
+  {
+   "at": "2026-12-22 17:02",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-22 17:02",
+   "agent": "riset",
+   "msg": "Berita: \"Apresiasi Pendampingan BKN, Kepala Daerah se-Kalsel Siap Ter\" (1 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-22 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-22 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-22 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-22 15:37",
    "agent": "humas",
@@ -19710,88 +19842,13 @@
    "at": "2026-12-22 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-22 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-22 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-22 08:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12220802 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-22 08:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12220802..."
-  },
-  {
-   "at": "2026-12-22 08:03",
-   "agent": "humas",
-   "msg": "#12220802 → ig, fb"
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "humas",
-   "msg": "Menerbitkan #12220802 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "kepala",
-   "msg": "Berita #12220802 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru\""
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "riset",
-   "msg": "Berita: \"Libur Nataru, Komdigi Perkuat Jaringan Telekomunikasi di 1.7\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-22 08:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 217,
-  "drafts": 272
+  "published": 218,
+  "drafts": 273
  },
- "updated": "2026-12-22T15:37+09:00",
+ "updated": "2026-12-22T17:06+09:00",
  "cuan_rot": 180,
  "last_followers": 130,
  "style_hist": [
@@ -20017,7 +20074,6 @@
   }
  ],
  "recent_hooks": [
-  "3 Trik AI Bikin Laporan Kantor Sat-Set",
   "Trik Lolos Seleksi CAT CPNS dan PPPK",
   "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik",
   "Bikin surat dinas sepuluh menit? Bisa!",
@@ -20056,7 +20112,8 @@
   "Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru",
   "Dokumen desa asal tanda tangan? Bahaya!",
   "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet",
-  "Bikin Surat Dinas dan Notulen Lebih Efisien"
+  "Bikin Surat Dinas dan Notulen Lebih Efisien",
+  "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -20192,7 +20249,8 @@
   "wakil bupati pimpin upacara hari bela negara ke 78  asn dido",
   "komdigi perkuat jaringan telekomunikasi di 1 750 titik jelan",
   "libur nataru  komdigi perkuat jaringan telekomunikasi di 1 7",
-  "komdigi perkuat 1 750 titik jaringan telekomunikasi jelang n"
+  "komdigi perkuat 1 750 titik jaringan telekomunikasi jelang n",
+  "apresiasi pendampingan bkn  kepala daerah se kalsel siap ter"
  ],
  "slot_log": {
   "2026-12-15": {
@@ -20378,12 +20436,17 @@
     "did": "12221534",
     "status": "proses",
     "at": "2026-12-22T15:35+09:00"
+   },
+   "5": {
+    "did": "12221704",
+    "status": "proses",
+    "at": "2026-12-22T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-22",
-  "dibuat": "2026-12-22T15:37+09:00",
+  "dibuat": "2026-12-22T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -20446,9 +20509,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN",
+    "id": "12221704",
+    "status": "terbit",
+    "terbit": "17:05"
    },
    {
     "slot": 6,
@@ -20458,7 +20522,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
