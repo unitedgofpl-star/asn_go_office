@@ -19254,50 +19254,144 @@
    },
    "published_at": "2026-12-22T09:05+09:00",
    "errors": []
+  },
+  "12221202": {
+   "id": "12221202",
+   "status": "published",
+   "created": "2026-12-22T12:02+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "carousel_listicle",
+   "product": "kantor",
+   "content": {
+    "hook": "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet",
+    "subtitle": "Jangan ulangi kesalahan ini saat susun RPJMDes dan Siskeudes!",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "RPJMDes Tak Selaras",
+      "sub": "Visi kepala desa baru berbeda dari dokumen.",
+      "icon": "📋"
+     },
+     {
+      "title": "Musrenbang Formalitas",
+      "sub": "Usulan warga justru terabaikan di Siskeudes.",
+      "icon": "🗣️"
+     },
+     {
+      "title": "Input Siskeudes Terlambat",
+      "sub": "Aplikasi lancar tapi data masuk mepet deadline.",
+      "icon": "💻"
+     },
+     {
+      "title": "Tidak Sinkron Dokumen",
+      "sub": "RKPDes dan APBDes tidak nyambung nominalnya.",
+      "icon": "⚠️"
+     }
+    ],
+    "details": [
+     {
+      "title": "RPJMDes Tak Selaras",
+      "body": "Halo Rekan ASN dan Sobat Desa! Seringkali dokumen RPJMDes tidak diselaraskan sesuai ketentuan. Akibatnya, program kerja tahunan melenceng dan menyulitkan operator saat penginputan data.",
+      "icon": "📋"
+     },
+     {
+      "title": "Musrenbang Formalitas",
+      "body": "Musyawarah perencanaan desa jangan sekadar gugur kewajiban. Pastikan usulan prioritas warga benar-benar masuk ke RKPDes agar tidak ada kendala di tengah jalan saat realisasi anggaran.",
+      "icon": "🗣️"
+     },
+     {
+      "title": "Input Siskeudes Terlambat",
+      "body": "Aplikasi Siskeudes sudah dirancang untuk memudahkan kerja kita. Tapi kalau penginputan menunggu detik-detik terakhir pencairan, sistem pasti bermasalah dan menghambat pekerjaan kantor desa.",
+      "icon": "💻"
+     },
+     {
+      "title": "Tidak Sinkron Dokumen",
+      "body": "Pastikan angka di RKPDes klop dengan APBDes. Perbedaan nominal sekecil apa pun dapat menghambat verifikasi laporan keuangan. Selalu lakukan pemeriksaan ulang sebelum dikunci.",
+      "icon": "⚠️"
+     }
+    ],
+    "note": "Cek selalu ketentuan peraturan perundang-undangan terbaru tentang pengelolaan keuangan desa.",
+    "cta": "Bagikan info ini ke rekan operator desa lainnya ya!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Sering pusing saat musim perencanaan desa karena Siskeudes atau APBDes tidak sinkron? Tenang, mari kita atasi bersama. Yuk, cek kesalahan fatal yang sering bikin perencanaan desa macet supaya kita bisa antisipasi lebih cepat dan bekerja lebih tertib! Ingat, perencanaan yang matang adalah kunci desa maju. Jangan lupa SIMPAN postingan ini dan BAGIKAN ke grup WhatsApp perangkat desa ya! Menurut Sobat Desa, kendala mana nih yang paling sering bikin pusing di kantor?\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#pemerintahandesa",
+     "#siskeudes",
+     "#rpjmdes",
+     "#rkpdes",
+     "#apbdes",
+     "#perangkatdesa",
+     "#asnindonesia"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki kata 'Gak' menjadi 'Tidak' agar sesuai EYD.",
+      "Memperbaiki beberapa kalimat agar lebih baku dan profesional sesuai standar ASN."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12221202/slide_01.jpg",
+    "public/12221202/slide_02.jpg",
+    "public/12221202/slide_03.jpg",
+    "public/12221202/slide_04.jpg",
+    "public/12221202/slide_05.jpg",
+    "public/12221202/slide_06.jpg",
+    "public/12221202/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-22T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhPCtxoGHPS/",
+    "fb": "https://facebook.com/468307299696116_122230687346589464"
+   },
+   "published_at": "2026-12-22T12:03+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12220903 dikirim ke Bos",
-   "at": "2026-12-22 09:04"
+   "last": "Draft #12221202 dikirim ke Bos",
+   "at": "2026-12-22 12:02"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-22 09:02"
+   "at": "2026-12-22 12:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Dokumen desa asal tanda tangan? Bahaya!\"",
-   "at": "2026-12-22 09:03"
+   "last": "Draft selesai: \"4 Kesalahan Fatal Perencanaan Desa Bikin APBDes Macet\"",
+   "at": "2026-12-22 12:02"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-22 08:02"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-22 12:02"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 42 detik siap (gaya navy)",
-   "at": "2026-12-22 09:04"
+   "last": "7 slide gaya merah siap",
+   "at": "2026-12-22 12:02"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12220903 dikirim ke Bos",
-   "at": "2026-12-22 09:05"
+   "last": "Paket TikTok #12221202 dikirim ke Bos",
+   "at": "2026-12-22 12:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-22 09:02"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-22 12:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -19307,6 +19401,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-22 12:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12221202 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-22 12:03",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12221202..."
+  },
+  {
+   "at": "2026-12-22 12:03",
+   "agent": "humas",
+   "msg": "#12221202 → ig, fb"
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "humas",
+   "msg": "Menerbitkan #12221202 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "kepala",
+   "msg": "Draft #12221202 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "desain",
+   "msg": "7 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/kanan/ceklis/angka..."
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Kesalahan Fatal Perencanaan Desa Bikin APBDes Macet\""
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-22 12:02",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-22 09:05",
    "agent": "humas",
@@ -19526,107 +19700,16 @@
    "at": "2026-12-22 06:33",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-22 06:33",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-22 06:33",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-22 06:33",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12220633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-22 06:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: dana desa, BUMDes, pelaporan & pertanggungjaw"
-  },
-  {
-   "at": "2026-12-22 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-21 20:07",
-   "agent": "humas",
-   "msg": "Paket TikTok #12212005 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-21 20:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12212005..."
-  },
-  {
-   "at": "2026-12-21 20:06",
-   "agent": "humas",
-   "msg": "#12212005 → ig, fb"
-  },
-  {
-   "at": "2026-12-21 20:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #12212005 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-21 20:05",
-   "agent": "kepala",
-   "msg": "Draft #12212005 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-21 20:05",
-   "agent": "desain",
-   "msg": "7 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-21 20:05",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/kanan/kartu/angka..."
-  },
-  {
-   "at": "2026-12-21 20:05",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-21 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-21 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table\""
-  },
-  {
-   "at": "2026-12-21 20:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
   }
  ],
  "stats": {
-  "published": 215,
-  "drafts": 270
+  "published": 216,
+  "drafts": 271
  },
- "updated": "2026-12-22T09:05+09:00",
- "cuan_rot": 179,
+ "updated": "2026-12-22T12:04+09:00",
+ "cuan_rot": 180,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "navy",
-   "cover": "angka",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "menjelaskan",
    "expr": "senang",
@@ -19835,10 +19918,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "merah",
+   "cover": "kanan",
+   "list": "ceklis",
+   "detail": "angka",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Awas Bocor! Langkah Aman Pakai AI di Kantor",
   "Sekda Ponorogo Resmi Dikukuhkan Jadi Ketua Dewan Pengurus KORPRI",
   "3 Trik AI Bikin Laporan Kantor Sat-Set",
   "Trik Lolos Seleksi CAT CPNS dan PPPK",
@@ -19877,7 +19970,8 @@
   "Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table",
   "Bikin RPJMDes & APBDes Kilat Pakai Prompt AI Ini",
   "Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru",
-  "Dokumen desa asal tanda tangan? Bahaya!"
+  "Dokumen desa asal tanda tangan? Bahaya!",
+  "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -20189,12 +20283,17 @@
     "did": "12220903",
     "status": "proses",
     "at": "2026-12-22T09:04+09:00"
+   },
+   "3": {
+    "did": "12221202",
+    "status": "proses",
+    "at": "2026-12-22T12:02+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-22",
-  "dibuat": "2026-12-22T09:05+09:00",
+  "dibuat": "2026-12-22T12:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -20235,9 +20334,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet",
+    "id": "12221202",
+    "status": "terbit",
+    "terbit": "12:03"
    },
    {
     "slot": 4,
@@ -20247,7 +20347,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
