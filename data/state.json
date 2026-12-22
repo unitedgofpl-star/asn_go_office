@@ -19496,8 +19496,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12221704 dikirim ke Bos",
-   "at": "2026-12-22 17:05"
+   "last": "Jadwal 18:30 WIT: reels desa",
+   "at": "2026-12-22 18:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -19543,6 +19543,11 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-22 18:32",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels desa"
+  },
   {
    "at": "2026-12-22 17:06",
    "agent": "humas",
@@ -19837,18 +19842,13 @@
    "at": "2026-12-22 09:02",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-22 09:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
   }
  ],
  "stats": {
   "published": 218,
   "drafts": 273
  },
- "updated": "2026-12-22T17:06+09:00",
+ "updated": "2026-12-22T18:32+09:00",
  "cuan_rot": 180,
  "last_followers": 130,
  "style_hist": [
@@ -20441,12 +20441,17 @@
     "did": "12221704",
     "status": "proses",
     "at": "2026-12-22T17:05+09:00"
+   },
+   "6": {
+    "did": "F12220633",
+    "status": "proses",
+    "at": "2026-12-22T18:32+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-22",
-  "dibuat": "2026-12-22T17:06+09:00",
+  "dibuat": "2026-12-22T18:32+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -20520,9 +20525,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin Surat Dinas Rapi Hitungan Menit",
+    "id": "F12220633",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -20532,18 +20537,10 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
-  "manual": [
-   {
-    "jam": "06:33",
-    "id": "F12220633",
-    "jenis": "Carousel",
-    "judul": "Bikin Surat Dinas Rapi Hitungan Menit",
-    "status": "proses"
-   }
-  ],
+  "manual": [],
   "besok_tanggal": "2026-12-23",
   "besok": [
    {
