@@ -19490,50 +19490,147 @@
    },
    "published_at": "2026-12-22T17:05+09:00",
    "errors": []
+  },
+  "12222003": {
+   "id": "12222003",
+   "status": "published",
+   "created": "2026-12-22T20:03+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "tools AI gratis untuk ASN dan perangkat desa",
+   "format": "carousel_listicle",
+   "product": "naskah",
+   "content": {
+    "hook": "Tools AI Gratis Bikin Tugas Kantor Sat-Set",
+    "subtitle": "Tinggalkan cara lama, saatnya kerja lebih cerdas dan cepat.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "ChatGPT untuk Draf Naskah",
+      "sub": "Bikin kerangka surat dan laporan dalam hitungan detik",
+      "icon": "🤖"
+     },
+     {
+      "title": "Canva AI untuk Infografis",
+      "sub": "Desain materi sosialisasi desa instan tanpa ribet",
+      "icon": "🎨"
+     },
+     {
+      "title": "Grammarly untuk Koreksi Teks",
+      "sub": "Pastikan ejaan surat resmi bebas typo",
+      "icon": "✍️"
+     },
+     {
+      "title": "Gemini untuk Analisis Data",
+      "sub": "Rangkum data rekapitulasi program jadi narasi laporan",
+      "icon": "📊"
+     }
+    ],
+    "details": [
+     {
+      "title": "ChatGPT untuk Draf Naskah",
+      "body": "Gunakan untuk menyusun draf awal nota dinas atau laporan kegiatan. Contoh di kantor: Minta AI buatkan kerangka laporan sosialisasi program, lalu sesuaikan dengan format instansi Anda.",
+      "icon": "🤖"
+     },
+     {
+      "title": "Canva AI untuk Infografis",
+      "sub": "",
+      "body": "Manfaatkan fitur desain otomatis untuk membuat materi transparansi anggaran desa. Contoh di desa: Buat poster infografis realisasi APBDes semenarik mungkin untuk dibagikan kepada warga.",
+      "icon": "🎨"
+     },
+     {
+      "title": "Grammarly untuk Koreksi Teks",
+      "sub": "",
+      "body": "Bantu cek tata bahasa dan ejaan pada surat keluar agar lebih profesional. Contoh di kantor: Periksa kembali undangan resmi sebelum ditandatangani oleh pimpinan.",
+      "icon": "✍️"
+     },
+     {
+      "title": "Gemini untuk Analisis Data",
+      "sub": "",
+      "body": "Unggah tabel rekapitulasi data untuk diringkas menjadi poin-poin naratif. Contoh di kantor: Ubah tabel data capaian kinerja bulanan menjadi paragraf pembuka laporan.",
+      "icon": "📊"
+     }
+    ],
+    "note": "Selalu verifikasi ulang hasil kerja AI dan jaga kerahasiaan data instansi sebelum digunakan.",
+    "cta": "Pernah coba yang mana nih? Tulis di kolom komentar ya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Pekerjaan menumpuk menjelang akhir bulan sering bikin kepala pusing ya? Tenang, sekarang banyak tools AI gratis yang siap jadi asisten pribadi di meja kerja kita. Mulai dari menyusun draf surat, bikin infografis desa, sampai merangkum data laporan—semuanya bisa selesai lebih cepat. Yuk, manfaatkan teknologi dengan bijak supaya kita bisa lebih fokus pada pelayanan masyarakat yang prima. Simpan postingan ini buat panduan kerja nanti, dan bagikan ke rekan kerja semeja Anda ya! Tools mana nih yang paling sering Rekan ASN pakai?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asndigital",
+     "#asnkece",
+     "#perangkatdesa",
+     "#aiuntukpemerintahan",
+     "#digitalisasidesa",
+     "#asnindonesia",
+     "#tipskantor"
+    ],
+    "_qc": {
+     "issues": [
+      "Penggunaan klaim angka spesifik pada hook ('4 Tools') diubah menjadi umum demi fleksibilitas regulasi.",
+      "Memeriksa panjang teks agar tetap ringkas dan sesuai kaidah EYD.",
+      "Memastikan tidak ada pelanggaran etika ASN atau keamanan data (menambahkan penekanan verifikasi data instansi)."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12222003/slide_01.jpg",
+    "public/12222003/slide_02.jpg",
+    "public/12222003/slide_03.jpg",
+    "public/12222003/slide_04.jpg",
+    "public/12222003/slide_05.jpg",
+    "public/12222003/slide_06.jpg",
+    "public/12222003/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-23T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhP5xe4DSIJ/",
+    "fb": "https://facebook.com/468307299696116_122230735340589464"
+   },
+   "published_at": "2026-12-22T20:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels desa",
-   "at": "2026-12-22 18:32"
+   "last": "Draft #12222003 dikirim ke Bos",
+   "at": "2026-12-22 20:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Apresiasi Pendampingan BKN, Kepala Daerah se-Kalsel Siap Ter\" (1 sumber, 6 foto)",
-   "at": "2026-12-22 17:02"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-22 20:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Kalsel Capai 100 Persen Penerapan Manajemen Talenta ASN\"",
-   "at": "2026-12-22 17:02"
+   "last": "Draft selesai: \"4 Tools AI Gratis Bikin Tugas Kantor Sat-Set\"",
+   "at": "2026-12-22 20:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-22 17:04"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-22 20:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 6 slide siap",
-   "at": "2026-12-22 17:04"
+   "last": "7 slide gaya kertas siap",
+   "at": "2026-12-22 20:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12221704 dikirim ke Bos",
-   "at": "2026-12-22 17:06"
+   "last": "Menerbitkan #12222003 ke IG & FB...",
+   "at": "2026-12-22 20:03"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-22 15:32"
+   "at": "2026-12-22 20:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -19543,6 +19640,71 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-22 20:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12222003 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-22 20:03",
+   "agent": "kepala",
+   "msg": "Draft #12222003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-22 20:03",
+   "agent": "desain",
+   "msg": "7 slide gaya kertas siap"
+  },
+  {
+   "at": "2026-12-22 20:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya kertas/kanan/ceklis/angka..."
+  },
+  {
+   "at": "2026-12-22 20:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-22 20:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-22 20:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Tools AI Gratis Bikin Tugas Kantor Sat-Set\""
+  },
+  {
+   "at": "2026-12-22 20:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
+  },
+  {
+   "at": "2026-12-22 20:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-22 20:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-22 20:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-22 20:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-22 20:02",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel ai"
+  },
   {
    "at": "2026-12-22 18:32",
    "agent": "kepala",
@@ -19777,92 +19939,16 @@
    "at": "2026-12-22 12:02",
    "agent": "kepala",
    "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-22 12:02",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-22 09:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12220903 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-22 09:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12220903..."
-  },
-  {
-   "at": "2026-12-22 09:05",
-   "agent": "humas",
-   "msg": "#12220903 → ig, fb"
-  },
-  {
-   "at": "2026-12-22 09:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12220903 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-22 09:04",
-   "agent": "kepala",
-   "msg": "Reels #12220903 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-22 09:04",
-   "agent": "desain",
-   "msg": "Reels 42 detik siap (gaya navy)"
-  },
-  {
-   "at": "2026-12-22 09:03",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-22 09:03",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya navy..."
-  },
-  {
-   "at": "2026-12-22 09:03",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Dokumen desa asal tanda tangan? Bahaya!\""
-  },
-  {
-   "at": "2026-12-22 09:02",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: keamanan data & tanda tangan elektronik (TTE/"
-  },
-  {
-   "at": "2026-12-22 09:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-22 09:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 218,
-  "drafts": 273
+  "published": 219,
+  "drafts": 274
  },
- "updated": "2026-12-22T18:32+09:00",
- "cuan_rot": 180,
+ "updated": "2026-12-22T20:04+09:00",
+ "cuan_rot": 181,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -20071,10 +20157,20 @@
    "pose": "menjelaskan__tangan_terbuka",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "kertas",
+   "cover": "kanan",
+   "list": "ceklis",
+   "detail": "angka",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Trik Lolos Seleksi CAT CPNS dan PPPK",
   "Wamendagri Dorong Penguatan Kapasitas ASN demi Pelayanan Publik",
   "Bikin surat dinas sepuluh menit? Bisa!",
   "Kerja Kantor Sat-Set Pakai 3 Trik Prompt AI Ini",
@@ -20113,7 +20209,8 @@
   "Dokumen desa asal tanda tangan? Bahaya!",
   "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet",
   "Bikin Surat Dinas dan Notulen Lebih Efisien",
-  "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN"
+  "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN",
+  "Tools AI Gratis Bikin Tugas Kantor Sat-Set"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -20446,12 +20543,17 @@
     "did": "F12220633",
     "status": "proses",
     "at": "2026-12-22T18:32+09:00"
+   },
+   "7": {
+    "did": "12222003",
+    "status": "proses",
+    "at": "2026-12-22T20:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-22",
-  "dibuat": "2026-12-22T18:32+09:00",
+  "dibuat": "2026-12-22T20:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -20535,9 +20637,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Tools AI Gratis Bikin Tugas Kantor Sat-Set",
+    "id": "12222003",
+    "status": "terbit",
+    "terbit": "20:04"
    }
   ],
   "manual": [],
