@@ -20004,44 +20004,90 @@
    },
    "published_at": "2026-12-23T15:34+09:00",
    "errors": []
+  },
+  "12231705": {
+   "id": "12231705",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-23T17:05+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Mendes Ungkap Jumlah Desa Mandiri Meningkat Jadi 23.409 dalam 2 Tahun",
+   "format": "berita",
+   "content": {
+    "hook": "Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan",
+    "caption": "Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan\n\nHalo Rekan ASN & Sobat Desa! Ada kabar menggembirakan terkait progres pembangunan desa. Menteri Desa dan PDT, Yandri Susanto, memaparkan capaian kinerja dalam dua tahun. Jumlah desa mandiri di Indonesia meningkat, yakni naik sebanyak 6.206 desa menjadi total 23.409 desa. Peningkatan ini merupakan hasil dari program 12 Aksi Bangun Desa Bangun Indonesia yang melibatkan sinergi lintas pihak.\n\nPemerintah masih memiliki fokus untuk mendorong desa-desa yang statusnya masih berkembang, tertinggal, maupun sangat tertinggal agar naik kelas. Fokus utama ke depan adalah pemerataan ekonomi dan pemenuhan pelayanan dasar seperti air bersih, jalan, dan jembatan di berbagai wilayah termasuk Papua. Semangat terus buat rekan-rekan perangkat desa!\n\n💡 Artinya bagi kita: Perangkat desa dituntut untuk terus berkolaborasi dengan berbagai pihak guna meningkatkan status kemandirian.\n\n📰 Sumber:\n• detikNews: https://news.detik.com/berita/d-8809637/mendes-ungkap-jumlah-desa-mandiri-meningkat-jadi-23-409-dalam-2-tahun\n• ANTARA News: https://www.antaranews.com/berita/5932814/mendes-jumlah-desa-mandiri-naik-enam-ribu-dalam-2-tahun-pemerintahan\n📷 Foto: detikNews, ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNDigital",
+     "#InfoDesa",
+     "#KemendesPDT",
+     "#PembangunanDesa",
+     "#SobatDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Ada koreksi pada teks sumber asli detikNews terkait angka 23.049 yang dikoreksi menjadi 23.409 sesuai kutipan langsung."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan. Jumlah desa mandiri naik sebanyak 6.206 desa dalam dua tahun pemerintahan melalui program kolaboratif.",
+     "Pemerintah mendorong desa tertinggal dan berkembang agar naik kelas melalui program aksi bersama. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12231705/slide_01.jpg",
+    "public/12231705/slide_02.jpg"
+   ],
+   "sources": [
+    "https://news.detik.com/berita/d-8809637/mendes-ungkap-jumlah-desa-mandiri-meningkat-jadi-23-409-dalam-2-tahun",
+    "https://www.antaranews.com/berita/5932814/mendes-jumlah-desa-mandiri-naik-enam-ribu-dalam-2-tahun-pemerintahan"
+   ],
+   "scheduled_at": "2026-12-23T17:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhSKGgiEsU9/",
+    "fb": "https://facebook.com/468307299696116_122230903796589464"
+   },
+   "published_at": "2026-12-23T17:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12231533 dikirim ke Bos",
-   "at": "2026-12-23 15:33"
+   "last": "Berita #12231705 dikirim ke Bos",
+   "at": "2026-12-23 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-23 15:32"
+   "last": "Berita: \"Mendes Ungkap Jumlah Desa Mandiri Meningkat Jadi 23.409 dala\" (2 sumber, 2 foto)",
+   "at": "2026-12-23 17:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Website Desa Cuma Buang Anggaran? Ini Faktanya!\"",
-   "at": "2026-12-23 15:33"
+   "last": "Rangkuman: \"Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan\"",
+   "at": "2026-12-23 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-23 15:33"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-23 17:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2026-12-23 15:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-23 17:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12231533 dikirim ke Bos",
-   "at": "2026-12-23 15:36"
+   "last": "Menerbitkan #12231705 ke IG & FB...",
+   "at": "2026-12-23 17:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -20057,6 +20103,66 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-23 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12231705 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-23 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12231705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-23 17:05",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-23 17:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (2 foto)..."
+  },
+  {
+   "at": "2026-12-23 17:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-23 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-23 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan\""
+  },
+  {
+   "at": "2026-12-23 17:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-23 17:04",
+   "agent": "riset",
+   "msg": "Berita: \"Mendes Ungkap Jumlah Desa Mandiri Meningkat Jadi 23.409 dala\" (2 sumber, 2 foto)"
+  },
+  {
+   "at": "2026-12-23 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-23 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-23 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-23 15:36",
    "agent": "humas",
@@ -20296,73 +20402,13 @@
    "at": "2026-12-23 08:04",
    "agent": "humas",
    "msg": "Paket TikTok #12230803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12230803..."
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "humas",
-   "msg": "#12230803 → ig, fb"
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12230803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "kepala",
-   "msg": "Berita #12230803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (2 foto)..."
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia\""
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-23 08:03",
-   "agent": "riset",
-   "msg": "Berita: \"Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Bua\" (2 sumber, 2 foto)"
-  },
-  {
-   "at": "2026-12-23 08:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 224,
-  "drafts": 280
+  "published": 225,
+  "drafts": 281
  },
- "updated": "2026-12-23T15:36+09:00",
+ "updated": "2026-12-23T17:05+09:00",
  "cuan_rot": 186,
  "last_followers": 130,
  "style_hist": [
@@ -20588,7 +20634,6 @@
   }
  ],
  "recent_hooks": [
-  "Menyusun SK Kades dan Perdes Bikin Pusing?",
   "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set",
   "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
   "Desa dapat Rp5 miliar? Ini cara aturnya!",
@@ -20627,7 +20672,8 @@
   "Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia",
   "Bikin laporan kantor malam mingguan terus?",
   "Bikin Laporan Kantor Kilat Pakai Prompt AI",
-  "Website Desa Cuma Buang Anggaran? Ini Faktanya!"
+  "Website Desa Cuma Buang Anggaran? Ini Faktanya!",
+  "Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -20766,7 +20812,9 @@
   "komdigi perkuat 1 750 titik jaringan telekomunikasi jelang n",
   "apresiasi pendampingan bkn  kepala daerah se kalsel siap ter",
   "komisi i dpr  indonesia harus segera punya uu kecerdasan bua",
-  "kemkomdigi  indonesia harus punya ekosistem ai berbasis data"
+  "kemkomdigi  indonesia harus punya ekosistem ai berbasis data",
+  "mendes ungkap jumlah desa mandiri meningkat jadi 23 409 dala",
+  "mendes  jumlah desa mandiri naik enam ribu dalam 2 tahun pem"
  ],
  "slot_log": {
   "2026-12-19": {
@@ -20952,12 +21000,17 @@
     "did": "12231533",
     "status": "proses",
     "at": "2026-12-23T15:33+09:00"
+   },
+   "5": {
+    "did": "12231705",
+    "status": "proses",
+    "at": "2026-12-23T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-23",
-  "dibuat": "2026-12-23T15:36+09:00",
+  "dibuat": "2026-12-23T17:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -21020,9 +21073,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan",
+    "id": "12231705",
+    "status": "terbit",
+    "terbit": "17:05"
    },
    {
     "slot": 6,
@@ -21032,7 +21086,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
