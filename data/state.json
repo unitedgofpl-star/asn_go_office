@@ -20050,50 +20050,131 @@
    },
    "published_at": "2026-12-23T17:05+09:00",
    "errors": []
+  },
+  "12232007": {
+   "id": "12232007",
+   "status": "published",
+   "created": "2026-12-23T20:07+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "carousel_promo",
+   "product": "naskah",
+   "content": {
+    "hook": "Sering Lembur Urus Administrasi Desa yang Menumpuk?",
+    "subtitle": "Transformasi tata kelola desa makin mudah dengan digitalisasi praktis.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Masalah Klasik Birokrasi",
+      "sub": "Sering lembur karena format dokumen tidak seragam.",
+      "icon": "⏳"
+     },
+     {
+      "title": "Standarisasi Itu Kunci",
+      "sub": "Dokumen rapi sesuai ketentuan, kerja jadi lebih efektif.",
+      "icon": "✅"
+     },
+     {
+      "title": "Solusi Digital Praktis",
+      "sub": "Generator Naskah Dinas bantu selesaikan surat dalam hitungan menit.",
+      "icon": "🚀"
+     }
+    ],
+    "details": [
+     {
+      "title": "Masalah Klasik Birokrasi",
+      "body": "Banyak perangkat desa mengeluh menghabiskan waktu berjam-jam hanya untuk menyesuaikan format surat, kop, dan klasifikasi arsip. Pekerjaan rutin ini sering menghambat agenda pembangunan desa yang lebih prioritas. Saatnya beralih dari cara manual.",
+      "icon": "⏳"
+     },
+     {
+      "title": "Standarisasi Itu Kunci",
+      "sub": "Dokumen rapi sesuai ketentuan, kerja jadi lebih efektif.",
+      "body": "Sesuai pedoman tata naskah dinas, dokumen yang rapi dan terstandarisasi mencerminkan tata kelola pemerintahan yang akuntabel. Dengan format baku, komunikasi antarinstansi jadi lebih profesional dan minim revisi.",
+      "icon": "✅"
+     },
+     {
+      "title": "Solusi Digital Praktis",
+      "body": "Gunakan generator naskah dinas untuk membuat surat, nota, hingga surat tugas dengan lebih cepat. Dilengkapi fitur penomoran dan ekspor ke berbagai format untuk memudahkan pekerjaan administrasi harian.",
+      "icon": "🚀"
+     }
+    ],
+    "note": "Selalu cek aturan tata naskah dinas terbaru di instansi Anda masing-masing.",
+    "cta": "Klik tautan di bio untuk mencoba alat bantu naskah dinas sekarang!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Pernah merasa hari-hari habis hanya untuk merapikan format surat dinas? Padahal, masih banyak agenda pembangunan yang harus dikejar. Jangan sampai administrasi yang menumpuk menghambat efektivitas pelayanan kita.\n\nKabar baiknya, sekarang ada cara lebih cerdas! Menggunakan alat bantu digital, rekan-rekan bisa menyusun naskah sesuai aturan yang berlaku dalam hitungan menit saja. Mulai dari kop surat, klasifikasi arsip, hingga penomoran, semua menjadi lebih mudah.\n\nYuk, tingkatkan efisiensi kerja kita agar lebih cepat dan akuntabel. Simpan postingan ini agar tidak lupa, dan bagikan ke rekan kantor supaya pekerjaan makin ringan!\n\nApa bagian paling menyita waktu saat membuat surat dinas di kantor Anda? Cerita di kolom komentar ya!",
+    "hashtags": [
+     "#ASNGODigital",
+     "#PemerintahanDesa",
+     "#TataKelolaDesa",
+     "#DigitalisasiASN",
+     "#KerjaCepat"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim 'Mendukung 8 jenis naskah' menjadi lebih umum karena tidak ada rincian spesifik dalam regulasi yang diverifikasi di slide detail.",
+      "Memperbaiki beberapa kata agar sesuai dengan kaidah EYD/PUEBI yang berlaku."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12232007/slide_01.jpg",
+    "public/12232007/slide_02.jpg",
+    "public/12232007/slide_03.jpg",
+    "public/12232007/slide_04.jpg",
+    "public/12232007/slide_05.jpg",
+    "public/12232007/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-24T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhSfCBKjDq9/",
+    "fb": "https://facebook.com/468307299696116_122230918976589464"
+   },
+   "published_at": "2026-12-23T20:08+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels asn",
-   "at": "2026-12-23 18:32"
+   "last": "Draft #12232007 dikirim ke Bos",
+   "at": "2026-12-23 20:07"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Mendes Ungkap Jumlah Desa Mandiri Meningkat Jadi 23.409 dala\" (2 sumber, 2 foto)",
-   "at": "2026-12-23 17:04"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-23 20:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan\"",
-   "at": "2026-12-23 17:04"
+   "last": "Draft selesai: \"Sering Lembur Urus Administrasi Desa yang Menumpuk?\"",
+   "at": "2026-12-23 20:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-23 17:05"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-23 20:07"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2026-12-23 17:05"
+   "last": "6 slide gaya berita siap",
+   "at": "2026-12-23 20:07"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Menerbitkan #12231705 ke IG & FB...",
-   "at": "2026-12-23 17:05"
+   "last": "Paket TikTok #12232007 dikirim ke Bos",
+   "at": "2026-12-23 20:09"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-23 15:32"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-23 20:03"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -20103,6 +20184,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-23 20:09",
+   "agent": "humas",
+   "msg": "Paket TikTok #12232007 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-23 20:08",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12232007..."
+  },
+  {
+   "at": "2026-12-23 20:08",
+   "agent": "humas",
+   "msg": "#12232007 → ig, fb"
+  },
+  {
+   "at": "2026-12-23 20:07",
+   "agent": "humas",
+   "msg": "Menerbitkan #12232007 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-23 20:07",
+   "agent": "kepala",
+   "msg": "Draft #12232007 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-23 20:07",
+   "agent": "desain",
+   "msg": "6 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-23 20:07",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kiri/kartu/kartu..."
+  },
+  {
+   "at": "2026-12-23 20:07",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-23 20:05",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-23 20:05",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Sering Lembur Urus Administrasi Desa yang Menumpuk?\""
+  },
+  {
+   "at": "2026-12-23 20:03",
+   "agent": "naskah",
+   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
+  },
+  {
+   "at": "2026-12-23 20:03",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-23 20:03",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-23 20:03",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-23 20:03",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-23 20:03",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-23 18:32",
    "agent": "kepala",
@@ -20322,107 +20483,16 @@
    "at": "2026-12-23 12:03",
    "agent": "kepala",
    "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-23 12:03",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-23 09:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12230902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-23 09:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12230902..."
-  },
-  {
-   "at": "2026-12-23 09:04",
-   "agent": "humas",
-   "msg": "#12230902 → ig, fb"
-  },
-  {
-   "at": "2026-12-23 09:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12230902 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-23 09:03",
-   "agent": "kepala",
-   "msg": "Reels #12230902 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-23 09:03",
-   "agent": "desain",
-   "msg": "Reels 48 detik siap (gaya kertas)"
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya kertas..."
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Bikin laporan kantor malam mingguan terus?\""
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-23 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
   }
  ],
  "stats": {
-  "published": 225,
-  "drafts": 281
+  "published": 226,
+  "drafts": 282
  },
- "updated": "2026-12-23T18:32+09:00",
- "cuan_rot": 186,
+ "updated": "2026-12-23T20:09+09:00",
+ "cuan_rot": 187,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "berita",
-   "cover": "berita",
-   "list": "grid",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -20631,10 +20701,20 @@
    "pose": "terkejut__tangan_di_pipi",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "berita",
+   "cover": "kiri",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set",
   "Pembinaan ASN Buol dan Orientasi PPPK Morowali Tekankan Disiplin Integritas",
   "Desa dapat Rp5 miliar? Ini cara aturnya!",
   "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
@@ -20673,7 +20753,8 @@
   "Bikin laporan kantor malam mingguan terus?",
   "Bikin Laporan Kantor Kilat Pakai Prompt AI",
   "Website Desa Cuma Buang Anggaran? Ini Faktanya!",
-  "Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan"
+  "Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan",
+  "Sering Lembur Urus Administrasi Desa yang Menumpuk?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -21010,12 +21091,17 @@
     "did": "F12230632",
     "status": "proses",
     "at": "2026-12-23T18:32+09:00"
+   },
+   "7": {
+    "did": "12232007",
+    "status": "proses",
+    "at": "2026-12-23T20:07+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-23",
-  "dibuat": "2026-12-23T18:32+09:00",
+  "dibuat": "2026-12-23T20:09+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -21099,9 +21185,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Soft-selling",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Sering Lembur Urus Administrasi Desa yang Menumpuk?",
+    "id": "12232007",
+    "status": "terbit",
+    "terbit": "20:08"
    }
   ],
   "manual": [],
