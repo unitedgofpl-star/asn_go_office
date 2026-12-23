@@ -20260,44 +20260,94 @@
    },
    "published_at": "2026-12-24T06:33+09:00",
    "errors": []
+  },
+  "12240803": {
+   "id": "12240803",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-24T08:03+09:00",
+   "pillar": "ASN",
+   "topic": "KemenPANRB hemat Rp1,12 triliun lewat evaluasi belanja digital",
+   "format": "berita",
+   "content": {
+    "hook": "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital",
+    "caption": "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital\n\nHalo Rekan ASN & Sobat Desa! Ada kabar terbaru terkait tata kelola anggaran instansi pemerintah. Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi (KemenPANRB) berhasil menahan belanja teknologi informasi dan komunikasi (TIK) yang dinilai tidak diperlukan senilai Rp1,12 triliun. Langkah ini dilakukan melalui evaluasi kebutuhan dan manfaat belanja digital instansi pemerintah.\n\nMenurut Kepala Biro Komunikasi dan Informasi Publik KemenPANRB Bob Arfan, pengadaan teknologi tersebut sudah dikurasi, direview, dan dicek manfaatnya agar tidak sekadar menambah jumlah sistem, tetapi benar-benar mendukung pelayanan publik dan program prioritas.\n\nBagaimana pengalaman di instansi Rekan ASN terkait pengelolaan aplikasi dan anggaran digital saat ini? Yuk, bagikan cerita dan pendapatmu di kolom komentar!\n\n💡 Artinya bagi kita: Rekan ASN dituntut lebih selektif dan terarah dalam merencanakan pengadaan teknologi serta anggaran digital di instansi masing-masing.\n\n📰 Sumber:\n• ANTARA News: https://www.antaranews.com/berita/5935205/kemenpanrb-hemat-rp112-triliun-lewat-evaluasi-belanja-digital\n• ANTARA News Megapolitan: https://megapolitan.antaranews.com/berita/571262/kemenpanrb-berhasil-hemat-rp112-triliun-lewat-evaluasi-belanja-digital\n📷 Foto: ANTARA News, ANTARA News Megapolitan\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn",
+     "#pemerintahan",
+     "#kemenpanrb",
+     "#digitalisasi",
+     "#tatakelola"
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital. Evaluasi kebutuhan teknologi informasi berhasil menahan belanja instansi pemerintah senilai Rp1,12 triliun.",
+     "Ilustrasi kegiatan kedinasan dan penataan tata kelola pemerintahan yang lebih terarah.",
+     "Pengendalian anggaran dilakukan untuk memastikan setiap pengembangan teknologi sesuai kebutuhan.",
+     "Instansi pemerintah didorong lebih selektif mengalokasikan anggaran agar pelayanan publik semakin optimal.",
+     "Langkah efisiensi ini menjadi bagian dari pembenahan sistem birokrasi pemerintahan. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12240803/slide_01.jpg",
+    "public/12240803/slide_02.jpg",
+    "public/12240803/slide_03.jpg",
+    "public/12240803/slide_04.jpg",
+    "public/12240803/slide_05.jpg"
+   ],
+   "sources": [
+    "https://www.antaranews.com/berita/5935205/kemenpanrb-hemat-rp112-triliun-lewat-evaluasi-belanja-digital",
+    "https://megapolitan.antaranews.com/berita/571262/kemenpanrb-berhasil-hemat-rp112-triliun-lewat-evaluasi-belanja-digital"
+   ],
+   "scheduled_at": "2026-12-24T08:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhTw_hlj3Px/",
+    "fb": "https://facebook.com/468307299696116_122230997618589464"
+   },
+   "published_at": "2026-12-24T08:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12240632 dikirim ke Bos",
-   "at": "2026-12-24 06:32"
+   "last": "Berita #12240803 dikirim ke Bos",
+   "at": "2026-12-24 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-24 06:32"
+   "last": "Berita: \"KemenPANRB hemat Rp1,12 triliun lewat evaluasi belanja digit\" (2 sumber, 5 foto)",
+   "at": "2026-12-24 08:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Surat Dinas & Notulen Sat-Set Pakai AI\"",
-   "at": "2026-12-24 06:32"
+   "last": "Rangkuman: \"KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital\"",
+   "at": "2026-12-24 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-24 06:32"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-24 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2026-12-24 06:32"
+   "last": "Berita 5 slide siap",
+   "at": "2026-12-24 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12240632 dikirim ke Bos",
-   "at": "2026-12-24 06:35"
+   "last": "Paket TikTok #12240803 dikirim ke Bos",
+   "at": "2026-12-24 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -20313,6 +20363,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-24 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12240803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-24 08:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12240803..."
+  },
+  {
+   "at": "2026-12-24 08:04",
+   "agent": "humas",
+   "msg": "#12240803 → ig, fb"
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12240803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "kepala",
+   "msg": "Berita #12240803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "desain",
+   "msg": "Berita 5 slide siap"
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (5 foto)..."
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital\""
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-24 08:03",
+   "agent": "riset",
+   "msg": "Berita: \"KemenPANRB hemat Rp1,12 triliun lewat evaluasi belanja digit\" (2 sumber, 5 foto)"
+  },
+  {
+   "at": "2026-12-24 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-24 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-24 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-24 06:35",
    "agent": "humas",
@@ -20537,88 +20662,13 @@
    "at": "2026-12-23 17:04",
    "agent": "riset",
    "msg": "Berita: \"Mendes Ungkap Jumlah Desa Mandiri Meningkat Jadi 23.409 dala\" (2 sumber, 2 foto)"
-  },
-  {
-   "at": "2026-12-23 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-23 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-23 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-12-23 15:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12231533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-23 15:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12231533..."
-  },
-  {
-   "at": "2026-12-23 15:34",
-   "agent": "humas",
-   "msg": "#12231533 → ig, fb"
-  },
-  {
-   "at": "2026-12-23 15:33",
-   "agent": "humas",
-   "msg": "Menerbitkan #12231533 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-23 15:33",
-   "agent": "kepala",
-   "msg": "Draft #12231533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-23 15:33",
-   "agent": "desain",
-   "msg": "6 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-23 15:33",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/potret/ceklis/versus..."
-  },
-  {
-   "at": "2026-12-23 15:33",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-23 15:33",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-23 15:33",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Website Desa Cuma Buang Anggaran? Ini Faktanya!\""
-  },
-  {
-   "at": "2026-12-23 15:32",
-   "agent": "naskah",
-   "msg": "Menulis carousel: digitalisasi layanan desa, website desa, Prodeskel"
-  },
-  {
-   "at": "2026-12-23 15:32",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
-  "published": 227,
-  "drafts": 284
+  "published": 228,
+  "drafts": 285
  },
- "updated": "2026-12-24T06:35+09:00",
+ "updated": "2026-12-24T08:05+09:00",
  "cuan_rot": 188,
  "last_followers": 130,
  "style_hist": [
@@ -20844,7 +20894,6 @@
   }
  ],
  "recent_hooks": [
-  "Desa dapat Rp5 miliar? Ini cara aturnya!",
   "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
@@ -20883,7 +20932,8 @@
   "Website Desa Cuma Buang Anggaran? Ini Faktanya!",
   "Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan",
   "Sering Lembur Urus Administrasi Desa yang Menumpuk?",
-  "Bikin Surat Dinas & Notulen Sat-Set Pakai AI"
+  "Bikin Surat Dinas & Notulen Sat-Set Pakai AI",
+  "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -21024,7 +21074,9 @@
   "komisi i dpr  indonesia harus segera punya uu kecerdasan bua",
   "kemkomdigi  indonesia harus punya ekosistem ai berbasis data",
   "mendes ungkap jumlah desa mandiri meningkat jadi 23 409 dala",
-  "mendes  jumlah desa mandiri naik enam ribu dalam 2 tahun pem"
+  "mendes  jumlah desa mandiri naik enam ribu dalam 2 tahun pem",
+  "kemenpanrb hemat rp1 12 triliun lewat evaluasi belanja digit",
+  "kemenpanrb berhasil hemat rp1 12 triliun lewat evaluasi bela"
  ],
  "slot_log": {
   "2026-12-19": {
@@ -21232,12 +21284,17 @@
     "did": "12240632",
     "status": "proses",
     "at": "2026-12-24T06:32+09:00"
+   },
+   "1": {
+    "did": "12240803",
+    "status": "proses",
+    "at": "2026-12-24T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-24",
-  "dibuat": "2026-12-24T06:35+09:00",
+  "dibuat": "2026-12-24T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -21256,9 +21313,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital",
+    "id": "12240803",
+    "status": "terbit",
+    "terbit": "08:04"
    },
    {
     "slot": 2,
@@ -21268,7 +21326,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
