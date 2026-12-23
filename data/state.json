@@ -20056,8 +20056,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12231705 dikirim ke Bos",
-   "at": "2026-12-23 17:05"
+   "last": "Jadwal 18:30 WIT: reels asn",
+   "at": "2026-12-23 18:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -20103,6 +20103,11 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-23 18:32",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels asn"
+  },
   {
    "at": "2026-12-23 17:05",
    "agent": "humas",
@@ -20397,18 +20402,13 @@
    "at": "2026-12-23 09:02",
    "agent": "kepala",
    "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-23 08:04",
-   "agent": "humas",
-   "msg": "Paket TikTok #12230803 dikirim ke Bos"
   }
  ],
  "stats": {
   "published": 225,
   "drafts": 281
  },
- "updated": "2026-12-23T17:05+09:00",
+ "updated": "2026-12-23T18:32+09:00",
  "cuan_rot": 186,
  "last_followers": 130,
  "style_hist": [
@@ -21005,12 +21005,17 @@
     "did": "12231705",
     "status": "proses",
     "at": "2026-12-23T17:05+09:00"
+   },
+   "6": {
+    "did": "F12230632",
+    "status": "proses",
+    "at": "2026-12-23T18:32+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-23",
-  "dibuat": "2026-12-23T17:05+09:00",
+  "dibuat": "2026-12-23T18:32+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -21084,9 +21089,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin SKP Digital Semudah [Scroll Medsos]",
+    "id": "F12230632",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -21096,18 +21101,10 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
-  "manual": [
-   {
-    "jam": "06:32",
-    "id": "F12230632",
-    "jenis": "Carousel",
-    "judul": "Bikin SKP Digital Semudah [Scroll Medsos]",
-    "status": "proses"
-   }
-  ],
+  "manual": [],
   "besok_tanggal": "2026-12-24",
   "besok": [
    {
