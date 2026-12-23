@@ -19824,50 +19824,144 @@
    },
    "published_at": "2026-12-23T09:04+09:00",
    "errors": []
+  },
+  "12231205": {
+   "id": "12231205",
+   "status": "published",
+   "created": "2026-12-23T12:05+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "Google Workspace / Excel untuk laporan kantor",
+   "format": "carousel_prompt",
+   "product": "cpns",
+   "content": {
+    "hook": "Bikin Laporan Kantor Kilat Pakai Prompt AI",
+    "subtitle": "Contek prompt siap pakai untuk selesaikan tugas kantor lebih cepat",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Analisis Data Laporan",
+      "sub": "Ringkas data rumit jadi poin penting",
+      "icon": "📊"
+     },
+     {
+      "title": "Bikin Format Tabel",
+      "sub": "Susun kolom Excel otomatis tanpa pusing",
+      "icon": "📑"
+     },
+     {
+      "title": "Rangkum Dokumen Panjang",
+      "sub": "Ekstrak intisari regulasi dalam hitungan detik",
+      "icon": "📝"
+     },
+     {
+      "title": "Audit Rumus Excel",
+      "sub": "Cari error formula dengan bantuan AI",
+      "icon": "🔍"
+     }
+    ],
+    "details": [
+     {
+      "title": "Analisis Data Laporan",
+      "body": "Prompt: 'Bertindaklah sebagai analis data. Tolong ringkas data laporan berikut ke dalam poin-poin utama yang menyoroti tren kenaikan dan penurunan anggaran, serta berikan rekomendasi singkat untuk evaluasi. (Pastikan tidak mengunggah data rahasia negara).' ",
+      "icon": "📊"
+     },
+     {
+      "title": "Bikin Format Tabel",
+      "body": "Prompt: 'Buatkan draf tabel untuk laporan realisasi kegiatan bulanan yang mencakup kolom: No, Nama Kegiatan, Target, Realisasi, Persentase, dan Kendala. Format dalam bentuk tabel teks yang mudah disalin ke Excel.'",
+      "icon": "📑"
+     },
+     {
+      "title": "Rangkum Dokumen Panjang",
+      "body": "Prompt: 'Tolong baca teks kebijakan berikut dan buatkan ringkasan poin-poin penting yang wajib diperhatikan oleh perangkat instansi dalam pelaksanaan tugas operasional harian.'",
+      "icon": "📝"
+     },
+     {
+      "title": "Audit Rumus Excel",
+      "body": "Prompt: 'Saya punya rumus Excel VLOOKUP yang menghasilkan error pada data pegawai ini: [masukkan rumus tanpa data pribadi]. Tolong jelaskan letak kesalahan dan berikan rumus yang benar.'",
+      "icon": "🔍"
+     }
+    ],
+    "note": "Selalu verifikasi ulang hasil keluaran AI dan jaga kerahasiaan data instansi sebelum diserahkan ke pimpinan.",
+    "cta": "SIMPAN postingan ini agar mudah digunakan saat dibutuhkan!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering keteteran bikin laporan karena data menumpuk? Tenang, pekerjaan bisa beres lebih cepat kalau kita tahu cara menggunakannya secara bijak. Memanfaatkan teknologi untuk efisiensi pelayanan publik adalah kunci penting di era digital. Yuk, contek daftar prompt siap pakai di atas untuk membantu menyelesaikan tugas administrasi kantor hari ini. Pastikan selalu menyensor data sensitif dan melakukan verifikasi ulang data ya, Rekan ASN. SIMPAN dan BAGIKAN postingan ini ke rekan kerja satu kantor!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#asn",
+     "#sobatdesa",
+     "#digitalisasiasn",
+     "#pemerintahandesa",
+     "#asnberakhlak",
+     "#tipsasn",
+     "#produktivitas",
+     "#aiuntukasn"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki beberapa kata tidak baku (seperti 'koentji' menjadi 'kunci', 'dicontek' menjadi 'disalin/digunakan' agar lebih profesional sesuai etika ASN).",
+      "Memastikan tidak ada pelanggaran keamanan data dengan mengingatkan agar tidak memasukkan data rahasia/pribadi instansi ke dalam AI publik."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12231205/slide_01.jpg",
+    "public/12231205/slide_02.jpg",
+    "public/12231205/slide_03.jpg",
+    "public/12231205/slide_04.jpg",
+    "public/12231205/slide_05.jpg",
+    "public/12231205/slide_06.jpg",
+    "public/12231205/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-23T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhRn6tkDGYq/",
+    "fb": "https://facebook.com/468307299696116_122230841294589464"
+   },
+   "published_at": "2026-12-23T12:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12230902 dikirim ke Bos",
-   "at": "2026-12-23 09:03"
+   "last": "Draft #12231205 dikirim ke Bos",
+   "at": "2026-12-23 12:06"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-23 09:02"
+   "last": "Menemukan 5 berita tren minggu ini",
+   "at": "2026-12-23 12:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Bikin laporan kantor malam mingguan terus?\"",
-   "at": "2026-12-23 09:02"
+   "last": "Draft selesai: \"Bikin Laporan Kantor Kilat Pakai Prompt AI\"",
+   "at": "2026-12-23 12:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2026-12-23 08:03"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-23 12:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 48 detik siap (gaya kertas)",
-   "at": "2026-12-23 09:03"
+   "last": "7 slide gaya tosca siap",
+   "at": "2026-12-23 12:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12230902 dikirim ke Bos",
-   "at": "2026-12-23 09:04"
+   "last": "Paket TikTok #12231205 dikirim ke Bos",
+   "at": "2026-12-23 12:08"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-23 09:02"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-23 12:03"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -19877,6 +19971,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-23 12:08",
+   "agent": "humas",
+   "msg": "Paket TikTok #12231205 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-23 12:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12231205..."
+  },
+  {
+   "at": "2026-12-23 12:06",
+   "agent": "humas",
+   "msg": "#12231205 → ig, fb"
+  },
+  {
+   "at": "2026-12-23 12:06",
+   "agent": "humas",
+   "msg": "Menerbitkan #12231205 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-23 12:06",
+   "agent": "kepala",
+   "msg": "Draft #12231205 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-23 12:05",
+   "agent": "desain",
+   "msg": "7 slide gaya tosca siap"
+  },
+  {
+   "at": "2026-12-23 12:05",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/berita/grid/chat..."
+  },
+  {
+   "at": "2026-12-23 12:05",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-23 12:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-23 12:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bikin Laporan Kantor Kilat Pakai Prompt AI\""
+  },
+  {
+   "at": "2026-12-23 12:03",
+   "agent": "naskah",
+   "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
+  },
+  {
+   "at": "2026-12-23 12:03",
+   "agent": "riset",
+   "msg": "Menemukan 5 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-23 12:03",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-23 12:03",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-23 12:03",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-23 12:03",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-23 09:04",
    "agent": "humas",
@@ -20096,107 +20270,16 @@
    "at": "2026-12-23 06:32",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-23 06:32",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-23 06:32",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-23 06:32",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12230632 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-23 06:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-"
-  },
-  {
-   "at": "2026-12-23 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-22 20:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12222003 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-22 20:03",
-   "agent": "kepala",
-   "msg": "Draft #12222003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-22 20:03",
-   "agent": "desain",
-   "msg": "7 slide gaya kertas siap"
-  },
-  {
-   "at": "2026-12-22 20:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya kertas/kanan/ceklis/angka..."
-  },
-  {
-   "at": "2026-12-22 20:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-22 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-22 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Tools AI Gratis Bikin Tugas Kantor Sat-Set\""
-  },
-  {
-   "at": "2026-12-22 20:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-22 20:02",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-22 20:02",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-22 20:02",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 222,
-  "drafts": 278
+  "published": 223,
+  "drafts": 279
  },
- "updated": "2026-12-23T09:04+09:00",
- "cuan_rot": 184,
+ "updated": "2026-12-23T12:08+09:00",
+ "cuan_rot": 185,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "ceklis",
-   "detail": "angka",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -20405,10 +20488,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "tosca",
+   "cover": "berita",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "menjelaskan__presentasi",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Mitos vs Fakta Perencanaan Desa: Jangan Salah Langkah!",
   "Pemerintah Siapkan Pengadaan Terpusat Berbasis AI untuk Hemat Anggaran",
   "Menyusun SK Kades dan Perdes Bikin Pusing?",
   "3 Tools AI Gratis Ini Bikin Kerja Kantor Sat-Set",
@@ -20447,7 +20540,8 @@
   "Tools AI Gratis Bikin Tugas Kantor Sat-Set",
   "3 Tools Gratis Bikin Kerja ASN Makin Sat-Set",
   "Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia",
-  "Bikin laporan kantor malam mingguan terus?"
+  "Bikin laporan kantor malam mingguan terus?",
+  "Bikin Laporan Kantor Kilat Pakai Prompt AI"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -20762,12 +20856,17 @@
     "did": "12230902",
     "status": "proses",
     "at": "2026-12-23T09:03+09:00"
+   },
+   "3": {
+    "did": "12231205",
+    "status": "proses",
+    "at": "2026-12-23T12:06+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-23",
-  "dibuat": "2026-12-23T09:04+09:00",
+  "dibuat": "2026-12-23T12:08+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -20808,9 +20907,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Contekan Prompt",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin Laporan Kantor Kilat Pakai Prompt AI",
+    "id": "12231205",
+    "status": "terbit",
+    "terbit": "12:06"
    },
    {
     "slot": 4,
@@ -20820,7 +20920,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
