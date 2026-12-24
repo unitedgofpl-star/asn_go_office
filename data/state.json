@@ -20461,50 +20461,144 @@
    },
    "published_at": "2026-12-24T12:05+09:00",
    "errors": []
+  },
+  "12241532": {
+   "id": "12241532",
+   "status": "published",
+   "created": "2026-12-24T15:32+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "Google Workspace / Excel untuk laporan kantor",
+   "format": "carousel_listicle",
+   "product": "cpns",
+   "content": {
+    "hook": "4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat",
+    "subtitle": "Tinggalkan cara manual, saatnya kerja cerdas dan bebas lembur!",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Gunakan Fitur XLOOKUP",
+      "sub": "Gabung data antar tabel tanpa ribet rumus panjang.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Manfaatkan Pivot Table",
+      "sub": "Rekap ribuan baris data kegiatan hanya dalam hitungan detik.",
+      "icon": "📊"
+     },
+     {
+      "title": "Terapkan Conditional Formatting",
+      "sub": "Deteksi otomatis kesalahan atau target anggaran yang belum tercapai.",
+      "icon": "🎨"
+     },
+     {
+      "title": "Gunakan Dropdown List",
+      "sub": "Hindari salah ketik data input pegawai atau warga desa.",
+      "icon": "📝"
+     }
+    ],
+    "details": [
+     {
+      "title": "Gunakan Fitur XLOOKUP",
+      "body": "Halo Rekan ASN! Sering pusing gabungkan data absensi dan honorarium? Lupakan VLOOKUP yang kaku. XLOOKUP lebih fleksibel mencari data ke kanan atau kiri tanpa takut rumus error saat kolom bergeser.",
+      "icon": "🔍"
+     },
+     {
+      "title": "Manfaatkan Pivot Table",
+      "sub": "",
+      "body": "Sobat Desa yang pegang laporan keuangan, jangan rekap manual! Cukup blok data transaksi, klik Pivot Table, lalu seret kategori ke baris dan nilai ke kolom. Rekap laporan langsung tersaji rapi.",
+      "icon": "📊"
+     },
+     {
+      "title": "Terapkan Conditional Formatting",
+      "sub": "",
+      "body": "Mau cari realisasi anggaran yang minus atau hampir habis? Pakai Conditional Formatting. Beri warna merah otomatis untuk data di bawah target agar langsung kelihatan saat laporan dibuka.",
+      "icon": "🎨"
+     },
+     {
+      "title": "Gunakan Dropdown List",
+      "sub": "",
+      "body": "Cegah typo nama desa atau jabatan di lembar kerja dengan Data Validation. Buat menu dropdown pilihan agar input data makin konsisten, rapi, dan cepat selesai tanpa koreksi ulang.",
+      "icon": "📝"
+     }
+    ],
+    "note": "Selalu sesuaikan format laporan dengan pedoman instansi Anda.",
+    "cta": "Bagikan trik ini ke rekan kerja sebelah meja ya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Masih sering lembur gara-gara urus laporan keuangan atau rekap data manual yang ribet? Yuk, upgrade skill Excel kita biar kerjaan makin sat-set dan bebas stres!\n\nDi postingan ini, Kaka Agus sudah rangkum 4 trik Excel andalan yang bakal bikin tugas administrasi kantor selesai jauh lebih cepat. Mulai dari XLOOKUP sampai Pivot Table, semuanya praktis dan langsung bisa dipraktikkan hari ini.\n\nSIMPAN postingan ini buat contekan pas bikin laporan nanti, dan BAGIKAN ke rekan kerja atau grup WhatsApp kantor ya!\n\nMenurut Rekan ASN, apa rumus Excel paling bikin pusing yang pernah kamu hadapi? Coba tulis di kolom komentar!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#tipsasn",
+     "#pemerintahandesa",
+     "#belajarexcel",
+     "#digitalisasiasn"
+    ],
+    "_qc": {
+     "issues": [
+      "Mengubah sapaan 'Cicilia' di caption menjadi 'Kaka Agus' agar konsisten dengan persona pemeriksa fakta.",
+      "Memeriksa jumlah kata per slide agar tetap berada di bawah batas maksimal 45 kata dan memastikan tidak ada pelanggaran aturan atau etika ASN."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12241532/slide_01.jpg",
+    "public/12241532/slide_02.jpg",
+    "public/12241532/slide_03.jpg",
+    "public/12241532/slide_04.jpg",
+    "public/12241532/slide_05.jpg",
+    "public/12241532/slide_06.jpg",
+    "public/12241532/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-24T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhUkYPNmgZc/",
+    "fb": "https://facebook.com/468307299696116_122231042558589464"
+   },
+   "published_at": "2026-12-24T15:33+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12241204 dikirim ke Bos",
-   "at": "2026-12-24 12:04"
+   "last": "Draft #12241532 dikirim ke Bos",
+   "at": "2026-12-24 15:32"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-24 12:03"
+   "at": "2026-12-24 15:32"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Amankah Data Kantor Digeber Pakai AI?\"",
-   "at": "2026-12-24 12:03"
+   "last": "Draft selesai: \"4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat\"",
+   "at": "2026-12-24 15:32"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
    "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-24 12:04"
+   "at": "2026-12-24 15:32"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya berita siap",
-   "at": "2026-12-24 12:04"
+   "last": "7 slide gaya tosca siap",
+   "at": "2026-12-24 15:32"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12241204 dikirim ke Bos",
-   "at": "2026-12-24 12:07"
+   "last": "Paket TikTok #12241532 dikirim ke Bos",
+   "at": "2026-12-24 15:35"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-24 12:03"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-24 15:32"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -20514,6 +20608,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-24 15:35",
+   "agent": "humas",
+   "msg": "Paket TikTok #12241532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-24 15:33",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12241532..."
+  },
+  {
+   "at": "2026-12-24 15:33",
+   "agent": "humas",
+   "msg": "#12241532 → ig, fb"
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "humas",
+   "msg": "Menerbitkan #12241532 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "kepala",
+   "msg": "Draft #12241532 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "desain",
+   "msg": "7 slide gaya tosca siap"
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/kiri/grid/chat..."
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat\""
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "naskah",
+   "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-24 15:32",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel asn"
+  },
   {
    "at": "2026-12-24 12:07",
    "agent": "humas",
@@ -20733,107 +20907,16 @@
    "at": "2026-12-24 08:02",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-24 08:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-24 08:02",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-24 06:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12240632 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-24 06:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12240632..."
-  },
-  {
-   "at": "2026-12-24 06:33",
-   "agent": "humas",
-   "msg": "#12240632 → ig, fb"
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12240632 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "kepala",
-   "msg": "Draft #12240632 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "desain",
-   "msg": "6 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/kanan/timeline/angka..."
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bikin Surat Dinas & Notulen Sat-Set Pakai AI\""
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "naskah",
-   "msg": "Menulis carousel: prompt ChatGPT/Claude/Gemini untuk surat dinas, no"
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-24 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 230,
-  "drafts": 287
+  "published": 231,
+  "drafts": 288
  },
- "updated": "2026-12-24T12:07+09:00",
- "cuan_rot": 190,
+ "updated": "2026-12-24T15:35+09:00",
+ "cuan_rot": 191,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "terkejut",
-   "expr": "terkejut",
-   "theme": "kertas",
-   "cover": "kiri",
-   "list": "ceklis",
-   "detail": "versus",
-   "pose": "terkejut__tangan_di_pipi",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "menjelaskan",
    "expr": "ceria",
@@ -21042,10 +21125,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "tosca",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
   "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
   "Bikin laporan kerja desa sat-set pakai gratisan!",
   "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri",
@@ -21084,7 +21177,8 @@
   "Bikin Surat Dinas & Notulen Sat-Set Pakai AI",
   "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital",
   "Desa digital bikin warga antre atau senyum?",
-  "Amankah Data Kantor Digeber Pakai AI?"
+  "Amankah Data Kantor Digeber Pakai AI?",
+  "4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -21450,12 +21544,17 @@
     "did": "12241204",
     "status": "proses",
     "at": "2026-12-24T12:04+09:00"
+   },
+   "4": {
+    "did": "12241532",
+    "status": "proses",
+    "at": "2026-12-24T15:32+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-24",
-  "dibuat": "2026-12-24T12:07+09:00",
+  "dibuat": "2026-12-24T15:35+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -21507,9 +21606,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat",
+    "id": "12241532",
+    "status": "terbit",
+    "terbit": "15:33"
    },
    {
     "slot": 5,
@@ -21519,7 +21619,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
