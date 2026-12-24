@@ -20310,26 +20310,85 @@
    },
    "published_at": "2026-12-24T08:04+09:00",
    "errors": []
+  },
+  "12240903": {
+   "id": "12240903",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-24T09:04+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "reels",
+   "product": "naskah",
+   "content": {
+    "hook": "Desa digital bikin warga antre atau senyum?",
+    "caption": "Halo Rekan ASN & Sobat Desa! Digitalisasi layanan desa bukan cuma soal punya website, tapi bagaimana data seperti Prodeskel dan IDM terintegrasi rapi untuk pelayanan publik yang sat-set. Yuk, tingkatkan kualitas tata kelola desa kita bareng-bareng! Simpan video ini dan bagikan ke rekan kerja. Gimana progres digitalisasi di desamu? Tulis di komentar ya!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiDesa",
+     "#PemerintahanDesa",
+     "#SobatDesa",
+     "#Prodeskel",
+     "#IDM",
+     "#ASNGoDigital"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Layanan desa wajib makin cepat dan transparan.",
+      "icon": "⚡"
+     },
+     {
+      "text": "Integrasikan data Prodeskel dan IDM secara berkala.",
+      "icon": "📊"
+     },
+     {
+      "text": "Manfaatkan website desa untuk transparansi anggaran publik.",
+      "icon": "🌐"
+     },
+     {
+      "text": "Yuk, wujudkan pelayanan prima tanpa ribet!",
+      "icon": "🚀"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12240903/cover.jpg"
+   ],
+   "video": "public/12240903/reels.mp4",
+   "scheduled_at": "2026-12-24T09:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DhT4AGNhUKB/",
+    "fb": "https://facebook.com/1978726036436658"
+   },
+   "published_at": "2026-12-24T09:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12240803 dikirim ke Bos",
-   "at": "2026-12-24 08:03"
+   "last": "Reels #12240903 dikirim ke Bos",
+   "at": "2026-12-24 09:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"KemenPANRB hemat Rp1,12 triliun lewat evaluasi belanja digit\" (2 sumber, 5 foto)",
-   "at": "2026-12-24 08:03"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-24 09:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital\"",
-   "at": "2026-12-24 08:03"
+   "last": "Naskah Reels: \"Desa digital bikin warga antre atau senyum?\"",
+   "at": "2026-12-24 09:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -20340,20 +20399,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 5 slide siap",
-   "at": "2026-12-24 08:03"
+   "last": "Reels 39 detik siap (gaya merah)",
+   "at": "2026-12-24 09:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12240803 dikirim ke Bos",
-   "at": "2026-12-24 08:05"
+   "last": "Paket TikTok #12240903 dikirim ke Bos",
+   "at": "2026-12-24 09:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-24 06:32"
+   "at": "2026-12-24 09:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -20363,6 +20422,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-24 09:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12240903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-24 09:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12240903..."
+  },
+  {
+   "at": "2026-12-24 09:06",
+   "agent": "humas",
+   "msg": "#12240903 → ig, fb"
+  },
+  {
+   "at": "2026-12-24 09:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12240903 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-24 09:04",
+   "agent": "kepala",
+   "msg": "Reels #12240903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-24 09:04",
+   "agent": "desain",
+   "msg": "Reels 39 detik siap (gaya merah)"
+  },
+  {
+   "at": "2026-12-24 09:03",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-24 09:03",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya merah..."
+  },
+  {
+   "at": "2026-12-24 09:03",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Desa digital bikin warga antre atau senyum?\""
+  },
+  {
+   "at": "2026-12-24 09:02",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: digitalisasi layanan desa, website desa, Prod"
+  },
+  {
+   "at": "2026-12-24 09:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-24 09:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-24 09:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-24 09:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-24 09:02",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels desa"
+  },
   {
    "at": "2026-12-24 08:05",
    "agent": "humas",
@@ -20587,102 +20721,16 @@
    "at": "2026-12-23 20:03",
    "agent": "naskah",
    "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
-  },
-  {
-   "at": "2026-12-23 20:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-23 20:03",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-23 20:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-23 20:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-23 20:03",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-23 18:32",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-23 17:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #12231705 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-23 17:05",
-   "agent": "kepala",
-   "msg": "Berita #12231705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-23 17:05",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-23 17:05",
-   "agent": "desain",
-   "msg": "Mendesain berita (2 foto)..."
-  },
-  {
-   "at": "2026-12-23 17:05",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-23 17:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-23 17:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan\""
-  },
-  {
-   "at": "2026-12-23 17:04",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-23 17:04",
-   "agent": "riset",
-   "msg": "Berita: \"Mendes Ungkap Jumlah Desa Mandiri Meningkat Jadi 23.409 dala\" (2 sumber, 2 foto)"
   }
  ],
  "stats": {
-  "published": 228,
-  "drafts": 285
+  "published": 229,
+  "drafts": 286
  },
- "updated": "2026-12-24T08:05+09:00",
- "cuan_rot": 188,
+ "updated": "2026-12-24T09:06+09:00",
+ "cuan_rot": 189,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "kertas",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -20891,10 +20939,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Panduan Mudah Pakai AI Gratis di Kantor Tanpa Ribet",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Update Status PPPK Paruh Waktu: Pemda Menanti Aturan Resmi Pusat",
   "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
@@ -20933,7 +20991,8 @@
   "Capaian Pembangunan: Desa Mandiri di Indonesia Meningkat Signifikan",
   "Sering Lembur Urus Administrasi Desa yang Menumpuk?",
   "Bikin Surat Dinas & Notulen Sat-Set Pakai AI",
-  "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital"
+  "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital",
+  "Desa digital bikin warga antre atau senyum?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -21289,12 +21348,17 @@
     "did": "12240803",
     "status": "proses",
     "at": "2026-12-24T08:03+09:00"
+   },
+   "2": {
+    "did": "12240903",
+    "status": "proses",
+    "at": "2026-12-24T09:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-24",
-  "dibuat": "2026-12-24T08:05+09:00",
+  "dibuat": "2026-12-24T09:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -21324,9 +21388,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Desa digital bikin warga antre atau senyum?",
+    "id": "12240903",
+    "status": "terbit",
+    "terbit": "09:06"
    },
    {
     "slot": 3,
@@ -21336,7 +21401,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
