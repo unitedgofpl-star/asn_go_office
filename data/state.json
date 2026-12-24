@@ -20828,44 +20828,90 @@
    },
    "published_at": "2026-12-25T06:34+09:00",
    "errors": []
+  },
+  "12250805": {
+   "id": "12250805",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-25T08:05+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Pertamina Siagakan 761 SPBE, Amankan Stok LPG Nasional Saat Nataru",
+   "format": "berita",
+   "content": {
+    "hook": "Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional",
+    "caption": "Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional\n\nHalo Rekan ASN & Sobat Desa! Menjelang libur Natal dan Tahun Baru, PT Pertamina (Persero) mengambil langkah antisipasi untuk memastikan ketersediaan energi tetap aman. Sebanyak 761 SPBE disiagakan di seluruh Indonesia karena proyeksi penyaluran LPG yang diperkirakan naik sebesar 2,8 persen.\n\nBerdasarkan data BPH Migas, ketahanan stok LPG nasional saat ini berada di kisaran 15 hingga 16 hari. Kesiapan ini juga ditopang oleh terminal LPG, agen, serta pangkalan resmi yang siap melayani kebutuhan masyarakat. Posko Nasional Sektor ESDM turut memantau ketersediaan energi sejak 9 Desember hingga 5 Januari.\n\nBagi rekan-rekan di daerah, informasi ini penting untuk diteruskan kepada warga agar selalu memanfaatkan pangkalan resmi supaya memperoleh LPG dengan tepat takaran dan sesuai harga eceran tertinggi. Bagaimana pengawasan distribusi LPG di wilayah Sobat Desa sejauh ini? Yuk, tulis di kolom komentar!\n\n💡 Artinya bagi kita: Perangkat desa dan ASN dapat menginformasikan kepada warga di wilayah masing-masing agar membeli LPG di pangkalan resmi guna mendapatkan harga yang sesuai.\n\n📰 Sumber:\n• detikFinance: https://finance.detik.com/foto-bisnis/d-8812211/pertamina-siagakan-761-spbe-amankan-stok-lpg-nasional-saat-nataru\n• Kumparan.com: https://kumparan.com/kumparanbisnis/foto-pertamina-siagakan-761-spbe-dan-ribuan-agen-lpg-jelang-nataru-28p01LDwvby\n📷 Foto: detikFinance\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asnupdates",
+     "#sobatdesa",
+     "#pertamina",
+     "#informasipublik",
+     "#pemerintahandesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus klaim 'puluhan terminal' dan 'ratusan ribu pangkalan' yang tidak disebutkan secara spesifik di sumber pertama (SUMBER mencantumkan 43 terminal dan 6.884/281.785 pangkalan)."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional. Persiapan distribusi energi dan pengawasan ketat pasokan LPG menjelang libur akhir tahun.",
+     "Poin pentingnya. Penyaluran LPG secara nasional diproyeksikan mengalami kenaikan sebesar 2,8 persen selama periode Nataru.. Ketahanan stok LPG nasional berada pada kisaran aman yaitu 15 hingga 16 hari.. Distribusi didukung oleh terminal LPG, ribuan agen, serta pangkalan resmi.. Masyarakat diimbau untuk selalu membeli LPG di pangkalan resmi agar sesuai dengan HET.. Perangkat desa dan ASN dapat menginformasikan kepada warga di wilayah masing-masing agar membeli LPG di pangkalan resmi guna mendapatkan harga yang sesuai. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12250805/slide_01.jpg",
+    "public/12250805/slide_02.jpg"
+   ],
+   "sources": [
+    "https://finance.detik.com/foto-bisnis/d-8812211/pertamina-siagakan-761-spbe-amankan-stok-lpg-nasional-saat-nataru",
+    "https://kumparan.com/kumparanbisnis/foto-pertamina-siagakan-761-spbe-dan-ribuan-agen-lpg-jelang-nataru-28p01LDwvby"
+   ],
+   "scheduled_at": "2026-12-25T08:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhWV8bUFL6V/",
+    "fb": "https://facebook.com/468307299696116_122231144960589464"
+   },
+   "published_at": "2026-12-25T08:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12250633 dikirim ke Bos",
-   "at": "2026-12-25 06:33"
+   "last": "Berita #12250805 dikirim ke Bos",
+   "at": "2026-12-25 08:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-25 06:32"
+   "last": "Berita: \"Pertamina Siagakan 761 SPBE, Amankan Stok LPG Nasional Saat \" (2 sumber, 1 foto)",
+   "at": "2026-12-25 08:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Rarikan Perencanaan Desa Sat-Set Pakai Prompt AI\"",
-   "at": "2026-12-25 06:33"
+   "last": "Rangkuman: \"Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional\"",
+   "at": "2026-12-25 08:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-25 06:33"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-25 08:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-12-25 06:33"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-25 08:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12250633 dikirim ke Bos",
-   "at": "2026-12-25 06:35"
+   "last": "Paket TikTok #12250805 dikirim ke Bos",
+   "at": "2026-12-25 08:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -20881,6 +20927,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-25 08:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12250805 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-25 08:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12250805..."
+  },
+  {
+   "at": "2026-12-25 08:06",
+   "agent": "humas",
+   "msg": "#12250805 → ig, fb"
+  },
+  {
+   "at": "2026-12-25 08:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12250805 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-25 08:05",
+   "agent": "kepala",
+   "msg": "Berita #12250805 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-25 08:05",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-25 08:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-25 08:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-25 08:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-25 08:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional\""
+  },
+  {
+   "at": "2026-12-25 08:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-25 08:03",
+   "agent": "riset",
+   "msg": "Berita: \"Pertamina Siagakan 761 SPBE, Amankan Stok LPG Nasional Saat \" (2 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-25 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-25 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-25 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-25 06:35",
    "agent": "humas",
@@ -21105,88 +21226,13 @@
    "at": "2026-12-24 17:03",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-24 17:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5\""
-  },
-  {
-   "at": "2026-12-24 17:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-24 17:03",
-   "agent": "riset",
-   "msg": "Berita: \"Kankemenag Adakan Sosialisasi Pemutakhiran Data SIMPEG 5,ASN\" (1 sumber, 2 foto)"
-  },
-  {
-   "at": "2026-12-24 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-24 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-24 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-24 15:35",
-   "agent": "humas",
-   "msg": "Paket TikTok #12241532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-24 15:33",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12241532..."
-  },
-  {
-   "at": "2026-12-24 15:33",
-   "agent": "humas",
-   "msg": "#12241532 → ig, fb"
-  },
-  {
-   "at": "2026-12-24 15:32",
-   "agent": "humas",
-   "msg": "Menerbitkan #12241532 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-24 15:32",
-   "agent": "kepala",
-   "msg": "Draft #12241532 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-24 15:32",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-24 15:32",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/kiri/grid/chat..."
-  },
-  {
-   "at": "2026-12-24 15:32",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-24 15:32",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 234,
-  "drafts": 292
+  "published": 235,
+  "drafts": 293
  },
- "updated": "2026-12-25T06:35+09:00",
+ "updated": "2026-12-25T08:06+09:00",
  "cuan_rot": 193,
  "last_followers": 130,
  "style_hist": [
@@ -21412,7 +21458,6 @@
   }
  ],
  "recent_hooks": [
-  "Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!",
   "Cara Aman Pakai AI Tanpa Bocorkan Data Instansi",
   "Pentingnya Literasi Digital: Memahami Tata Kelola AI dan Klaim Teknologi",
   "Tools AI Gratis Ini Bikin Kerja ASN Sat-Set",
@@ -21451,7 +21496,8 @@
   "4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat",
   "ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5",
   "Bikin SKP Digital Sat-Set Tanpa Drama Penolakan",
-  "Perencanaan Desa Lebih Cepat dan Efisien dengan AI"
+  "Perencanaan Desa Lebih Cepat dan Efisien dengan AI",
+  "Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -21595,7 +21641,11 @@
   "mendes  jumlah desa mandiri naik enam ribu dalam 2 tahun pem",
   "kemenpanrb hemat rp1 12 triliun lewat evaluasi belanja digit",
   "kemenpanrb berhasil hemat rp1 12 triliun lewat evaluasi bela",
-  "kankemenag adakan sosialisasi pemutakhiran data simpeg 5 asn"
+  "kankemenag adakan sosialisasi pemutakhiran data simpeg 5 asn",
+  "pertamina siagakan 761 spbe  amankan stok lpg nasional saat ",
+  "pertamina siagakan 761 spbe antisipasi kenaikan permintaan e",
+  "foto  pertamina siagakan 761 spbe dan ribuan agen lpg jelang",
+  "kementerian esdm pastikan stok gas lpg aman selama nataru"
  ],
  "slot_log": {
   "2026-12-19": {
@@ -21845,12 +21895,17 @@
     "did": "12250633",
     "status": "proses",
     "at": "2026-12-25T06:33+09:00"
+   },
+   "1": {
+    "did": "12250805",
+    "status": "proses",
+    "at": "2026-12-25T08:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-25",
-  "dibuat": "2026-12-25T06:35+09:00",
+  "dibuat": "2026-12-25T08:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -21869,9 +21924,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional",
+    "id": "12250805",
+    "status": "terbit",
+    "terbit": "08:06"
    },
    {
     "slot": 2,
@@ -21881,7 +21937,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
