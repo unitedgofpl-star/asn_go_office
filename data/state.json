@@ -20555,44 +20555,90 @@
    },
    "published_at": "2026-12-24T15:33+09:00",
    "errors": []
+  },
+  "12241703": {
+   "id": "12241703",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-24T17:03+09:00",
+   "pillar": "ASN",
+   "topic": "Kankemenag Adakan Sosialisasi Pemutakhiran Data SIMPEG 5,ASN MAN 3 Sleman Turut Berpartisipasi — Kemenag Sleman",
+   "format": "berita",
+   "content": {
+    "hook": "ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5",
+    "caption": "ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5\n\nKantor Kementerian Agama Kabupaten Sleman menggelar sosialisasi pemutakhiran data Sistem Informasi Manajemen Kepegawaian (SIMPEG) 5 secara daring bagi PNS dan PPPK di lingkungan Kemenag Sleman. Acara dibuka oleh Kepala Sub Bagian Tata Usaha Kemenag Sleman, H. Achmad Fauzi, yang mengingatkan pentingnya pembaruan data secara berkala. Sesi inti dilanjutkan dengan penjelasan teknis oleh narasumber Siti Mukaromah selaku Analis SDM Aparatur.\n\n💡 Artinya bagi kita: Pemutakhiran data mendukung kelancaran administrasi kepegawaian dan pengembangan karier ASN.\n\n📰 Sumber:\n• Kemenag Sleman: https://sleman.kemenag.go.id/home/2026/12/24/kankemenag-adakan-sosialisasi-pemutakhiran-data-simpeg-5asn-man-3-sleman-turut-berpartisipasi\n📷 Foto: Kemenag Sleman\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#SIMPEG5",
+     "#KemenagSleman",
+     "#ASNBerAKHLAK",
+     "#ManajemenASN",
+     "#DataKepegawaian"
+    ],
+    "_qc": {
+     "issues": [
+      "Angka peserta '490' tidak ditemukan dalam sumber yang melampirkan angka spesifik tersebut (sumber menyebutkan 'sekitar 490', namun untuk menjaga validitas ketat angka pastinya dapat dihilangkan atau disesuaikan menjadi estimasi jika diperlukan, tetapi dalam hal ini angka 490 ada di sumber. Namun, nama pejabat 'H. Achmad Fauzi' dan narasumber 'Siti Mukaromah' ada di sumber).",
+      "Caption mengandung sapaan media sosial yang tidak relevan dengan sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5. Kantor Kemenag Sleman mengadakan sosialisasi pemutakhiran data SIMPEG 5 secara daring.",
+     "Pemaparan materi teknis pemutakhiran data oleh narasumber. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12241703/slide_01.jpg",
+    "public/12241703/slide_02.jpg"
+   ],
+   "sources": [
+    "https://sleman.kemenag.go.id/home/2026/12/24/kankemenag-adakan-sosialisasi-pemutakhiran-data-simpeg-5asn-man-3-sleman-turut-berpartisipasi"
+   ],
+   "scheduled_at": "2026-12-24T17:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhUuuZznzdP/",
+    "fb": "https://facebook.com/468307299696116_122231050712589464"
+   },
+   "published_at": "2026-12-24T17:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12241532 dikirim ke Bos",
-   "at": "2026-12-24 15:32"
+   "last": "Berita #12241703 dikirim ke Bos",
+   "at": "2026-12-24 17:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-24 15:32"
+   "last": "Berita: \"Kankemenag Adakan Sosialisasi Pemutakhiran Data SIMPEG 5,ASN\" (1 sumber, 2 foto)",
+   "at": "2026-12-24 17:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat\"",
-   "at": "2026-12-24 15:32"
+   "last": "Rangkuman: \"ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5\"",
+   "at": "2026-12-24 17:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-24 15:32"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-24 17:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya tosca siap",
-   "at": "2026-12-24 15:32"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-24 17:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12241532 dikirim ke Bos",
-   "at": "2026-12-24 15:35"
+   "last": "Paket TikTok #12241703 dikirim ke Bos",
+   "at": "2026-12-24 17:04"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -20608,6 +20654,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-24 17:04",
+   "agent": "humas",
+   "msg": "Paket TikTok #12241703 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-24 17:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12241703..."
+  },
+  {
+   "at": "2026-12-24 17:04",
+   "agent": "humas",
+   "msg": "#12241703 → ig, fb"
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12241703 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "kepala",
+   "msg": "Berita #12241703 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (2 foto)..."
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5\""
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-24 17:03",
+   "agent": "riset",
+   "msg": "Berita: \"Kankemenag Adakan Sosialisasi Pemutakhiran Data SIMPEG 5,ASN\" (1 sumber, 2 foto)"
+  },
+  {
+   "at": "2026-12-24 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-24 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-24 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-24 15:35",
    "agent": "humas",
@@ -20832,88 +20953,13 @@
    "at": "2026-12-24 09:02",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-24 09:02",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-24 09:02",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-24 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12240803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-24 08:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12240803..."
-  },
-  {
-   "at": "2026-12-24 08:04",
-   "agent": "humas",
-   "msg": "#12240803 → ig, fb"
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12240803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "kepala",
-   "msg": "Berita #12240803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "desain",
-   "msg": "Berita 5 slide siap"
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (5 foto)..."
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital\""
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-24 08:03",
-   "agent": "riset",
-   "msg": "Berita: \"KemenPANRB hemat Rp1,12 triliun lewat evaluasi belanja digit\" (2 sumber, 5 foto)"
-  },
-  {
-   "at": "2026-12-24 08:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 231,
-  "drafts": 288
+  "published": 232,
+  "drafts": 289
  },
- "updated": "2026-12-24T15:35+09:00",
+ "updated": "2026-12-24T17:04+09:00",
  "cuan_rot": 191,
  "last_followers": 130,
  "style_hist": [
@@ -21139,7 +21185,6 @@
   }
  ],
  "recent_hooks": [
-  "Strategi Jitu Taklukkan CAT CPNS dan PPPK",
   "Bikin laporan kerja desa sat-set pakai gratisan!",
   "Kapolri Resmi Menaikkan Pangkat Puluhan Perwira Tinggi dan PNS Polri",
   "Kesalahan Bikin SK Kades dan Perdes yang Sering Bikin Pusing!",
@@ -21178,7 +21223,8 @@
   "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital",
   "Desa digital bikin warga antre atau senyum?",
   "Amankah Data Kantor Digeber Pakai AI?",
-  "4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat"
+  "4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat",
+  "ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -21321,7 +21367,8 @@
   "mendes ungkap jumlah desa mandiri meningkat jadi 23 409 dala",
   "mendes  jumlah desa mandiri naik enam ribu dalam 2 tahun pem",
   "kemenpanrb hemat rp1 12 triliun lewat evaluasi belanja digit",
-  "kemenpanrb berhasil hemat rp1 12 triliun lewat evaluasi bela"
+  "kemenpanrb berhasil hemat rp1 12 triliun lewat evaluasi bela",
+  "kankemenag adakan sosialisasi pemutakhiran data simpeg 5 asn"
  ],
  "slot_log": {
   "2026-12-19": {
@@ -21549,12 +21596,17 @@
     "did": "12241532",
     "status": "proses",
     "at": "2026-12-24T15:32+09:00"
+   },
+   "5": {
+    "did": "12241703",
+    "status": "proses",
+    "at": "2026-12-24T17:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-24",
-  "dibuat": "2026-12-24T15:35+09:00",
+  "dibuat": "2026-12-24T17:04+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -21617,9 +21669,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5",
+    "id": "12241703",
+    "status": "terbit",
+    "terbit": "17:04"
    },
    {
     "slot": 6,
@@ -21629,7 +21682,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
