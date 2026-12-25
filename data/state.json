@@ -21384,44 +21384,99 @@
    },
    "published_at": "2026-12-26T06:36+09:00",
    "errors": []
+  },
+  "12260804": {
+   "id": "12260804",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-26T08:04+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Gampong di Aceh Barat Daya tuntaskan penyaluran BLT dana desa 2026 - ANTARA News Aceh",
+   "format": "berita",
+   "content": {
+    "hook": "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa",
+    "caption": "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa\n\nPemerintah Gampong Ie Lhob di Kabupaten Aceh Barat Daya sukses menuntaskan penyaluran Bantuan Langsung Tunai dana desa tahap akhir yang mencakup pembayaran selama 12 bulan penuh. Penyerahan yang dipusatkan di Kantor Keuchik ini menyasar tiga Keluarga Penerima Manfaat dari kategori lansia secara rapel untuk tiga bulan terakhir. Selain menyalurkan bantuan bagi warga, aparatur gampong juga merampungkan pembayaran insentif bagi seluruh perangkat desa sebagai wujud pemenuhan hak atas pelayanan masyarakat. Langkah penyerahan anggaran menjelang akhir tahun ini diharapkan mampu mendongkrak daya beli warga sekaligus memacu kualitas pelayanan publik di tingkat desa.\n\n💡 Artinya bagi kita: Percepatan realisasi anggaran di penghujung tahun membantu meringankan beban ekonomi warga kurang mampu sekaligus memenuhi hak aparatur.\n\n📰 Sumber:\n• ANTARA News: https://aceh.antaranews.com/berita/416627/gampong-di-aceh-barat-daya-tuntaskan-penyaluran-blt-dana-desa-2026\n📷 Foto: ANTARA News\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#pemerintahandesa",
+     "#danadesa",
+     "#perangkatdesa",
+     "#bltdanadesa",
+     "#kabupatenacehbaratdaya"
+    ],
+    "_qc": {
+     "issues": [
+      "Tahun 2026 ditambahkan ke ringkasan asli meskipun tidak ada di draf awal, tetapi ada di sumber. Namun, karena draf awal tidak menyertakan tahun 2026 pada judul dan beberapa bagian, kita sesuaikan dengan sumber yang menyebutkan tahun 2026.",
+      "Nama-nama spesifik penerima (Saumil Fazil, Ramani, Janiah) dan dusunnya tidak perlu dimasukkan ke rangkuman karena terlalu detail untuk format ringkasan singkat."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa. Pemerintah Gampong Ie Lhob tuntas menyalurkan BLT dana desa selama 12 bulan penuh tahun 2026.",
+     "",
+     "",
+     "",
+     "",
+     " Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12260804/slide_01.jpg",
+    "public/12260804/slide_02.jpg",
+    "public/12260804/slide_03.jpg",
+    "public/12260804/slide_04.jpg",
+    "public/12260804/slide_05.jpg",
+    "public/12260804/slide_06.jpg"
+   ],
+   "sources": [
+    "https://aceh.antaranews.com/berita/416627/gampong-di-aceh-barat-daya-tuntaskan-penyaluran-blt-dana-desa-2026"
+   ],
+   "scheduled_at": "2026-12-26T08:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhY6qAsDG1M/",
+    "fb": "https://facebook.com/468307299696116_122231289656589464"
+   },
+   "published_at": "2026-12-26T08:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12260635 dikirim ke Bos",
-   "at": "2026-12-26 06:35"
+   "last": "Berita #12260804 dikirim ke Bos",
+   "at": "2026-12-26 08:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-26 06:34"
+   "last": "Berita: \"Gampong di Aceh Barat Daya tuntaskan penyaluran BLT dana des\" (1 sumber, 6 foto)",
+   "at": "2026-12-26 08:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"5 Kesalahan Excel yang Bikin Laporan ASN Berantakan\"",
-   "at": "2026-12-26 06:35"
+   "last": "Rangkuman: \"Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa\"",
+   "at": "2026-12-26 08:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-26 06:35"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-26 08:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya navy siap",
-   "at": "2026-12-26 06:35"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-26 08:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12260635 dikirim ke Bos",
-   "at": "2026-12-26 06:37"
+   "last": "Paket TikTok #12260804 dikirim ke Bos",
+   "at": "2026-12-26 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -21437,6 +21492,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-26 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12260804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-26 08:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12260804..."
+  },
+  {
+   "at": "2026-12-26 08:05",
+   "agent": "humas",
+   "msg": "#12260804 → ig, fb"
+  },
+  {
+   "at": "2026-12-26 08:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12260804 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-26 08:04",
+   "agent": "kepala",
+   "msg": "Berita #12260804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-26 08:04",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-26 08:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-26 08:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-26 08:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-26 08:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa\""
+  },
+  {
+   "at": "2026-12-26 08:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-26 08:03",
+   "agent": "riset",
+   "msg": "Berita: \"Gampong di Aceh Barat Daya tuntaskan penyaluran BLT dana des\" (1 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-26 08:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-26 08:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-26 08:03",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-26 06:37",
    "agent": "humas",
@@ -21661,88 +21791,13 @@
    "at": "2026-12-25 17:03",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-25 17:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Waspada Serangan Siber Libur Nataru, Ini Imbauan Komdigi\""
-  },
-  {
-   "at": "2026-12-25 17:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-25 17:03",
-   "agent": "riset",
-   "msg": "Berita: \"Komdigi Minta Operator Seluler Waspadai Serangan Siber di Na\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-25 17:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-25 17:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-25 17:02",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-25 15:37",
-   "agent": "humas",
-   "msg": "Paket TikTok #12251535 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-25 15:36",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12251535..."
-  },
-  {
-   "at": "2026-12-25 15:36",
-   "agent": "humas",
-   "msg": "#12251535 → ig, fb"
-  },
-  {
-   "at": "2026-12-25 15:35",
-   "agent": "humas",
-   "msg": "Menerbitkan #12251535 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-25 15:35",
-   "agent": "kepala",
-   "msg": "Draft #12251535 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-25 15:35",
-   "agent": "desain",
-   "msg": "6 slide gaya kertas siap"
-  },
-  {
-   "at": "2026-12-25 15:35",
-   "agent": "desain",
-   "msg": "Mendesain gaya kertas/kanan/kartu/kartu..."
-  },
-  {
-   "at": "2026-12-25 15:35",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-25 15:35",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 241,
-  "drafts": 300
+  "published": 242,
+  "drafts": 301
  },
- "updated": "2026-12-26T06:37+09:00",
+ "updated": "2026-12-26T08:05+09:00",
  "cuan_rot": 197,
  "last_followers": 130,
  "style_hist": [
@@ -21968,7 +22023,6 @@
   }
  ],
  "recent_hooks": [
-  "Biar Kerja Sat-Set, Ini 4 Prompt AI Gratisnya!",
   "Bongkar Mitos Pengelolaan Dana Desa yang Sering Bikin Salah Paham",
   "Diplomasi G20 Buka Peluang Ekosistem AI Nasional",
   "Bikin SK Kades dan Perdes Tanpa Pusing Format",
@@ -22007,7 +22061,8 @@
   "Rahasia Perangkat Desa Bikin Surat Dinas Secepat Kilat",
   "Waspada Serangan Siber Libur Nataru, Ini Imbauan Komdigi",
   "Kesalahan Fatal Saat Pakai AI di Kantor",
-  "Kesalahan Excel yang Bikin Laporan ASN Berantakan"
+  "Kesalahan Excel yang Bikin Laporan ASN Berantakan",
+  "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -22157,7 +22212,9 @@
   "foto  pertamina siagakan 761 spbe dan ribuan agen lpg jelang",
   "kementerian esdm pastikan stok gas lpg aman selama nataru",
   "komdigi minta operator seluler waspadai serangan siber di na",
-  "berita kini   kemkomdigi imbau penyelenggara layanan digital"
+  "berita kini   kemkomdigi imbau penyelenggara layanan digital",
+  "gampong di aceh barat daya tuntaskan penyaluran blt dana des",
+  "gampong di aceh barat daya tuntaskan penyaluran blt dana des"
  ],
  "slot_log": {
   "2026-12-19": {
@@ -22449,12 +22506,17 @@
     "did": "12260635",
     "status": "proses",
     "at": "2026-12-26T06:35+09:00"
+   },
+   "1": {
+    "did": "12260804",
+    "status": "proses",
+    "at": "2026-12-26T08:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-26",
-  "dibuat": "2026-12-26T06:37+09:00",
+  "dibuat": "2026-12-26T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -22473,9 +22535,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa",
+    "id": "12260804",
+    "status": "terbit",
+    "terbit": "08:05"
    },
    {
     "slot": 2,
@@ -22485,7 +22548,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
