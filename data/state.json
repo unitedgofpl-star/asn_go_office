@@ -21501,50 +21501,133 @@
    },
    "published_at": "2026-12-26T09:07+09:00",
    "errors": []
+  },
+  "12261204": {
+   "id": "12261204",
+   "status": "published",
+   "created": "2026-12-26T12:04+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Office",
+   "format": "carousel_prompt",
+   "product": "kantor",
+   "content": {
+    "hook": "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat",
+    "subtitle": "Contek langsung buat atasi buntu saat susun sasaran kerja",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Bikin Butir SKP",
+      "sub": "Ubah tugas jabatan jadi sasaran kerja",
+      "icon": "📝"
+     },
+     {
+      "title": "Susun Bukti Dukung",
+      "sub": "Cari ide laporan kinerja tanpa pusing",
+      "icon": "📂"
+     },
+     {
+      "title": "Evaluasi Kinerja Bulanan",
+      "sub": "Draft narasi capaian kerja sat-set",
+      "icon": "⚡"
+     }
+    ],
+    "details": [
+     {
+      "title": "Bikin Butir SKP",
+      "body": "Prompt: 'Bertindaklah sebagai asesor kepegawaian. Buatlah draf butir Rencana Hasil Kerja SKP untuk jabatan [Sebutkan Jabatan/JFU] berdasarkan ketentuan yang berlaku. Buat ringkas dan terukur.'",
+      "icon": "📝"
+     },
+     {
+      "title": "Susun Bukti Dukung",
+      "body": "Prompt: 'Saya ASN bidang [Sebutkan Bidang Kerja]. Sebutkan 5 jenis dokumen atau laporan konkret yang paling valid sebagai bukti dukung untuk Rencana Hasil Kerja tentang [Sebutkan Topik].'",
+      "icon": "📂"
+     },
+     {
+      "title": "Evaluasi Kinerja Bulanan",
+      "body": "Prompt: 'Tuliskan draf laporan evaluasi bulanan kinerja pegawai dengan nada profesional untuk capaian kegiatan [Sebutkan Kegiatan] yang hasilnya [Sebutkan Hasil Singkat]. Batasi 3 paragraf.'",
+      "icon": "⚡"
+     }
+    ],
+    "note": "Selalu sesuaikan hasil AI dengan aturan instansi masing-masing.",
+    "cta": "Simpan postingan ini biar gampang dicontek pas jam kerja!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering pusing pas mau input SKP digital atau e-Kinerja gara-gara bingung merangkai kalimat? Tenang, Kaka punya contekan prompt AI siap salin nih! Tinggal ganti bagian dalam kurung siku sesuai tugas harian Rekan ASN, kerjaan langsung beres tanpa drama revisi. AI memang asyik buat bantu mikir, tapi pastikan tetap sesuaikan dengan regulasi instansi ya. Yuk, manfaatkan teknologi biar kita makin produktif dan kerjaan kantor cepat selesai. Coba tulis di kolom komentar, apa bagian SKP yang paling bikin Rekan ASN mager? Jangan lupa tap tombol SIMPAN dan BAGIKAN ke rekan sekantor ya!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNGodigital",
+     "#SKPDigital",
+     "#EKinerja",
+     "#MyASN",
+     "#AIBerbagi",
+     "#TipsASN",
+     "#ASNproduktif"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus penyebutan 'PermenPANRB terbaru' menjadi 'ketentuan yang berlaku' agar lebih umum dan aman.",
+      "Memperbaiki typo pada caption ('merangkkai' menjadi 'merangkai').",
+      "Memastikan panjang teks per slide/detail di bawah 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12261204/slide_01.jpg",
+    "public/12261204/slide_02.jpg",
+    "public/12261204/slide_03.jpg",
+    "public/12261204/slide_04.jpg",
+    "public/12261204/slide_05.jpg",
+    "public/12261204/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-26T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhZWEwPEei5/",
+    "fb": "https://facebook.com/468307299696116_122231320346589464"
+   },
+   "published_at": "2026-12-26T12:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12260905 dikirim ke Bos",
-   "at": "2026-12-26 09:06"
+   "last": "Draft #12261204 dikirim ke Bos",
+   "at": "2026-12-26 12:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-26 09:03"
+   "at": "2026-12-26 12:02"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Bikin surat dinas sepuluh kali lebih cepat!\"",
-   "at": "2026-12-26 09:05"
+   "last": "Draft selesai: \"3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat\"",
+   "at": "2026-12-26 12:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-26 08:04"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-26 12:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 44 detik siap (gaya ungu)",
-   "at": "2026-12-26 09:06"
+   "last": "6 slide gaya navy siap",
+   "at": "2026-12-26 12:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12260905 dikirim ke Bos",
-   "at": "2026-12-26 09:07"
+   "last": "Paket TikTok #12261204 dikirim ke Bos",
+   "at": "2026-12-26 12:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-26 09:03"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-26 12:02"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -21554,6 +21637,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-26 12:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12261204 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-26 12:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12261204..."
+  },
+  {
+   "at": "2026-12-26 12:05",
+   "agent": "humas",
+   "msg": "#12261204 → ig, fb"
+  },
+  {
+   "at": "2026-12-26 12:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12261204 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-26 12:04",
+   "agent": "kepala",
+   "msg": "Draft #12261204 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-26 12:04",
+   "agent": "desain",
+   "msg": "6 slide gaya navy siap"
+  },
+  {
+   "at": "2026-12-26 12:04",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/kiri/grid/chat..."
+  },
+  {
+   "at": "2026-12-26 12:04",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-26 12:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-26 12:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat\""
+  },
+  {
+   "at": "2026-12-26 12:02",
+   "agent": "naskah",
+   "msg": "Menulis carousel: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Offic"
+  },
+  {
+   "at": "2026-12-26 12:02",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-26 12:02",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-26 12:02",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-26 12:02",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-26 12:02",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-26 09:07",
    "agent": "humas",
@@ -21773,107 +21936,16 @@
    "at": "2026-12-26 06:34",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-26 06:34",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-26 06:34",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-26 06:34",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12260633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-26 06:32",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: tips produktivitas ASN pakai tools digital gr"
-  },
-  {
-   "at": "2026-12-26 06:32",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-25 20:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12252004 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-25 20:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12252004..."
-  },
-  {
-   "at": "2026-12-25 20:04",
-   "agent": "humas",
-   "msg": "#12252004 → ig, fb"
-  },
-  {
-   "at": "2026-12-25 20:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12252004 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-25 20:04",
-   "agent": "kepala",
-   "msg": "Draft #12252004 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-25 20:04",
-   "agent": "desain",
-   "msg": "7 slide gaya ungu siap"
-  },
-  {
-   "at": "2026-12-25 20:04",
-   "agent": "desain",
-   "msg": "Mendesain gaya ungu/potret/grid/chat..."
-  },
-  {
-   "at": "2026-12-25 20:04",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-25 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-25 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Kesalahan Fatal Saat Pakai AI di Kantor\""
-  },
-  {
-   "at": "2026-12-25 20:02",
-   "agent": "naskah",
-   "msg": "Menulis carousel: etika & keamanan data saat pakai AI di instansi"
   }
  ],
  "stats": {
-  "published": 243,
-  "drafts": 302
+  "published": 244,
+  "drafts": 303
  },
- "updated": "2026-12-26T09:07+09:00",
- "cuan_rot": 197,
+ "updated": "2026-12-26T12:06+09:00",
+ "cuan_rot": 198,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "merah",
-   "cover": "kanan",
-   "list": "ceklis",
-   "detail": "angka",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "senang",
@@ -22082,10 +22154,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "navy",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Diplomasi G20 Buka Peluang Ekosistem AI Nasional",
   "Bikin SK Kades dan Perdes Tanpa Pusing Format",
   "Jangan Asal Masukkan Data ke AI, Rekan ASN!",
   "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO",
@@ -22124,7 +22206,8 @@
   "Kesalahan Fatal Saat Pakai AI di Kantor",
   "Kesalahan Excel yang Bikin Laporan ASN Berantakan",
   "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa",
-  "Bikin surat dinas sepuluh kali lebih cepat!"
+  "Bikin surat dinas sepuluh kali lebih cepat!",
+  "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -22578,12 +22661,17 @@
     "did": "12260905",
     "status": "proses",
     "at": "2026-12-26T09:06+09:00"
+   },
+   "3": {
+    "did": "12261204",
+    "status": "proses",
+    "at": "2026-12-26T12:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-26",
-  "dibuat": "2026-12-26T09:07+09:00",
+  "dibuat": "2026-12-26T12:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -22624,9 +22712,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Contekan Prompt",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat",
+    "id": "12261204",
+    "status": "terbit",
+    "terbit": "12:05"
    },
    {
     "slot": 4,
@@ -22636,7 +22725,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
