@@ -21584,50 +21584,131 @@
    },
    "published_at": "2026-12-26T12:05+09:00",
    "errors": []
+  },
+  "12261534": {
+   "id": "12261534",
+   "status": "published",
+   "created": "2026-12-26T15:34+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "administrasi desa, tata naskah dinas desa, SK Kades, Perdes",
+   "format": "carousel_mitos",
+   "product": "naskah",
+   "content": {
+    "hook": "Bikin SK Kades dan Perdes Pakai AI?",
+    "subtitle": "Mitos dan fakta tata naskah dinas desa yang wajib Sobat tahu.",
+    "mood": "terkejut",
+    "items": [
+     {
+      "title": "MITOS: AI Gantikan Peran Pembuat Perdes",
+      "sub": "Apakah benar mesin bisa menyusun seluruh regulasi desa?",
+      "icon": "🤖"
+     },
+     {
+      "title": "MITOS: Format Surat Desa Bebas Suka-Suka",
+      "sub": "Benarkah tata naskah dinas boleh mengabaikan aturan baku?",
+      "icon": "📝"
+     },
+     {
+      "title": "MITOS: SK Kades Cukup Copas dari Google",
+      "sub": "Amankah menyalin draf keputusan tanpa verifikasi mendalam?",
+      "icon": "🔍"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: AI Gantikan Peran Pembuat Perdes",
+      "body": "FAKTA: AI hanya asisten untuk membantu menyusun draf awal. Keputusan hukum, substansi, dan kewenangan penuh tetap berada di tangan aparatur desa sesuai dengan ketentuan tata naskah dinas yang berlaku.",
+      "icon": "🤖"
+     },
+     {
+      "title": "MITOS: Format Surat Desa Bebas Suka-Suka",
+      "body": "FAKTA: Penyusunan Perdes dan SK Kades wajib mematuhi pedoman tata naskah dinas daerah serta peraturan perundang-undangan yang berlaku. Format dokumen resmi tidak boleh disusun berdasarkan selera pribadi.",
+      "icon": "📝"
+     },
+     {
+      "title": "MITOS: SK Kades Cukup Copas dari Google",
+      "body": "FAKTA: Menyalin draf dari internet tanpa verifikasi sering berakibat fatal karena tidak sesuai dengan nomenklatur dan kondisi riil desa. Selalu lakukan penyesuaian mendalam agar dokumen sah secara hukum.",
+      "icon": "🔍"
+     }
+    ],
+    "note": "Cek selalu regulasi terbaru di instansi daerah Anda.",
+    "cta": "Bagikan trik ini ke rekan perangkat desa lainnya sekarang!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering menemukan draf SK Kades atau Perdes yang asal ambil dari internet? Hati-hati, administrasi desa butuh ketelitian dan kepatuhan pada aturan yang berlaku. Di carousel kali ini, kita kupas tuntas mitos versus fakta seputar penyusunan dokumen desa agar kerjaan makin efisien namun tetap taat regulasi. Yuk, manfaatkan AI sebagai asisten, bukan pengganti ketelitian. Jangan lupa klik tombol SIMPAN dan BAGIKAN ke rekan sejawat. Apa tantangan tersulit Sobat saat menyusun Perdes tahun ini?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiDesa",
+     "#PerangkatDesa",
+     "#TataNaskahDinas",
+     "#ASNGoDigital",
+     "#AdministrasiDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus penyebutan spesifik Permendagri yang rentan salah kutip jika tidak merujuk nomor/tahun secara presisi.",
+      "Memastikan bahasa tetap formal namun komunikatif sesuai etika ASN.",
+      "Memperbaiki diksi agar tidak terkesan meremehkan prosedur administrasi negara."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12261534/slide_01.jpg",
+    "public/12261534/slide_02.jpg",
+    "public/12261534/slide_03.jpg",
+    "public/12261534/slide_04.jpg",
+    "public/12261534/slide_05.jpg",
+    "public/12261534/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-26T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhZuGu0nqDN/",
+    "fb": "https://facebook.com/468307299696116_122231340632589464"
+   },
+   "published_at": "2026-12-26T15:34+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12261204 dikirim ke Bos",
-   "at": "2026-12-26 12:04"
+   "last": "Draft #12261534 dikirim ke Bos",
+   "at": "2026-12-26 15:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-26 12:02"
+   "at": "2026-12-26 15:32"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat\"",
-   "at": "2026-12-26 12:03"
+   "last": "Draft selesai: \"Bikin SK Kades dan Perdes Pakai AI?\"",
+   "at": "2026-12-26 15:33"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
    "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-26 12:04"
+   "at": "2026-12-26 15:34"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2026-12-26 12:04"
+   "last": "6 slide gaya merah siap",
+   "at": "2026-12-26 15:34"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12261204 dikirim ke Bos",
-   "at": "2026-12-26 12:06"
+   "last": "Paket TikTok #12261534 dikirim ke Bos",
+   "at": "2026-12-26 15:36"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-26 12:02"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-26 15:32"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -21637,6 +21718,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-26 15:36",
+   "agent": "humas",
+   "msg": "Paket TikTok #12261534 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-26 15:34",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12261534..."
+  },
+  {
+   "at": "2026-12-26 15:34",
+   "agent": "humas",
+   "msg": "#12261534 → ig, fb"
+  },
+  {
+   "at": "2026-12-26 15:34",
+   "agent": "humas",
+   "msg": "Menerbitkan #12261534 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-26 15:34",
+   "agent": "kepala",
+   "msg": "Draft #12261534 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-26 15:34",
+   "agent": "desain",
+   "msg": "6 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-26 15:34",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/potret/kartu/versus..."
+  },
+  {
+   "at": "2026-12-26 15:34",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-26 15:33",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-26 15:33",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bikin SK Kades dan Perdes Pakai AI?\""
+  },
+  {
+   "at": "2026-12-26 15:32",
+   "agent": "naskah",
+   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
+  },
+  {
+   "at": "2026-12-26 15:32",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-26 15:32",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-26 15:32",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-26 15:32",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-26 15:32",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel desa"
+  },
   {
    "at": "2026-12-26 12:06",
    "agent": "humas",
@@ -21856,107 +22017,16 @@
    "at": "2026-12-26 08:03",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-26 08:03",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-26 08:03",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-26 06:37",
-   "agent": "humas",
-   "msg": "Paket TikTok #12260635 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-26 06:36",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12260635..."
-  },
-  {
-   "at": "2026-12-26 06:36",
-   "agent": "humas",
-   "msg": "#12260635 → ig, fb"
-  },
-  {
-   "at": "2026-12-26 06:35",
-   "agent": "humas",
-   "msg": "Menerbitkan #12260635 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-26 06:35",
-   "agent": "kepala",
-   "msg": "Draft #12260635 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-26 06:35",
-   "agent": "desain",
-   "msg": "7 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-26 06:35",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/kiri/ceklis/angka..."
-  },
-  {
-   "at": "2026-12-26 06:35",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-26 06:35",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-26 06:35",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"5 Kesalahan Excel yang Bikin Laporan ASN Berantakan\""
-  },
-  {
-   "at": "2026-12-26 06:34",
-   "agent": "naskah",
-   "msg": "Menulis carousel: Google Workspace / Excel untuk laporan kantor"
-  },
-  {
-   "at": "2026-12-26 06:34",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-26 06:34",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-26 06:34",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
   }
  ],
  "stats": {
-  "published": 244,
-  "drafts": 303
+  "published": 245,
+  "drafts": 304
  },
- "updated": "2026-12-26T12:06+09:00",
+ "updated": "2026-12-26T15:36+09:00",
  "cuan_rot": 198,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "senang",
-   "theme": "berita",
-   "cover": "kiri",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -22165,10 +22235,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "terkejut",
+   "expr": "terkejut",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "versus",
+   "pose": "terkejut__tangan_di_pipi",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Bikin SK Kades dan Perdes Tanpa Pusing Format",
   "Jangan Asal Masukkan Data ke AI, Rekan ASN!",
   "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO",
   "Pusing susun RPJMDes dan RKPDes bolak-balik?",
@@ -22207,7 +22287,8 @@
   "Kesalahan Excel yang Bikin Laporan ASN Berantakan",
   "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa",
   "Bikin surat dinas sepuluh kali lebih cepat!",
-  "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat"
+  "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat",
+  "Bikin SK Kades dan Perdes Pakai AI?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -22666,12 +22747,17 @@
     "did": "12261204",
     "status": "proses",
     "at": "2026-12-26T12:04+09:00"
+   },
+   "4": {
+    "did": "12261534",
+    "status": "proses",
+    "at": "2026-12-26T15:34+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-26",
-  "dibuat": "2026-12-26T12:06+09:00",
+  "dibuat": "2026-12-26T15:36+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -22723,9 +22809,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Mitos vs Fakta",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin SK Kades dan Perdes Pakai AI?",
+    "id": "12261534",
+    "status": "terbit",
+    "terbit": "15:34"
    },
    {
     "slot": 5,
@@ -22735,7 +22822,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
