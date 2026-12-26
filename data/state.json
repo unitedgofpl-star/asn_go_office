@@ -21665,44 +21665,92 @@
    },
    "published_at": "2026-12-26T15:34+09:00",
    "errors": []
+  },
+  "12261705": {
+   "id": "12261705",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-26T17:05+09:00",
+   "pillar": "ASN",
+   "topic": "Komdigi pastikan kesiapan layanan telekomunikasi jelang masa liburan",
+   "format": "berita",
+   "content": {
+    "hook": "Kesiapan Layanan Telekomunikasi dan Satgas Mudik",
+    "caption": "Kesiapan Layanan Telekomunikasi dan Satgas Mudik\n\nKementerian Komunikasi dan Digital memastikan kesiapan infrastruktur telekomunikasi secara nasional menjelang periode Ramadhan dan Lebaran 2026. Pemerintah mengerahkan satuan tugas bersama operator seluler untuk memantau kualitas layanan telekomunikasi di berbagai lokasi strategis. Pemerintah juga menyiagakan sistem peringatan dini dan meningkatkan layanan darurat Call Center 112 di ratusan kabupaten dan kota guna mengantisipasi kebutuhan komunikasi masyarakat.\n\n💡 Artinya bagi kita: Koordinasi infrastruktur telekomunikasi memastikan layanan komunikasi publik tetap berjalan lancar.\n\n📰 Sumber:\n• ANTARA News: https://m.antaranews.com/amp/berita/5937809/komdigi-pastikan-kesiapan-layanan-telekomunikasi-jelang-masa-liburan\n• Tribratanews: https://tribratanews.polri.go.id/article/komdigi-kerahkan-satgas-jaga-layanan-komunikasi-selama-lebaran\n📷 Foto: ANTARA News, Tribratanews\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#pemerintah",
+     "#komdigi",
+     "#telekomunikasi",
+     "#lebaran2026",
+     "#infopublik"
+    ],
+    "_qc": {
+     "issues": [
+      "Tanggal pada slide foto atau konteks foto (23/12/2026) tidak sesuai dengan isi rangkuman.",
+      "Beberapa detail lokasi spesifik di sumber tidak sepenuhnya masuk dalam poin rangkuman, tetapi klaim secara umum sudah ada."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Kesiapan Layanan Telekomunikasi dan Satgas Mudik. Pemerintah siapkan posko dan satgas telekomunikasi jelang Lebaran",
+     "Pembentukan satuan tugas telekomunikasi bersama operator seluler. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12261705/slide_01.jpg",
+    "public/12261705/slide_02.jpg"
+   ],
+   "sources": [
+    "https://m.antaranews.com/amp/berita/5937809/komdigi-pastikan-kesiapan-layanan-telekomunikasi-jelang-masa-liburan",
+    "https://tribratanews.polri.go.id/article/komdigi-kerahkan-satgas-jaga-layanan-komunikasi-selama-lebaran"
+   ],
+   "scheduled_at": "2026-12-26T17:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhZ4lU_DyYN/",
+    "fb": "https://facebook.com/468307299696116_122231347364589464"
+   },
+   "published_at": "2026-12-26T17:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12261534 dikirim ke Bos",
-   "at": "2026-12-26 15:34"
+   "last": "Berita #12261705 dikirim ke Bos",
+   "at": "2026-12-26 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-26 15:32"
+   "last": "Berita: \"Komdigi pastikan kesiapan layanan telekomunikasi jelang masa\" (2 sumber, 2 foto)",
+   "at": "2026-12-26 17:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin SK Kades dan Perdes Pakai AI?\"",
-   "at": "2026-12-26 15:33"
+   "last": "Rangkuman: \"Kesiapan Layanan Telekomunikasi dan Satgas Mudik\"",
+   "at": "2026-12-26 17:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-26 15:34"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-26 17:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya merah siap",
-   "at": "2026-12-26 15:34"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-26 17:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12261534 dikirim ke Bos",
-   "at": "2026-12-26 15:36"
+   "last": "Paket TikTok #12261705 dikirim ke Bos",
+   "at": "2026-12-26 17:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -21718,6 +21766,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-26 17:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12261705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-26 17:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12261705..."
+  },
+  {
+   "at": "2026-12-26 17:06",
+   "agent": "humas",
+   "msg": "#12261705 → ig, fb"
+  },
+  {
+   "at": "2026-12-26 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12261705 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-26 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12261705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-26 17:05",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-26 17:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (2 foto)..."
+  },
+  {
+   "at": "2026-12-26 17:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-26 17:05",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-26 17:05",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Kesiapan Layanan Telekomunikasi dan Satgas Mudik\""
+  },
+  {
+   "at": "2026-12-26 17:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-26 17:03",
+   "agent": "riset",
+   "msg": "Berita: \"Komdigi pastikan kesiapan layanan telekomunikasi jelang masa\" (2 sumber, 2 foto)"
+  },
+  {
+   "at": "2026-12-26 17:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-26 17:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-26 17:02",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-26 15:36",
    "agent": "humas",
@@ -21942,88 +22065,13 @@
    "at": "2026-12-26 09:03",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-26 09:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-26 09:03",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-26 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12260804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-26 08:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12260804..."
-  },
-  {
-   "at": "2026-12-26 08:05",
-   "agent": "humas",
-   "msg": "#12260804 → ig, fb"
-  },
-  {
-   "at": "2026-12-26 08:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12260804 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-26 08:04",
-   "agent": "kepala",
-   "msg": "Berita #12260804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-26 08:04",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-26 08:04",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-26 08:04",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-26 08:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-26 08:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa\""
-  },
-  {
-   "at": "2026-12-26 08:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-26 08:03",
-   "agent": "riset",
-   "msg": "Berita: \"Gampong di Aceh Barat Daya tuntaskan penyaluran BLT dana des\" (1 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-26 08:03",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 245,
-  "drafts": 304
+  "published": 246,
+  "drafts": 305
  },
- "updated": "2026-12-26T15:36+09:00",
+ "updated": "2026-12-26T17:06+09:00",
  "cuan_rot": 198,
  "last_followers": 130,
  "style_hist": [
@@ -22249,7 +22297,6 @@
   }
  ],
  "recent_hooks": [
-  "Jangan Asal Masukkan Data ke AI, Rekan ASN!",
   "Indonesia Dorong Kolaborasi AI Global dan Ekosistem Open Source Lewat WAICO",
   "Pusing susun RPJMDes dan RKPDes bolak-balik?",
   "Bikin Laporan Dinas Cepat Selesai Pakai AI",
@@ -22288,7 +22335,8 @@
   "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa",
   "Bikin surat dinas sepuluh kali lebih cepat!",
   "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat",
-  "Bikin SK Kades dan Perdes Pakai AI?"
+  "Bikin SK Kades dan Perdes Pakai AI?",
+  "Kesiapan Layanan Telekomunikasi dan Satgas Mudik"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -22440,7 +22488,9 @@
   "komdigi minta operator seluler waspadai serangan siber di na",
   "berita kini   kemkomdigi imbau penyelenggara layanan digital",
   "gampong di aceh barat daya tuntaskan penyaluran blt dana des",
-  "gampong di aceh barat daya tuntaskan penyaluran blt dana des"
+  "gampong di aceh barat daya tuntaskan penyaluran blt dana des",
+  "komdigi pastikan kesiapan layanan telekomunikasi jelang masa",
+  "komdigi kerahkan satgas jaga layanan komunikasi selama lebar"
  ],
  "slot_log": {
   "2026-12-19": {
@@ -22752,12 +22802,17 @@
     "did": "12261534",
     "status": "proses",
     "at": "2026-12-26T15:34+09:00"
+   },
+   "5": {
+    "did": "12261705",
+    "status": "proses",
+    "at": "2026-12-26T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-26",
-  "dibuat": "2026-12-26T15:36+09:00",
+  "dibuat": "2026-12-26T17:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -22820,9 +22875,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesiapan Layanan Telekomunikasi dan Satgas Mudik",
+    "id": "12261705",
+    "status": "terbit",
+    "terbit": "17:06"
    },
    {
     "slot": 6,
@@ -22832,7 +22888,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
