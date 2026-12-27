@@ -22572,44 +22572,90 @@
    },
    "published_at": "2026-12-28T06:36+09:00",
    "errors": []
+  },
+  "12280804": {
+   "id": "12280804",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-28T08:04+09:00",
+   "pillar": "ASN",
+   "topic": "Di Balik Panggung ‘ARIRANG’, Komdigi Perkuat Sekitar 70 Frekuensi Konser BTS di GBK",
+   "format": "berita",
+   "content": {
+    "hook": "Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK",
+    "caption": "Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK\n\nHalo Rekan ASN & Sobat Desa! Urusan pengelolaan frekuensi radio ternyata memegang peran vital di balik suksesnya acara skala besar, lho. Baru-baru ini, Kementerian Komunikasi dan Digital melalui Balai Monitor Spektrum Frekuensi Radio Kelas I Jakarta memperkuat sekitar 70 frekuensi radio guna mendukung produksi konser BTS WORLD TOUR ARIRANG di Stadion Utama Gelora Bung Karno. Pemantauan ketat yang dilakukan selama tiga hari pertunjukan ini mencakup berbagai perangkat nirkabel, mulai dari mikrofon, in-ear monitor, handy-talky kru, hingga kamera dan drone. Menurut Direktur Pengendalian Infrastruktur Digital Komdigi, Indra Maulana, langkah tersebut dilakukan untuk memastikan kestabilan frekuensi sehingga potensi gangguan dapat dideteksi lebih awal dan kru produksi bisa bekerja secara optimal tanpa kendala komunikasi. Bagaimana menurut Rekan ASN sekalian melihat pentingnya koordinasi teknis di balik kelancaran sebuah acara publik berskala besar? Yuk, tulis tanggapan Anda di kolom komentar!\n\n💡 Artinya bagi kita: Menunjukkan pentingnya pengelolaan infrastruktur digital dan frekuensi yang andal dalam menyukseskan acara skala besar di ruang publik.\n\n📰 Sumber:\n• Kumparan.com: https://kumparan.com/kumparannews/di-balik-panggung-arirang-komdigi-perkuat-sekitar-70-frekuensi-konser-bts-di-gbk-28qTSDX22qU\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn",
+     "#komdigi",
+     "#frekuensiradio",
+     "#teknologidigital",
+     "#informasipublik"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus tanggal spesifik Desember 2026 yang terlalu detail pada poin karena di sumber hanya disebutkan tanggal 26, 27, dan 29.",
+      "Memperbaiki judul dan poin agar mencantumkan nama konser 'ARIRANG' sesuai dengan sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK. Penguatan frekuensi radio mendukung komunikasi kru dan kualitas suara konser BTS di GBK.",
+     "Poin pentingnya. Kementerian Komunikasi dan Digital memperkuat sekitar 70 frekuensi radio untuk produksi konser BTS WORLD TOUR ARIRANG di GBK.. Pemantauan dan penguatan frekuensi berlangsung selama tiga hari pertunjukan.. Frekuensi yang dipantau meliputi mikrofon nirkabel, in-ear monitor, interkom kru, handy-talky, hingga kamera nirkabel dan drone.. Langkah ini bertujuan mencegah gangguan perangkat nirkabel agar pertunjukan dan koordinasi berjalan lancar.. Menunjukkan pentingnya pengelolaan infrastruktur digital dan frekuensi yang andal dalam menyukseskan acara skala besar di ruang publik. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12280804/slide_01.jpg",
+    "public/12280804/slide_02.jpg"
+   ],
+   "sources": [
+    "https://kumparan.com/kumparannews/di-balik-panggung-arirang-komdigi-perkuat-sekitar-70-frekuensi-konser-bts-di-gbk-28qTSDX22qU"
+   ],
+   "scheduled_at": "2026-12-28T08:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DheEOkxFJ9H/",
+    "fb": "https://facebook.com/468307299696116_122231622110589464"
+   },
+   "published_at": "2026-12-28T08:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12280635 dikirim ke Bos",
-   "at": "2026-12-28 06:35"
+   "last": "Berita #12280804 dikirim ke Bos",
+   "at": "2026-12-28 08:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-28 06:34"
+   "last": "Berita: \"Di Balik Panggung ‘ARIRANG’, Komdigi Perkuat Sekitar 70 Frek\" (1 sumber, 0 foto)",
+   "at": "2026-12-28 08:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Laporan Dana Desa Anti Pusing Pakai AI\"",
-   "at": "2026-12-28 06:35"
+   "last": "Rangkuman: \"Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK\"",
+   "at": "2026-12-28 08:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-28 06:35"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-28 08:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya merah siap",
-   "at": "2026-12-28 06:35"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-28 08:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12280635 dikirim ke Bos",
-   "at": "2026-12-28 06:37"
+   "last": "Paket TikTok #12280804 dikirim ke Bos",
+   "at": "2026-12-28 08:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -22625,6 +22671,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-28 08:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12280804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-28 08:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12280804..."
+  },
+  {
+   "at": "2026-12-28 08:05",
+   "agent": "humas",
+   "msg": "#12280804 → ig, fb"
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12280804 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "kepala",
+   "msg": "Berita #12280804 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (0 foto)..."
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK\""
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-28 08:04",
+   "agent": "riset",
+   "msg": "Berita: \"Di Balik Panggung ‘ARIRANG’, Komdigi Perkuat Sekitar 70 Frek\" (1 sumber, 0 foto)"
+  },
+  {
+   "at": "2026-12-28 08:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-28 08:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-28 08:03",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-28 06:37",
    "agent": "humas",
@@ -22849,88 +22970,13 @@
    "at": "2026-12-27 17:09",
    "agent": "qc",
    "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-27 17:09",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Kesalahan Fatal Saat Menyusun Perencanaan Desa\""
-  },
-  {
-   "at": "2026-12-27 17:07",
-   "agent": "naskah",
-   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
-  },
-  {
-   "at": "2026-12-27 17:07",
-   "agent": "riset",
-   "msg": "Menemukan 0 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-27 17:07",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-27 17:07",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-27 17:07",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-27 17:07",
-   "agent": "riset",
-   "msg": "Belum ada berita baru yang cocok"
-  },
-  {
-   "at": "2026-12-27 17:03",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-27 17:03",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-27 17:03",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-27 15:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12271534 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 15:35",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12271534..."
-  },
-  {
-   "at": "2026-12-27 15:35",
-   "agent": "humas",
-   "msg": "#12271534 → ig, fb"
-  },
-  {
-   "at": "2026-12-27 15:34",
-   "agent": "humas",
-   "msg": "Menerbitkan #12271534 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-27 15:34",
-   "agent": "kepala",
-   "msg": "Draft #12271534 dikirim ke Bos"
   }
  ],
  "stats": {
-  "published": 255,
-  "drafts": 316
+  "published": 256,
+  "drafts": 317
  },
- "updated": "2026-12-28T06:37+09:00",
+ "updated": "2026-12-28T08:06+09:00",
  "cuan_rot": 208,
  "last_followers": 130,
  "style_hist": [
@@ -23156,7 +23202,6 @@
   }
  ],
  "recent_hooks": [
-  "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet",
   "Bikin Surat Dinas dan Notulen Lebih Efisien",
   "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN",
   "Tools AI Gratis Bikin Tugas Kantor Sat-Set",
@@ -23195,7 +23240,8 @@
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Kesalahan Fatal Saat Menyusun Perencanaan Desa",
   "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
-  "Bikin Laporan Dana Desa Anti Pusing Pakai AI"
+  "Bikin Laporan Dana Desa Anti Pusing Pakai AI",
+  "Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -23349,7 +23395,12 @@
   "gampong di aceh barat daya tuntaskan penyaluran blt dana des",
   "gampong di aceh barat daya tuntaskan penyaluran blt dana des",
   "komdigi pastikan kesiapan layanan telekomunikasi jelang masa",
-  "komdigi kerahkan satgas jaga layanan komunikasi selama lebar"
+  "komdigi kerahkan satgas jaga layanan komunikasi selama lebar",
+  "komdigi pantau sekitar 70 frekuensi radio konser bts di gbk",
+  "komdigi perkuat 70 frekuensi radio dukung konser bts  ariran",
+  "di balik panggung  arirang   komdigi perkuat sekitar 70 frek",
+  "komdigi amankan sekitar 70 frekuensi untuk konser bts di gbk",
+  "komdigi perkuat 70 frekuensi radio konser bts di gbk"
  ],
  "slot_log": {
   "2026-12-21": {
@@ -23651,12 +23702,17 @@
     "did": "12280635",
     "status": "proses",
     "at": "2026-12-28T06:35+09:00"
+   },
+   "1": {
+    "did": "12280804",
+    "status": "proses",
+    "at": "2026-12-28T08:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-28",
-  "dibuat": "2026-12-28T06:37+09:00",
+  "dibuat": "2026-12-28T08:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -23675,9 +23731,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK",
+    "id": "12280804",
+    "status": "terbit",
+    "terbit": "08:05"
    },
    {
     "slot": 2,
@@ -23687,7 +23744,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
