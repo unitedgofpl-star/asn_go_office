@@ -22021,26 +22021,87 @@
    },
    "published_at": "2026-12-27T08:05+09:00",
    "errors": []
+  },
+  "12270903": {
+   "id": "12270903",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-27T09:03+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "reels",
+   "product": "kantor",
+   "content": {
+    "hook": "Bikin RPJMDes sampai APBDes pusing? Ini triknya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Perencanaan desa dari RPJMDes, RKPDes, hingga APBDes memang butuh ketelitian ekstra agar Siskeudes beres tanpa revisi lama. Yuk, optimalkan kerjaan kantor pakai Generator Naskah Dinas Paket Kantor seharga Rp149.000 sekali bayar untuk 10 perangkat! Simpan postingan ini dan tulis di komentar, apa kendala terberat Sobat Desa saat input Siskeudes?\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asngodigitals",
+     "#pemerintahandesa",
+     "#siskeudes",
+     "#rpjmdes",
+     "#rkpdes",
+     "#apbdes",
+     "#perangkatdesa",
+     "#pendampingdesa"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Susun RPJMDes 6 tahun mulai dari analisis data desa.",
+      "icon": "📊"
+     },
+     {
+      "text": "Turunkan jadi RKPDes tahunan biar program tetap selaras.",
+      "icon": "🎯"
+     },
+     {
+      "text": "Eksekusi anggaran transparan langsung di Siskeudes.",
+      "icon": "💻"
+     },
+     {
+      "text": "Catat realisasi dan inventarisasi kegiatan pakai AI biar kilat.",
+      "icon": "⚡"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12270903/cover.jpg"
+   ],
+   "video": "public/12270903/reels.mp4",
+   "scheduled_at": "2026-12-27T09:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DhbmQuRhmXE/",
+    "fb": "https://facebook.com/922075924302306"
+   },
+   "published_at": "2026-12-27T09:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12270804 dikirim ke Bos",
-   "at": "2026-12-27 08:04"
+   "last": "Reels #12270903 dikirim ke Bos",
+   "at": "2026-12-27 09:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-27 08:03"
+   "at": "2026-12-27 09:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Melengkapi penjelasan 3 poin yang belum ada slidenya",
-   "at": "2026-12-27 08:04"
+   "last": "Naskah Reels: \"Bikin RPJMDes sampai APBDes pusing? Ini triknya!\"",
+   "at": "2026-12-27 09:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -22051,20 +22112,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya tosca siap",
-   "at": "2026-12-27 08:04"
+   "last": "Reels 45 detik siap (gaya navy)",
+   "at": "2026-12-27 09:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12270804 dikirim ke Bos",
-   "at": "2026-12-27 08:07"
+   "last": "Paket TikTok #12270903 dikirim ke Bos",
+   "at": "2026-12-27 09:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-27 08:03"
+   "at": "2026-12-27 09:03"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -22074,6 +22135,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-27 09:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12270903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-27 09:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12270903..."
+  },
+  {
+   "at": "2026-12-27 09:05",
+   "agent": "humas",
+   "msg": "#12270903 → ig, fb"
+  },
+  {
+   "at": "2026-12-27 09:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12270903 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-27 09:04",
+   "agent": "kepala",
+   "msg": "Reels #12270903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "desain",
+   "msg": "Reels 45 detik siap (gaya navy)"
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya navy..."
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Bikin RPJMDes sampai APBDes pusing? Ini triknya!\""
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-27 09:03",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels desa"
+  },
   {
    "at": "2026-12-27 08:07",
    "agent": "humas",
@@ -22298,102 +22434,16 @@
    "at": "2026-12-26 20:04",
    "agent": "desain",
    "msg": "6 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-26 20:04",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/kanan/grid/chat..."
-  },
-  {
-   "at": "2026-12-26 20:04",
-   "agent": "qc",
-   "msg": "QC selesai — risiko sedang, 2 catatan"
-  },
-  {
-   "at": "2026-12-26 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-26 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bikin RPJMDes dan APBDes Tanpa Pusing Tujuh Keliling\""
-  },
-  {
-   "at": "2026-12-26 20:03",
-   "agent": "naskah",
-   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
-  },
-  {
-   "at": "2026-12-26 20:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-26 20:03",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-26 20:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-26 20:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-26 20:03",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-26 18:33",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-26 17:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12261705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-26 17:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12261705..."
-  },
-  {
-   "at": "2026-12-26 17:06",
-   "agent": "humas",
-   "msg": "#12261705 → ig, fb"
-  },
-  {
-   "at": "2026-12-26 17:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #12261705 ke IG & FB..."
   }
  ],
  "stats": {
-  "published": 249,
-  "drafts": 309
+  "published": 250,
+  "drafts": 310
  },
- "updated": "2026-12-27T08:07+09:00",
- "cuan_rot": 201,
+ "updated": "2026-12-27T09:05+09:00",
+ "cuan_rot": 202,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "senang",
-   "theme": "tosca",
-   "cover": "berita",
-   "list": "grid",
-   "detail": "chat",
-   "pose": "menjelaskan__presentasi",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "terkejut",
    "expr": "terkejut",
@@ -22602,10 +22652,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "navy",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Trik Excel Sat-Set Bikin Laporan Instansi Kilat",
   "Maknai Hari Bela Negara, ASN Didorong Tingkatkan Integritas dan Pelayanan",
   "Olahan Data Desa Jadi Laporan Cepat Pakai Pivot Table",
   "Bikin RPJMDes & APBDes Kilat Pakai Prompt AI Ini",
@@ -22644,7 +22704,8 @@
   "Kesiapan Layanan Telekomunikasi dan Satgas Mudik",
   "Bikin RPJMDes dan APBDes Tanpa Pusing Tujuh Keliling",
   "3 Alat AI Andalan ASN Buat Kerja Lebih Cepat",
-  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor Desa"
+  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor Desa",
+  "Bikin RPJMDes sampai APBDes pusing? Ini triknya!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -23105,12 +23166,17 @@
     "did": "12270804",
     "status": "proses",
     "at": "2026-12-27T08:04+09:00"
+   },
+   "2": {
+    "did": "12270903",
+    "status": "proses",
+    "at": "2026-12-27T09:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-27",
-  "dibuat": "2026-12-27T08:07+09:00",
+  "dibuat": "2026-12-27T09:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -23140,9 +23206,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin RPJMDes sampai APBDes pusing? Ini triknya!",
+    "id": "12270903",
+    "status": "terbit",
+    "terbit": "09:05"
    },
    {
     "slot": 3,
@@ -23152,7 +23219,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
