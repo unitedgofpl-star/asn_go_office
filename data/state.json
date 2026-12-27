@@ -22440,50 +22440,182 @@
    },
    "published_at": "2026-12-27T20:04+09:00",
    "errors": []
+  },
+  "F12280634": {
+   "id": "F12280634",
+   "type": "flow",
+   "status": "menunggu_video",
+   "created": "2026-12-28T06:34+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "flow_promo",
+   "product": "naskah",
+   "promo": true,
+   "slot_jam": "18:30",
+   "content": {
+    "hook": "Bikin Surat Dinas Rapi Tanpa Pusing Format",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering mengalami momen harus membuat nota dinas atau surat tugas dadakan, tapi waktu justru habis hanya untuk merapikan spasi kop, kotak paraf, dan mencari nomor klasifikasi?\n\nSekarang menyusun surat dinas rapi sesuai Permendagri 1/2023 bisa selesai dalam hitungan menit. Generator Naskah Dinas ini memuat 8 jenis naskah lengkap, 3 gaya kop, hingga 2.988 kode klasifikasi arsip dengan ekspor Word dan PDF. Aplikasi berbasis web di laptop ini bisa offline setelah aktivasi dan data tersimpan aman di perangkat sendiri.\n\nBiayanya sekali bayar tanpa langganan, mulai Rp49.000 untuk paket personal. Langsung cek tautan di bio profil untuk mulai coba!",
+    "hashtags": [
+     "#TataNaskahDinas",
+     "#Permendagri12023",
+     "#ASNGoDigital",
+     "#SuratDinas",
+     "#PerangkatDesa",
+     "#EfisiensiKerja",
+     "#ASNBerAKHLAK"
+    ],
+    "konsep": "Cicilia memberikan solusi cepat menyusun tata naskah dinas berstandar resmi kepada rekan kantor yang terburu-buru sebelum rapat koordinasi dimulai.",
+    "lokasi": "Ruang transit aula serbaguna pemda",
+    "klip": [
+     {
+      "adegan": "In a brightly lit transit lounge of a municipal hall, Cicilia approaches a stressed colleague staring at a laptop, greeting them warmly while setting down her sleek device. The camera pans smoothly at eye level, capturing her helpful expression.",
+      "dialog": "Masih pusing rapikan [format surat] dadakan? Tenang, ada web app praktis yang otomatis sesuai Permendagri satu.",
+      "teks": "Bikin surat dinas anti pusing",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. In a brightly lit transit lounge of a municipal hall, Cicilia approaches a stressed colleague staring at a laptop, greeting them warmly while setting down her sleek device. The camera pans smoothly at eye level, capturing her helpful expression. She says in Indonesian: \"Masih pusing rapikan format surat dadakan? Tenang, ada web app praktis yang otomatis sesuai Permendagri satu.\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     },
+     {
+      "adegan": "Cicilia smiles cheerfully into the camera while tapping the cover of her laptop and gesturing with a friendly nod. The camera slowly pushes in with a soft background blur of the transit hall.",
+      "dialog": "Ada [delapan naskah], kop otomatis, dan ekspor Word. Cukup [sekali bayar], langsung cek [link di bio] ya!",
+      "teks": "Sekali bayar mulai 49 ribu",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. Cicilia smiles cheerfully into the camera while tapping the cover of her laptop and gesturing with a friendly nod. The camera slowly pushes in with a soft background blur of the transit hall. She says in Indonesian: \"Ada delapan naskah, kop otomatis, dan ekspor Word. Cukup sekali bayar, langsung cek link di bio ya!\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [],
+   "klip_masuk": []
+  },
+  "12280635": {
+   "id": "12280635",
+   "status": "published",
+   "created": "2026-12-28T06:35+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_prompt",
+   "product": "kantor",
+   "content": {
+    "hook": "Bikin Laporan Dana Desa Anti Pusing Pakai AI",
+    "subtitle": "Contekan prompt sakti khusus pelaporan dan BUMDes.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Evaluasi Laporan BUMDes",
+      "sub": "Analisis laporan keuangan BUMDes instan",
+      "icon": "📊"
+     },
+     {
+      "title": "Draf Pertanggungjawaban",
+      "sub": "Susun narasi serapan dana desa cepat",
+      "icon": "📝"
+     },
+     {
+      "title": "Mitigasi Temuan Audit",
+      "sub": "Cek potensi salah saji laporan desa",
+      "icon": "🔍"
+     }
+    ],
+    "details": [
+     {
+      "title": "Evaluasi Laporan BUMDes",
+      "body": "Prompt: 'Bertindaklah sebagai auditor desa berpengalaman. Analisis data keuangan BUMDes berikut [masukkan data] dan berikan rekomendasi peningkatan laba serta evaluasi efisiensi operasional secara profesional.'",
+      "icon": "📊"
+     },
+     {
+      "title": "Draf Pertanggungjawaban",
+      "sub": "Susun narasi serapan dana desa cepat",
+      "body": "Prompt: 'Buatkan draf narasi laporan pertanggungjawaban Dana Desa bidang pembangunan fisik [sebutkan kegiatan] dengan format resmi, bahasa baku, serta mencakup capaian dan kendala di lapangan.'",
+      "icon": "📝"
+     },
+     {
+      "title": "Mitigasi Temuan Audit",
+      "sub": "Cek potensi salah saji laporan desa",
+      "body": "Prompt: 'Bertindaklah sebagai pendamping desa ahli tata kelola. Periksa draf laporan keuangan ini [masukkan teks] dan identifikasi potensi kesalahan administratif atau kelengkapan lampiran.'",
+      "icon": "🔍"
+     }
+    ],
+    "note": "Selalu sesuaikan hasil AI dengan Permendagri dan regulasi keuangan terbaru di daerah Anda.",
+    "cta": "Simpan postingan ini agar laporan Dana Desa makin lancar!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Urusan laporan Dana Desa dan BUMDes sering bikin lembur? Tenang, Kaka Agus punya trik kilatnya. Memanfaatkan AI untuk menyusun draf bukan berarti melanggar aturan, tapi cara cerdas mempercepat kerja administratif agar kita bisa fokus melayani masyarakat. Yuk, salin contekan prompt di atas dan rasakan bedanya! Jangan lupa SIMPAN postingan ini dan BAGIKAN ke rekan sesama perangkat desa ya!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn_go_digital",
+     "#danadesa",
+     "#bumdes",
+     "#perangkatdesa",
+     "#laporandesa",
+     "#pemerintahandesa",
+     "#aiuntukdesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki sapaan persona dari 'Cicilia' menjadi 'Kaka Agus' agar konsisten dengan identitas editor pemeriksa fakta pemerintahan Indonesia.",
+      "Memastikan seluruh teks pada slide dan details berada di bawah batas maksimal 45 kata per slide.",
+      "Menyesuaikan bahasa agar lebih sesuai dengan kaidah EYD dan standar etika publikasi ASN."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12280635/slide_01.jpg",
+    "public/12280635/slide_02.jpg",
+    "public/12280635/slide_03.jpg",
+    "public/12280635/slide_04.jpg",
+    "public/12280635/slide_05.jpg",
+    "public/12280635/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-28T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dhd6B0jjXei/",
+    "fb": "https://facebook.com/468307299696116_122231611748589464"
+   },
+   "published_at": "2026-12-28T06:36+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12272003 dikirim ke Bos",
-   "at": "2026-12-27 20:03"
+   "last": "Draft #12280635 dikirim ke Bos",
+   "at": "2026-12-28 06:35"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-27 20:01"
+   "at": "2026-12-28 06:34"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Kerja ASN Lebih Cepat Pakai 4 Tools Gratis Ini\"",
-   "at": "2026-12-27 20:03"
+   "last": "Draft selesai: \"Bikin Laporan Dana Desa Anti Pusing Pakai AI\"",
+   "at": "2026-12-28 06:35"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 4 catatan",
-   "at": "2026-12-27 20:03"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-28 06:35"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya tosca siap",
-   "at": "2026-12-27 20:03"
+   "last": "6 slide gaya merah siap",
+   "at": "2026-12-28 06:35"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12272003 dikirim ke Bos",
-   "at": "2026-12-27 20:05"
+   "last": "Paket TikTok #12280635 dikirim ke Bos",
+   "at": "2026-12-28 06:37"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-27 20:01"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-28 06:34"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -22493,6 +22625,101 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-28 06:37",
+   "agent": "humas",
+   "msg": "Paket TikTok #12280635 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-28 06:36",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12280635..."
+  },
+  {
+   "at": "2026-12-28 06:36",
+   "agent": "humas",
+   "msg": "#12280635 → ig, fb"
+  },
+  {
+   "at": "2026-12-28 06:35",
+   "agent": "humas",
+   "msg": "Menerbitkan #12280635 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-28 06:35",
+   "agent": "kepala",
+   "msg": "Draft #12280635 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-28 06:35",
+   "agent": "desain",
+   "msg": "6 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-28 06:35",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/kiri/grid/chat..."
+  },
+  {
+   "at": "2026-12-28 06:35",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-28 06:35",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-28 06:35",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bikin Laporan Dana Desa Anti Pusing Pakai AI\""
+  },
+  {
+   "at": "2026-12-28 06:34",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2026-12-28 06:34",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-28 06:34",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-28 06:34",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-28 06:34",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-28 06:34",
+   "agent": "kepala",
+   "msg": "Jadwal 06:30 WIT: carousel desa"
+  },
+  {
+   "at": "2026-12-28 06:34",
+   "agent": "naskah",
+   "msg": "Brief video Flow #F12280634 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-28 06:33",
+   "agent": "naskah",
+   "msg": "Menulis brief video Flow: digitalisasi layanan desa, website desa, Prod"
+  },
+  {
+   "at": "2026-12-28 06:33",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
   {
    "at": "2026-12-27 20:05",
    "agent": "humas",
@@ -22697,122 +22924,16 @@
    "at": "2026-12-27 15:34",
    "agent": "kepala",
    "msg": "Draft #12271534 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 15:34",
-   "agent": "desain",
-   "msg": "7 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-27 15:34",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/potret/ceklis/kartu..."
-  },
-  {
-   "at": "2026-12-27 15:34",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-27 15:34",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-27 15:34",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\""
-  },
-  {
-   "at": "2026-12-27 15:33",
-   "agent": "naskah",
-   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
-  },
-  {
-   "at": "2026-12-27 15:33",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-27 15:33",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-27 15:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-27 15:33",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-27 15:33",
-   "agent": "kepala",
-   "msg": "Jadwal 15:30 WIT: carousel asn"
-  },
-  {
-   "at": "2026-12-27 12:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12271204 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 12:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12271204..."
-  },
-  {
-   "at": "2026-12-27 12:05",
-   "agent": "humas",
-   "msg": "#12271204 → ig, fb"
-  },
-  {
-   "at": "2026-12-27 12:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12271204 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-27 12:04",
-   "agent": "kepala",
-   "msg": "Draft #12271204 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 12:04",
-   "agent": "desain",
-   "msg": "6 slide gaya berita siap"
-  },
-  {
-   "at": "2026-12-27 12:04",
-   "agent": "desain",
-   "msg": "Mendesain gaya berita/berita/timeline/angka..."
-  },
-  {
-   "at": "2026-12-27 12:04",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
   }
  ],
  "stats": {
-  "published": 254,
-  "drafts": 314
+  "published": 255,
+  "drafts": 316
  },
- "updated": "2026-12-27T20:05+09:00",
- "cuan_rot": 206,
+ "updated": "2026-12-28T06:37+09:00",
+ "cuan_rot": 208,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "berita",
-   "cover": "berita",
-   "list": "timeline",
-   "detail": "angka",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -23021,10 +23142,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "merah",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "chat",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Dokumen desa asal tanda tangan? Bahaya!",
   "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet",
   "Bikin Surat Dinas dan Notulen Lebih Efisien",
   "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN",
@@ -23063,7 +23194,8 @@
   "Tools AI Gratis Ini Bikin Kerja Kantor Cepat Kilat",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Kesalahan Fatal Saat Menyusun Perencanaan Desa",
-  "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini"
+  "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
+  "Bikin Laporan Dana Desa Anti Pusing Pakai AI"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -23220,48 +23352,6 @@
   "komdigi kerahkan satgas jaga layanan komunikasi selama lebar"
  ],
  "slot_log": {
-  "2026-12-20": {
-   "0": {
-    "did": "12200631",
-    "status": "proses",
-    "at": "2026-12-20T06:32+09:00"
-   },
-   "1": {
-    "did": "12200802",
-    "status": "proses",
-    "at": "2026-12-20T08:02+09:00"
-   },
-   "2": {
-    "did": "12200903",
-    "status": "proses",
-    "at": "2026-12-20T09:03+09:00"
-   },
-   "3": {
-    "did": "12201203",
-    "status": "proses",
-    "at": "2026-12-20T12:03+09:00"
-   },
-   "4": {
-    "did": "12201533",
-    "status": "proses",
-    "at": "2026-12-20T15:33+09:00"
-   },
-   "5": {
-    "did": "12201705",
-    "status": "proses",
-    "at": "2026-12-20T17:05+09:00"
-   },
-   "6": {
-    "did": "F12200631",
-    "status": "proses",
-    "at": "2026-12-20T18:32+09:00"
-   },
-   "7": {
-    "did": "12202002",
-    "status": "proses",
-    "at": "2026-12-20T20:02+09:00"
-   }
-  },
   "2026-12-21": {
    "0": {
     "did": "12210633",
@@ -23555,112 +23645,29 @@
     "status": "proses",
     "at": "2026-12-27T20:03+09:00"
    }
+  },
+  "2026-12-28": {
+   "0": {
+    "did": "12280635",
+    "status": "proses",
+    "at": "2026-12-28T06:35+09:00"
+   }
   }
  },
  "jadwal": {
-  "tanggal": "2026-12-27",
-  "dibuat": "2026-12-27T20:05+09:00",
+  "tanggal": "2026-12-28",
+  "dibuat": "2026-12-28T06:37+09:00",
   "hari_ini": [
-   {
-    "slot": 0,
-    "jam": "06:30",
-    "tipe": "carousel",
-    "jenis": "Carousel Tutorial",
-    "pilar": "AI untuk Kerja Kantor",
-    "judul": "3 Alat AI Andalan ASN Buat Kerja Lebih Cepat",
-    "id": "12270636",
-    "status": "terbit",
-    "terbit": "06:37"
-   },
-   {
-    "slot": 1,
-    "jam": "08:00",
-    "tipe": "berita",
-    "jenis": "Berita Terkini",
-    "pilar": "Berita pilihan",
-    "judul": "Kesalahan Fatal Tanda Tangan Elektronik di Kantor Desa",
-    "id": "12270804",
-    "status": "terbit",
-    "terbit": "08:05"
-   },
-   {
-    "slot": 2,
-    "jam": "09:00",
-    "tipe": "reels",
-    "jenis": "Video Edukasi",
-    "pilar": "Pemerintahan Desa",
-    "judul": "Bikin RPJMDes sampai APBDes pusing? Ini triknya!",
-    "id": "12270903",
-    "status": "terbit",
-    "terbit": "09:05"
-   },
-   {
-    "slot": 3,
-    "jam": "12:00",
-    "tipe": "carousel",
-    "jenis": "Carousel Tutorial",
-    "pilar": "AI untuk Kerja Kantor",
-    "judul": "Tools AI Gratis Ini Bikin Kerja Kantor Cepat Kilat",
-    "id": "12271204",
-    "status": "terbit",
-    "terbit": "12:05"
-   },
-   {
-    "slot": 4,
-    "jam": "15:30",
-    "tipe": "carousel",
-    "jenis": "Carousel Listicle",
-    "pilar": "Digitalisasi ASN",
-    "judul": "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
-    "id": "12271534",
-    "status": "terbit",
-    "terbit": "15:35"
-   },
-   {
-    "slot": 5,
-    "jam": "17:00",
-    "tipe": "berita",
-    "jenis": "Berita Terkini",
-    "pilar": "Berita pilihan",
-    "judul": "Kesalahan Fatal Saat Menyusun Perencanaan Desa",
-    "id": "12271711",
-    "status": "terbit",
-    "terbit": "17:13"
-   },
-   {
-    "slot": 6,
-    "jam": "18:30",
-    "tipe": "reels",
-    "jenis": "Video Flow",
-    "pilar": "AI untuk Kerja Kantor",
-    "judul": "Bikin Surat Dinas & Notulen Semenit",
-    "id": "F12270635",
-    "status": "menunggu"
-   },
-   {
-    "slot": 7,
-    "jam": "20:00",
-    "tipe": "carousel",
-    "jenis": "Carousel Tutorial",
-    "pilar": "Digitalisasi ASN",
-    "judul": "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
-    "id": "12272003",
-    "status": "terbit",
-    "terbit": "20:04"
-   }
-  ],
-  "manual": [],
-  "besok_tanggal": "2026-12-28",
-  "besok": [
    {
     "slot": 0,
     "jam": "06:30",
     "tipe": "carousel",
     "jenis": "Carousel Contekan Prompt",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "akan"
+    "judul": "Bikin Laporan Dana Desa Anti Pusing Pakai AI",
+    "id": "12280635",
+    "status": "terbit",
+    "terbit": "06:36"
    },
    {
     "slot": 1,
@@ -23670,7 +23677,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 2,
@@ -23728,6 +23735,98 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "AI untuk Kerja Kantor",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   }
+  ],
+  "manual": [
+   {
+    "jam": "06:34",
+    "id": "F12280634",
+    "jenis": "Carousel",
+    "judul": "Bikin Surat Dinas Rapi Tanpa Pusing Format",
+    "status": "proses"
+   }
+  ],
+  "besok_tanggal": "2026-12-29",
+  "besok": [
+   {
+    "slot": 0,
+    "jam": "06:30",
+    "tipe": "carousel",
+    "jenis": "Carousel Listicle",
+    "pilar": "Digitalisasi ASN",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 1,
+    "jam": "08:00",
+    "tipe": "berita",
+    "jenis": "Berita Terkini",
+    "pilar": "Berita pilihan",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 2,
+    "jam": "09:00",
+    "tipe": "reels",
+    "jenis": "Video Edukasi",
+    "pilar": "AI untuk Kerja Kantor",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 3,
+    "jam": "12:00",
+    "tipe": "carousel",
+    "jenis": "Carousel Contekan Prompt",
+    "pilar": "Digitalisasi ASN",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 4,
+    "jam": "15:30",
+    "tipe": "carousel",
+    "jenis": "Carousel Mitos vs Fakta",
+    "pilar": "Pemerintahan Desa",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 5,
+    "jam": "17:00",
+    "tipe": "berita",
+    "jenis": "Berita Terkini",
+    "pilar": "Berita pilihan",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 6,
+    "jam": "18:30",
+    "tipe": "reels",
+    "jenis": "Video Flow",
+    "pilar": "Digitalisasi ASN",
+    "judul": "",
+    "id": "",
+    "status": "akan"
+   },
+   {
+    "slot": 7,
+    "jam": "20:00",
+    "tipe": "carousel",
+    "jenis": "Carousel Soft-selling",
+    "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
     "status": "akan"
@@ -23737,7 +23836,7 @@
  },
  "harga": {
   "sync": {
-   "at": "2026-12-27T06:34+09:00",
+   "at": "2026-12-28T06:33+09:00",
    "hasil": "halaman terbuka tapi harga tidak terbaca"
   }
  },
@@ -23772,7 +23871,8 @@
   "Ruang meja kerja kantor dinas pendidikan",
   "Ruang rapat kantor kepala desa dengan me",
   "Ruang pelayanan terpadu kantor kecamatan",
-  "Ruang arsip digital kantor dinas kependu"
+  "Ruang arsip digital kantor dinas kependu",
+  "Ruang transit aula serbaguna pemda"
  ],
  "menu_v": 3
 }
