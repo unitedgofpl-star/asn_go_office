@@ -22354,50 +22354,136 @@
    },
    "published_at": "2026-12-27T17:13+09:00",
    "errors": []
+  },
+  "12272003": {
+   "id": "12272003",
+   "status": "published",
+   "created": "2026-12-27T20:03+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "tips produktivitas ASN pakai tools digital gratis",
+   "format": "carousel_tutorial",
+   "product": "cpns",
+   "content": {
+    "hook": "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
+    "subtitle": "Tinggalkan cara manual, saatnya efisiensi kerja di instansi Anda.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Gunakan AI untuk Notula",
+      "sub": "Rekam rapat, biar AI yang tulis.",
+      "icon": "🎙️"
+     },
+     {
+      "title": "Manfaatkan Cloud Kolaborasi",
+      "sub": "Edit dokumen kantor bersamaan tanpa kirim file.",
+      "icon": "☁️"
+     },
+     {
+      "title": "Desain Cepat Dokumen",
+      "sub": "Bikin infografis laporan pakai template instan.",
+      "icon": "🎨"
+     }
+    ],
+    "details": [
+     {
+      "title": "Gunakan AI untuk Notula",
+      "sub": "Rekam rapat, biar AI yang tulis.",
+      "icon": "🎙️",
+      "body": "Saat rapat dinas, gunakan aplikasi transkripsi berbasis AI yang aman untuk merekam suara. Hasilnya langsung jadi teks laporan rapat dalam hitungan menit tanpa capek mengetik manual."
+     },
+     {
+      "title": "Manfaatkan Cloud Kolaborasi",
+      "sub": "Edit dokumen kantor bersamaan tanpa kirim file.",
+      "icon": "☁️",
+      "body": "Sering repot mengirim file laporan via aplikasi pesan? Gunakan cloud kolaborasi resmi instansi. Rekan satu tim bisa mengedit laporan desa bersamaan secara real-time dan bebas revisi ganda."
+     },
+     {
+      "title": "Desain Cepat Dokumen",
+      "sub": "Bikin infografis laporan pakai template instan.",
+      "icon": "🎨",
+      "body": "Mau membuat laporan kegiatan atau materi sosialisasi dengan cepat? Manfaatkan platform desain gratis. Pilih template profesional yang sesuai, lalu sesuaikan isinya dengan mudah."
+     }
+    ],
+    "note": "Selalu jaga kerahasiaan data negara dan instansi saat menggunakan tools digital publik.",
+    "cta": "Simpan postingan ini dan praktikkan saat jam kerja besok ya!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Beban kerja makin padat tapi ingin tetap cepat dan akuntabel? Pemerintah terus mendorong efisiensi tata kelola melalui digitalisasi. Kita di lini pelayanan juga bisa ikut efisien dengan memanfaatkan tools digital gratis di sekitar kita. Mulai dari transkripsi rapat otomatis, kolaborasi dokumen, hingga desain laporan yang rapi. Kerja beres, pelayanan tuntas!\n\nYuk, SIMPAN postingan ini agar tidak lupa dan BAGIKAN ke rekan kantor Anda. Tools mana nih yang paling sering kalian pakai? Tulis di komentar ya!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#AsnGoDigital",
+     "#DigitalisasiAsn",
+     "#PemerintahanDesa",
+     "#TipsAsn",
+     "#ProduktivitasKerja",
+     "#TransformasiDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Mengubah judul dari '4 Tools' menjadi umum karena pada items hanya ada 3 tools yang disebutkan.",
+      "Memastikan seluruh teks per slide di bawah 45 kata untuk keterbacaan yang optimal.",
+      "Memperbaiki sapaan 'Cicilia' pada caption menjadi persona editor yang netral atau disesuaikan dengan standar akun edukasi ASN.",
+      "Memastikan pengingat keamanan data instansi sudah termuat dengan baik."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12272003/slide_01.jpg",
+    "public/12272003/slide_02.jpg",
+    "public/12272003/slide_03.jpg",
+    "public/12272003/slide_04.jpg",
+    "public/12272003/slide_05.jpg",
+    "public/12272003/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-28T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dhcxw5DmpoU/",
+    "fb": "https://facebook.com/468307299696116_122231533400589464"
+   },
+   "published_at": "2026-12-27T20:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2026-12-27 18:33"
+   "last": "Draft #12272003 dikirim ke Bos",
+   "at": "2026-12-27 20:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 0 berita tren minggu ini",
-   "at": "2026-12-27 17:07"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-27 20:01"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Kesalahan Fatal Saat Menyusun Perencanaan Desa\"",
-   "at": "2026-12-27 17:09"
+   "last": "Draft selesai: \"Kerja ASN Lebih Cepat Pakai 4 Tools Gratis Ini\"",
+   "at": "2026-12-27 20:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-27 17:11"
+   "last": "QC selesai — risiko rendah, 4 catatan",
+   "at": "2026-12-27 20:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya kertas siap",
-   "at": "2026-12-27 17:11"
+   "last": "6 slide gaya tosca siap",
+   "at": "2026-12-27 20:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok gagal: ('Connection aborted.', TimeoutError('The write operation timed out'))",
-   "at": "2026-12-27 17:17"
+   "last": "Paket TikTok #12272003 dikirim ke Bos",
+   "at": "2026-12-27 20:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-27 17:07"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-27 20:01"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -22407,6 +22493,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-27 20:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12272003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-27 20:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12272003..."
+  },
+  {
+   "at": "2026-12-27 20:04",
+   "agent": "humas",
+   "msg": "#12272003 → ig, fb"
+  },
+  {
+   "at": "2026-12-27 20:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12272003 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-27 20:03",
+   "agent": "kepala",
+   "msg": "Draft #12272003 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-27 20:03",
+   "agent": "desain",
+   "msg": "6 slide gaya tosca siap"
+  },
+  {
+   "at": "2026-12-27 20:03",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/potret/timeline/kartu..."
+  },
+  {
+   "at": "2026-12-27 20:03",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 4 catatan"
+  },
+  {
+   "at": "2026-12-27 20:03",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-27 20:03",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Kerja ASN Lebih Cepat Pakai 4 Tools Gratis Ini\""
+  },
+  {
+   "at": "2026-12-27 20:01",
+   "agent": "naskah",
+   "msg": "Menulis carousel: tips produktivitas ASN pakai tools digital gratis"
+  },
+  {
+   "at": "2026-12-27 20:01",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-27 20:01",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-27 20:01",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-27 20:01",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-27 20:01",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-27 18:33",
    "agent": "kepala",
@@ -22626,107 +22792,16 @@
    "at": "2026-12-27 12:04",
    "agent": "qc",
    "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-27 12:04",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-27 12:04",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"3 Tools AI Gratis Ini Bikin Kerja Kantor Cepat Kilat\""
-  },
-  {
-   "at": "2026-12-27 12:03",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-27 12:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-27 12:03",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-27 12:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-27 12:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-27 12:03",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-27 09:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12270903 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 09:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12270903..."
-  },
-  {
-   "at": "2026-12-27 09:05",
-   "agent": "humas",
-   "msg": "#12270903 → ig, fb"
-  },
-  {
-   "at": "2026-12-27 09:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12270903 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-27 09:04",
-   "agent": "kepala",
-   "msg": "Reels #12270903 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "desain",
-   "msg": "Reels 45 detik siap (gaya navy)"
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya navy..."
   }
  ],
  "stats": {
-  "published": 253,
-  "drafts": 313
+  "published": 254,
+  "drafts": 314
  },
- "updated": "2026-12-27T18:33+09:00",
- "cuan_rot": 205,
+ "updated": "2026-12-27T20:05+09:00",
+ "cuan_rot": 206,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -22935,10 +23010,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "tosca",
+   "cover": "potret",
+   "list": "timeline",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru",
   "Dokumen desa asal tanda tangan? Bahaya!",
   "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet",
   "Bikin Surat Dinas dan Notulen Lebih Efisien",
@@ -22977,7 +23062,8 @@
   "Bikin RPJMDes sampai APBDes pusing? Ini triknya!",
   "Tools AI Gratis Ini Bikin Kerja Kantor Cepat Kilat",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
-  "Kesalahan Fatal Saat Menyusun Perencanaan Desa"
+  "Kesalahan Fatal Saat Menyusun Perencanaan Desa",
+  "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -23463,12 +23549,17 @@
     "did": "F12270635",
     "status": "proses",
     "at": "2026-12-27T18:33+09:00"
+   },
+   "7": {
+    "did": "12272003",
+    "status": "proses",
+    "at": "2026-12-27T20:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-27",
-  "dibuat": "2026-12-27T18:33+09:00",
+  "dibuat": "2026-12-27T20:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -23552,9 +23643,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
+    "id": "12272003",
+    "status": "terbit",
+    "terbit": "20:04"
    }
   ],
   "manual": [],
