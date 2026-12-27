@@ -22260,50 +22260,144 @@
    },
    "published_at": "2026-12-27T15:35+09:00",
    "errors": []
+  },
+  "12271711": {
+   "id": "12271711",
+   "status": "published",
+   "created": "2026-12-27T17:11+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "carousel_listicle",
+   "product": "naskah",
+   "content": {
+    "hook": "Kesalahan Fatal Saat Menyusun Perencanaan Desa",
+    "subtitle": "Jangan ulangi kesalahan ini agar Siskeudes dan perencanaan lancar.",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "Data Meleset",
+      "sub": "Mengabaikan musdus dan musdes terbaru",
+      "icon": "📊"
+     },
+     {
+      "title": "Salin Tempel",
+      "sub": "Memakai format desa lain tanpa penyesuaian",
+      "icon": "📑"
+     },
+     {
+      "title": "Tidak Sinkron",
+      "sub": "RPJMDes, RKPDes, dan APBDes berjalan sendiri",
+      "icon": "🔗"
+     },
+     {
+      "title": "Gagal Siskeudes",
+      "sub": "Input angka tanpa verifikasi sistem yang teliti",
+      "icon": "💻"
+     }
+    ],
+    "details": [
+     {
+      "title": "Data Meleset",
+      "body": "Hindari menyusun RPJMDes tanpa data usulan dusun yang valid. Pastikan kegiatan fisik di APBDes benar-benar merupakan prioritas warga berdasarkan aspirasi musdus.",
+      "icon": "📊"
+     },
+     {
+      "title": "Salin Tempel",
+      "body": "Jangan asal menyalin dokumen perencanaan desa lain untuk RKPDes. Pastikan nama program dan kegiatan sudah disesuaikan dengan kondisi riil desa.",
+      "icon": "📑"
+     },
+     {
+      "title": "Tidak Sinkron",
+      "body": "Pastikan program di APBDes merujuk konsisten ke RKPDes dan RPJMDes. Hindari memunculkan kegiatan baru yang tidak pernah dibahas dalam tahapan sebelumnya.",
+      "icon": "🔗"
+     },
+     {
+      "title": "Gagal Siskeudes",
+      "body": "Jangan menunda penginputan data hingga batas akhir. Lakukan verifikasi kode rekening kegiatan secara teliti untuk menghindari kesalahan pelaporan.",
+      "icon": "💻"
+     }
+    ],
+    "note": "Selalu periksa regulasi dan pedoman teknis Kemendagri yang berlaku.",
+    "cta": "Bagikan postingan ini ke rekan perangkat desa lainnya ya!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Menyusun RPJMDes, RKPDes, hingga APBDes menuntut ketelitian tinggi. Kesalahan administrasi kecil dapat membuat proses di Siskeudes tersendat. Mari hindari kesalahan fatal dalam perencanaan keuangan desa agar pekerjaan selesai tepat waktu! SIMPAN postingan ini sebagai panduan, dan BAGIKAN ke rekan sesama perangkat desa.\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#Siskeudes",
+     "#PemerintahanDesa",
+     "#PerangkatDesa",
+     "#PerencanaanDesa",
+     "#APBDes",
+     "#KaurKeuangan",
+     "#ASNDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki typo pada kata 'Siskeudes' dan memastikan kalimat sesuai kaidah EYD.",
+      "Memperhalus diksi agar sesuai dengan etika dan profesionalisme ASN.",
+      "Meringkas teks pada slide agar di bawah 45 kata per slide."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12271711/slide_01.jpg",
+    "public/12271711/slide_02.jpg",
+    "public/12271711/slide_03.jpg",
+    "public/12271711/slide_04.jpg",
+    "public/12271711/slide_05.jpg",
+    "public/12271711/slide_06.jpg",
+    "public/12271711/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-27T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhceMH7D_W6/",
+    "fb": "https://facebook.com/468307299696116_122231517110589464"
+   },
+   "published_at": "2026-12-27T17:13+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12271534 dikirim ke Bos",
-   "at": "2026-12-27 15:34"
+   "last": "Draft #12271711 dikirim ke Bos",
+   "at": "2026-12-27 17:12"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-27 15:33"
+   "last": "Menemukan 0 berita tren minggu ini",
+   "at": "2026-12-27 17:07"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Kesalahan Fatal Tanda Tangan Elektronik di Kantor\"",
-   "at": "2026-12-27 15:34"
+   "last": "Draft selesai: \"4 Kesalahan Fatal Saat Menyusun Perencanaan Desa\"",
+   "at": "2026-12-27 17:09"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-27 15:34"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-27 17:11"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya navy siap",
-   "at": "2026-12-27 15:34"
+   "last": "7 slide gaya kertas siap",
+   "at": "2026-12-27 17:11"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12271534 dikirim ke Bos",
-   "at": "2026-12-27 15:36"
+   "last": "Paket TikTok gagal: ('Connection aborted.', TimeoutError('The write operation timed out'))",
+   "at": "2026-12-27 17:17"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-27 15:33"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-27 17:07"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -22313,6 +22407,101 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-27 17:17",
+   "agent": "humas",
+   "msg": "Paket TikTok gagal: ('Connection aborted.', TimeoutError('The write operation timed out'))"
+  },
+  {
+   "at": "2026-12-27 17:13",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12271711..."
+  },
+  {
+   "at": "2026-12-27 17:13",
+   "agent": "humas",
+   "msg": "#12271711 → ig, fb"
+  },
+  {
+   "at": "2026-12-27 17:12",
+   "agent": "humas",
+   "msg": "Menerbitkan #12271711 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-27 17:12",
+   "agent": "kepala",
+   "msg": "Draft #12271711 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-27 17:11",
+   "agent": "desain",
+   "msg": "7 slide gaya kertas siap"
+  },
+  {
+   "at": "2026-12-27 17:11",
+   "agent": "desain",
+   "msg": "Mendesain gaya kertas/kiri/grid/angka..."
+  },
+  {
+   "at": "2026-12-27 17:11",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-27 17:09",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-27 17:09",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Kesalahan Fatal Saat Menyusun Perencanaan Desa\""
+  },
+  {
+   "at": "2026-12-27 17:07",
+   "agent": "naskah",
+   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
+  },
+  {
+   "at": "2026-12-27 17:07",
+   "agent": "riset",
+   "msg": "Menemukan 0 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-27 17:07",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-27 17:07",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-27 17:07",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-27 17:07",
+   "agent": "riset",
+   "msg": "Belum ada berita baru yang cocok"
+  },
+  {
+   "at": "2026-12-27 17:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-27 17:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-27 17:03",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-27 15:36",
    "agent": "humas",
@@ -22517,122 +22706,16 @@
    "at": "2026-12-27 09:03",
    "agent": "naskah",
    "msg": "Naskah Reels: \"Bikin RPJMDes sampai APBDes pusing? Ini triknya!\""
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-27 09:03",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-27 08:07",
-   "agent": "humas",
-   "msg": "Paket TikTok #12270804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 08:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12270804..."
-  },
-  {
-   "at": "2026-12-27 08:06",
-   "agent": "humas",
-   "msg": "#12270804 → ig, fb"
-  },
-  {
-   "at": "2026-12-27 08:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12270804 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-27 08:04",
-   "agent": "kepala",
-   "msg": "Draft #12270804 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 08:04",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-27 08:04",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/berita/grid/angka..."
-  },
-  {
-   "at": "2026-12-27 08:04",
-   "agent": "naskah",
-   "msg": "Melengkapi penjelasan 3 poin yang belum ada slidenya"
-  },
-  {
-   "at": "2026-12-27 08:04",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 4 catatan"
-  },
-  {
-   "at": "2026-12-27 08:04",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-27 08:04",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"5 Kesalahan Fatal Tanda Tangan Elektronik di Kantor Desa\""
-  },
-  {
-   "at": "2026-12-27 08:03",
-   "agent": "naskah",
-   "msg": "Menulis carousel: keamanan data & tanda tangan elektronik (TTE/BSrE)"
-  },
-  {
-   "at": "2026-12-27 08:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
-  "published": 252,
-  "drafts": 312
+  "published": 253,
+  "drafts": 313
  },
- "updated": "2026-12-27T15:36+09:00",
- "cuan_rot": 204,
+ "updated": "2026-12-27T17:17+09:00",
+ "cuan_rot": 205,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "navy",
-   "cover": "kanan",
-   "list": "timeline",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -22841,10 +22924,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "kertas",
+   "cover": "kiri",
+   "list": "grid",
+   "detail": "angka",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Bikin RPJMDes & APBDes Kilat Pakai Prompt AI Ini",
   "Komdigi Siapkan Penguatan Jaringan Telekomunikasi Jelang Libur Nataru",
   "Dokumen desa asal tanda tangan? Bahaya!",
   "Kesalahan Fatal Perencanaan Desa yang Bikin APBDes Macet",
@@ -22883,7 +22976,8 @@
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor Desa",
   "Bikin RPJMDes sampai APBDes pusing? Ini triknya!",
   "Tools AI Gratis Ini Bikin Kerja Kantor Cepat Kilat",
-  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor"
+  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
+  "Kesalahan Fatal Saat Menyusun Perencanaan Desa"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -23359,12 +23453,17 @@
     "did": "12271534",
     "status": "proses",
     "at": "2026-12-27T15:34+09:00"
+   },
+   "5": {
+    "did": "12271711",
+    "status": "proses",
+    "at": "2026-12-27T17:12+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-27",
-  "dibuat": "2026-12-27T15:36+09:00",
+  "dibuat": "2026-12-27T17:17+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -23427,9 +23526,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesalahan Fatal Saat Menyusun Perencanaan Desa",
+    "id": "12271711",
+    "status": "terbit",
+    "terbit": "17:13"
    },
    {
     "slot": 6,
@@ -23439,7 +23539,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
