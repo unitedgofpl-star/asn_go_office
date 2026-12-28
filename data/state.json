@@ -22680,50 +22680,146 @@
    },
    "published_at": "2026-12-28T09:05+09:00",
    "errors": []
+  },
+  "12281204": {
+   "id": "12281204",
+   "status": "published",
+   "created": "2026-12-28T12:04+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "administrasi desa, tata naskah dinas desa, SK Kades, Perdes",
+   "format": "carousel_listicle",
+   "product": "naskah",
+   "content": {
+    "hook": "Kesalahan Administrasi Desa yang Sering Bikin Revisi",
+    "subtitle": "Hindari kekeliruan fatal agar dokumen Perdes dan SK Kades cepat selesai",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Format Naskah Tidak Standar",
+      "sub": "Mengabaikan pedoman tata naskah dinas yang berlaku",
+      "icon": "📄"
+     },
+     {
+      "title": "Substansi Perdes Kontradiktif",
+      "sub": "Isi aturan bertentangan dengan regulasi di atasnya",
+      "icon": "⚖️"
+     },
+     {
+      "title": "Pengarsipan Dokumen Berantakan",
+      "sub": "Sulit melacak SK atau laporan saat dibutuhkan",
+      "icon": "📁"
+     },
+     {
+      "title": "Bahasa Terlalu Berbelit",
+      "sub": "Kalimat tidak efektif menyulitkan pemahaman masyarakat",
+      "icon": "✍️"
+     }
+    ],
+    "details": [
+     {
+      "title": "Format Naskah Tidak Standar",
+      "body": "Pastikan setiap surat menggunakan kop, jenis huruf, dan penomoran sesuai pedoman tata naskah dinas daerah. Jangan membuat format sendiri agar dokumen resmi mencerminkan profesionalisme instansi. Cek aturan teknis di bagian hukum Pemkab masing-masing.",
+      "icon": "📄"
+     },
+     {
+      "title": "Substansi Perdes Kontradiktif",
+      "sub": "Isi aturan bertentangan dengan regulasi di atasnya",
+      "body": "Sering terjadi Perdes tidak selaras dengan UU atau aturan di atasnya. Selalu periksa hierarki peraturan sebelum menetapkan pasal. Konsultasikan dengan pendamping desa atau bagian hukum kecamatan agar produk hukum sah.",
+      "icon": "⚖️"
+     },
+     {
+      "title": "Pengarsipan Dokumen Berantakan",
+      "sub": "Sulit melacak SK atau laporan saat dibutuhkan",
+      "body": "Digitalisasi adalah kunci! Jangan hanya menyimpan berkas fisik di lemari. Gunakan penyimpanan awan atau folder digital dengan penamaan file yang konsisten. Ini sangat membantu saat ada audit atau pemeriksaan kinerja.",
+      "icon": "📁"
+     },
+     {
+      "title": "Bahasa Terlalu Berbelit",
+      "sub": "Kalimat tidak efektif menyulitkan pemahaman masyarakat",
+      "body": "Gunakan bahasa Indonesia yang lugas dan sesuai kaidah. Perdes dengan kalimat berputar akan membingungkan perangkat dan warga. Buatlah poin yang jelas agar implementasi di lapangan lebih mudah dipahami.",
+      "icon": "✍️"
+     }
+    ],
+    "note": "Selalu cek regulasi terbaru di instansi Anda sebelum menyusun dokumen.",
+    "cta": "Simpan postingan ini agar tidak lupa saat menyusun administrasi desa!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering merasa pusing saat menyusun Perdes atau SK Kades karena takut salah? Tenang, kita belajar bareng yuk. Administrasi yang rapi adalah wujud tata kelola pemerintahan desa yang akuntabel dan profesional. Mulai dari format naskah hingga pengarsipan, semua bisa dicegah jika kita lebih teliti. Simak tips di atas agar proses administrasi makin sat-set dan minim hambatan. Ceritakan pengalaman Sobat di kolom komentar ya!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#administrasidesa",
+     "#perangkatdesa",
+     "#tatanaskahdinas",
+     "#digitalisasidesa",
+     "#asnindonesia"
+    ],
+    "_qc": {
+     "issues": [
+      "Mengubah judul hook dari '5 Kesalahan' menjadi 'Kesalahan' karena items hanya berjumlah 4.",
+      "Memperbaiki beberapa kata yang kurang efektif dan memastikan tidak ada teks yang melebihi 45 kata per slide/detail.",
+      "Menyesuaikan penamaan file contoh tahun pada detail arsip menjadi tahun berjalan atau umum."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12281204/slide_01.jpg",
+    "public/12281204/slide_02.jpg",
+    "public/12281204/slide_03.jpg",
+    "public/12281204/slide_04.jpg",
+    "public/12281204/slide_05.jpg",
+    "public/12281204/slide_06.jpg",
+    "public/12281204/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-28T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DheftXEjbza/",
+    "fb": "https://facebook.com/468307299696116_122231652314589464"
+   },
+   "published_at": "2026-12-28T12:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12280904 dikirim ke Bos",
-   "at": "2026-12-28 09:04"
+   "last": "Draft #12281204 dikirim ke Bos",
+   "at": "2026-12-28 12:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-28 09:03"
+   "at": "2026-12-28 12:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Biar kerjaan kantor kelar sebelum jam empat!\"",
-   "at": "2026-12-28 09:04"
+   "last": "Draft selesai: \"5 Kesalahan Administrasi Desa yang Sering Bikin Revisi\"",
+   "at": "2026-12-28 12:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-28 08:04"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-28 12:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 49 detik siap (gaya berita)",
-   "at": "2026-12-28 09:04"
+   "last": "7 slide gaya merah siap",
+   "at": "2026-12-28 12:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12280904 dikirim ke Bos",
-   "at": "2026-12-28 09:05"
+   "last": "Paket TikTok #12281204 dikirim ke Bos",
+   "at": "2026-12-28 12:07"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-28 09:03"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-28 12:03"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -22733,6 +22829,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-28 12:07",
+   "agent": "humas",
+   "msg": "Paket TikTok #12281204 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-28 12:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12281204..."
+  },
+  {
+   "at": "2026-12-28 12:05",
+   "agent": "humas",
+   "msg": "#12281204 → ig, fb"
+  },
+  {
+   "at": "2026-12-28 12:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12281204 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-28 12:04",
+   "agent": "kepala",
+   "msg": "Draft #12281204 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-28 12:04",
+   "agent": "desain",
+   "msg": "7 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-28 12:04",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/potret/ceklis/chat..."
+  },
+  {
+   "at": "2026-12-28 12:04",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-28 12:04",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-28 12:04",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"5 Kesalahan Administrasi Desa yang Sering Bikin Revisi\""
+  },
+  {
+   "at": "2026-12-28 12:03",
+   "agent": "naskah",
+   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
+  },
+  {
+   "at": "2026-12-28 12:03",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-28 12:03",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-28 12:03",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-28 12:03",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-28 12:03",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel desa"
+  },
   {
    "at": "2026-12-28 09:05",
    "agent": "humas",
@@ -22952,107 +23128,16 @@
    "at": "2026-12-28 06:34",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-28 06:34",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-28 06:34",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-28 06:34",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12280634 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-28 06:33",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: digitalisasi layanan desa, website desa, Prod"
-  },
-  {
-   "at": "2026-12-28 06:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-27 20:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12272003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 20:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12272003..."
-  },
-  {
-   "at": "2026-12-27 20:04",
-   "agent": "humas",
-   "msg": "#12272003 → ig, fb"
-  },
-  {
-   "at": "2026-12-27 20:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12272003 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-27 20:03",
-   "agent": "kepala",
-   "msg": "Draft #12272003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-27 20:03",
-   "agent": "desain",
-   "msg": "6 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-27 20:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/potret/timeline/kartu..."
-  },
-  {
-   "at": "2026-12-27 20:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 4 catatan"
-  },
-  {
-   "at": "2026-12-27 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-27 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Kerja ASN Lebih Cepat Pakai 4 Tools Gratis Ini\""
-  },
-  {
-   "at": "2026-12-27 20:01",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tips produktivitas ASN pakai tools digital gratis"
   }
  ],
  "stats": {
-  "published": 257,
-  "drafts": 318
+  "published": 258,
+  "drafts": 319
  },
- "updated": "2026-12-28T09:05+09:00",
+ "updated": "2026-12-28T12:07+09:00",
  "cuan_rot": 209,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "navy",
-   "cover": "potret",
-   "list": "timeline",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -23261,10 +23346,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "ceria",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "ceklis",
+   "detail": "chat",
+   "pose": "menjelaskan__tangan_terbuka",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Kalsel Capai Seratus Persen Penerapan Manajemen Talenta ASN",
   "Tools AI Gratis Bikin Tugas Kantor Sat-Set",
   "3 Tools Gratis Bikin Kerja ASN Makin Sat-Set",
   "Urgensi Regulasi dan Ekosistem AI Lokal bagi Indonesia",
@@ -23303,7 +23398,8 @@
   "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
   "Bikin Laporan Dana Desa Anti Pusing Pakai AI",
   "Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK",
-  "Biar kerjaan kantor kelar sebelum jam empat!"
+  "Biar kerjaan kantor kelar sebelum jam empat!",
+  "Kesalahan Administrasi Desa yang Sering Bikin Revisi"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -23774,12 +23870,17 @@
     "did": "12280904",
     "status": "proses",
     "at": "2026-12-28T09:04+09:00"
+   },
+   "3": {
+    "did": "12281204",
+    "status": "proses",
+    "at": "2026-12-28T12:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-28",
-  "dibuat": "2026-12-28T09:05+09:00",
+  "dibuat": "2026-12-28T12:07+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -23820,9 +23921,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesalahan Administrasi Desa yang Sering Bikin Revisi",
+    "id": "12281204",
+    "status": "terbit",
+    "terbit": "12:05"
    },
    {
     "slot": 4,
@@ -23832,7 +23934,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
