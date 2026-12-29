@@ -23340,50 +23340,132 @@
    },
    "published_at": "2026-12-29T12:05+09:00",
    "errors": []
+  },
+  "12291533": {
+   "id": "12291533",
+   "status": "published",
+   "created": "2026-12-29T15:33+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_mitos",
+   "product": "naskah",
+   "content": {
+    "hook": "Mitos vs Fakta Laporan BUMDes dan Dana Desa",
+    "subtitle": "Jangan sampai salah paham urus keuangan desa!",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "MITOS: BUMDes Wajib Setor PADes",
+      "sub": "Apakah keuntungan BUMDes harus langsung masuk kas?",
+      "icon": "💸"
+     },
+     {
+      "title": "MITOS: Laporan Cukup Pakai Excel",
+      "sub": "Apakah manual masih aman untuk audit?",
+      "icon": "💻"
+     },
+     {
+      "title": "MITOS: Modal Desa Bebas Dipakai",
+      "sub": "Bolehkah dana bergulir dipakai tanpa aturan?",
+      "icon": "📜"
+     }
+    ],
+    "details": [
+     {
+      "title": "MITOS: BUMDes Wajib Setor PADes",
+      "body": "FAKTA: Keuntungan BUMDes disetorkan sebagai Pendapatan Asli Desa (PADes) melalui mekanisme APBDes, setelah diputuskan dalam Musyawarah Desa. Semua proses harus tercatat resmi, bukan sekadar setor tunai.",
+      "icon": "💸"
+     },
+     {
+      "title": "MITOS: Laporan Cukup Pakai Excel",
+      "body": "Excel memang praktis, tapi riskan human error dan sulit dilacak jejak auditnya. Pakai aplikasi digital terintegrasi jauh lebih aman untuk transparansi data. Yuk, beralih ke sistem yang lebih tertata agar audit jadi lebih tenang dan minim revisi!",
+      "icon": "💻"
+     },
+     {
+      "title": "MITOS: Modal Desa Bebas Dipakai",
+      "body": "FAKTA: Penggunaan penyertaan modal desa wajib memiliki landasan hukum berupa Peraturan Desa (Perdes) serta rencana anggaran yang akuntabel. Penggunaan dana harus sesuai dengan tujuan yang disepakati.",
+      "icon": "📜"
+     }
+    ],
+    "note": "Selalu rujuk pada regulasi terbaru dan pedoman teknis dari dinas PMD setempat.",
+    "cta": "Bagikan info ini ke rekan perangkat desa lainnya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering dengar selentingan seputar pengelolaan BUMDes dan Dana Desa yang bikin bingung? Yuk, kita luruskan faktanya agar laporan makin lancar dan bebas temuan. Sebagai pengelola keuangan desa, kita wajib paham aturan main agar kerjaan aman dan transparan. SIMPAN postingan ini agar mudah dicari, dan BAGIKAN ke rekan perangkat desa lainnya. Apa tantangan tersulit Anda saat menyusun laporan BUMDes?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DanaDesa",
+     "#BUMDes",
+     "#PemerintahanDesa",
+     "#SobatDesa",
+     "#AparaturDesa",
+     "#KeuanganDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Perbaikan diksi pada bagian fakta agar lebih akurat sesuai regulasi (PP 11/2021).",
+      "Penyesuaian beberapa kalimat agar lebih efektif dan sesuai EYD.",
+      "Tidak ada pelanggaran etika, namun penekanan pada transparansi ditingkatkan."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12291533/slide_01.jpg",
+    "public/12291533/slide_02.jpg",
+    "public/12291533/slide_03.jpg",
+    "public/12291533/slide_04.jpg",
+    "public/12291533/slide_05.jpg",
+    "public/12291533/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-29T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhhceaMjlDw/",
+    "fb": "https://facebook.com/468307299696116_122231836418589464"
+   },
+   "published_at": "2026-12-29T15:34+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12291204 dikirim ke Bos",
-   "at": "2026-12-29 12:05"
+   "last": "Draft #12291533 dikirim ke Bos",
+   "at": "2026-12-29 15:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-29 12:03"
+   "at": "2026-12-29 15:33"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bocoran Prompt AI Jitu Taklukkan SKD CPNS 2026\"",
-   "at": "2026-12-29 12:04"
+   "last": "Melengkapi penjelasan 1 poin yang belum ada slidenya",
+   "at": "2026-12-29 15:33"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 4 catatan",
-   "at": "2026-12-29 12:04"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-29 15:33"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-29 12:04"
+   "last": "6 slide gaya kertas siap",
+   "at": "2026-12-29 15:33"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12291204 dikirim ke Bos",
-   "at": "2026-12-29 12:07"
+   "last": "Paket TikTok #12291533 dikirim ke Bos",
+   "at": "2026-12-29 15:36"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-29 12:03"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-29 15:33"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -23393,6 +23475,91 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-29 15:36",
+   "agent": "humas",
+   "msg": "Paket TikTok #12291533 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-29 15:34",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12291533..."
+  },
+  {
+   "at": "2026-12-29 15:34",
+   "agent": "humas",
+   "msg": "#12291533 → ig, fb"
+  },
+  {
+   "at": "2026-12-29 15:34",
+   "agent": "humas",
+   "msg": "Menerbitkan #12291533 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-29 15:34",
+   "agent": "kepala",
+   "msg": "Draft #12291533 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "desain",
+   "msg": "6 slide gaya kertas siap"
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "desain",
+   "msg": "Mendesain gaya kertas/potret/ceklis/versus..."
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "naskah",
+   "msg": "Melengkapi penjelasan 1 poin yang belum ada slidenya"
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Mitos vs Fakta Laporan BUMDes dan Dana Desa\""
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-29 15:33",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel desa"
+  },
   {
    "at": "2026-12-29 12:07",
    "agent": "humas",
@@ -23607,112 +23774,16 @@
    "at": "2026-12-29 08:05",
    "agent": "riset",
    "msg": "Berita: \"Komdigi Jaga Internet Nataru Tetap Stabil, Kecepatan Tembus \" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-29 08:05",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-29 08:05",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-29 08:05",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-29 06:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12290633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 06:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12290633..."
-  },
-  {
-   "at": "2026-12-29 06:34",
-   "agent": "humas",
-   "msg": "#12290633 → ig, fb"
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "humas",
-   "msg": "Menerbitkan #12290633 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "kepala",
-   "msg": "Draft #12290633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/potret/kartu/angka..."
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Strategi Tembus CAT SKD CPNS dan PPPK\""
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "naskah",
-   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-29 06:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
   }
  ],
  "stats": {
-  "published": 265,
-  "drafts": 327
+  "published": 266,
+  "drafts": 328
  },
- "updated": "2026-12-29T12:07+09:00",
- "cuan_rot": 212,
+ "updated": "2026-12-29T15:36+09:00",
+ "cuan_rot": 213,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "navy",
-   "cover": "kiri",
-   "list": "ceklis",
-   "detail": "angka",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -23921,10 +23992,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "kertas",
+   "cover": "potret",
+   "list": "ceklis",
+   "detail": "versus",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Sering Lembur Urus Administrasi Desa yang Menumpuk?",
   "Bikin Surat Dinas & Notulen Sat-Set Pakai AI",
   "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital",
   "Desa digital bikin warga antre atau senyum?",
@@ -23963,7 +24044,8 @@
   "Strategi Tembus CAT SKD CPNS dan PPPK",
   "Kinerja Internet Nasional Stabil Selama Libur Akhir Tahun",
   "Bikin draf surat dinas cuma semenit?",
-  "Strategi Prompt AI Jitu Taklukkan SKD CPNS"
+  "Strategi Prompt AI Jitu Taklukkan SKD CPNS",
+  "Mitos vs Fakta Laporan BUMDes dan Dana Desa"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -24443,12 +24525,17 @@
     "did": "12291204",
     "status": "proses",
     "at": "2026-12-29T12:05+09:00"
+   },
+   "4": {
+    "did": "12291533",
+    "status": "proses",
+    "at": "2026-12-29T15:34+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-29",
-  "dibuat": "2026-12-29T12:07+09:00",
+  "dibuat": "2026-12-29T15:36+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -24500,9 +24587,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Mitos vs Fakta",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Mitos vs Fakta Laporan BUMDes dan Dana Desa",
+    "id": "12291533",
+    "status": "terbit",
+    "terbit": "15:34"
    },
    {
     "slot": 5,
@@ -24512,7 +24600,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
