@@ -23709,44 +23709,95 @@
    },
    "published_at": "2026-12-30T06:34+09:00",
    "errors": []
+  },
+  "12300803": {
+   "id": "12300803",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-30T08:03+09:00",
+   "pillar": "ASN",
+   "topic": "Pemkab Tuban Terus Koordinasikan Kepastian Pengangkatan PPPK Paruh Waktu Menjadi Penuh Waktu  | Situs Resmi Pemerintah Kabupaten Tuban",
+   "format": "berita",
+   "content": {
+    "hook": "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu",
+    "caption": "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu\n\nPemerintah Kabupaten Tuban tengah intensif berkoordinasi dengan pemerintah pusat guna memperoleh kejelasan terkait rencana pengangkatan Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) Paruh Waktu menjadi Penuh Waktu. Kepala BKPSDM Kabupaten Tuban, Fien Roekmini Koesnawangsih, menyampaikan bahwa ketentuan pusat saat ini berfokus pada profesi guru, sedangkan di Tuban sebagian besar masuk kategori jabatan teknis. Berdasarkan rencana, kebijakan tersebut dijadwalkan berlangsung bertahap mulai 1 Januari 2027 dengan mengacu pada regulasi resmi. Melalui BKPSDM, pemda terus menjalin komunikasi bersama BKN dan Kementerian PANRB untuk memastikan kesesuaian persyaratan serta tahapan pelaksanaannya. Di samping itu, pembinaan dan monitoring berkala tetap berjalan untuk menjaga kedisiplinan serta profesionalitas aparatur.\n\n💡 Artinya bagi kita: Memberikan kejelasan informasi bagi pegawai mengenai proses dan regulasi perubahan status kepegawaian yang dinantikan.\n\n📰 Sumber:\n• Tubankab: https://tubankab.go.id/entry/pemkab-tuban-terus-koordinasikan-kepastian-pengangkatan-pppk-paruh-waktu-menjadi-penuh-waktu\n• JPNN.com: https://www.jpnn.com/news/dasco-mengucapkan-terima-kasih-kepada-p3k-dan-pppk-paruh-waktu-lintas-profesi?utm_source=genpi_mobile&utm_medium=www.genpi.co&utm_campaign=cross_jpnnxgenpi\n📷 Foto: Tubankab\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn",
+     "#pppk",
+     "#pemkabtuban",
+     "#infokepegawaian"
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Update Status PPPK Paruh Waktu Menjadi Penuh Waktu. Pemkab Tuban berkoordinasi dengan pusat untuk kepastian pengangkatan PPPK paruh waktu.",
+     "Kepala BKPSDM Kabupaten Tuban, Fien Roekmini Koesnawangsih, menjelaskan bahwa ketentuan pusat saat ini berfokus pada PPPK paruh waktu profesi guru.",
+     "Sementara itu, pegawai PPPK paruh waktu di lingkungan Pemkab Tuban saat ini tercatat masuk dalam kategori jabatan teknis.",
+     "Rencana pelaksanaan kebijakan pengangkatan ini dijadwalkan berlangsung secara bertahap mulai 1 Januari 2027 sesuai ketentuan teknis pusat.",
+     "BKPSDM Kabupaten Tuban secara aktif menjalin komunikasi dengan BKN serta Kementerian PANRB untuk membahas regulasi dan persyaratan teknis.",
+     "Pemkab Tuban juga rutin melaksanakan monitoring dan pembinaan guna mendorong kedisiplinan, kinerja, serta profesionalitas para pegawai. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12300803/slide_01.jpg",
+    "public/12300803/slide_02.jpg",
+    "public/12300803/slide_03.jpg",
+    "public/12300803/slide_04.jpg",
+    "public/12300803/slide_05.jpg",
+    "public/12300803/slide_06.jpg"
+   ],
+   "sources": [
+    "https://tubankab.go.id/entry/pemkab-tuban-terus-koordinasikan-kepastian-pengangkatan-pppk-paruh-waktu-menjadi-penuh-waktu",
+    "https://www.jpnn.com/news/dasco-mengucapkan-terima-kasih-kepada-p3k-dan-pppk-paruh-waktu-lintas-profesi?utm_source=genpi_mobile&utm_medium=www.genpi.co&utm_campaign=cross_jpnnxgenpi"
+   ],
+   "scheduled_at": "2026-12-30T08:03+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhjNvXojwRr/",
+    "fb": "https://facebook.com/468307299696116_122231924816589464"
+   },
+   "published_at": "2026-12-30T08:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12300633 dikirim ke Bos",
-   "at": "2026-12-30 06:33"
+   "last": "Berita #12300803 dikirim ke Bos",
+   "at": "2026-12-30 08:03"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-30 06:33"
+   "last": "Berita: \"Pemkab Tuban Terus Koordinasikan Kepastian Pengangkatan PPPK\" (2 sumber, 6 foto)",
+   "at": "2026-12-30 08:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Awas Bocor! Ini Batas Aman Pakai AI untuk Kantor\"",
-   "at": "2026-12-30 06:33"
+   "last": "Rangkuman: \"Update Status PPPK Paruh Waktu Menjadi Penuh Waktu\"",
+   "at": "2026-12-30 08:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-30 06:33"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-30 08:03"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya ungu siap",
-   "at": "2026-12-30 06:33"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-30 08:03"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12300633 dikirim ke Bos",
-   "at": "2026-12-30 06:36"
+   "last": "Paket TikTok #12300803 dikirim ke Bos",
+   "at": "2026-12-30 08:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -23762,6 +23813,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-30 08:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12300803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 08:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12300803..."
+  },
+  {
+   "at": "2026-12-30 08:04",
+   "agent": "humas",
+   "msg": "#12300803 → ig, fb"
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "humas",
+   "msg": "Menerbitkan #12300803 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "kepala",
+   "msg": "Berita #12300803 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Update Status PPPK Paruh Waktu Menjadi Penuh Waktu\""
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-30 08:03",
+   "agent": "riset",
+   "msg": "Berita: \"Pemkab Tuban Terus Koordinasikan Kepastian Pengangkatan PPPK\" (2 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-30 08:02",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-30 08:02",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-30 08:02",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-30 06:36",
    "agent": "humas",
@@ -23986,88 +24112,13 @@
    "at": "2026-12-29 17:04",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-29 17:04",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia\""
-  },
-  {
-   "at": "2026-12-29 17:04",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-29 17:04",
-   "agent": "riset",
-   "msg": "Berita: \"Pemkab Meranti Targetkan 18 Desa Jadi Kampung Nelayan Merah \" (2 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-29 17:03",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-29 17:03",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-29 17:03",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita ai"
-  },
-  {
-   "at": "2026-12-29 15:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12291533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 15:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12291533..."
-  },
-  {
-   "at": "2026-12-29 15:34",
-   "agent": "humas",
-   "msg": "#12291533 → ig, fb"
-  },
-  {
-   "at": "2026-12-29 15:34",
-   "agent": "humas",
-   "msg": "Menerbitkan #12291533 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-29 15:34",
-   "agent": "kepala",
-   "msg": "Draft #12291533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 15:33",
-   "agent": "desain",
-   "msg": "6 slide gaya kertas siap"
-  },
-  {
-   "at": "2026-12-29 15:33",
-   "agent": "desain",
-   "msg": "Mendesain gaya kertas/potret/ceklis/versus..."
-  },
-  {
-   "at": "2026-12-29 15:33",
-   "agent": "naskah",
-   "msg": "Melengkapi penjelasan 1 poin yang belum ada slidenya"
-  },
-  {
-   "at": "2026-12-29 15:33",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 3 catatan"
   }
  ],
  "stats": {
-  "published": 269,
-  "drafts": 332
+  "published": 270,
+  "drafts": 333
  },
- "updated": "2026-12-30T06:36+09:00",
+ "updated": "2026-12-30T08:05+09:00",
  "cuan_rot": 215,
  "last_followers": 130,
  "style_hist": [
@@ -24293,7 +24344,6 @@
   }
  ],
  "recent_hooks": [
-  "Amankah Data Kantor Digeber Pakai AI?",
   "4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat",
   "ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5",
   "Bikin SKP Digital Sat-Set Tanpa Drama Penolakan",
@@ -24332,7 +24382,8 @@
   "Mitos vs Fakta Laporan BUMDes dan Dana Desa",
   "Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia",
   "Administrasi Desa Rapi Tanpa Bolak-Balik Revisi",
-  "Awas Bocor! Ini Batas Aman Pakai AI untuk Kantor"
+  "Awas Bocor! Ini Batas Aman Pakai AI untuk Kantor",
+  "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -24497,7 +24548,9 @@
   "komdigi jaga internet nataru tetap stabil  kecepatan tembus ",
   "berita kini   komdigi jaga internet nataru tetap stabil  kec",
   "pemkab meranti targetkan 18 desa jadi kampung nelayan merah ",
-  "presiden akan tinjau kampung nelayan merah putih di kota tua"
+  "presiden akan tinjau kampung nelayan merah putih di kota tua",
+  "pemkab tuban terus koordinasikan kepastian pengangkatan pppk",
+  "dasco mengucapkan terima kasih kepada p3k dan pppk paruh wak"
  ],
  "slot_log": {
   "2026-12-23": {
@@ -24799,12 +24852,17 @@
     "did": "12300633",
     "status": "proses",
     "at": "2026-12-30T06:33+09:00"
+   },
+   "1": {
+    "did": "12300803",
+    "status": "proses",
+    "at": "2026-12-30T08:03+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-30",
-  "dibuat": "2026-12-30T06:36+09:00",
+  "dibuat": "2026-12-30T08:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -24823,9 +24881,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu",
+    "id": "12300803",
+    "status": "terbit",
+    "terbit": "08:04"
    },
    {
     "slot": 2,
@@ -24835,7 +24894,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
