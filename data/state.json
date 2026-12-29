@@ -23422,44 +23422,100 @@
    },
    "published_at": "2026-12-29T15:34+09:00",
    "errors": []
+  },
+  "12291706": {
+   "id": "12291706",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-29T17:06+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Pemkab Meranti Targetkan 18 Desa Jadi Kampung Nelayan Merah Putih pada 2027",
+   "format": "berita",
+   "content": {
+    "hook": "Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia",
+    "caption": "Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia\n\nHalo Rekan ASN & Sobat Desa! Ada kabar penting nih soal program Kampung Nelayan Merah Putih (KNMP). Program strategis dari Kementerian Kelautan dan Perikanan ini sedang digencarkan untuk memperkuat kawasan pesisir.\n\nDi Kepulauan Meranti, sebanyak 18 desa ditargetkan menjadi lokasi KNMP pada tahun 2027. Presiden Prabowo Subianto juga dijadwalkan meninjau langsung implementasi program di Kota Tual.\n\nApa kuncinya agar desa bisa ikut berkembang? Bupati Kepulauan Meranti menekankan pentingnya kesiapan pemerintah desa, terutama terkait kejelasan status lahan dan infrastruktur dasar.\n\nBagi rekan-rekan di wilayah pesisir, mari persiapkan pendataan dan infrastruktur desa agar siap jika ada program pembangunan serupa. Yuk, diskusi di kolom komentar!\n\n💡 Artinya bagi kita: Bagi perangkat desa, momentum ini penting untuk membenahi administrasi pertanahan dan infrastruktur agar siap menerima program pembangunan.\n\n📰 Sumber:\n• Merantikab: https://merantikab.go.id/berita/pemkab-meranti-targetkan-18-desa-jadi-kampung-nelayan-merah-putih-pada-2027\n• ANTARA News: https://bengkulu.antaranews.com/berita/491351/presiden-akan-tinjau-kampung-nelayan-merah-putih-di-kota-tual\n📷 Foto: Merantikab\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASNDigital",
+     "#SobatDesa",
+     "#KampungNelayanMerahPutih",
+     "#PemerintahanDesa",
+     "#InfrastrukturDesa",
+     "#InfoASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Klaim peninjauan Presiden Prabowo Subianto di Ohoi Labetawi pada slide 4 dan caption bersumber dari artikel berita ANTARA, namun perlu disesuaikan dengan konteks bahwa kunjungan dijadwalkan.",
+      "Tidak ada masalah mayor karena sebagian besar data (Pemkab Meranti, 18 desa, 2027, Presiden Prabowo, Kota Tual, KKP) sudah sesuai dengan sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia. Pemerintah pusat dan daerah menggenjot pembangunan kawasan nelayan terintegrasi untuk meningkatkan kesejahteraan masyarakat pesisir.",
+     "Program KNMP bertujuan memperkuat sektor perikanan dan meningkatkan kesejahteraan nelayan di kawasan pesisir.",
+     "Keberhasilan program ini sangat bergantung pada kesiapan pemerintah desa dalam menyediakan lahan, status kepemilikan yang jelas, serta infrastruktur pendukung.",
+     "Presiden Prabowo Subianto dijadwalkan meninjau implementasi KNMP di Ohoi Labetawi, Kota Tual.",
+     "Kementerian Kelautan dan Perikanan bersama pemerintah daerah terus berkoordinasi untuk mempersiapkan lokasi program.",
+     "Program ini diharapkan mampu membuka peluang kerja dan meningkatkan pendapatan masyarakat pesisir. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12291706/slide_01.jpg",
+    "public/12291706/slide_02.jpg",
+    "public/12291706/slide_03.jpg",
+    "public/12291706/slide_04.jpg",
+    "public/12291706/slide_05.jpg",
+    "public/12291706/slide_06.jpg"
+   ],
+   "sources": [
+    "https://merantikab.go.id/berita/pemkab-meranti-targetkan-18-desa-jadi-kampung-nelayan-merah-putih-pada-2027",
+    "https://bengkulu.antaranews.com/berita/491351/presiden-akan-tinjau-kampung-nelayan-merah-putih-di-kota-tual"
+   ],
+   "scheduled_at": "2026-12-29T17:06+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhhnFD9IRlO/",
+    "fb": "https://facebook.com/468307299696116_122231843546589464"
+   },
+   "published_at": "2026-12-29T17:07+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12291533 dikirim ke Bos",
-   "at": "2026-12-29 15:34"
+   "last": "Berita #12291706 dikirim ke Bos",
+   "at": "2026-12-29 17:06"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-29 15:33"
+   "last": "Berita: \"Pemkab Meranti Targetkan 18 Desa Jadi Kampung Nelayan Merah \" (2 sumber, 6 foto)",
+   "at": "2026-12-29 17:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Melengkapi penjelasan 1 poin yang belum ada slidenya",
-   "at": "2026-12-29 15:33"
+   "last": "Rangkuman: \"Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia\"",
+   "at": "2026-12-29 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-29 15:33"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-29 17:06"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya kertas siap",
-   "at": "2026-12-29 15:33"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-29 17:06"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12291533 dikirim ke Bos",
-   "at": "2026-12-29 15:36"
+   "last": "Paket TikTok #12291706 dikirim ke Bos",
+   "at": "2026-12-29 17:08"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -23475,6 +23531,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-29 17:08",
+   "agent": "humas",
+   "msg": "Paket TikTok #12291706 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-29 17:07",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12291706..."
+  },
+  {
+   "at": "2026-12-29 17:07",
+   "agent": "humas",
+   "msg": "#12291706 → ig, fb"
+  },
+  {
+   "at": "2026-12-29 17:06",
+   "agent": "humas",
+   "msg": "Menerbitkan #12291706 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-29 17:06",
+   "agent": "kepala",
+   "msg": "Berita #12291706 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-29 17:06",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-29 17:06",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-29 17:06",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-29 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-29 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia\""
+  },
+  {
+   "at": "2026-12-29 17:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2026-12-29 17:04",
+   "agent": "riset",
+   "msg": "Berita: \"Pemkab Meranti Targetkan 18 Desa Jadi Kampung Nelayan Merah \" (2 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-29 17:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-29 17:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-29 17:03",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-29 15:36",
    "agent": "humas",
@@ -23699,88 +23830,13 @@
    "at": "2026-12-29 09:03",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-29 09:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-29 09:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-29 09:03",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels ai"
-  },
-  {
-   "at": "2026-12-29 08:07",
-   "agent": "humas",
-   "msg": "Paket TikTok #12290806 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 08:07",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12290806..."
-  },
-  {
-   "at": "2026-12-29 08:07",
-   "agent": "humas",
-   "msg": "#12290806 → ig, fb"
-  },
-  {
-   "at": "2026-12-29 08:06",
-   "agent": "humas",
-   "msg": "Menerbitkan #12290806 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-29 08:06",
-   "agent": "kepala",
-   "msg": "Berita #12290806 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 08:06",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-29 08:06",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-29 08:06",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-29 08:06",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-29 08:06",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Kinerja Internet Nasional Stabil Selama Libur Akhir Tahun\""
-  },
-  {
-   "at": "2026-12-29 08:05",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-29 08:05",
-   "agent": "riset",
-   "msg": "Berita: \"Komdigi Jaga Internet Nataru Tetap Stabil, Kecepatan Tembus \" (1 sumber, 1 foto)"
   }
  ],
  "stats": {
-  "published": 266,
-  "drafts": 328
+  "published": 267,
+  "drafts": 329
  },
- "updated": "2026-12-29T15:36+09:00",
+ "updated": "2026-12-29T17:08+09:00",
  "cuan_rot": 213,
  "last_followers": 130,
  "style_hist": [
@@ -24006,7 +24062,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin Surat Dinas & Notulen Sat-Set Pakai AI",
   "KemenPANRB Berhasil Menghemat Anggaran Lewat Evaluasi Belanja Digital",
   "Desa digital bikin warga antre atau senyum?",
   "Amankah Data Kantor Digeber Pakai AI?",
@@ -24045,7 +24100,8 @@
   "Kinerja Internet Nasional Stabil Selama Libur Akhir Tahun",
   "Bikin draf surat dinas cuma semenit?",
   "Strategi Prompt AI Jitu Taklukkan SKD CPNS",
-  "Mitos vs Fakta Laporan BUMDes dan Dana Desa"
+  "Mitos vs Fakta Laporan BUMDes dan Dana Desa",
+  "Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -24208,7 +24264,9 @@
   "program tekad kucurkan rp100 juta per kampung  dorong pengen",
   "program tekad kucurkan rp100 juta per kampung  dorong pengen",
   "komdigi jaga internet nataru tetap stabil  kecepatan tembus ",
-  "berita kini   komdigi jaga internet nataru tetap stabil  kec"
+  "berita kini   komdigi jaga internet nataru tetap stabil  kec",
+  "pemkab meranti targetkan 18 desa jadi kampung nelayan merah ",
+  "presiden akan tinjau kampung nelayan merah putih di kota tua"
  ],
  "slot_log": {
   "2026-12-22": {
@@ -24530,12 +24588,17 @@
     "did": "12291533",
     "status": "proses",
     "at": "2026-12-29T15:34+09:00"
+   },
+   "5": {
+    "did": "12291706",
+    "status": "proses",
+    "at": "2026-12-29T17:06+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-29",
-  "dibuat": "2026-12-29T15:36+09:00",
+  "dibuat": "2026-12-29T17:08+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -24598,9 +24661,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia",
+    "id": "12291706",
+    "status": "terbit",
+    "terbit": "17:07"
    },
    {
     "slot": 6,
@@ -24610,7 +24674,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
