@@ -23760,26 +23760,86 @@
    },
    "published_at": "2026-12-30T08:04+09:00",
    "errors": []
+  },
+  "12300903": {
+   "id": "12300903",
+   "type": "reels",
+   "status": "published",
+   "created": "2026-12-30T09:04+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "digitalisasi layanan desa, website desa, Prodeskel/IDM",
+   "format": "reels",
+   "product": "kantor",
+   "content": {
+    "hook": "Website desa mati? Duh, tinggal nama doang!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Website desa bukan cuma pajangan, tapi pusat pelayanan publik. Yuk, maksimalkan fitur digital untuk Prodeskel dan IDM agar desa makin mandiri dan transparan. Simpan video ini dan bagikan ke perangkat desa lainnya ya! Bagaimana kondisi website desa Sobat hari ini? Tulis di komentar!\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#DigitalisasiDesa",
+     "#WebsiteDesa",
+     "#Prodeskel",
+     "#IDM",
+     "#PemerintahanDesa",
+     "#ASNGoDigital",
+     "#SobatDesa"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa! Yukbenahi web desa.",
+      "icon": "🌐"
+     },
+     {
+      "text": "Jangan cuma pasang foto, aktifkan layanan surat online.",
+      "icon": "📝"
+     },
+     {
+      "text": "Update data Prodeskel dan IDM secara berkala ya.",
+      "icon": "📊"
+     },
+     {
+      "text": "Publikasikan APBDes biar warga tahu transparan.",
+      "icon": "🔍"
+     },
+     {
+      "text": "Desa digital bikin urusan warga makin sat-set!",
+      "icon": "⚡"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12300903/cover.jpg"
+   ],
+   "video": "public/12300903/reels.mp4",
+   "scheduled_at": "2026-12-30T09:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DhjUp8fhL5V/",
+    "fb": "https://facebook.com/1482028616864211"
+   },
+   "published_at": "2026-12-30T09:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #12300803 dikirim ke Bos",
-   "at": "2026-12-30 08:03"
+   "last": "Reels #12300903 dikirim ke Bos",
+   "at": "2026-12-30 09:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Pemkab Tuban Terus Koordinasikan Kepastian Pengangkatan PPPK\" (2 sumber, 6 foto)",
-   "at": "2026-12-30 08:03"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-30 09:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Update Status PPPK Paruh Waktu Menjadi Penuh Waktu\"",
-   "at": "2026-12-30 08:03"
+   "last": "Naskah Reels: \"Website desa mati? Duh, tinggal nama doang!\"",
+   "at": "2026-12-30 09:03"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -23790,20 +23850,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 6 slide siap",
-   "at": "2026-12-30 08:03"
+   "last": "Reels 44 detik siap (gaya kertas)",
+   "at": "2026-12-30 09:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12300803 dikirim ke Bos",
-   "at": "2026-12-30 08:05"
+   "last": "Paket TikTok #12300903 dikirim ke Bos",
+   "at": "2026-12-30 09:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-30 06:33"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2026-12-30 09:03"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -23813,6 +23873,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-30 09:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #12300903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 09:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12300903..."
+  },
+  {
+   "at": "2026-12-30 09:05",
+   "agent": "humas",
+   "msg": "#12300903 → ig, fb"
+  },
+  {
+   "at": "2026-12-30 09:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #12300903 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-30 09:04",
+   "agent": "kepala",
+   "msg": "Reels #12300903 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 09:04",
+   "agent": "desain",
+   "msg": "Reels 44 detik siap (gaya kertas)"
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya kertas..."
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Website desa mati? Duh, tinggal nama doang!\""
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: digitalisasi layanan desa, website desa, Prod"
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2026-12-30 09:03",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels desa"
+  },
   {
    "at": "2026-12-30 08:05",
    "agent": "humas",
@@ -24037,102 +24172,16 @@
    "at": "2026-12-29 20:03",
    "agent": "naskah",
    "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-29 18:33",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-29 17:08",
-   "agent": "humas",
-   "msg": "Paket TikTok #12291706 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 17:07",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12291706..."
-  },
-  {
-   "at": "2026-12-29 17:07",
-   "agent": "humas",
-   "msg": "#12291706 → ig, fb"
-  },
-  {
-   "at": "2026-12-29 17:06",
-   "agent": "humas",
-   "msg": "Menerbitkan #12291706 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-29 17:06",
-   "agent": "kepala",
-   "msg": "Berita #12291706 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 17:06",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-29 17:06",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-29 17:06",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-29 17:04",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 270,
-  "drafts": 333
+  "published": 271,
+  "drafts": 334
  },
- "updated": "2026-12-30T08:05+09:00",
- "cuan_rot": 215,
+ "updated": "2026-12-30T09:05+09:00",
+ "cuan_rot": 216,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "terkejut",
-   "expr": "terkejut",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "versus",
-   "pose": "terkejut__tangan_di_pipi",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "menjelaskan",
    "expr": "ceria",
@@ -24341,10 +24390,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "kertas",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "4 Trik Excel Sat-Set Bikin Laporan Kantor Kelar Cepat",
   "ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5",
   "Bikin SKP Digital Sat-Set Tanpa Drama Penolakan",
   "Perencanaan Desa Lebih Cepat dan Efisien dengan AI",
@@ -24383,7 +24442,8 @@
   "Program Kampung Nelayan Merah Putih: Transformasi Ekonomi Pesisir Indonesia",
   "Administrasi Desa Rapi Tanpa Bolak-Balik Revisi",
   "Awas Bocor! Ini Batas Aman Pakai AI untuk Kantor",
-  "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu"
+  "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu",
+  "Website desa mati? Duh, tinggal nama doang!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -24857,12 +24917,17 @@
     "did": "12300803",
     "status": "proses",
     "at": "2026-12-30T08:03+09:00"
+   },
+   "2": {
+    "did": "12300903",
+    "status": "proses",
+    "at": "2026-12-30T09:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-30",
-  "dibuat": "2026-12-30T08:05+09:00",
+  "dibuat": "2026-12-30T09:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -24892,9 +24957,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Website desa mati? Duh, tinggal nama doang!",
+    "id": "12300903",
+    "status": "terbit",
+    "terbit": "09:05"
    },
    {
     "slot": 3,
@@ -24904,7 +24970,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
