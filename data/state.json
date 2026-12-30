@@ -24323,44 +24323,89 @@
    },
    "published_at": "2026-12-31T06:35+09:00",
    "errors": []
+  },
+  "12310805": {
+   "id": "12310805",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-31T08:05+09:00",
+   "pillar": "ASN",
+   "topic": "Gubernur juga Menyampaikan Pesan kepada ASN Tenaga Teknis",
+   "format": "berita",
+   "content": {
+    "hook": "Pesan Gubernur untuk ASN Tenaga Teknis",
+    "caption": "Pesan Gubernur untuk ASN Tenaga Teknis\n\nGubernur menyampaikan pesan kepada ASN tenaga teknis yang meliputi PNS, PPPK penuh waktu, serta PPPK paruh waktu.\n\n💡 Artinya bagi kita: Pesan gubernur diterima oleh jajaran ASN tenaga teknis.\n\n📰 Sumber:\n• JPNN.com: https://www.jpnn.com/news/gubernur-juga-menyampaikan-pesan-kepada-asn-tenaga-teknis\n📷 Foto: JPNN.com\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#ASN",
+     "#PPPK",
+     "#InfoASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Menambahkan detail tentang 'meningkatkan kualitas pelayanan' yang tidak ada di sumber.",
+      "Menambahkan narasi tentang 'keselarasan tugas', 'efektivitas pelayanan publik', dan ajakan di media sosial pada bagian caption yang tidak bersumber dari teks.",
+      "Menambahkan poin-poin dan dampak yang tidak disebutkan secara eksplisit dalam sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Pesan Gubernur untuk ASN Tenaga Teknis. Gubernur menyampaikan arahan kepada PNS, PPPK penuh waktu, dan PPPK paruh waktu.",
+     "Poin pentingnya. Arahan ditujukan bagi PNS, PPPK penuh waktu, dan PPPK paruh waktu.. Pesan disampaikan oleh Gubernur kepada ASN tenaga teknis.. Pesan gubernur diterima oleh jajaran ASN tenaga teknis. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12310805/slide_01.jpg",
+    "public/12310805/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.jpnn.com/news/gubernur-juga-menyampaikan-pesan-kepada-asn-tenaga-teknis"
+   ],
+   "scheduled_at": "2026-12-31T08:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhlyuPvHVK_/",
+    "fb": "https://facebook.com/468307299696116_122232080174589464"
+   },
+   "published_at": "2026-12-31T08:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12310634 dikirim ke Bos",
-   "at": "2026-12-31 06:34"
+   "last": "Berita #12310805 dikirim ke Bos",
+   "at": "2026-12-31 08:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-31 06:34"
+   "last": "Berita: \"Gubernur juga Menyampaikan Pesan kepada ASN Tenaga Teknis\" (1 sumber, 1 foto)",
+   "at": "2026-12-31 08:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Laporan Dana Desa Cepat Tanpa Pusing\"",
-   "at": "2026-12-31 06:34"
+   "last": "Rangkuman: \"Pesan Penting Gubernur untuk Seluruh ASN Tenaga Teknis\"",
+   "at": "2026-12-31 08:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-31 06:34"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2026-12-31 08:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya tosca siap",
-   "at": "2026-12-31 06:34"
+   "last": "Berita 2 slide siap",
+   "at": "2026-12-31 08:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12310634 dikirim ke Bos",
-   "at": "2026-12-31 06:36"
+   "last": "Paket TikTok #12310805 dikirim ke Bos",
+   "at": "2026-12-31 08:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -24376,6 +24421,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-31 08:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #12310805 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-31 08:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12310805..."
+  },
+  {
+   "at": "2026-12-31 08:06",
+   "agent": "humas",
+   "msg": "#12310805 → ig, fb"
+  },
+  {
+   "at": "2026-12-31 08:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12310805 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-31 08:05",
+   "agent": "kepala",
+   "msg": "Berita #12310805 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-31 08:05",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2026-12-31 08:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2026-12-31 08:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2026-12-31 08:05",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-31 08:05",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Pesan Penting Gubernur untuk Seluruh ASN Tenaga Teknis\""
+  },
+  {
+   "at": "2026-12-31 08:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-31 08:04",
+   "agent": "riset",
+   "msg": "Berita: \"Gubernur juga Menyampaikan Pesan kepada ASN Tenaga Teknis\" (1 sumber, 1 foto)"
+  },
+  {
+   "at": "2026-12-31 08:04",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-31 08:04",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-31 08:04",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita ai"
+  },
   {
    "at": "2026-12-31 06:36",
    "agent": "humas",
@@ -24600,88 +24720,13 @@
    "at": "2026-12-30 17:10",
    "agent": "qc",
    "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-30 17:10",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"5 Kesalahan Fatal Administrasi Desa yang Sering Terulang\""
-  },
-  {
-   "at": "2026-12-30 17:08",
-   "agent": "naskah",
-   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
-  },
-  {
-   "at": "2026-12-30 17:08",
-   "agent": "riset",
-   "msg": "Menemukan 0 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-30 17:07",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-30 17:07",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-30 17:07",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-30 17:07",
-   "agent": "riset",
-   "msg": "Belum ada berita baru yang cocok"
-  },
-  {
-   "at": "2026-12-30 17:04",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-30 17:04",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-30 17:04",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita desa"
-  },
-  {
-   "at": "2026-12-30 15:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12301533 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-30 15:35",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12301533..."
-  },
-  {
-   "at": "2026-12-30 15:35",
-   "agent": "humas",
-   "msg": "#12301533 → ig, fb"
-  },
-  {
-   "at": "2026-12-30 15:34",
-   "agent": "humas",
-   "msg": "Menerbitkan #12301533 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-30 15:34",
-   "agent": "kepala",
-   "msg": "Draft #12301533 dikirim ke Bos"
   }
  ],
  "stats": {
-  "published": 276,
-  "drafts": 340
+  "published": 277,
+  "drafts": 341
  },
- "updated": "2026-12-31T06:36+09:00",
+ "updated": "2026-12-31T08:06+09:00",
  "cuan_rot": 220,
  "last_followers": 130,
  "style_hist": [
@@ -24907,7 +24952,6 @@
   }
  ],
  "recent_hooks": [
-  "Kesalahan Fatal dalam Penyusunan SK Kades dan Perdes",
   "Rahasia Perangkat Desa Bikin Surat Dinas Secepat Kilat",
   "Waspada Serangan Siber Libur Nataru, Ini Imbauan Komdigi",
   "Kesalahan Fatal Saat Pakai AI di Kantor",
@@ -24946,7 +24990,8 @@
   "Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda",
   "Kesalahan Fatal Administrasi Desa yang Sering Terulang",
   "Rahasia Lolos SKD CPNS Tanpa Harus Lembur",
-  "Bikin Laporan Dana Desa Cepat Tanpa Pusing"
+  "Bikin Laporan Dana Desa Cepat Tanpa Pusing",
+  "Pesan Gubernur untuk ASN Tenaga Teknis"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25113,7 +25158,9 @@
   "pemkab meranti targetkan 18 desa jadi kampung nelayan merah ",
   "presiden akan tinjau kampung nelayan merah putih di kota tua",
   "pemkab tuban terus koordinasikan kepastian pengangkatan pppk",
-  "dasco mengucapkan terima kasih kepada p3k dan pppk paruh wak"
+  "dasco mengucapkan terima kasih kepada p3k dan pppk paruh wak",
+  "bupati garut sampaikan apresiasi kepada asn yang purna tugas",
+  "gubernur juga menyampaikan pesan kepada asn tenaga teknis"
  ],
  "slot_log": {
   "2026-12-24": {
@@ -25415,12 +25462,17 @@
     "did": "12310634",
     "status": "proses",
     "at": "2026-12-31T06:34+09:00"
+   },
+   "1": {
+    "did": "12310805",
+    "status": "proses",
+    "at": "2026-12-31T08:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-31",
-  "dibuat": "2026-12-31T06:36+09:00",
+  "dibuat": "2026-12-31T08:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -25439,9 +25491,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pesan Gubernur untuk ASN Tenaga Teknis",
+    "id": "12310805",
+    "status": "terbit",
+    "terbit": "08:06"
    },
    {
     "slot": 2,
@@ -25451,7 +25504,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
