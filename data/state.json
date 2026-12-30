@@ -24008,50 +24008,145 @@
    },
    "published_at": "2026-12-30T15:35+09:00",
    "errors": []
+  },
+  "12301712": {
+   "id": "12301712",
+   "status": "published",
+   "created": "2026-12-30T17:12+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "administrasi desa, tata naskah dinas desa, SK Kades, Perdes",
+   "format": "carousel_listicle",
+   "product": "naskah",
+   "content": {
+    "hook": "Kesalahan Fatal Administrasi Desa yang Sering Terulang",
+    "subtitle": "Hindari revisi berulang agar tata naskah desa makin profesional",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "Salah Format Penomoran Surat",
+      "sub": "Kode klasifikasi surat sering tertukar antar unit.",
+      "icon": "🔢"
+     },
+     {
+      "title": "Bahasa Perdes Terlalu Kaku",
+      "sub": "Sulit dipahami masyarakat umum dan warga desa.",
+      "icon": "📜"
+     },
+     {
+      "title": "Template SK Kades Usang",
+      "sub": "Masih pakai dasar hukum yang sudah dicabut.",
+      "icon": "⚠️"
+     },
+     {
+      "title": "Pengarsipan Dokumen Tidak Digital",
+      "sub": "Cari arsip lama butuh waktu berjam-jam lamanya.",
+      "icon": "📂"
+     }
+    ],
+    "details": [
+     {
+      "title": "Salah Format Penomoran Surat",
+      "body": "Pastikan kode klasifikasi sesuai dengan ketentuan tata naskah dinas yang berlaku. Jangan asal buat nomor! Selalu cek buku register surat keluar di kantor desa.",
+      "icon": "🔢"
+     },
+     {
+      "title": "Bahasa Perdes Terlalu Kaku",
+      "body": "Perdes adalah aturan main di desa. Gunakan bahasa yang lugas dan mudah dipahami agar warga mengerti kewajiban dan hak mereka tanpa kebingungan.",
+      "icon": "📜"
+     },
+     {
+      "title": "Template SK Kades Usang",
+      "body": "Menggunakan dasar hukum yang tidak berlaku bisa membatalkan SK secara administratif. Selalu cek regulasi terbaru sebelum membuat SK baru.",
+      "icon": "⚠️"
+     },
+     {
+      "title": "Pengarsipan Dokumen Tidak Digital",
+      "body": "Mulailah memindai dokumen dan simpan di penyimpanan digital dengan rapi agar mudah ditemukan saat dibutuhkan untuk keperluan audit atau referensi.",
+      "icon": "📂"
+     }
+    ],
+    "note": "Cek regulasi terbaru di instansi Anda sebelum menyusun draf dokumen.",
+    "cta": "Simpan postingan ini supaya administrasi desa Anda makin sat-set!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering merasa pusing karena draf administrasi desa bolak-balik direvisi? Kaka Agus di sini! Kadang kita tidak sadar kesalahan kecil bisa menghambat alur birokrasi. Mulai dari salah penomoran sampai dasar hukum yang kedaluwarsa, mari kita perbaiki agar tata kelola desa lebih rapi dan efisien demi pelayanan masyarakat. Coba bagikan tantangan Anda di kolom komentar, dan jangan lupa SIMPAN postingan ini!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asngodigital",
+     "#administrasidesa",
+     "#perangkatdesa",
+     "#tatanaskahdinas",
+     "#desahebat",
+     "#asnindonesia"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki typo pada kata 'sub' yang seharusnya 'body' pada detail kedua.",
+      "Memastikan semua teks pada item dan details berada di bawah batas maksimal 45 kata per slide.",
+      "Menyesuaikan nama panggilan editor dari Cicilia menjadi Kaka Agus agar sesuai dengan persona.",
+      "Memeriksa klaim regulasi agar tetap umum dan sesuai standar administrasi pemerintahan desa."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12301712/slide_01.jpg",
+    "public/12301712/slide_02.jpg",
+    "public/12301712/slide_03.jpg",
+    "public/12301712/slide_04.jpg",
+    "public/12301712/slide_05.jpg",
+    "public/12301712/slide_06.jpg",
+    "public/12301712/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-30T19:00+09:00",
+   "published": {
+    "fb": "https://facebook.com/468307299696116_122231987774589464"
+   },
+   "published_at": "2026-12-30T17:13+09:00",
+   "errors": [
+    "IG: Meta API: Media ID is not available"
+   ]
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12301533 dikirim ke Bos",
-   "at": "2026-12-30 15:34"
+   "last": "Draft #12301712 dikirim ke Bos",
+   "at": "2026-12-30 17:12"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-30 15:33"
+   "last": "Menemukan 0 berita tren minggu ini",
+   "at": "2026-12-30 17:08"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"5 Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda\"",
-   "at": "2026-12-30 15:33"
+   "last": "Draft selesai: \"5 Kesalahan Fatal Administrasi Desa yang Sering Terulang\"",
+   "at": "2026-12-30 17:10"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2026-12-30 15:33"
+   "last": "QC selesai — risiko rendah, 4 catatan",
+   "at": "2026-12-30 17:12"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "8 slide gaya tosca siap",
-   "at": "2026-12-30 15:33"
+   "last": "7 slide gaya merah siap",
+   "at": "2026-12-30 17:12"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12301533 dikirim ke Bos",
-   "at": "2026-12-30 15:36"
+   "last": "Paket TikTok gagal: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "at": "2026-12-30 17:14"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2026-12-30 15:33"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-30 17:07"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -24061,6 +24156,101 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-30 17:14",
+   "agent": "humas",
+   "msg": "Paket TikTok gagal: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+   "at": "2026-12-30 17:13",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12301712..."
+  },
+  {
+   "at": "2026-12-30 17:13",
+   "agent": "humas",
+   "msg": "#12301712 → fb"
+  },
+  {
+   "at": "2026-12-30 17:12",
+   "agent": "humas",
+   "msg": "Menerbitkan #12301712 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-30 17:12",
+   "agent": "kepala",
+   "msg": "Draft #12301712 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 17:12",
+   "agent": "desain",
+   "msg": "7 slide gaya merah siap"
+  },
+  {
+   "at": "2026-12-30 17:12",
+   "agent": "desain",
+   "msg": "Mendesain gaya merah/potret/grid/angka..."
+  },
+  {
+   "at": "2026-12-30 17:12",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 4 catatan"
+  },
+  {
+   "at": "2026-12-30 17:10",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-30 17:10",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"5 Kesalahan Fatal Administrasi Desa yang Sering Terulang\""
+  },
+  {
+   "at": "2026-12-30 17:08",
+   "agent": "naskah",
+   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
+  },
+  {
+   "at": "2026-12-30 17:08",
+   "agent": "riset",
+   "msg": "Menemukan 0 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-30 17:07",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-30 17:07",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-30 17:07",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-30 17:07",
+   "agent": "riset",
+   "msg": "Belum ada berita baru yang cocok"
+  },
+  {
+   "at": "2026-12-30 17:04",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-30 17:04",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-30 17:04",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2026-12-30 15:36",
    "agent": "humas",
@@ -24265,122 +24455,16 @@
    "at": "2026-12-30 09:03",
    "agent": "naskah",
    "msg": "Naskah Reels: \"Website desa mati? Duh, tinggal nama doang!\""
-  },
-  {
-   "at": "2026-12-30 09:03",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: digitalisasi layanan desa, website desa, Prod"
-  },
-  {
-   "at": "2026-12-30 09:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-30 09:03",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-30 09:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-30 09:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-30 09:03",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-30 08:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12300803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-30 08:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12300803..."
-  },
-  {
-   "at": "2026-12-30 08:04",
-   "agent": "humas",
-   "msg": "#12300803 → ig, fb"
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12300803 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "kepala",
-   "msg": "Berita #12300803 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Update Status PPPK Paruh Waktu Menjadi Penuh Waktu\""
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2026-12-30 08:03",
-   "agent": "riset",
-   "msg": "Berita: \"Pemkab Tuban Terus Koordinasikan Kepastian Pengangkatan PPPK\" (2 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-30 08:02",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 273,
-  "drafts": 336
+  "published": 274,
+  "drafts": 337
  },
- "updated": "2026-12-30T15:36+09:00",
+ "updated": "2026-12-30T17:14+09:00",
  "cuan_rot": 218,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "tosca",
-   "cover": "berita",
-   "list": "grid",
-   "detail": "angka",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -24589,10 +24673,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "merah",
+   "cover": "potret",
+   "list": "grid",
+   "detail": "angka",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Perencanaan Desa Lebih Cepat dan Efisien dengan AI",
   "Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional",
   "Mau SPBE instansi kamu langsung hijau?",
   "Kesalahan Fatal dalam Penyusunan SK Kades dan Perdes",
@@ -24631,7 +24725,8 @@
   "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu",
   "Website desa mati? Duh, tinggal nama doang!",
   "Awas Data Kantor Bocor Saat Pakai AI!",
-  "Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda"
+  "Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda",
+  "Kesalahan Fatal Administrasi Desa yang Sering Terulang"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25120,12 +25215,17 @@
     "did": "12301533",
     "status": "proses",
     "at": "2026-12-30T15:34+09:00"
+   },
+   "5": {
+    "did": "12301712",
+    "status": "proses",
+    "at": "2026-12-30T17:12+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-30",
-  "dibuat": "2026-12-30T15:36+09:00",
+  "dibuat": "2026-12-30T17:14+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -25188,9 +25288,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesalahan Fatal Administrasi Desa yang Sering Terulang",
+    "id": "12301712",
+    "status": "terbit",
+    "terbit": "17:13"
    },
    {
     "slot": 6,
@@ -25200,7 +25301,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
