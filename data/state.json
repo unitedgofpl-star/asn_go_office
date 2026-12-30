@@ -23904,50 +23904,154 @@
    },
    "published_at": "2026-12-30T12:06+09:00",
    "errors": []
+  },
+  "12301533": {
+   "id": "12301533",
+   "status": "published",
+   "created": "2026-12-30T15:33+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Office",
+   "format": "carousel_listicle",
+   "product": "cpns",
+   "content": {
+    "hook": "Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda",
+    "subtitle": "Transformasi digital bukan cuma soal aplikasi, tapi soal budaya kerja",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Integrasi Data Antar Lini",
+      "sub": "Hubungkan data OPD untuk hilangkan duplikasi input",
+      "icon": "🔗"
+     },
+     {
+      "title": "Optimasi Layanan Mandiri Desa",
+      "sub": "Tingkatkan aktivasi IKD hingga ke pelosok desa",
+      "icon": "📱"
+     },
+     {
+      "title": "Keamanan Siber Jadi Prioritas",
+      "sub": "Amankan akses website dari serangan siber luar",
+      "icon": "🛡️"
+     },
+     {
+      "title": "Standardisasi Tata Naskah Digital",
+      "sub": "Gunakan e-Office untuk percepat alur disposisi surat",
+      "icon": "📧"
+     },
+     {
+      "title": "Evaluasi Belanja Digital Rutin",
+      "sub": "Pastikan anggaran teknologi tepat sasaran dan hemat",
+      "icon": "💰"
+     }
+    ],
+    "details": [
+     {
+      "title": "Integrasi Data Antar Lini",
+      "body": "Kurangi beban kerja dengan sinkronisasi data antar sistem. Jika data di satu OPD sudah tersedia, OPD lain cukup mengambil dari database yang sama untuk memangkas proses birokrasi.",
+      "icon": "🔗"
+     },
+     {
+      "title": "Optimasi Layanan Mandiri Desa",
+      "sub": "Tingkatkan aktivasi IKD hingga ke pelosok desa",
+      "body": "Dorong perangkat desa membantu aktivasi Identitas Kependudukan Digital bagi warga. Ini memudahkan verifikasi layanan publik secara instan tanpa perlu fotokopi berkas fisik berulang kali.",
+      "icon": "📱"
+     },
+     {
+      "title": "Keamanan Siber Jadi Prioritas",
+      "body": "Jangan abaikan keamanan sistem instansi. Selalu perbarui kata sandi secara berkala, batasi hak akses, dan waspadai tautan mencurigakan demi menjaga kerahasiaan data negara dan masyarakat.",
+      "icon": "🛡️"
+     },
+     {
+      "title": "Standardisasi Tata Naskah Digital",
+      "body": "Gunakan aplikasi e-Office resmi yang seragam agar disposisi surat tidak terhambat. Pimpinan dapat memberi disposisi via gawai, sehingga staf bisa langsung menindaklanjuti tugas dengan cepat.",
+      "icon": "📧"
+     },
+     {
+      "title": "Evaluasi Belanja Digital Rutin",
+      "body": "Cek kembali efektivitas aplikasi yang digunakan. Hentikan langganan sistem yang jarang dipakai dan integrasikan fungsinya ke sistem utama agar anggaran belanja lebih efisien.",
+      "icon": "💰"
+     }
+    ],
+    "note": "Cek regulasi terbaru di instansi Anda terkait pedoman SPBE dan keamanan informasi.",
+    "cta": "Simpan postingan ini agar instansi Rekan ASN makin keren dan digital!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Semangat pagi! Masih sering merasa alur kerja di kantor atau desa terasa lambat? Padahal, kunci efisiensi ada di digitalisasi yang terintegrasi. SPBE bukan sekadar kewajiban administratif, tapi cara kita mempermudah pelayanan publik agar lebih cepat dan transparan.\n\nAgar tata kelola digital semakin baik, mari terapkan langkah-langkah praktis mulai dari integrasi data hingga menjaga keamanan siber. Ingat, digitalisasi yang baik adalah yang bisa dirasakan manfaatnya langsung oleh masyarakat.\n\nYuk, kita mulai dari hal kecil di meja kerja masing-masing! Jangan lupa SIMPAN postingan ini agar mudah diakses saat dibutuhkan. Menurut Rekan ASN, apa tantangan terbesar digitalisasi di tempat kerja saat ini? Tulis di kolom komentar ya!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#ASNGoDigital",
+     "#SPBE",
+     "#DigitalisasiASN",
+     "#TransformasiDigital",
+     "#PemerintahanDesa",
+     "#ASNIndonesia"
+    ],
+    "_qc": {
+     "issues": [
+      "Ada kesalahan penulisan nama penyusun (Cicilia) di bagian caption yang tidak sesuai dengan persona Kak Agus.",
+      "Beberapa teks pada detail slide melebihi batas maksimal 45 kata, sehingga perlu diringkas."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12301533/slide_01.jpg",
+    "public/12301533/slide_02.jpg",
+    "public/12301533/slide_03.jpg",
+    "public/12301533/slide_04.jpg",
+    "public/12301533/slide_05.jpg",
+    "public/12301533/slide_06.jpg",
+    "public/12301533/slide_07.jpg",
+    "public/12301533/slide_08.jpg"
+   ],
+   "scheduled_at": "2026-12-30T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhkBTe4DU_M/",
+    "fb": "https://facebook.com/468307299696116_122231978606589464"
+   },
+   "published_at": "2026-12-30T15:35+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12301205 dikirim ke Bos",
-   "at": "2026-12-30 12:05"
+   "last": "Draft #12301533 dikirim ke Bos",
+   "at": "2026-12-30 15:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-30 12:04"
+   "at": "2026-12-30 15:33"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Awas Data Kantor Bocor Saat Pakai AI!\"",
-   "at": "2026-12-30 12:05"
+   "last": "Draft selesai: \"5 Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda\"",
+   "at": "2026-12-30 15:33"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2026-12-30 12:05"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2026-12-30 15:33"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya berita siap",
-   "at": "2026-12-30 12:05"
+   "last": "8 slide gaya tosca siap",
+   "at": "2026-12-30 15:33"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12301205 dikirim ke Bos",
-   "at": "2026-12-30 12:07"
+   "last": "Paket TikTok #12301533 dikirim ke Bos",
+   "at": "2026-12-30 15:36"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-30 12:04"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-30 15:33"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -23957,6 +24061,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-30 15:36",
+   "agent": "humas",
+   "msg": "Paket TikTok #12301533 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 15:35",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12301533..."
+  },
+  {
+   "at": "2026-12-30 15:35",
+   "agent": "humas",
+   "msg": "#12301533 → ig, fb"
+  },
+  {
+   "at": "2026-12-30 15:34",
+   "agent": "humas",
+   "msg": "Menerbitkan #12301533 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-30 15:34",
+   "agent": "kepala",
+   "msg": "Draft #12301533 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "desain",
+   "msg": "8 slide gaya tosca siap"
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/kiri/kartu/kartu..."
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"5 Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda\""
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "naskah",
+   "msg": "Menulis carousel: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-Offic"
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-30 15:33",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel asn"
+  },
   {
    "at": "2026-12-30 12:07",
    "agent": "humas",
@@ -24176,107 +24360,16 @@
    "at": "2026-12-30 08:02",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-30 08:02",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-30 08:02",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-30 06:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12300633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-30 06:34",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12300633..."
-  },
-  {
-   "at": "2026-12-30 06:34",
-   "agent": "humas",
-   "msg": "#12300633 → ig, fb"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "humas",
-   "msg": "Menerbitkan #12300633 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "kepala",
-   "msg": "Draft #12300633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "desain",
-   "msg": "7 slide gaya ungu siap"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "desain",
-   "msg": "Mendesain gaya ungu/berita/timeline/kartu..."
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Awas Bocor! Ini Batas Aman Pakai AI untuk Kantor\""
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "naskah",
-   "msg": "Menulis carousel: etika & keamanan data saat pakai AI di instansi"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 272,
-  "drafts": 335
+  "published": 273,
+  "drafts": 336
  },
- "updated": "2026-12-30T12:07+09:00",
- "cuan_rot": 217,
+ "updated": "2026-12-30T15:36+09:00",
+ "cuan_rot": 218,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "berita",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -24485,10 +24578,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "tosca",
+   "cover": "kiri",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Bikin SKP Digital Sat-Set Tanpa Drama Penolakan",
   "Perencanaan Desa Lebih Cepat dan Efisien dengan AI",
   "Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional",
   "Mau SPBE instansi kamu langsung hijau?",
@@ -24527,7 +24630,8 @@
   "Awas Bocor! Ini Batas Aman Pakai AI untuk Kantor",
   "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu",
   "Website desa mati? Duh, tinggal nama doang!",
-  "Awas Data Kantor Bocor Saat Pakai AI!"
+  "Awas Data Kantor Bocor Saat Pakai AI!",
+  "Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25011,12 +25115,17 @@
     "did": "12301205",
     "status": "proses",
     "at": "2026-12-30T12:05+09:00"
+   },
+   "4": {
+    "did": "12301533",
+    "status": "proses",
+    "at": "2026-12-30T15:34+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-30",
-  "dibuat": "2026-12-30T12:07+09:00",
+  "dibuat": "2026-12-30T15:36+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -25068,9 +25177,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda",
+    "id": "12301533",
+    "status": "terbit",
+    "terbit": "15:35"
    },
    {
     "slot": 5,
@@ -25080,7 +25190,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
