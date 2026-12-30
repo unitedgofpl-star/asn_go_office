@@ -24103,50 +24103,142 @@
    "errors": [
     "IG: Meta API: Media ID is not available"
    ]
+  },
+  "12302006": {
+   "id": "12302006",
+   "status": "published",
+   "created": "2026-12-30T20:06+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD (TWK, TIU, TKP), strategi waktu ujian CAT",
+   "format": "carousel_tutorial",
+   "product": "cpns",
+   "content": {
+    "hook": "Rahasia Lolos SKD CPNS Tanpa Harus Lembur",
+    "subtitle": "Strategi Cerdas Mengatur Waktu CAT Agar Skor Maksimal",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Prioritaskan Soal TKP",
+      "sub": "Amankan poin dengan soal cerita situasional",
+      "icon": "🎯"
+     },
+     {
+      "title": "Taktik TIU Cepat",
+      "sub": "Lewati soal hitungan yang rumit",
+      "icon": "⚡"
+     },
+     {
+      "title": "Manajemen TWK Efektif",
+      "sub": "Pahami logika, jangan hanya menghafal",
+      "icon": "🧠"
+     },
+     {
+      "title": "Simulasi CAT Rutin",
+      "sub": "Biasakan diri dengan tekanan waktu",
+      "icon": "💻"
+     }
+    ],
+    "details": [
+     {
+      "title": "Prioritaskan Soal TKP",
+      "body": "Soal TKP memiliki bobot nilai yang bervariasi. Jangan habiskan waktu di awal pada soal sulit. Kerjakan soal yang bersifat situasional terlebih dahulu untuk mengumpulkan skor aman sebelum masuk ke bagian lain.",
+      "icon": "🎯"
+     },
+     {
+      "title": "Taktik TIU Cepat",
+      "body": "Jika bertemu soal hitungan yang memakan waktu lama, segera tandai dan lewati. Fokuslah pada soal penalaran logis atau verbal yang bisa diselesaikan lebih cepat. Kembali ke soal sulit jika waktu masih tersisa.",
+      "icon": "⚡"
+     },
+     {
+      "title": "Manajemen TWK Efektif",
+      "body": "TWK kini lebih banyak menguji penalaran terhadap implementasi nilai-nilai kebangsaan. Jangan terpaku menghafal pasal. Pahami esensi dari tiap butir pengamalan agar Anda bisa menjawab dengan logika yang benar sesuai konteks soal.",
+      "icon": "🧠"
+     },
+     {
+      "title": "Simulasi CAT Rutin",
+      "body": "Gunakan platform simulasi CAT untuk melatih ritme pengerjaan. Membiasakan diri dengan antarmuka ujian akan mengurangi kepanikan saat hari-H. Evaluasi hasil simulasi untuk mengetahui bagian mana yang masih menghambat waktu Anda.",
+      "icon": "💻"
+     }
+    ],
+    "note": "Cek regulasi terbaru di portal resmi BKN untuk informasi seleksi terkini.",
+    "cta": "Simpan postingan ini agar tidak lupa saat mulai latihan nanti!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Banyak yang bertanya: 'Gimana cara bagi waktu pas CAT biar nggak kehabisan waktu?'. Tenang, kuncinya adalah belajar cerdas. Jangan sampai waktu habis hanya karena terjebak di satu soal yang rumit. Mulai sekarang, biasakan simulasi dengan target waktu yang ketat. Ujian ini adalah tentang strategi. Simpan postingan ini sebagai panduan belajar. Menurut Rekan ASN, bagian mana yang paling menantang saat simulasi SKD? Tulis di kolom komentar!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#ASNDigital",
+     "#SeleksiCPNS",
+     "#TipsCAT",
+     "#PejuangASN",
+     "#ASNGoDigital"
+    ],
+    "_qc": {
+     "issues": [
+      "Penyebutan tahun 'CPNS 2026' bersifat spekulatif dan tidak memiliki dasar regulasi, telah diubah menjadi umum.",
+      "Klaim 'bobot nilai 1-5' pada TKP perlu disesuaikan karena sistem penilaian SKD bersifat dinamis tergantung pada kebijakan BKN terbaru.",
+      "Perbaikan redaksional untuk menjaga objektivitas dan profesionalisme konten ASN."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12302006/slide_01.jpg",
+    "public/12302006/slide_02.jpg",
+    "public/12302006/slide_03.jpg",
+    "public/12302006/slide_04.jpg",
+    "public/12302006/slide_05.jpg",
+    "public/12302006/slide_06.jpg",
+    "public/12302006/slide_07.jpg"
+   ],
+   "scheduled_at": "2026-12-31T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dhkgb36H9Y5/",
+    "fb": "https://facebook.com/468307299696116_122232008396589464"
+   },
+   "published_at": "2026-12-30T20:07+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2026-12-30 18:33"
+   "last": "Draft #12302006 dikirim ke Bos",
+   "at": "2026-12-30 20:06"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 0 berita tren minggu ini",
-   "at": "2026-12-30 17:08"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-30 20:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"5 Kesalahan Fatal Administrasi Desa yang Sering Terulang\"",
-   "at": "2026-12-30 17:10"
+   "last": "Draft selesai: \"Rahasia Lolos SKD CPNS 2026 Tanpa Harus Lembur\"",
+   "at": "2026-12-30 20:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 4 catatan",
-   "at": "2026-12-30 17:12"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-30 20:06"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya merah siap",
-   "at": "2026-12-30 17:12"
+   "last": "7 slide gaya berita siap",
+   "at": "2026-12-30 20:06"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok gagal: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "at": "2026-12-30 17:14"
+   "last": "Paket TikTok #12302006 dikirim ke Bos",
+   "at": "2026-12-30 20:08"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-30 17:07"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2026-12-30 20:03"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -24156,6 +24248,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-30 20:08",
+   "agent": "humas",
+   "msg": "Paket TikTok #12302006 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 20:07",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12302006..."
+  },
+  {
+   "at": "2026-12-30 20:07",
+   "agent": "humas",
+   "msg": "#12302006 → ig, fb"
+  },
+  {
+   "at": "2026-12-30 20:06",
+   "agent": "humas",
+   "msg": "Menerbitkan #12302006 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-30 20:06",
+   "agent": "kepala",
+   "msg": "Draft #12302006 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 20:06",
+   "agent": "desain",
+   "msg": "7 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-30 20:06",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kanan/kartu/kartu..."
+  },
+  {
+   "at": "2026-12-30 20:06",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-30 20:05",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-30 20:05",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Rahasia Lolos SKD CPNS 2026 Tanpa Harus Lembur\""
+  },
+  {
+   "at": "2026-12-30 20:03",
+   "agent": "naskah",
+   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
+  },
+  {
+   "at": "2026-12-30 20:03",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-30 20:03",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-30 20:03",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2026-12-30 20:03",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-30 20:03",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel asn"
+  },
   {
    "at": "2026-12-30 18:33",
    "agent": "kepala",
@@ -24375,107 +24547,16 @@
    "at": "2026-12-30 12:05",
    "agent": "qc",
    "msg": "QC selesai — risiko rendah, 3 catatan"
-  },
-  {
-   "at": "2026-12-30 12:05",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-30 12:05",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Awas Data Kantor Bocor Saat Pakai AI!\""
-  },
-  {
-   "at": "2026-12-30 12:04",
-   "agent": "naskah",
-   "msg": "Menulis carousel: etika & keamanan data saat pakai AI di instansi"
-  },
-  {
-   "at": "2026-12-30 12:04",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-30 12:04",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-30 12:04",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-30 12:04",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-30 12:04",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-30 09:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #12300903 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-30 09:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12300903..."
-  },
-  {
-   "at": "2026-12-30 09:05",
-   "agent": "humas",
-   "msg": "#12300903 → ig, fb"
-  },
-  {
-   "at": "2026-12-30 09:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #12300903 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-30 09:04",
-   "agent": "kepala",
-   "msg": "Reels #12300903 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-30 09:04",
-   "agent": "desain",
-   "msg": "Reels 44 detik siap (gaya kertas)"
-  },
-  {
-   "at": "2026-12-30 09:03",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-30 09:03",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya kertas..."
   }
  ],
  "stats": {
-  "published": 274,
-  "drafts": 337
+  "published": 275,
+  "drafts": 338
  },
- "updated": "2026-12-30T18:33+09:00",
+ "updated": "2026-12-30T20:08+09:00",
  "cuan_rot": 218,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "navy",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -24684,10 +24765,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "berita",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional",
   "Mau SPBE instansi kamu langsung hijau?",
   "Kesalahan Fatal dalam Penyusunan SK Kades dan Perdes",
   "Rahasia Perangkat Desa Bikin Surat Dinas Secepat Kilat",
@@ -24726,7 +24817,8 @@
   "Website desa mati? Duh, tinggal nama doang!",
   "Awas Data Kantor Bocor Saat Pakai AI!",
   "Cara Efektif Tingkatkan Skor Indeks SPBE Instansi Anda",
-  "Kesalahan Fatal Administrasi Desa yang Sering Terulang"
+  "Kesalahan Fatal Administrasi Desa yang Sering Terulang",
+  "Rahasia Lolos SKD CPNS Tanpa Harus Lembur"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25225,12 +25317,17 @@
     "did": "F12300633",
     "status": "proses",
     "at": "2026-12-30T18:33+09:00"
+   },
+   "7": {
+    "did": "12302006",
+    "status": "proses",
+    "at": "2026-12-30T20:06+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-30",
-  "dibuat": "2026-12-30T18:33+09:00",
+  "dibuat": "2026-12-30T20:08+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -25314,9 +25411,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Rahasia Lolos SKD CPNS Tanpa Harus Lembur",
+    "id": "12302006",
+    "status": "terbit",
+    "terbit": "20:07"
    }
   ],
   "manual": [],
