@@ -23820,50 +23820,134 @@
    },
    "published_at": "2026-12-30T09:05+09:00",
    "errors": []
+  },
+  "12301205": {
+   "id": "12301205",
+   "status": "published",
+   "created": "2026-12-30T12:05+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "etika & keamanan data saat pakai AI di instansi",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "Awas Data Kantor Bocor Saat Pakai AI!",
+    "subtitle": "Ikuti 3 langkah aman ini demi jaga kerahasiaan instansi.",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "Sensor Data Rahasia",
+      "sub": "Jangan input NIK atau anggaran.",
+      "icon": "🔒"
+     },
+     {
+      "title": "Gunakan Akun Resmi",
+      "sub": "Pilih platform dengan privasi jelas.",
+      "icon": "🛡️"
+     },
+     {
+      "title": "Wajib Verifikasi Manual",
+      "sub": "Cek ulang hasil output AI.",
+      "icon": "👁️"
+     }
+    ],
+    "details": [
+     {
+      "title": "Sensor Data Rahasia",
+      "sub": "Jangan input NIK atau anggaran.",
+      "icon": "🔒",
+      "body": "Halo Rekan ASN! Sebelum mengetik prompt ke AI, pastikan Anda menghapus data sensitif seperti NIK warga, nomor rekening, atau angka anggaran. Ganti dengan format umum seperti [Nama] atau [Jumlah]."
+     },
+     {
+      "title": "Gunakan Akun Resmi",
+      "sub": "Pilih platform dengan privasi jelas.",
+      "icon": "🛡️",
+      "body": "Sobat Desa, hindari memakai akun sembarangan untuk data instansi. Pastikan platform AI yang dipakai memiliki kebijakan perlindungan data yang jelas dan menjaga kerahasiaan percakapan."
+     },
+     {
+      "title": "Wajib Verifikasi Manual",
+      "sub": "Cek ulang hasil output AI.",
+      "icon": "👁️",
+      "body": "Ingat, AI dapat keliru atau melakukan halusinasi. Selalu baca ulang draf surat atau laporan sebelum dicetak. Pastikan isinya sudah sesuai dengan ketentuan peraturan perundang-undangan."
+     }
+    ],
+    "note": "Cek regulasi tata naskah dinas dan keamanan informasi di instansi Anda.",
+    "cta": "SIMPAN postingan ini dan BAGIKAN ke rekan kantor Anda!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Ingin kerja cepat pakai AI tapi takut data kantor bocor? Keamanan informasi adalah prioritas dalam birokrasi modern. Yuk, terapkan 3 langkah praktis ini agar tetap aman dan profesional saat memanfaatkan teknologi di instansi. SIMPAN postingan ini dan BAGIKAN ke rekan kerja Anda!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNGoDigital",
+     "#DigitalisasiDesa",
+     "#SmartASN",
+     "#KeamananData",
+     "#AIUntukASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Memperbaiki beberapa tanda baca dan singkatan yang kurang sesuai kaidah EYD.",
+      "Memastikan konsistensi ikon pada bagian details.",
+      "Memastikan seluruh teks per slide berada di bawah batas 45 kata."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/12301205/slide_01.jpg",
+    "public/12301205/slide_02.jpg",
+    "public/12301205/slide_03.jpg",
+    "public/12301205/slide_04.jpg",
+    "public/12301205/slide_05.jpg",
+    "public/12301205/slide_06.jpg"
+   ],
+   "scheduled_at": "2026-12-30T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhjpY7UDZ41/",
+    "fb": "https://facebook.com/468307299696116_122231954708589464"
+   },
+   "published_at": "2026-12-30T12:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #12300903 dikirim ke Bos",
-   "at": "2026-12-30 09:04"
+   "last": "Draft #12301205 dikirim ke Bos",
+   "at": "2026-12-30 12:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-30 09:03"
+   "at": "2026-12-30 12:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Website desa mati? Duh, tinggal nama doang!\"",
-   "at": "2026-12-30 09:03"
+   "last": "Draft selesai: \"Awas Data Kantor Bocor Saat Pakai AI!\"",
+   "at": "2026-12-30 12:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-30 08:03"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2026-12-30 12:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 44 detik siap (gaya kertas)",
-   "at": "2026-12-30 09:04"
+   "last": "6 slide gaya berita siap",
+   "at": "2026-12-30 12:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12300903 dikirim ke Bos",
-   "at": "2026-12-30 09:05"
+   "last": "Paket TikTok #12301205 dikirim ke Bos",
+   "at": "2026-12-30 12:07"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
-   "at": "2026-12-30 09:03"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2026-12-30 12:04"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -23873,6 +23957,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-30 12:07",
+   "agent": "humas",
+   "msg": "Paket TikTok #12301205 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 12:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12301205..."
+  },
+  {
+   "at": "2026-12-30 12:06",
+   "agent": "humas",
+   "msg": "#12301205 → ig, fb"
+  },
+  {
+   "at": "2026-12-30 12:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12301205 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-30 12:05",
+   "agent": "kepala",
+   "msg": "Draft #12301205 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-30 12:05",
+   "agent": "desain",
+   "msg": "6 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-30 12:05",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/kanan/timeline/angka..."
+  },
+  {
+   "at": "2026-12-30 12:05",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2026-12-30 12:05",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-30 12:05",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Awas Data Kantor Bocor Saat Pakai AI!\""
+  },
+  {
+   "at": "2026-12-30 12:04",
+   "agent": "naskah",
+   "msg": "Menulis carousel: etika & keamanan data saat pakai AI di instansi"
+  },
+  {
+   "at": "2026-12-30 12:04",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-30 12:04",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-30 12:04",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-30 12:04",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-30 12:04",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel ai"
+  },
   {
    "at": "2026-12-30 09:05",
    "agent": "humas",
@@ -24092,107 +24256,16 @@
    "at": "2026-12-30 06:33",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F12300633 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: etika & keamanan data saat pakai AI di instan"
-  },
-  {
-   "at": "2026-12-30 06:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-29 20:06",
-   "agent": "humas",
-   "msg": "Paket TikTok gagal: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  },
-  {
-   "at": "2026-12-29 20:04",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12292003..."
-  },
-  {
-   "at": "2026-12-29 20:04",
-   "agent": "humas",
-   "msg": "#12292003 → ig, fb"
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "humas",
-   "msg": "Menerbitkan #12292003 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "kepala",
-   "msg": "Draft #12292003 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "desain",
-   "msg": "6 slide gaya merah siap"
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/kanan/kartu/chat..."
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "qc",
-   "msg": "QC selesai — risiko sedang, 3 catatan"
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"Bikin SK Kades dan Perdes Gampang Tanpa Revisi\""
-  },
-  {
-   "at": "2026-12-29 20:03",
-   "agent": "naskah",
-   "msg": "Menulis carousel: administrasi desa, tata naskah dinas desa, SK Kade"
   }
  ],
  "stats": {
-  "published": 271,
-  "drafts": 334
+  "published": 272,
+  "drafts": 335
  },
- "updated": "2026-12-30T09:05+09:00",
- "cuan_rot": 216,
+ "updated": "2026-12-30T12:07+09:00",
+ "cuan_rot": 217,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "ceria",
-   "theme": "navy",
-   "cover": "kanan",
-   "list": "grid",
-   "detail": "chat",
-   "pose": "menjelaskan__presentasi",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -24401,10 +24474,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "berita",
+   "cover": "kanan",
+   "list": "timeline",
+   "detail": "angka",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "ASN MAN 3 Sleman Ikuti Sosialisasi SIMPEG 5",
   "Bikin SKP Digital Sat-Set Tanpa Drama Penolakan",
   "Perencanaan Desa Lebih Cepat dan Efisien dengan AI",
   "Pertamina Siagakan Ratusan SPBE Amankan Stok LPG Nasional",
@@ -24443,7 +24526,8 @@
   "Administrasi Desa Rapi Tanpa Bolak-Balik Revisi",
   "Awas Bocor! Ini Batas Aman Pakai AI untuk Kantor",
   "Update Status PPPK Paruh Waktu Menjadi Penuh Waktu",
-  "Website desa mati? Duh, tinggal nama doang!"
+  "Website desa mati? Duh, tinggal nama doang!",
+  "Awas Data Kantor Bocor Saat Pakai AI!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -24922,12 +25006,17 @@
     "did": "12300903",
     "status": "proses",
     "at": "2026-12-30T09:04+09:00"
+   },
+   "3": {
+    "did": "12301205",
+    "status": "proses",
+    "at": "2026-12-30T12:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-30",
-  "dibuat": "2026-12-30T09:05+09:00",
+  "dibuat": "2026-12-30T12:07+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -24968,9 +25057,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Awas Data Kantor Bocor Saat Pakai AI!",
+    "id": "12301205",
+    "status": "terbit",
+    "terbit": "12:06"
    },
    {
     "slot": 4,
@@ -24980,7 +25070,7 @@
     "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
