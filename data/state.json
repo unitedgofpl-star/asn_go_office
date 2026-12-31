@@ -24658,50 +24658,130 @@
    },
    "published_at": "2026-12-31T17:06+09:00",
    "errors": []
+  },
+  "12312011": {
+   "id": "12312011",
+   "status": "published",
+   "created": "2026-12-31T20:11+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "AI untuk membuat bahan paparan, ringkasan regulasi, analisis data",
+   "format": "carousel_listicle",
+   "product": "naskah",
+   "content": {
+    "hook": "3 Cara Pakai AI untuk Tugas Kantor ASN",
+    "subtitle": "Bantu susun bahan paparan, telaah aturan publik, dan rangkum capaian kinerja dinas.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Ekstrak Poin Regulasi Publik",
+      "sub": "Ringkas aturan resmi ratusan halaman dalam hitungan menit",
+      "icon": "📜"
+     },
+     {
+      "title": "Rancang Kerangka Bahan Paparan",
+      "sub": "Susun alur presentasi pimpinan lebih terstruktur dan cepat",
+      "icon": "📊"
+     },
+     {
+      "title": "Rangkum Data Laporan Kinerja",
+      "sub": "Petakan tren capaian kegiatan tanpa rumus rumit",
+      "icon": "📈"
+     }
+    ],
+    "details": [
+     {
+      "title": "Ekstrak Poin Regulasi Publik",
+      "body": "Unggah dokumen regulasi resmi yang sudah diundangkan. Minta AI membuat matriks perbandingan pasal lama dan baru beserta implikasi teknisnya, lalu tetap verifikasi ke naskah asli.",
+      "icon": "📜"
+     },
+     {
+      "title": "Rancang Kerangka Bahan Paparan",
+      "body": "Tuliskan tema rapat, tujuan, dan profil audiens. Minta AI merancang struktur 5-7 slide, mulai dari latar belakang masalah, target indikator, hingga rekomendasi kebijakan.",
+      "icon": "📊"
+     },
+     {
+      "title": "Rangkum Data Laporan Kinerja",
+      "body": "Masukkan angka gelondongan atau agregat tanpa identitas sensitif (anonymized data). Minta AI merumuskan poin tren capaian serta narasi evaluasi awal untuk telaah pimpinan.",
+      "icon": "📈"
+     }
+    ],
+    "note": "Patuhi keamanan data: dilarang mengunggah draf tertutup, dokumen rahasia negara/daerah, dan data pribadi ASN maupun warga.",
+    "cta": "Simpan postingan ini dan bagikan ke rekan kerja Anda sekarang!",
+    "caption": "Pernah harus menyiapkan bahan paparan mendadak atau menelaah aturan tebal menjelang jam pulang kantor?\n\nHalo Rekan ASN & Sobat Desa! Kehadiran AI dapat membantu efisiensi birokrasi, mulai dari membedah regulasi resmi, menyusun draf kerangka paparan, hingga membaca tren data kinerja agregat.\n\nNamun, perhatikan etika digital pemerintahan: gunakan AI hanya sebagai asisten perumus draf, selalu verifikasi keabsahan fakta, dan jangan pernah mengunggah data rahasia daerah atau data pribadi warga.\n\nSIMPAN postingan ini sebagai panduan praktis kerja efektif, dan BAGIKAN ke rekan satu instansi Anda!\n\nDi instansi Anda, tugas mana yang paling terbantu jika menggunakan teknologi digital?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNGoDigital",
+     "#DigitalisasiBirokrasi",
+     "#TipsASN",
+     "#AIPemerintahan",
+     "#KerjaCerdasASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Kata 'draf regulasi' pada detail 1 berisiko melanggar keamanan data dan etika jabatan, karena draf kebijakan/aturan yang belum disahkan tergolong informasi internal/tertutup. Dokumen yang diunggah ke AI publik harus berupa dokumen yang sudah resmi diundangkan/terbuka untuk publik.",
+      "Perlu penegasan etika pemanfaatan AI bagi ASN agar output AI selalu diverifikasi ulang dan tidak ditelan mentah-mentah (prinsip akuntabilitas ASN)."
+     ],
+     "risk": "sedang"
+    }
+   },
+   "images": [
+    "public/12312011/slide_01.jpg",
+    "public/12312011/slide_02.jpg",
+    "public/12312011/slide_03.jpg",
+    "public/12312011/slide_04.jpg",
+    "public/12312011/slide_05.jpg",
+    "public/12312011/slide_06.jpg"
+   ],
+   "scheduled_at": "2027-01-01T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhnF2EGjpRT/",
+    "fb": "https://facebook.com/468307299696116_122232158282589464"
+   },
+   "published_at": "2026-12-31T20:12+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels desa",
-   "at": "2026-12-31 18:33"
+   "last": "Draft #12312011 dikirim ke Bos",
+   "at": "2026-12-31 20:11"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Komdigi Dukung Gerakan ASRI Presiden Prabowo, Yogyakarta Jad\" (1 sumber, 6 foto)",
-   "at": "2026-12-31 17:05"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2026-12-31 20:10"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah\"",
-   "at": "2026-12-31 17:05"
+   "last": "Draft selesai: \"3 Cara Pakai AI Buat Tugas Kantor Kilat\"",
+   "at": "2026-12-31 20:10"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2026-12-31 17:05"
+   "last": "QC selesai — risiko sedang, 2 catatan",
+   "at": "2026-12-31 20:11"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 6 slide siap",
-   "at": "2026-12-31 17:05"
+   "last": "6 slide gaya berita siap",
+   "at": "2026-12-31 20:11"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12311705 dikirim ke Bos",
-   "at": "2026-12-31 17:07"
+   "last": "Paket TikTok #12312011 dikirim ke Bos",
+   "at": "2026-12-31 20:14"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-31 15:34"
+   "at": "2026-12-31 20:10"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -24711,6 +24791,86 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-31 20:14",
+   "agent": "humas",
+   "msg": "Paket TikTok #12312011 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-31 20:12",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12312011..."
+  },
+  {
+   "at": "2026-12-31 20:12",
+   "agent": "humas",
+   "msg": "#12312011 → ig, fb"
+  },
+  {
+   "at": "2026-12-31 20:11",
+   "agent": "humas",
+   "msg": "Menerbitkan #12312011 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-31 20:11",
+   "agent": "kepala",
+   "msg": "Draft #12312011 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-31 20:11",
+   "agent": "desain",
+   "msg": "6 slide gaya berita siap"
+  },
+  {
+   "at": "2026-12-31 20:11",
+   "agent": "desain",
+   "msg": "Mendesain gaya berita/potret/kartu/angka..."
+  },
+  {
+   "at": "2026-12-31 20:11",
+   "agent": "qc",
+   "msg": "QC selesai — risiko sedang, 2 catatan"
+  },
+  {
+   "at": "2026-12-31 20:10",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2026-12-31 20:10",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"3 Cara Pakai AI Buat Tugas Kantor Kilat\""
+  },
+  {
+   "at": "2026-12-31 20:10",
+   "agent": "naskah",
+   "msg": "Menulis carousel: AI untuk membuat bahan paparan, ringkasan regulasi"
+  },
+  {
+   "at": "2026-12-31 20:10",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2026-12-31 20:10",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2026-12-31 20:10",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2026-12-31 20:10",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2026-12-31 20:10",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel ai"
+  },
   {
    "at": "2026-12-31 18:33",
    "agent": "kepala",
@@ -24930,107 +25090,16 @@
    "at": "2026-12-31 12:04",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-31 12:04",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-31 12:04",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2026-12-31 12:04",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-31 12:04",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel desa"
-  },
-  {
-   "at": "2026-12-31 09:09",
-   "agent": "humas",
-   "msg": "Paket TikTok #12310907 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 09:09",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12310907..."
-  },
-  {
-   "at": "2026-12-31 09:09",
-   "agent": "humas",
-   "msg": "#12310907 → ig, fb"
-  },
-  {
-   "at": "2026-12-31 09:08",
-   "agent": "humas",
-   "msg": "Menerbitkan #12310907 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-31 09:08",
-   "agent": "kepala",
-   "msg": "Reels #12310907 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 09:08",
-   "agent": "desain",
-   "msg": "Reels 46 detik siap (gaya berita)"
-  },
-  {
-   "at": "2026-12-31 09:07",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2026-12-31 09:07",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya berita..."
-  },
-  {
-   "at": "2026-12-31 09:07",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Bikin SKP digital mepet deadline? Stop panik!\""
-  },
-  {
-   "at": "2026-12-31 09:06",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: SPBE, e-Kinerja/SKP digital, MyASN, SIASN, e-"
-  },
-  {
-   "at": "2026-12-31 09:06",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-31 09:05",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 281,
-  "drafts": 345
+  "published": 282,
+  "drafts": 346
  },
- "updated": "2026-12-31T18:33+09:00",
- "cuan_rot": 223,
+ "updated": "2026-12-31T20:14+09:00",
+ "cuan_rot": 224,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "merah",
-   "cover": "kiri",
-   "list": "grid",
-   "detail": "chat",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "semangat",
    "expr": "semangat",
@@ -25239,10 +25308,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "berita",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "angka",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa",
   "Bikin surat dinas sepuluh kali lebih cepat!",
   "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat",
   "Bikin SK Kades dan Perdes Pakai AI?",
@@ -25281,7 +25360,8 @@
   "Bikin SKP digital mepet deadline? Stop panik!",
   "Jebakan Fatal Perencanaan Desa Bikin Pusing",
   "Tools AI Gratis yang Bikin Tugas Kantor Beres Cepat",
-  "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah"
+  "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah",
+  "3 Cara Pakai AI untuk Tugas Kantor ASN"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25784,12 +25864,17 @@
     "did": "F12310633",
     "status": "proses",
     "at": "2026-12-31T18:33+09:00"
+   },
+   "7": {
+    "did": "12312011",
+    "status": "proses",
+    "at": "2026-12-31T20:11+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-31",
-  "dibuat": "2026-12-31T18:33+09:00",
+  "dibuat": "2026-12-31T20:14+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -25873,9 +25958,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "3 Cara Pakai AI untuk Tugas Kantor ASN",
+    "id": "12312011",
+    "status": "terbit",
+    "terbit": "20:12"
    }
   ],
   "manual": [],
