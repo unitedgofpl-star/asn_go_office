@@ -24738,50 +24738,190 @@
    },
    "published_at": "2026-12-31T20:12+09:00",
    "errors": []
+  },
+  "F01010634": {
+   "id": "F01010634",
+   "type": "flow",
+   "status": "menunggu_video",
+   "created": "2027-01-01T06:34+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "prompt ChatGPT/Claude/Gemini untuk surat dinas, notulen, laporan",
+   "format": "flow_promo",
+   "product": "naskah",
+   "promo": true,
+   "slot_jam": "18:30",
+   "content": {
+    "hook": "Bikin Surat Dinas Rapi Cuma Hitungan Menit",
+    "caption": "Halo Rekan ASN & Sobat Desa! Siapa yang sering kehabisan waktu cuma gara-gara geser margin, cari kode klasifikasi arsip, atau pusing menyusun kotak paraf dan status Plt.?\n\nSekarang susun naskah dinas rapi sesuai Permendagri 1/2023 bisa beres dalam hitungan menit. Tersedia 8 jenis naskah lengkap dari surat tugas, nota dinas, hingga SPMT, plus ribuan kode arsip otomatis. Web app ini berjalan di Chrome atau Edge laptop, bisa digunakan offline setelah aktivasi, dan data tetap aman di perangkat sendiri.\n\nMulai Rp49.000 sekali bayar tanpa biaya langganan bulanan. Yuk, bikin urusan administrasi kantor jadi jauh lebih mudah, cek tautan di bio sekarang!",
+    "hashtags": [
+     "#asnkinerja",
+     "#tatanaskahdinas",
+     "#perangkatdesa",
+     "#pegawaipemda",
+     "#suratdinas",
+     "#efisiensikerja"
+    ],
+    "konsep": "Cicilia membantu rekan kantor yang lelah membetulkan format surat manual agar beralih ke generator naskah dinas praktis.",
+    "lokasi": "Gazebo taman kantor dinas kesehatan",
+    "klip": [
+     {
+      "adegan": "In a peaceful office garden gazebo, Cicilia observes her colleague stressed over misaligned printed drafts, camera slowly zooming in.",
+      "dialog": "Masih pusing rapikan [format surat dinas] manual sampai lembur? Padahal tata naskah ada aturannya sendiri lho.",
+      "teks": "Pusing Atur Format Surat Dinas?",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. In a peaceful office garden gazebo, Cicilia observes her colleague stressed over misaligned printed drafts, camera slowly zooming in. She says in Indonesian: \"Masih pusing rapikan format surat dinas manual sampai lembur? Padahal tata naskah ada aturannya sendiri lho.\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     },
+     {
+      "adegan": "Cicilia smiles reassuringly, lightly tapping her laptop to demonstrate efficient working without showing screen details, smiling at the camera.",
+      "dialog": "Pakai web app ini, delapan jenis naskah beres cepat, aman offline, [sekali bayar]. Cek tautan bio sekarang!",
+      "teks": "Format Rapi Tanpa Langganan",
+      "prompt": "Cicilia, a friendly Indonesian woman in her mid-20s, fair warm skin, long wavy dark-brown hair with soft highlights, bright smile, wearing a neat khaki Indonesian civil-servant uniform (PDH ASN) fully buttoned and modest, black belt, red-and-black 'ASN Go Digital' patch on the right sleeve, small name tag 'CICILIA I. H.', gold wristwatch. Same face and outfit as the reference images. Cicilia smiles reassuringly, lightly tapping her laptop to demonstrate efficient working without showing screen details, smiling at the camera. She says in Indonesian: \"Pakai web app ini, delapan jenis naskah beres cepat, aman offline, sekali bayar. Cek tautan bio sekarang!\" Vertical 9:16, photorealistic, natural light, handheld smartphone vlog feel with gentle camera movement, shallow depth of field. She speaks warmly in Bahasa Indonesia (Indonesian accent), lip-synced, clear voice, light ambient sound only, no background music. No subtitles, no captions, no on-screen text, no logos."
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [],
+   "klip_masuk": []
+  },
+  "01010634": {
+   "id": "01010634",
+   "status": "published",
+   "created": "2027-01-01T06:34+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "tools AI gratis untuk ASN dan perangkat desa",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis",
+    "subtitle": "Panduan alur kerja digital cepat tanpa langganan berbayar",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Langkah 1: Susun Draf Naskah",
+      "sub": "Olah kerangka naskah dinas pakai ChatGPT gratis",
+      "icon": "✍️"
+     },
+     {
+      "title": "Langkah 2: Bedah Regulasi Panjang",
+      "sub": "Pahami isi juknis tebal pakai Google NotebookLM",
+      "icon": "📑"
+     },
+     {
+      "title": "Langkah 3: Rancang Paparan Kilat",
+      "sub": "Buat slide presentasi otomatis pakai Gamma App",
+      "icon": "📊"
+     },
+     {
+      "title": "Langkah 4: Koreksi Ejaan Otomatis",
+      "sub": "Rapikan bahasa dan salah tik lewat TypoOnline",
+      "icon": "🔍"
+     }
+    ],
+    "details": [
+     {
+      "title": "Langkah 1: Susun Draf Naskah",
+      "body": "Buka ChatGPT versi gratis, masukkan pokok naskah atau agenda rapat. Minta buat draf formal sesuai pedoman tata naskah dinas baku tanpa mengunggah data rahasia instansi.",
+      "icon": "✍️"
+     },
+     {
+      "title": "Langkah 2: Bedah Regulasi Panjang",
+      "body": "Unggah berkas PDF regulasi publik ke NotebookLM. Tanyakan pasal spesifik, syarat administrasi, atau alur kerja teknis untuk mempermudah pemahaman naskah yang tebal.",
+      "icon": "📑"
+     },
+     {
+      "title": "Langkah 3: Rancang Paparan Kilat",
+      "body": "Masukkan poin rangkuman sosialisasi ke Gamma App. AI langsung menyusun draf salindia presentasi rapi dan profesional dalam hitungan detik untuk ditinjau ulang.",
+      "icon": "📊"
+     },
+     {
+      "title": "Langkah 4: Koreksi Ejaan Otomatis",
+      "body": "Salin naskah ke platform TypoOnline. Periksa kesalahan pengetikan, tanda baca, serta standardisasi ejaan bahasa Indonesia baku sebelum diajukan ke pimpinan dinas.",
+      "icon": "🔍"
+     }
+    ],
+    "note": "Wajib jaga kerahasiaan: Dilarang memasukkan data pribadi warga (NIK/kontak), rahasia jabatan, atau dokumen dinas nonpublik ke AI publik.",
+    "cta": "Simpan panduan ini dan bagikan ke rekan kerja Anda di kantor!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering pusing karena tumpukan draf surat, juknis tebal, dan materi paparan yang mendekati tenggat waktu? Tenang, kerja cepat bukan berarti harus beli aplikasi mahal.\n\nKaka Agus rangkumkan 4 langkah praktis memanfaatkan AI gratis untuk tugas administrasi harian:\n1. ChatGPT untuk kerangka naskah dinas.\n2. NotebookLM untuk bedah regulasi publik.\n3. Gamma App untuk draf presentasi instan.\n4. TypoOnline untuk menyisir salah ketik.\n\nIngat, AI berfungsi sebagai asisten pengolah draf awal. Validasi substansi, legalitas, dan keputusan akhir tetap berada di tangan ASN. Selalu patuhi etika keamanan data dan jangan unggah informasi rahasia instansi.\n\nYuk, SIMPAN panduan ini dan BAGIKAN ke grup kantor Rekan ASN & Sobat Desa! Dari keempat aplikasi di atas, mana yang sudah pernah Anda coba?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#ASNBerAKHLAK",
+     "#DigitalisasiDesa",
+     "#AIGratis",
+     "#KerjaCerdas",
+     "#TransformasiDigital",
+     "#PemerintahDesa",
+     "#InovasiASN"
+    ],
+    "_qc": {
+     "issues": [
+      "Nama kreator 'Cicilia' pada takarir (caption) tidak konsisten dengan persona Kaka Agus/akun resmi dan sebaiknya disesuaikan menjadi 'Kaka Agus' atau kata ganti inklusif.",
+      "Peringatan keamanan data pada catatan (note) perlu dipertegas mencakup dokumen rahasia dinas dan informasi yang dikecualikan sesuai prinsip keamanan siber instansi pemerintah dan UU PDP.",
+      "Penggunaan istilah serapan/asing pada takarir seperti 'deadline' dan 'tools' sebaiknya dipadankan dengan bahasa Indonesia baku ('tenggat waktu' dan 'aplikasi/perangkat bantu')."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/01010634/slide_01.jpg",
+    "public/01010634/slide_02.jpg",
+    "public/01010634/slide_03.jpg",
+    "public/01010634/slide_04.jpg",
+    "public/01010634/slide_05.jpg",
+    "public/01010634/slide_06.jpg",
+    "public/01010634/slide_07.jpg"
+   ],
+   "scheduled_at": "2027-01-01T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhoNKwGifvL/",
+    "fb": "https://facebook.com/468307299696116_122232231932589464"
+   },
+   "published_at": "2027-01-01T06:35+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12312011 dikirim ke Bos",
-   "at": "2026-12-31 20:11"
+   "last": "Draft #01010634 dikirim ke Bos",
+   "at": "2027-01-01 06:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-31 20:10"
+   "at": "2027-01-01 06:34"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"3 Cara Pakai AI Buat Tugas Kantor Kilat\"",
-   "at": "2026-12-31 20:10"
+   "last": "Draft selesai: \"4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis\"",
+   "at": "2027-01-01 06:34"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko sedang, 2 catatan",
-   "at": "2026-12-31 20:11"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2027-01-01 06:34"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya berita siap",
-   "at": "2026-12-31 20:11"
+   "last": "7 slide gaya navy siap",
+   "at": "2027-01-01 06:34"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12312011 dikirim ke Bos",
-   "at": "2026-12-31 20:14"
+   "last": "Paket TikTok #01010634 dikirim ke Bos",
+   "at": "2027-01-01 06:37"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2026-12-31 20:10"
+   "at": "2027-01-01 06:34"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -24791,6 +24931,101 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-01 06:37",
+   "agent": "humas",
+   "msg": "Paket TikTok #01010634 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 06:35",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01010634..."
+  },
+  {
+   "at": "2027-01-01 06:35",
+   "agent": "humas",
+   "msg": "#01010634 → ig, fb"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "humas",
+   "msg": "Menerbitkan #01010634 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "kepala",
+   "msg": "Draft #01010634 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "desain",
+   "msg": "7 slide gaya navy siap"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/berita/timeline/kartu..."
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis\""
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "naskah",
+   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "kepala",
+   "msg": "Jadwal 06:30 WIT: carousel ai"
+  },
+  {
+   "at": "2027-01-01 06:34",
+   "agent": "naskah",
+   "msg": "Brief video Flow #F01010634 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 06:33",
+   "agent": "naskah",
+   "msg": "Menulis brief video Flow: prompt ChatGPT/Claude/Gemini untuk surat dina"
+  },
+  {
+   "at": "2027-01-01 06:33",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
   {
    "at": "2026-12-31 20:14",
    "agent": "humas",
@@ -24995,122 +25230,16 @@
    "at": "2026-12-31 15:34",
    "agent": "qc",
    "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"3 Tools AI Gratis yang Bikin Tugas Kantor Beres Cepat\""
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "naskah",
-   "msg": "Menulis carousel: tools AI gratis untuk ASN dan perangkat desa"
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-31 15:33",
-   "agent": "kepala",
-   "msg": "Jadwal 15:30 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-31 12:09",
-   "agent": "humas",
-   "msg": "Paket TikTok #12311205 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 12:07",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12311205..."
-  },
-  {
-   "at": "2026-12-31 12:07",
-   "agent": "humas",
-   "msg": "#12311205 → ig, fb"
-  },
-  {
-   "at": "2026-12-31 12:06",
-   "agent": "humas",
-   "msg": "Menerbitkan #12311205 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-31 12:06",
-   "agent": "kepala",
-   "msg": "Draft #12311205 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 12:05",
-   "agent": "desain",
-   "msg": "7 slide gaya navy siap"
-  },
-  {
-   "at": "2026-12-31 12:05",
-   "agent": "desain",
-   "msg": "Mendesain gaya navy/potret/grid/angka..."
-  },
-  {
-   "at": "2026-12-31 12:05",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 1 catatan"
-  },
-  {
-   "at": "2026-12-31 12:05",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2026-12-31 12:05",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Jebakan Fatal Perencanaan Desa Bikin Pusing\""
-  },
-  {
-   "at": "2026-12-31 12:04",
-   "agent": "naskah",
-   "msg": "Menulis carousel: perencanaan RPJMDes, RKPDes, APBDes, Siskeudes"
-  },
-  {
-   "at": "2026-12-31 12:04",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
   }
  ],
  "stats": {
-  "published": 282,
-  "drafts": 346
+  "published": 283,
+  "drafts": 348
  },
- "updated": "2026-12-31T20:14+09:00",
- "cuan_rot": 224,
+ "updated": "2027-01-01T06:37+09:00",
+ "cuan_rot": 225,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "semangat",
-   "theme": "berita",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "kartu",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "ceria",
@@ -25319,10 +25448,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "ceria",
+   "theme": "navy",
+   "cover": "berita",
+   "list": "timeline",
+   "detail": "kartu",
+   "pose": "menjelaskan__presentasi",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Bikin surat dinas sepuluh kali lebih cepat!",
   "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat",
   "Bikin SK Kades dan Perdes Pakai AI?",
   "Kesiapan Layanan Telekomunikasi dan Satgas Mudik",
@@ -25361,7 +25500,8 @@
   "Jebakan Fatal Perencanaan Desa Bikin Pusing",
   "Tools AI Gratis yang Bikin Tugas Kantor Beres Cepat",
   "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah",
-  "3 Cara Pakai AI untuk Tugas Kantor ASN"
+  "3 Cara Pakai AI untuk Tugas Kantor ASN",
+  "4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25535,48 +25675,6 @@
   "komdigi dukung gerakan asri presiden prabowo  yogyakarta jad"
  ],
  "slot_log": {
-  "2026-12-24": {
-   "0": {
-    "did": "12240632",
-    "status": "proses",
-    "at": "2026-12-24T06:32+09:00"
-   },
-   "1": {
-    "did": "12240803",
-    "status": "proses",
-    "at": "2026-12-24T08:03+09:00"
-   },
-   "2": {
-    "did": "12240903",
-    "status": "proses",
-    "at": "2026-12-24T09:04+09:00"
-   },
-   "3": {
-    "did": "12241204",
-    "status": "proses",
-    "at": "2026-12-24T12:04+09:00"
-   },
-   "4": {
-    "did": "12241532",
-    "status": "proses",
-    "at": "2026-12-24T15:32+09:00"
-   },
-   "5": {
-    "did": "12241703",
-    "status": "proses",
-    "at": "2026-12-24T17:03+09:00"
-   },
-   "6": {
-    "did": "F12240632",
-    "status": "proses",
-    "at": "2026-12-24T18:32+09:00"
-   },
-   "7": {
-    "did": "12242003",
-    "status": "proses",
-    "at": "2026-12-24T20:03+09:00"
-   }
-  },
   "2026-12-25": {
    "0": {
     "did": "12250633",
@@ -25870,20 +25968,27 @@
     "status": "proses",
     "at": "2026-12-31T20:11+09:00"
    }
+  },
+  "2027-01-01": {
+   "0": {
+    "did": "01010634",
+    "status": "proses",
+    "at": "2027-01-01T06:34+09:00"
+   }
   }
  },
  "jadwal": {
-  "tanggal": "2026-12-31",
-  "dibuat": "2026-12-31T20:14+09:00",
+  "tanggal": "2027-01-01",
+  "dibuat": "2027-01-01T06:37+09:00",
   "hari_ini": [
    {
     "slot": 0,
     "jam": "06:30",
     "tipe": "carousel",
-    "jenis": "Carousel Contekan Prompt",
-    "pilar": "Pemerintahan Desa",
-    "judul": "Bikin Laporan Dana Desa Cepat Tanpa Pusing",
-    "id": "12310634",
+    "jenis": "Carousel Tutorial",
+    "pilar": "AI untuk Kerja Kantor",
+    "judul": "4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis",
+    "id": "01010634",
     "status": "terbit",
     "terbit": "06:35"
    },
@@ -25893,43 +25998,39 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "Pesan Gubernur untuk ASN Tenaga Teknis",
-    "id": "12310805",
-    "status": "terbit",
-    "terbit": "08:06"
+    "judul": "",
+    "id": "",
+    "status": "berikutnya"
    },
    {
     "slot": 2,
     "jam": "09:00",
     "tipe": "reels",
     "jenis": "Video Edukasi",
-    "pilar": "Digitalisasi ASN",
-    "judul": "Bikin SKP digital mepet deadline? Stop panik!",
-    "id": "12310907",
-    "status": "terbit",
-    "terbit": "09:09"
+    "pilar": "Pemerintahan Desa",
+    "judul": "",
+    "id": "",
+    "status": "akan"
    },
    {
     "slot": 3,
     "jam": "12:00",
     "tipe": "carousel",
-    "jenis": "Carousel Listicle",
-    "pilar": "Pemerintahan Desa",
-    "judul": "Jebakan Fatal Perencanaan Desa Bikin Pusing",
-    "id": "12311205",
-    "status": "terbit",
-    "terbit": "12:07"
+    "jenis": "Carousel Tutorial",
+    "pilar": "AI untuk Kerja Kantor",
+    "judul": "",
+    "id": "",
+    "status": "akan"
    },
    {
     "slot": 4,
     "jam": "15:30",
     "tipe": "carousel",
-    "jenis": "Carousel Tutorial",
-    "pilar": "AI untuk Kerja Kantor",
-    "judul": "Tools AI Gratis yang Bikin Tugas Kantor Beres Cepat",
-    "id": "12311534",
-    "status": "terbit",
-    "terbit": "15:35"
+    "jenis": "Carousel Listicle",
+    "pilar": "Digitalisasi ASN",
+    "judul": "",
+    "id": "",
+    "status": "akan"
    },
    {
     "slot": 5,
@@ -25937,42 +26038,48 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah",
-    "id": "12311705",
-    "status": "terbit",
-    "terbit": "17:06"
+    "judul": "",
+    "id": "",
+    "status": "akan"
    },
    {
     "slot": 6,
     "jam": "18:30",
     "tipe": "reels",
     "jenis": "Video Flow",
-    "pilar": "Pemerintahan Desa",
-    "judul": "Bikin Website Desa Jadi Lebih Mudah",
-    "id": "F12310633",
-    "status": "menunggu"
+    "pilar": "AI untuk Kerja Kantor",
+    "judul": "",
+    "id": "",
+    "status": "akan"
    },
    {
     "slot": 7,
     "jam": "20:00",
     "tipe": "carousel",
-    "jenis": "Carousel Listicle",
-    "pilar": "AI untuk Kerja Kantor",
-    "judul": "3 Cara Pakai AI untuk Tugas Kantor ASN",
-    "id": "12312011",
-    "status": "terbit",
-    "terbit": "20:12"
+    "jenis": "Carousel Tutorial",
+    "pilar": "Digitalisasi ASN",
+    "judul": "",
+    "id": "",
+    "status": "akan"
    }
   ],
-  "manual": [],
-  "besok_tanggal": "2027-01-01",
+  "manual": [
+   {
+    "jam": "06:34",
+    "id": "F01010634",
+    "jenis": "Carousel",
+    "judul": "Bikin Surat Dinas Rapi Cuma Hitungan Menit",
+    "status": "proses"
+   }
+  ],
+  "besok_tanggal": "2027-01-02",
   "besok": [
    {
     "slot": 0,
     "jam": "06:30",
     "tipe": "carousel",
-    "jenis": "Carousel Tutorial",
-    "pilar": "AI untuk Kerja Kantor",
+    "jenis": "Carousel Contekan Prompt",
+    "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
     "status": "akan"
@@ -25992,7 +26099,7 @@
     "jam": "09:00",
     "tipe": "reels",
     "jenis": "Video Edukasi",
-    "pilar": "Pemerintahan Desa",
+    "pilar": "Digitalisasi ASN",
     "judul": "",
     "id": "",
     "status": "akan"
@@ -26001,8 +26108,8 @@
     "slot": 3,
     "jam": "12:00",
     "tipe": "carousel",
-    "jenis": "Carousel Tutorial",
-    "pilar": "AI untuk Kerja Kantor",
+    "jenis": "Carousel Listicle",
+    "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
     "status": "akan"
@@ -26011,8 +26118,8 @@
     "slot": 4,
     "jam": "15:30",
     "tipe": "carousel",
-    "jenis": "Carousel Listicle",
-    "pilar": "Digitalisasi ASN",
+    "jenis": "Carousel Tutorial",
+    "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
     "status": "akan"
@@ -26032,7 +26139,7 @@
     "jam": "18:30",
     "tipe": "reels",
     "jenis": "Video Flow",
-    "pilar": "AI untuk Kerja Kantor",
+    "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
     "status": "akan"
@@ -26041,8 +26148,8 @@
     "slot": 7,
     "jam": "20:00",
     "tipe": "carousel",
-    "jenis": "Carousel Tutorial",
-    "pilar": "Digitalisasi ASN",
+    "jenis": "Carousel Listicle",
+    "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
     "status": "akan"
@@ -26052,7 +26159,7 @@
  },
  "harga": {
   "sync": {
-   "at": "2026-12-31T06:33+09:00",
+   "at": "2027-01-01T06:33+09:00",
    "hasil": "halaman terbuka tapi harga tidak terbaca"
   }
  },
@@ -26091,7 +26198,8 @@
   "Ruang transit aula serbaguna pemda",
   "Ruang aula terbuka kantor kecamatan saat",
   "Ruang meja kerja kantor kecamatan di sud",
-  "Ruang pojok literasi digital kantor kepa"
+  "Ruang pojok literasi digital kantor kepa",
+  "Gazebo taman kantor dinas kesehatan"
  ],
  "menu_v": 3
 }
