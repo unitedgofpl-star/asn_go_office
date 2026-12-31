@@ -24878,44 +24878,98 @@
    },
    "published_at": "2027-01-01T06:35+09:00",
    "errors": []
+  },
+  "01010807": {
+   "id": "01010807",
+   "type": "berita",
+   "status": "published",
+   "created": "2027-01-01T08:07+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "Kemendes PDT Kerahkan 25.380 Pendamping Desa Sukseskan Perlinsos Digital",
+   "format": "berita",
+   "content": {
+    "hook": "Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital",
+    "caption": "Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital\n\nHalo Rekan ASN & Sobat Desa! Ada kabar penting terkait transformasi layanan sosial di desa kita.\n\nKemendes PDT resmi mengerahkan 25.380 Tenaga Pendamping Profesional di 37 provinsi sebagai Agen Perlinsos. Langkah ini diambil seiring transformasi Perlinsos Digital untuk mempermudah pendaftaran, verifikasi, hingga perbaikan data bantuan sosial menjelang penyaluran program tahun 2027.\n\nMenteri Desa PDT, Yandri Susanto, menyatakan bahwa puluhan ribu pendamping desa ini hadir menjembatani warga yang memiliki keterbatasan akses teknologi maupun literasi digital. Di lapangan, Agen Perlinsos siap memberikan bantuan teknis di balai desa secara gratis serta menyinkronkan data dengan Data Tunggal Sosial dan Ekonomi Nasional (DTSEN).\n\nSelain pendataan, pendamping desa mengemban tugas strategis lain seperti sosialisasi mekanisme, pengawasan partisipatif, hingga pendampingan ekonomi agar graduasi kemiskinan berjalan mandiri. Sinergi antara perangkat desa dan pendamping tentu menjadi kunci akurasi data penerima manfaat.\n\nBagaimana kesiapan pemutakhiran data bantuan sosial di desa Rekan sekalian? Yuk, bagikan tanggapan di kolom komentar!\n\n💡 Artinya bagi kita: Perangkat dan pendamping desa kini memiliki peran terpadu untuk memastikan validitas data bansos warga tanpa kendala literasi teknologi. Kolaborasi ini mempercepat pemutakhiran data langsung dari balai desa menuju target program 2027.\n\n📰 Sumber:\n• detikNews: https://news.detik.com/berita/d-8821936/kemendes-pdt-kerahkan-25-380-pendamping-desa-sukseskan-perlinsos-digital\n• IDN Times: https://www.idntimes.com/news/indonesia/kemendes-pdt-kerahkan-25-380-pendamping-desa-sebagai-agen-perlinsos-00-xvwcc-1wvb1n\n📷 Foto: detikNews, IDN Times\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#PerlinsosDigital",
+     "#PendampingDesa",
+     "#KemendesPDT",
+     "#SobatDesa",
+     "#RekanASN",
+     "#PemerintahanDesa",
+     "#TransformasiDigitalDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Akronim/sistem 'IKD' tidak disebutkan atau ditemukan di dalam teks sumber (disebutkan pada slide_foto 5, poin ke-3, dan caption)."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital. Sebanyak 25.380 pendamping desa resmi menjadi Agen Perlinsos guna membantu pemutakhiran data bantuan sosial warga.",
+     "Mendes PDT Yandri Susanto menegaskan keberadaan pendamping desa sangat krusial menjembatani warga yang memiliki keterbatasan akses teknologi dan literasi digital.",
+     "Agen Perlinsos bertugas membantu warga mendaftar serta memutakhirkan data bantuan sosial di balai desa secara gratis tanpa dipungut biaya apa pun.",
+     "Pendamping desa menjalankan enam peran strategis, mencakup pemutakhiran data sosial berkala, edukasi warga, pengawasan partisipatif, hingga pendampingan pemberdayaan ekonomi masyarakat.",
+     "Sinkronisasi data desa dengan DTSEN diperkuat guna memastikan penargetan penyaluran bantuan sosial tahun 2027 lebih akurat. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/01010807/slide_01.jpg",
+    "public/01010807/slide_02.jpg",
+    "public/01010807/slide_03.jpg",
+    "public/01010807/slide_04.jpg",
+    "public/01010807/slide_05.jpg"
+   ],
+   "sources": [
+    "https://news.detik.com/berita/d-8821936/kemendes-pdt-kerahkan-25-380-pendamping-desa-sukseskan-perlinsos-digital",
+    "https://www.idntimes.com/news/indonesia/kemendes-pdt-kerahkan-25-380-pendamping-desa-sebagai-agen-perlinsos-00-xvwcc-1wvb1n"
+   ],
+   "scheduled_at": "2027-01-01T08:07+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhoXupZEXcj/",
+    "fb": "https://facebook.com/468307299696116_122232239252589464"
+   },
+   "published_at": "2027-01-01T08:08+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #01010634 dikirim ke Bos",
-   "at": "2027-01-01 06:34"
+   "last": "Berita #01010807 dikirim ke Bos",
+   "at": "2027-01-01 08:07"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2027-01-01 06:34"
+   "last": "Berita: \"Kemendes PDT Kerahkan 25.380 Pendamping Desa Sukseskan Perli\" (2 sumber, 5 foto)",
+   "at": "2027-01-01 08:06"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis\"",
-   "at": "2027-01-01 06:34"
+   "last": "Rangkuman: \"Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital\"",
+   "at": "2027-01-01 08:06"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2027-01-01 06:34"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2027-01-01 08:07"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya navy siap",
-   "at": "2027-01-01 06:34"
+   "last": "Berita 5 slide siap",
+   "at": "2027-01-01 08:07"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #01010634 dikirim ke Bos",
-   "at": "2027-01-01 06:37"
+   "last": "Paket TikTok #01010807 dikirim ke Bos",
+   "at": "2027-01-01 08:08"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -24931,6 +24985,81 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-01 08:08",
+   "agent": "humas",
+   "msg": "Paket TikTok #01010807 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 08:08",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01010807..."
+  },
+  {
+   "at": "2027-01-01 08:08",
+   "agent": "humas",
+   "msg": "#01010807 → ig, fb"
+  },
+  {
+   "at": "2027-01-01 08:07",
+   "agent": "humas",
+   "msg": "Menerbitkan #01010807 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-01 08:07",
+   "agent": "kepala",
+   "msg": "Berita #01010807 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 08:07",
+   "agent": "desain",
+   "msg": "Berita 5 slide siap"
+  },
+  {
+   "at": "2027-01-01 08:07",
+   "agent": "desain",
+   "msg": "Mendesain berita (5 foto)..."
+  },
+  {
+   "at": "2027-01-01 08:07",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2027-01-01 08:06",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2027-01-01 08:06",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital\""
+  },
+  {
+   "at": "2027-01-01 08:06",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2027-01-01 08:06",
+   "agent": "riset",
+   "msg": "Berita: \"Kemendes PDT Kerahkan 25.380 Pendamping Desa Sukseskan Perli\" (2 sumber, 5 foto)"
+  },
+  {
+   "at": "2027-01-01 08:05",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2027-01-01 08:05",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2027-01-01 08:05",
+   "agent": "kepala",
+   "msg": "Jadwal 08:00 WIT: berita asn"
+  },
   {
    "at": "2027-01-01 06:37",
    "agent": "humas",
@@ -25155,88 +25284,13 @@
    "at": "2026-12-31 17:05",
    "agent": "qc",
    "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah\""
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "riset",
-   "msg": "Berita: \"Komdigi Dukung Gerakan ASRI Presiden Prabowo, Yogyakarta Jad\" (1 sumber, 6 foto)"
-  },
-  {
-   "at": "2026-12-31 17:04",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2026-12-31 17:04",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2026-12-31 17:04",
-   "agent": "kepala",
-   "msg": "Jadwal 17:00 WIT: berita asn"
-  },
-  {
-   "at": "2026-12-31 15:36",
-   "agent": "humas",
-   "msg": "Paket TikTok #12311534 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 15:35",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12311534..."
-  },
-  {
-   "at": "2026-12-31 15:35",
-   "agent": "humas",
-   "msg": "#12311534 → ig, fb"
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "humas",
-   "msg": "Menerbitkan #12311534 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "kepala",
-   "msg": "Draft #12311534 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "desain",
-   "msg": "6 slide gaya ungu siap"
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "desain",
-   "msg": "Mendesain gaya ungu/berita/timeline/kartu..."
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "qc",
-   "msg": "QC selesai — risiko sedang, 2 catatan"
-  },
-  {
-   "at": "2026-12-31 15:34",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
   }
  ],
  "stats": {
-  "published": 283,
-  "drafts": 348
+  "published": 284,
+  "drafts": 349
  },
- "updated": "2027-01-01T06:37+09:00",
+ "updated": "2027-01-01T08:08+09:00",
  "cuan_rot": 225,
  "last_followers": 130,
  "style_hist": [
@@ -25462,7 +25516,6 @@
   }
  ],
  "recent_hooks": [
-  "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat",
   "Bikin SK Kades dan Perdes Pakai AI?",
   "Kesiapan Layanan Telekomunikasi dan Satgas Mudik",
   "Bikin RPJMDes dan APBDes Tanpa Pusing Tujuh Keliling",
@@ -25501,7 +25554,8 @@
   "Tools AI Gratis yang Bikin Tugas Kantor Beres Cepat",
   "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah",
   "3 Cara Pakai AI untuk Tugas Kantor ASN",
-  "4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis"
+  "4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis",
+  "Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25672,7 +25726,9 @@
   "bupati garut sampaikan apresiasi kepada asn yang purna tugas",
   "gubernur juga menyampaikan pesan kepada asn tenaga teknis",
   "komdigi dukung gerakan asri presiden prabowo  yogyakarta jad",
-  "komdigi dukung gerakan asri presiden prabowo  yogyakarta jad"
+  "komdigi dukung gerakan asri presiden prabowo  yogyakarta jad",
+  "kemendes pdt kerahkan 25 380 pendamping desa sukseskan perli",
+  "kemendes pdt kerahkan 25 380 pendamping desa sebagai agen pe"
  ],
  "slot_log": {
   "2026-12-25": {
@@ -25974,12 +26030,17 @@
     "did": "01010634",
     "status": "proses",
     "at": "2027-01-01T06:34+09:00"
+   },
+   "1": {
+    "did": "01010807",
+    "status": "proses",
+    "at": "2027-01-01T08:07+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-01",
-  "dibuat": "2027-01-01T06:37+09:00",
+  "dibuat": "2027-01-01T08:08+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -25998,9 +26059,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital",
+    "id": "01010807",
+    "status": "terbit",
+    "terbit": "08:08"
    },
    {
     "slot": 2,
@@ -26010,7 +26072,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 3,
