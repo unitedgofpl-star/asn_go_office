@@ -24602,44 +24602,100 @@
    },
    "published_at": "2026-12-31T15:35+09:00",
    "errors": []
+  },
+  "12311705": {
+   "id": "12311705",
+   "type": "berita",
+   "status": "published",
+   "created": "2026-12-31T17:05+09:00",
+   "pillar": "ASN",
+   "topic": "Komdigi Dukung Gerakan ASRI Presiden Prabowo, Yogyakarta Jadi Awal Akselerasi Penataan Kabel Optik Nasional",
+   "format": "berita",
+   "content": {
+    "hook": "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah",
+    "caption": "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah\n\nHalo Rekan ASN & Sobat Desa! Kementerian Komunikasi dan Digital mulai menggerakkan pemindahan kabel serat optik dari udara ke saluran bawah tanah di Yogyakarta. Langkah ini dilakukan untuk mendukung Gerakan ASRI agar ruang publik menjadi lebih aman dan tertata tanpa mengganggu layanan internet masyarakat. Dalam pelaksanaannya, pemerintah bersama 17 operator telekomunikasi berkoordinasi menertibkan jaringan kabel demi keselamatan warga dari potensi bahaya kabel menjuntai serta gangguan cuaca ekstrem. Bagaimana pandangan Rekan ASN terkait penataan infrastruktur kabel di daerah masing-masing?\n\n💡 Artinya bagi kita: Penataan infrastruktur telekomunikasi ini menjadi acuan penting bagi penataan ruang publik dan keselamatan masyarakat.\n\n📰 Sumber:\n• Kalteng.go.id: https://mmc2.kalteng.go.id/berita/read/52386/komdigi-dukung-gerakan-asri-presiden-prabowo-yogyakarta-jadi-awal-akselerasi-penataan-kabel-optik-nasional\n📷 Foto: Kalteng.go.id\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#AsnGoDigitals",
+     "#InfrastrukturDigital",
+     "#KabelOptik",
+     "#PenataanKota",
+     "#Komdigi"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus penyebutan tanggal 30 Desember 2026 karena tidak spesifik dalam poin rangkuman, namun disesuaikan dengan sumber jika diperlukan (tetap netral).",
+      "Menyesuaikan data panjang ruas jalan di Yogyakarta dengan sumber asli yaitu 117,3 kilometer ruas jalan dan proyek percontohan sepanjang 5.788 meter.",
+      "Menambahkan Presiden Prabowo Subianto dan Menkomdigi Meutya Hafid sesuai sumber.",
+      "Menghapus klaim fiktif pada slide foto yang tidak ada di sumber."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah. Yogyakarta menjadi titik awal pemindahan kabel serat optik udara ke saluran bawah tanah.",
+     "Langkah ini mendukung Gerakan ASRI yang dicanangkan Presiden Prabowo Subianto.",
+     "Pemerintah bekerja sama dengan 17 operator telekomunikasi untuk merapikan jaringan.",
+     "Kabel udara yang menjuntai dinilai membahayakan keselamatan warga dan rentan cuaca ekstrem.",
+     "Rencana penataan di Yogyakarta mencakup ratusan kilometer ruas jalan secara bertahap.",
+     "Penataan ini selaras dengan filosofi setempat untuk menjaga keselamatan dan keindahan kota. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/12311705/slide_01.jpg",
+    "public/12311705/slide_02.jpg",
+    "public/12311705/slide_03.jpg",
+    "public/12311705/slide_04.jpg",
+    "public/12311705/slide_05.jpg",
+    "public/12311705/slide_06.jpg"
+   ],
+   "sources": [
+    "https://mmc2.kalteng.go.id/berita/read/52386/komdigi-dukung-gerakan-asri-presiden-prabowo-yogyakarta-jadi-awal-akselerasi-penataan-kabel-optik-nasional"
+   ],
+   "scheduled_at": "2026-12-31T17:05+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dhmwhd2JfWD/",
+    "fb": "https://facebook.com/468307299696116_122232140756589464"
+   },
+   "published_at": "2026-12-31T17:06+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #12311534 dikirim ke Bos",
-   "at": "2026-12-31 15:34"
+   "last": "Berita #12311705 dikirim ke Bos",
+   "at": "2026-12-31 17:05"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2026-12-31 15:34"
+   "last": "Berita: \"Komdigi Dukung Gerakan ASRI Presiden Prabowo, Yogyakarta Jad\" (1 sumber, 6 foto)",
+   "at": "2026-12-31 17:05"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"3 Tools AI Gratis yang Bikin Tugas Kantor Beres Cepat\"",
-   "at": "2026-12-31 15:34"
+   "last": "Rangkuman: \"Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah\"",
+   "at": "2026-12-31 17:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko sedang, 2 catatan",
-   "at": "2026-12-31 15:34"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2026-12-31 17:05"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya ungu siap",
-   "at": "2026-12-31 15:34"
+   "last": "Berita 6 slide siap",
+   "at": "2026-12-31 17:05"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #12311534 dikirim ke Bos",
-   "at": "2026-12-31 15:36"
+   "last": "Paket TikTok #12311705 dikirim ke Bos",
+   "at": "2026-12-31 17:07"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -24655,6 +24711,81 @@
   }
  },
  "log": [
+  {
+   "at": "2026-12-31 17:07",
+   "agent": "humas",
+   "msg": "Paket TikTok #12311705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-31 17:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #12311705..."
+  },
+  {
+   "at": "2026-12-31 17:06",
+   "agent": "humas",
+   "msg": "#12311705 → ig, fb"
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "humas",
+   "msg": "Menerbitkan #12311705 ke IG & FB..."
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "kepala",
+   "msg": "Berita #12311705 dikirim ke Bos"
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "desain",
+   "msg": "Berita 6 slide siap"
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "desain",
+   "msg": "Mendesain berita (6 foto)..."
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah\""
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 1 sumber..."
+  },
+  {
+   "at": "2026-12-31 17:05",
+   "agent": "riset",
+   "msg": "Berita: \"Komdigi Dukung Gerakan ASRI Presiden Prabowo, Yogyakarta Jad\" (1 sumber, 6 foto)"
+  },
+  {
+   "at": "2026-12-31 17:04",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2026-12-31 17:04",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2026-12-31 17:04",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2026-12-31 15:36",
    "agent": "humas",
@@ -24879,88 +25010,13 @@
    "at": "2026-12-31 09:05",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2026-12-31 09:05",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2026-12-31 09:05",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2026-12-31 08:06",
-   "agent": "humas",
-   "msg": "Paket TikTok #12310805 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 08:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12310805..."
-  },
-  {
-   "at": "2026-12-31 08:06",
-   "agent": "humas",
-   "msg": "#12310805 → ig, fb"
-  },
-  {
-   "at": "2026-12-31 08:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #12310805 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-31 08:05",
-   "agent": "kepala",
-   "msg": "Berita #12310805 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 08:05",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2026-12-31 08:05",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2026-12-31 08:05",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2026-12-31 08:05",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2026-12-31 08:05",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Pesan Penting Gubernur untuk Seluruh ASN Tenaga Teknis\""
-  },
-  {
-   "at": "2026-12-31 08:04",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2026-12-31 08:04",
-   "agent": "riset",
-   "msg": "Berita: \"Gubernur juga Menyampaikan Pesan kepada ASN Tenaga Teknis\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2026-12-31 08:04",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 280,
-  "drafts": 344
+  "published": 281,
+  "drafts": 345
  },
- "updated": "2026-12-31T15:36+09:00",
+ "updated": "2026-12-31T17:07+09:00",
  "cuan_rot": 223,
  "last_followers": 130,
  "style_hist": [
@@ -25186,7 +25242,6 @@
   }
  ],
  "recent_hooks": [
-  "Kesalahan Excel yang Bikin Laporan ASN Berantakan",
   "Pemerintahan Gampong di Aceh Barat Daya Tuntaskan Penyaluran BLT Dana Desa",
   "Bikin surat dinas sepuluh kali lebih cepat!",
   "3 Prompt AI Bikin SKP dan e-Kinerja Kelar Kilat",
@@ -25225,7 +25280,8 @@
   "Pesan Gubernur untuk ASN Tenaga Teknis",
   "Bikin SKP digital mepet deadline? Stop panik!",
   "Jebakan Fatal Perencanaan Desa Bikin Pusing",
-  "Tools AI Gratis yang Bikin Tugas Kantor Beres Cepat"
+  "Tools AI Gratis yang Bikin Tugas Kantor Beres Cepat",
+  "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25394,7 +25450,9 @@
   "pemkab tuban terus koordinasikan kepastian pengangkatan pppk",
   "dasco mengucapkan terima kasih kepada p3k dan pppk paruh wak",
   "bupati garut sampaikan apresiasi kepada asn yang purna tugas",
-  "gubernur juga menyampaikan pesan kepada asn tenaga teknis"
+  "gubernur juga menyampaikan pesan kepada asn tenaga teknis",
+  "komdigi dukung gerakan asri presiden prabowo  yogyakarta jad",
+  "komdigi dukung gerakan asri presiden prabowo  yogyakarta jad"
  ],
  "slot_log": {
   "2026-12-24": {
@@ -25716,12 +25774,17 @@
     "did": "12311534",
     "status": "proses",
     "at": "2026-12-31T15:34+09:00"
+   },
+   "5": {
+    "did": "12311705",
+    "status": "proses",
+    "at": "2026-12-31T17:05+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2026-12-31",
-  "dibuat": "2026-12-31T15:36+09:00",
+  "dibuat": "2026-12-31T17:07+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -25784,9 +25847,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah",
+    "id": "12311705",
+    "status": "terbit",
+    "terbit": "17:06"
    },
    {
     "slot": 6,
@@ -25796,7 +25860,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
