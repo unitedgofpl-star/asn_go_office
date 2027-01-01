@@ -24932,26 +24932,88 @@
    },
    "published_at": "2027-01-01T08:08+09:00",
    "errors": []
+  },
+  "01010904": {
+   "id": "01010904",
+   "type": "reels",
+   "status": "published",
+   "created": "2027-01-01T09:04+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "perencanaan RPJMDes, RKPDes, APBDes, Siskeudes",
+   "format": "reels",
+   "product": "kantor",
+   "content": {
+    "hook": "Pusing susun RPJMDes dan RKPDes bolak-balik?",
+    "caption": "Halo Rekan ASN & Sobat Desa! Perencanaan desa yang rapi dari RPJMDes, RKPDes, hingga APBDes lewat Siskeudes kini bisa lebih sat-set kalau alurnya jelas. Yuk, rapikan administrasi desa kita biar makin mandiri dan akuntabel. Simpan video ini dan bagikan ke rekan sesama perangkat desa ya! Apa kendala Siskeudes tersulit di desamu minggu ini?\n\n🏢 Satu kantor, satu format surat yang seragam? Generator Naskah Dinas — Paket Kantor — Rp149.000 (sekali bayar, 10 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#PemerintahanDesa",
+     "#Siskeudes",
+     "#PerangkatDesa",
+     "#DigitalisasiDesa",
+     "#RPJMDes",
+     "#RKPDes",
+     "#APBDes",
+     "#KantorDesa"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Sinkronkan data RPJMDes dan RKPDes lebih awal.",
+      "icon": "📊"
+     },
+     {
+      "text": "Pastikan input Siskeudes sesuai pagu indikatif.",
+      "icon": "💻"
+     },
+     {
+      "text": "Validasi usulan warga lewat musyawarah transparan.",
+      "icon": "🤝"
+     },
+     {
+      "text": "Kunci APBDes tepat waktu tanpa revisi molor.",
+      "icon": "🎯"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/01010904/cover.jpg"
+   ],
+   "video": "public/01010904/reels.mp4",
+   "scheduled_at": "2027-01-01T09:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DhoeSHNxnTQ/",
+    "fb": "https://facebook.com/2192177178838614"
+   },
+   "published_at": "2027-01-01T09:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #01010807 dikirim ke Bos",
-   "at": "2027-01-01 08:07"
+   "last": "Reels #01010904 dikirim ke Bos",
+   "at": "2027-01-01 09:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Kemendes PDT Kerahkan 25.380 Pendamping Desa Sukseskan Perli\" (2 sumber, 5 foto)",
-   "at": "2027-01-01 08:06"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2027-01-01 09:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital\"",
-   "at": "2027-01-01 08:06"
+   "last": "Naskah Reels: \"Pusing susun RPJMDes dan RKPDes bolak-balik?\"",
+   "at": "2027-01-01 09:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -24962,20 +25024,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 5 slide siap",
-   "at": "2027-01-01 08:07"
+   "last": "Reels 42 detik siap (gaya kertas)",
+   "at": "2027-01-01 09:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #01010807 dikirim ke Bos",
-   "at": "2027-01-01 08:08"
+   "last": "Paket TikTok #01010904 dikirim ke Bos",
+   "at": "2027-01-01 09:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2027-01-01 06:34"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor",
+   "at": "2027-01-01 09:04"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -24985,6 +25047,81 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-01 09:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #01010904 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 09:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01010904..."
+  },
+  {
+   "at": "2027-01-01 09:05",
+   "agent": "humas",
+   "msg": "#01010904 → ig, fb"
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #01010904 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "kepala",
+   "msg": "Reels #01010904 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "desain",
+   "msg": "Reels 42 detik siap (gaya kertas)"
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya kertas..."
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Pusing susun RPJMDes dan RKPDes bolak-balik?\""
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2027-01-01 09:04",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels desa"
+  },
   {
    "at": "2027-01-01 08:08",
    "agent": "humas",
@@ -25209,102 +25346,16 @@
    "at": "2026-12-31 20:10",
    "agent": "naskah",
    "msg": "Menulis carousel: AI untuk membuat bahan paparan, ringkasan regulasi"
-  },
-  {
-   "at": "2026-12-31 20:10",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2026-12-31 20:10",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2026-12-31 20:10",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2026-12-31 20:10",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2026-12-31 20:10",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel ai"
-  },
-  {
-   "at": "2026-12-31 18:33",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels desa"
-  },
-  {
-   "at": "2026-12-31 17:07",
-   "agent": "humas",
-   "msg": "Paket TikTok #12311705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 17:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #12311705..."
-  },
-  {
-   "at": "2026-12-31 17:06",
-   "agent": "humas",
-   "msg": "#12311705 → ig, fb"
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "humas",
-   "msg": "Menerbitkan #12311705 ke IG & FB..."
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "kepala",
-   "msg": "Berita #12311705 dikirim ke Bos"
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "desain",
-   "msg": "Berita 6 slide siap"
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "desain",
-   "msg": "Mendesain berita (6 foto)..."
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2026-12-31 17:05",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 284,
-  "drafts": 349
+  "published": 285,
+  "drafts": 350
  },
- "updated": "2027-01-01T08:08+09:00",
- "cuan_rot": 225,
+ "updated": "2027-01-01T09:05+09:00",
+ "cuan_rot": 226,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "ceria",
-   "theme": "merah",
-   "cover": "potret",
-   "list": "ceklis",
-   "detail": "chat",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": true,
-   "cta": "potret"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -25513,10 +25564,20 @@
    "pose": "menjelaskan__presentasi",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "kertas",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Bikin SK Kades dan Perdes Pakai AI?",
   "Kesiapan Layanan Telekomunikasi dan Satgas Mudik",
   "Bikin RPJMDes dan APBDes Tanpa Pusing Tujuh Keliling",
   "3 Alat AI Andalan ASN Buat Kerja Lebih Cepat",
@@ -25555,7 +25616,8 @@
   "Kementerian Komdigi Mulai Akselerasi Penataan Kabel Optik Bawah Tanah",
   "3 Cara Pakai AI untuk Tugas Kantor ASN",
   "4 Langkah Praktis Selesaikan Beban Administrasi Pakai AI Gratis",
-  "Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital"
+  "Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital",
+  "Pusing susun RPJMDes dan RKPDes bolak-balik?"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -26035,12 +26097,17 @@
     "did": "01010807",
     "status": "proses",
     "at": "2027-01-01T08:07+09:00"
+   },
+   "2": {
+    "did": "01010904",
+    "status": "proses",
+    "at": "2027-01-01T09:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-01",
-  "dibuat": "2027-01-01T08:08+09:00",
+  "dibuat": "2027-01-01T09:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -26070,9 +26137,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Pusing susun RPJMDes dan RKPDes bolak-balik?",
+    "id": "01010904",
+    "status": "terbit",
+    "terbit": "09:05"
    },
    {
     "slot": 3,
@@ -26082,7 +26150,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
