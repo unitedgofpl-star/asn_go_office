@@ -25222,50 +25222,143 @@
    },
    "published_at": "2027-01-01T17:08+09:00",
    "errors": []
+  },
+  "01012006": {
+   "id": "01012006",
+   "status": "published",
+   "created": "2027-01-01T20:06+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD (TWK, TIU, TKP), strategi waktu ujian CAT",
+   "format": "carousel_tutorial",
+   "product": "cpns",
+   "content": {
+    "hook": "Langkah Taktis Kelola Waktu CAT SKD",
+    "subtitle": "Strategi urutan pengerjaan soal ujian agar ambang batas aman",
+    "mood": "menjelaskan",
+    "items": [
+     {
+      "title": "Kerjakan TKP Terlebih Dahulu",
+      "sub": "Amankan poin tanpa minus saat fokus masih segar",
+      "icon": "🎯"
+     },
+     {
+      "title": "Babat Cepat Soal TWK",
+      "sub": "Maksimalkan penalaran dan nilai integritas",
+      "icon": "⏱️"
+     },
+     {
+      "title": "Pilah TIU Paling Mudah",
+      "sub": "Dahulukan soal mudah sebelum hitungan rumit",
+      "icon": "💡"
+     },
+     {
+      "title": "Sapu Bersih Nomor Kosong",
+      "sub": "Manfaatkan menit akhir tanpa sisa soal",
+      "icon": "🔍"
+     }
+    ],
+    "details": [
+     {
+      "title": "Kerjakan TKP Terlebih Dahulu",
+      "body": "Awali ujian dari nomor TKP saat konsentrasi masih prima. Semua opsi jawaban TKP memiliki bobot nilai tanpa sistem minus. Targetkan selesai secara efektif agar modal nilai aman.",
+      "icon": "🎯"
+     },
+     {
+      "title": "Babat Cepat Soal TWK",
+      "body": "Lanjutkan ke soal TWK dengan fokus pada penalaran integritas, nasionalisme, dan bela negara. Jika ragu pada satu soal, segera tandai lalu lewati untuk efisiensi waktu.",
+      "icon": "⏱️"
+     },
+     {
+      "title": "Pilah TIU Paling Mudah",
+      "body": "Selesaikan soal analogi, silogisme, dan deret angka sederhana lebih dulu. Hindari terjebak pada hitungan cerita panjang yang menyedot waktu demi mengamankan ambang batas nilai TIU.",
+      "icon": "💡"
+     },
+     {
+      "title": "Sapu Bersih Nomor Kosong",
+      "body": "Gunakan sisa waktu untuk meninjau kembali soal yang ragu. Karena ujian CAT tidak menerapkan sistem pengurangan nilai, pastikan tidak ada satupun butir soal yang dibiarkan kosong.",
+      "icon": "🔍"
+     }
+    ],
+    "note": "Pelajari kisi-kisi resmi dan ketentuan ambang batas terbaru dari instansi penyelenggara.",
+    "cta": "Simpan panduan ini dan bagikan ke pejuang NIP lainnya ya!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Masih sering kehabisan waktu saat simulasi CAT SKD?\n\nKunci sukses tembus ambang batas bukan cuma hafal materi, tapi lihai mengelola durasi ujian untuk seluruh butir soal. Dengan mengatur strategi pengerjaan—mulai dari TKP yang ramah poin, babat TWK bernalar, hingga memilah TIU termudah—energi berpikir Anda tetap terjaga.\n\nYuk, SIMPAN postingan ini untuk panduan tryout berikutnya dan BAGIKAN ke rekan seperjuangan Anda.\n\nKira-kira materi apa yang paling sering bikin Anda kehabisan waktu saat latihan? Tulis di kolom komentar ya!\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#SeleksiCASN",
+     "#TipsSKD",
+     "#CATCPNS",
+     "#PPPK",
+     "#ASNGoDigital",
+     "#PejuangNIP",
+     "#ManajemenWaktu"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus asumsi alokasi waktu spesifik per bagian (seperti 30 menit atau 20 menit) karena aturan durasi dan jumlah soal dapat berubah sewaktu-waktu sesuai kebijakan instansi.",
+      "Memperbaiki beberapa kalimat agar lebih efektif, baku sesuai EYD, dan menjaga jumlah kata di bawah 45 kata per slide."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/01012006/slide_01.jpg",
+    "public/01012006/slide_02.jpg",
+    "public/01012006/slide_03.jpg",
+    "public/01012006/slide_04.jpg",
+    "public/01012006/slide_05.jpg",
+    "public/01012006/slide_06.jpg",
+    "public/01012006/slide_07.jpg"
+   ],
+   "scheduled_at": "2027-01-02T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhpqFrCDnuO/",
+    "fb": "https://facebook.com/468307299696116_122232304892589464"
+   },
+   "published_at": "2027-01-01T20:07+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Jadwal 18:30 WIT: reels ai",
-   "at": "2027-01-01 18:34"
+   "last": "Draft #01012006 dikirim ke Bos",
+   "at": "2027-01-01 20:06"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"BLT Dana Desa 2027: Cek Syarat Penerima dan Cara Mendapatkan\" (2 sumber, 1 foto)",
-   "at": "2027-01-01 17:04"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2027-01-01 20:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya\"",
-   "at": "2027-01-01 17:05"
+   "last": "Draft selesai: \"4 Langkah Taktis Taklukkan Waktu CAT SKD\"",
+   "at": "2027-01-01 20:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko sedang",
-   "at": "2027-01-01 17:07"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2027-01-01 20:06"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2027-01-01 17:07"
+   "last": "7 slide gaya tosca siap",
+   "at": "2027-01-01 20:06"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #01011707 dikirim ke Bos",
-   "at": "2027-01-01 17:09"
+   "last": "Paket TikTok #01012006 dikirim ke Bos",
+   "at": "2027-01-01 20:09"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2027-01-01 15:34"
+   "at": "2027-01-01 20:03"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -25275,6 +25368,86 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-01 20:09",
+   "agent": "humas",
+   "msg": "Paket TikTok #01012006 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 20:07",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01012006..."
+  },
+  {
+   "at": "2027-01-01 20:07",
+   "agent": "humas",
+   "msg": "#01012006 → ig, fb"
+  },
+  {
+   "at": "2027-01-01 20:06",
+   "agent": "humas",
+   "msg": "Menerbitkan #01012006 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-01 20:06",
+   "agent": "kepala",
+   "msg": "Draft #01012006 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 20:06",
+   "agent": "desain",
+   "msg": "7 slide gaya tosca siap"
+  },
+  {
+   "at": "2027-01-01 20:06",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/kanan/kartu/angka..."
+  },
+  {
+   "at": "2027-01-01 20:06",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2027-01-01 20:05",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2027-01-01 20:05",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Langkah Taktis Taklukkan Waktu CAT SKD\""
+  },
+  {
+   "at": "2027-01-01 20:03",
+   "agent": "naskah",
+   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
+  },
+  {
+   "at": "2027-01-01 20:03",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2027-01-01 20:03",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2027-01-01 20:03",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2027-01-01 20:03",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2027-01-01 20:03",
+   "agent": "kepala",
+   "msg": "Jadwal 20:00 WIT: carousel asn"
+  },
   {
    "at": "2027-01-01 18:34",
    "agent": "kepala",
@@ -25494,107 +25667,16 @@
    "at": "2027-01-01 12:04",
    "agent": "riset",
    "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2027-01-01 12:04",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2027-01-01 12:04",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2027-01-01 12:04",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2027-01-01 12:04",
-   "agent": "kepala",
-   "msg": "Jadwal 12:00 WIT: carousel ai"
-  },
-  {
-   "at": "2027-01-01 09:05",
-   "agent": "humas",
-   "msg": "Paket TikTok #01010904 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-01 09:05",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #01010904..."
-  },
-  {
-   "at": "2027-01-01 09:05",
-   "agent": "humas",
-   "msg": "#01010904 → ig, fb"
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "humas",
-   "msg": "Menerbitkan #01010904 ke IG & FB..."
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "kepala",
-   "msg": "Reels #01010904 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "desain",
-   "msg": "Reels 42 detik siap (gaya kertas)"
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "desain",
-   "msg": "Merekam suara Cicilia & meracik musik latar..."
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "desain",
-   "msg": "Membuat Reels gaya kertas..."
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "naskah",
-   "msg": "Naskah Reels: \"Pusing susun RPJMDes dan RKPDes bolak-balik?\""
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "naskah",
-   "msg": "Menulis naskah Reels: perencanaan RPJMDes, RKPDes, APBDes, Siskeude"
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
   }
  ],
  "stats": {
-  "published": 288,
-  "drafts": 353
+  "published": 289,
+  "drafts": 354
  },
- "updated": "2027-01-01T18:34+09:00",
+ "updated": "2027-01-01T20:09+09:00",
  "cuan_rot": 227,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "tosca",
-   "cover": "potret",
-   "list": "kartu",
-   "detail": "angka",
-   "pose": "semangat__tangan_mengepal",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "semangat",
    "expr": "gembira",
@@ -25803,10 +25885,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "menjelaskan",
+   "expr": "senang",
+   "theme": "tosca",
+   "cover": "kanan",
+   "list": "kartu",
+   "detail": "angka",
+   "pose": "menjelaskan__presentasi",
+   "flip": true,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor Desa",
   "Bikin RPJMDes sampai APBDes pusing? Ini triknya!",
   "Tools AI Gratis Ini Bikin Kerja Kantor Cepat Kilat",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
@@ -25845,7 +25937,8 @@
   "Pusing susun RPJMDes dan RKPDes bolak-balik?",
   "Bikin Bahan Paparan Kantor Cepat Pakai AI",
   "Trik Jitu CAT SKD CPNS & PPPK Melejit",
-  "Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya"
+  "Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya",
+  "Langkah Taktis Kelola Waktu CAT SKD"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -26352,12 +26445,17 @@
     "did": "F01010634",
     "status": "proses",
     "at": "2027-01-01T18:34+09:00"
+   },
+   "7": {
+    "did": "01012006",
+    "status": "proses",
+    "at": "2027-01-01T20:06+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-01",
-  "dibuat": "2027-01-01T18:34+09:00",
+  "dibuat": "2027-01-01T20:09+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -26441,9 +26539,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Langkah Taktis Kelola Waktu CAT SKD",
+    "id": "01012006",
+    "status": "terbit",
+    "terbit": "20:07"
    }
   ],
   "manual": [],
