@@ -25175,44 +25175,91 @@
    },
    "published_at": "2027-01-01T15:36+09:00",
    "errors": []
+  },
+  "01011707": {
+   "id": "01011707",
+   "type": "berita",
+   "status": "published",
+   "created": "2027-01-01T17:07+09:00",
+   "pillar": "PEMERINTAHAN DESA",
+   "topic": "BLT Dana Desa 2027: Cek Syarat Penerima dan Cara Mendapatkannya",
+   "format": "berita",
+   "content": {
+    "hook": "Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya",
+    "caption": "Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya\n\nProgram Bantuan Langsung Tunai (BLT) Dana Desa kembali dilanjutkan pada tahun 2027 untuk mendukung penanganan kemiskinan ekstrem di tingkat desa. Berdasarkan ketentuan yang berlaku, anggaran program ini bersumber dari Dana Desa reguler dan ditetapkan melalui mekanisme Musyawarah Desa. Jika data pemerintah pusat belum tersedia, pemerintah desa dapat menggunakan kriteria alternatif seperti keluarga yang kehilangan mata pencaharian, memiliki anggota dengan penyakit menahun atau kronis, penyandang disabilitas, lanjut usia tunggal, atau perempuan yang menjadi kepala keluarga dari keluarga miskin.\n\n💡 Artinya bagi kita: Pemerintah desa perlu mempersiapkan proses pendataan, verifikasi, serta pelaksanaan musyawarah desa dengan cermat sesuai ketentuan.\n\n📰 Sumber:\n• detikcom: https://www.detik.com/jabar/jabar-gaskeun/d-8821277/blt-dana-desa-2027-cek-syarat-penerima-dan-cara-mendapatkannya\n• ANTARA News: https://www.antaranews.com/berita/5944070/blt-dana-desa-2027-syarat-penerima-nominal-dan-cara-ceknya\n📷 Foto: detikcom\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#AsnGoDigitals",
+     "#PemerintahanDesa",
+     "#DanaDesa2027",
+     "#BltDanaDesa",
+     "#SobatDesa"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus referensi desil 1 hingga desil 4 karena tidak ditemukan dalam teks sumber yang disediakan.",
+      "Memperbarui caption, poin, dan slide foto agar sepenuhnya selaras dengan detail peraturan dan kriteria alternatif di sumber."
+     ],
+     "risk": "sedang"
+    },
+    "narasi": [
+     "Berita terkini. Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya. Pemerintah mengatur penyaluran BLT Dana Desa 2027 untuk membantu keluarga miskin ekstrem.",
+     "Poin pentingnya. BLT Dana Desa 2027 bersumber dari Dana Desa reguler yang dialokasikan untuk setiap desa.. Penetapan penerima dilakukan melalui Musyawarah Desa berdasarkan kriteria yang berlaku.. Sasaran utama adalah keluarga miskin dan miskin ekstrem sesuai ketentuan pemerintah.. Pemerintah desa dapat menggunakan kriteria alternatif jika data pusat belum tersedia, seperti keluarga kehilangan mata pencaharian, anggota dengan penyakit menahun atau kronis, penyandang disabilitas, lanjut usia tunggal, atau perempuan kepala keluarga miskin.. Pemerintah desa perlu mempersiapkan proses pendataan, verifikasi, serta pelaksanaan musyawarah desa dengan cermat sesuai ketentuan. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/01011707/slide_01.jpg",
+    "public/01011707/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.detik.com/jabar/jabar-gaskeun/d-8821277/blt-dana-desa-2027-cek-syarat-penerima-dan-cara-mendapatkannya",
+    "https://www.antaranews.com/berita/5944070/blt-dana-desa-2027-syarat-penerima-nominal-dan-cara-ceknya"
+   ],
+   "scheduled_at": "2027-01-01T17:07+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhpVlrdj4fG/",
+    "fb": "https://facebook.com/468307299696116_122232290444589464"
+   },
+   "published_at": "2027-01-01T17:08+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #01011535 dikirim ke Bos",
-   "at": "2027-01-01 15:35"
+   "last": "Berita #01011707 dikirim ke Bos",
+   "at": "2027-01-01 17:07"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2027-01-01 15:34"
+   "last": "Berita: \"BLT Dana Desa 2027: Cek Syarat Penerima dan Cara Mendapatkan\" (2 sumber, 1 foto)",
+   "at": "2027-01-01 17:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Trik CAT SKD CPNS & PPPK Melejit\"",
-   "at": "2027-01-01 15:35"
+   "last": "Rangkuman: \"Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya\"",
+   "at": "2027-01-01 17:05"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2027-01-01 15:35"
+   "last": "Cek berita selesai — risiko sedang",
+   "at": "2027-01-01 17:07"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya navy siap",
-   "at": "2027-01-01 15:35"
+   "last": "Berita 2 slide siap",
+   "at": "2027-01-01 17:07"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #01011535 dikirim ke Bos",
-   "at": "2027-01-01 15:37"
+   "last": "Paket TikTok #01011707 dikirim ke Bos",
+   "at": "2027-01-01 17:09"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -25228,6 +25275,81 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-01 17:09",
+   "agent": "humas",
+   "msg": "Paket TikTok #01011707 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 17:08",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01011707..."
+  },
+  {
+   "at": "2027-01-01 17:08",
+   "agent": "humas",
+   "msg": "#01011707 → ig, fb"
+  },
+  {
+   "at": "2027-01-01 17:07",
+   "agent": "humas",
+   "msg": "Menerbitkan #01011707 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-01 17:07",
+   "agent": "kepala",
+   "msg": "Berita #01011707 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-01 17:07",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2027-01-01 17:07",
+   "agent": "desain",
+   "msg": "Mendesain berita (1 foto)..."
+  },
+  {
+   "at": "2027-01-01 17:07",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko sedang"
+  },
+  {
+   "at": "2027-01-01 17:05",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2027-01-01 17:05",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya\""
+  },
+  {
+   "at": "2027-01-01 17:04",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2027-01-01 17:04",
+   "agent": "riset",
+   "msg": "Berita: \"BLT Dana Desa 2027: Cek Syarat Penerima dan Cara Mendapatkan\" (2 sumber, 1 foto)"
+  },
+  {
+   "at": "2027-01-01 17:04",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2027-01-01 17:04",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2027-01-01 17:04",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita desa"
+  },
   {
    "at": "2027-01-01 15:37",
    "agent": "humas",
@@ -25452,88 +25574,13 @@
    "at": "2027-01-01 09:04",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2027-01-01 09:04",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels desa"
-  },
-  {
-   "at": "2027-01-01 08:08",
-   "agent": "humas",
-   "msg": "Paket TikTok #01010807 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-01 08:08",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #01010807..."
-  },
-  {
-   "at": "2027-01-01 08:08",
-   "agent": "humas",
-   "msg": "#01010807 → ig, fb"
-  },
-  {
-   "at": "2027-01-01 08:07",
-   "agent": "humas",
-   "msg": "Menerbitkan #01010807 ke IG & FB..."
-  },
-  {
-   "at": "2027-01-01 08:07",
-   "agent": "kepala",
-   "msg": "Berita #01010807 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-01 08:07",
-   "agent": "desain",
-   "msg": "Berita 5 slide siap"
-  },
-  {
-   "at": "2027-01-01 08:07",
-   "agent": "desain",
-   "msg": "Mendesain berita (5 foto)..."
-  },
-  {
-   "at": "2027-01-01 08:07",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2027-01-01 08:06",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2027-01-01 08:06",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital\""
-  },
-  {
-   "at": "2027-01-01 08:06",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 2 sumber..."
-  },
-  {
-   "at": "2027-01-01 08:06",
-   "agent": "riset",
-   "msg": "Berita: \"Kemendes PDT Kerahkan 25.380 Pendamping Desa Sukseskan Perli\" (2 sumber, 5 foto)"
-  },
-  {
-   "at": "2027-01-01 08:05",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 287,
-  "drafts": 352
+  "published": 288,
+  "drafts": 353
  },
- "updated": "2027-01-01T15:37+09:00",
+ "updated": "2027-01-01T17:09+09:00",
  "cuan_rot": 227,
  "last_followers": 130,
  "style_hist": [
@@ -25759,7 +25806,6 @@
   }
  ],
  "recent_hooks": [
-  "3 Alat AI Andalan ASN Buat Kerja Lebih Cepat",
   "Kesalahan Fatal Tanda Tangan Elektronik di Kantor Desa",
   "Bikin RPJMDes sampai APBDes pusing? Ini triknya!",
   "Tools AI Gratis Ini Bikin Kerja Kantor Cepat Kilat",
@@ -25798,7 +25844,8 @@
   "Kemendes PDT Kerahkan Puluhan Ribu Pendamping Desa untuk Perlinsos Digital",
   "Pusing susun RPJMDes dan RKPDes bolak-balik?",
   "Bikin Bahan Paparan Kantor Cepat Pakai AI",
-  "Trik Jitu CAT SKD CPNS & PPPK Melejit"
+  "Trik Jitu CAT SKD CPNS & PPPK Melejit",
+  "Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -25971,7 +26018,9 @@
   "komdigi dukung gerakan asri presiden prabowo  yogyakarta jad",
   "komdigi dukung gerakan asri presiden prabowo  yogyakarta jad",
   "kemendes pdt kerahkan 25 380 pendamping desa sukseskan perli",
-  "kemendes pdt kerahkan 25 380 pendamping desa sebagai agen pe"
+  "kemendes pdt kerahkan 25 380 pendamping desa sebagai agen pe",
+  "blt dana desa 2027  cek syarat penerima dan cara mendapatkan",
+  "blt dana desa 2027  syarat penerima  nominal  dan cara cekny"
  ],
  "slot_log": {
   "2026-12-25": {
@@ -26293,12 +26342,17 @@
     "did": "01011535",
     "status": "proses",
     "at": "2027-01-01T15:35+09:00"
+   },
+   "5": {
+    "did": "01011707",
+    "status": "proses",
+    "at": "2027-01-01T17:07+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-01",
-  "dibuat": "2027-01-01T15:37+09:00",
+  "dibuat": "2027-01-01T17:09+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -26361,9 +26415,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya",
+    "id": "01011707",
+    "status": "terbit",
+    "terbit": "17:08"
    },
    {
     "slot": 6,
@@ -26373,7 +26428,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
