@@ -25737,44 +25737,91 @@
    },
    "published_at": "2027-01-02T15:35+09:00",
    "errors": []
+  },
+  "01021704": {
+   "id": "01021704",
+   "type": "berita",
+   "status": "published",
+   "created": "2027-01-02T17:04+09:00",
+   "pillar": "ASN",
+   "topic": "PPPK Paruh Waktu Teknis Juga 1 Januari 2027, tetapi Bakal Ada yang Tertinggal",
+   "format": "berita",
+   "content": {
+    "hook": "Kesiapan Anggaran dan Status PPPK Paruh Waktu Terbaru",
+    "caption": "Kesiapan Anggaran dan Status PPPK Paruh Waktu Terbaru\n\nHalo Rekan ASN & Sobat Desa! Kali ini kita simak informasi kebijakan kepegawaian yang menjadi perhatian pemerintah daerah. Kontrak kerja PPPK paruh waktu nantinya diputus setelah terbit SK serta Pertek pengangkatan menjadi ASN penuh waktu. Di sisi lain, pemerintah daerah menantikan kepastian regulasi dari pusat terkait mekanisme pembiayaan gaji. Perubahan status ini berpotensi mendatangkan tambahan kebutuhan anggaran untuk Tambahan Penghasilan Pegawai. Langkah antisipasi disiapkan daerah agar kesehatan fiskal tetap terjaga dan hak pegawai tersalurkan.\n\n💡 Artinya bagi kita: Perubahan status kepegawaian ini menuntut kesiapan fiskal daerah agar pembayaran hak pegawai berjalan lancar.\n\n📰 Sumber:\n• JPNN.com: https://www.jpnn.com/news/pppk-paruh-waktu-teknis-juga-1-januari-2027-tetapi-bakal-ada-yang-tertinggal\n• JPNN.com: https://m.jpnn.com/news/pppk-paruh-waktu-jadi-asn-penuh-bakal-mendapat-tpp?page=2\n📷 Foto: JPNN.com\n\nDirangkum ulang oleh tim ASN GO Digitals. Baca berita lengkap di sumber aslinya.",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#pppk",
+     "#manajemensdm",
+     "#asn",
+     "#pemda"
+    ],
+    "_qc": {
+     "issues": [
+      "Menghapus angka spesifik '623' karena tidak ada dalam ringkasan awal namun ada di sumber, tetapi ringkasan awal tidak memuat angka tersebut. Memastikan konsistensi.",
+      "Memastikan tidak ada klaim baru yang dimasukkan di luar batas yang diizinkan."
+     ],
+     "risk": "rendah"
+    },
+    "narasi": [
+     "Berita terkini. Kesiapan Anggaran dan Status PPPK Paruh Waktu Terbaru. Pemerintah daerah mengantisipasi perubahan status PPPK paruh waktu dan tambahan anggaran TPP.",
+     "Pemda menyiapkan langkah antisipasi anggaran karena perubahan status berpotensi menambah kebutuhan pembiayaan pegawai. Info lengkap dan sumbernya ada di caption."
+    ],
+    "mood": "tenang"
+   },
+   "images": [
+    "public/01021704/slide_01.jpg",
+    "public/01021704/slide_02.jpg"
+   ],
+   "sources": [
+    "https://www.jpnn.com/news/pppk-paruh-waktu-teknis-juga-1-januari-2027-tetapi-bakal-ada-yang-tertinggal",
+    "https://m.jpnn.com/news/pppk-paruh-waktu-jadi-asn-penuh-bakal-mendapat-tpp?page=2"
+   ],
+   "scheduled_at": "2027-01-02T17:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/Dhr59PfDYeH/",
+    "fb": "https://facebook.com/468307299696116_122232416996589464"
+   },
+   "published_at": "2027-01-02T17:04+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #01021534 dikirim ke Bos",
-   "at": "2027-01-02 15:34"
+   "last": "Berita #01021704 dikirim ke Bos",
+   "at": "2027-01-02 17:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2027-01-02 15:33"
+   "last": "Berita: \"PPPK Paruh Waktu Teknis Juga 1 Januari 2027, tetapi Bakal Ad\" (2 sumber, 2 foto)",
+   "at": "2027-01-02 17:03"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"Bikin Surat Dinas & Laporan 10 Menit Saja\"",
-   "at": "2027-01-02 15:33"
+   "last": "Rangkuman: \"Kesiapan Anggaran dan Status PPPK Paruh Waktu Terbaru\"",
+   "at": "2027-01-02 17:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 2 catatan",
-   "at": "2027-01-02 15:34"
+   "last": "Cek berita selesai — risiko rendah",
+   "at": "2027-01-02 17:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "6 slide gaya navy siap",
-   "at": "2027-01-02 15:34"
+   "last": "Berita 2 slide siap",
+   "at": "2027-01-02 17:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #01021534 dikirim ke Bos",
-   "at": "2027-01-02 15:36"
+   "last": "Paket TikTok #01021704 dikirim ke Bos",
+   "at": "2027-01-02 17:05"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
@@ -25790,6 +25837,81 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-02 17:05",
+   "agent": "humas",
+   "msg": "Paket TikTok #01021704 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01021704..."
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "humas",
+   "msg": "#01021704 → ig, fb"
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #01021704 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "kepala",
+   "msg": "Berita #01021704 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "desain",
+   "msg": "Berita 2 slide siap"
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "desain",
+   "msg": "Mendesain berita (2 foto)..."
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "qc",
+   "msg": "Cek berita selesai — risiko rendah"
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "qc",
+   "msg": "Mencocokkan rangkuman berita dengan sumber..."
+  },
+  {
+   "at": "2027-01-02 17:04",
+   "agent": "naskah",
+   "msg": "Rangkuman: \"Kesiapan Anggaran dan Status PPPK Paruh Waktu Terbaru\""
+  },
+  {
+   "at": "2027-01-02 17:03",
+   "agent": "naskah",
+   "msg": "Merangkum berita dari 2 sumber..."
+  },
+  {
+   "at": "2027-01-02 17:03",
+   "agent": "riset",
+   "msg": "Berita: \"PPPK Paruh Waktu Teknis Juga 1 Januari 2027, tetapi Bakal Ad\" (2 sumber, 2 foto)"
+  },
+  {
+   "at": "2027-01-02 17:03",
+   "agent": "riset",
+   "msg": "Mencari berita terkini dari media tepercaya..."
+  },
+  {
+   "at": "2027-01-02 17:03",
+   "agent": "kepala",
+   "msg": "Meminta tim memantau berita terkini"
+  },
+  {
+   "at": "2027-01-02 17:03",
+   "agent": "kepala",
+   "msg": "Jadwal 17:00 WIT: berita asn"
+  },
   {
    "at": "2027-01-02 15:36",
    "agent": "humas",
@@ -26014,88 +26136,13 @@
    "at": "2027-01-02 09:04",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2027-01-02 09:04",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi Reels"
-  },
-  {
-   "at": "2027-01-02 09:04",
-   "agent": "kepala",
-   "msg": "Jadwal 09:00 WIT: reels asn"
-  },
-  {
-   "at": "2027-01-02 08:07",
-   "agent": "humas",
-   "msg": "Paket TikTok #01020806 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #01020806..."
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "humas",
-   "msg": "#01020806 → fb"
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "humas",
-   "msg": "Menerbitkan #01020806 ke IG & FB..."
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "kepala",
-   "msg": "Berita #01020806 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko rendah"
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
-  },
-  {
-   "at": "2027-01-02 08:06",
-   "agent": "naskah",
-   "msg": "Rangkuman: \"Dosen PPPK Kemenag Lulus Administrasi CPNS 2026\""
-  },
-  {
-   "at": "2027-01-02 08:04",
-   "agent": "naskah",
-   "msg": "Merangkum berita dari 1 sumber..."
-  },
-  {
-   "at": "2027-01-02 08:04",
-   "agent": "riset",
-   "msg": "Berita: \"Seluruh Dosen PPPK Kemenag Lulus Administrasi CPNS 2026, SKD\" (1 sumber, 1 foto)"
-  },
-  {
-   "at": "2027-01-02 08:03",
-   "agent": "riset",
-   "msg": "Mencari berita terkini dari media tepercaya..."
   }
  ],
  "stats": {
-  "published": 294,
-  "drafts": 360
+  "published": 295,
+  "drafts": 361
  },
- "updated": "2027-01-02T15:36+09:00",
+ "updated": "2027-01-02T17:05+09:00",
  "cuan_rot": 231,
  "last_followers": 130,
  "style_hist": [
@@ -26321,7 +26368,6 @@
   }
  ],
  "recent_hooks": [
-  "Bikin Laporan Dana Desa Anti Pusing Pakai AI",
   "Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK",
   "Biar kerjaan kantor kelar sebelum jam empat!",
   "Kesalahan Administrasi Desa yang Sering Bikin Revisi",
@@ -26360,7 +26406,8 @@
   "Dosen PPPK Kemenag Lulus Administrasi CPNS 2026",
   "Bikin laporan kantor sepuluh kali lebih cepat!",
   "Kesalahan Fatal Laporan Dana Desa & Solusinya",
-  "Bikin Surat Dinas & Laporan Tanpa Ribet"
+  "Bikin Surat Dinas & Laporan Tanpa Ribet",
+  "Kesiapan Anggaran dan Status PPPK Paruh Waktu Terbaru"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -26537,7 +26584,9 @@
   "blt dana desa 2027  cek syarat penerima dan cara mendapatkan",
   "blt dana desa 2027  syarat penerima  nominal  dan cara cekny",
   "3 635 dosen pppk kemenag lolos administrasi pns  ini tahapan",
-  "seluruh dosen pppk kemenag lulus administrasi cpns 2026  skd"
+  "seluruh dosen pppk kemenag lulus administrasi cpns 2026  skd",
+  "pppk paruh waktu teknis juga 1 januari 2027  tetapi bakal ad",
+  "pppk paruh waktu jadi asn penuh bakal mendapat tpp"
  ],
  "slot_log": {
   "2026-12-26": {
@@ -26859,12 +26908,17 @@
     "did": "01021534",
     "status": "proses",
     "at": "2027-01-02T15:34+09:00"
+   },
+   "5": {
+    "did": "01021704",
+    "status": "proses",
+    "at": "2027-01-02T17:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-02",
-  "dibuat": "2027-01-02T15:36+09:00",
+  "dibuat": "2027-01-02T17:05+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -26927,9 +26981,10 @@
     "tipe": "berita",
     "jenis": "Berita Terkini",
     "pilar": "Berita pilihan",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesiapan Anggaran dan Status PPPK Paruh Waktu Terbaru",
+    "id": "01021704",
+    "status": "terbit",
+    "terbit": "17:04"
    },
    {
     "slot": 6,
@@ -26939,7 +26994,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 7,
