@@ -25559,50 +25559,145 @@
    },
    "published_at": "2027-01-02T09:05+09:00",
    "errors": []
+  },
+  "01021204": {
+   "id": "01021204",
+   "status": "published",
+   "created": "2027-01-02T12:04+09:00",
+   "pillar": "Pemerintahan Desa",
+   "topic": "dana desa, BUMDes, pelaporan & pertanggungjawaban",
+   "format": "carousel_listicle",
+   "product": "naskah",
+   "content": {
+    "hook": "Kesalahan Fatal Laporan Dana Desa & Solusinya",
+    "subtitle": "Biar pertanggungjawaban BUMDes dan keuangan desa mulus tanpa drama!",
+    "mood": "tegas",
+    "items": [
+     {
+      "title": "Catatan Keuangan Manual",
+      "sub": "Masih pakai buku kas fisik yang rentan tercecer",
+      "icon": "📖"
+     },
+     {
+      "title": "Unit Usaha Tanpa Laporan",
+      "sub": "BUMDes jalan terus tapi administrasi jalan di tempat",
+      "icon": "📉"
+     },
+     {
+      "title": "Bukti Transaksi Lenyap",
+      "sub": "Kwitansi dan nota belanja hilang pas mau audit",
+      "icon": "🧾"
+     },
+     {
+      "title": "Telat Input Siskeudes",
+      "sub": "Numpuk di akhir bulan bikin lembur semalaman",
+      "icon": "⏰"
+     }
+    ],
+    "details": [
+     {
+      "title": "Catatan Keuangan Manual",
+      "body": "Halo Rekan ASN dan Sobat Desa! Segera beralih ke spreadsheet atau aplikasi keuangan desa agar rekapitulasi dana desa lebih transparan dan mudah dilacak saat pemeriksaan.",
+      "icon": "📖"
+     },
+     {
+      "title": "Unit Usaha Tanpa Laporan",
+      "body": "Sobat Desa, unit BUMDes wajib punya pembukuan terpisah. Buat format laporan laba-rugi sederhana tiap bulan menggunakan template digital agar penyertaan modal terlihat jelas hasilnya.",
+      "icon": "📉"
+     },
+     {
+      "title": "Bukti Transaksi Lenyap",
+      "body": "Biasakan langsung foto setiap nota atau kwitansi belanja menggunakan aplikasi pindai di ponsel. Simpan di folder penyimpanan awan khusus supaya aman dan tidak mudah hilang.",
+      "icon": "🧾"
+     },
+     {
+      "title": "Telat Input Siskeudes",
+      "body": "Disarankan mencicil input data keuangan setiap transaksi selesai dilakukan. Jangan ditumpuk mendekati batas akhir laporan triwulan ya, Rekan!",
+      "icon": "⏰"
+     }
+    ],
+    "note": "Cek selalu petunjuk teknis pengelolaan keuangan desa terbaru.",
+    "cta": "Simpan postingan ini dan bagikan ke rekan sesama operator desa!",
+    "caption": "Halo Rekan ASN dan Sobat Desa! Mengelola dana desa dan laporan BUMDes memang butuh ketelitian ekstra biar tidak pusing saat audit tiba.\n\nDi carousel kali ini, mari kita bahas kesalahan umum dalam pelaporan dana desa beserta cara praktis mengatasinya dengan kebiasaan digital. Yuk, benahi administrasi dari sekarang supaya pekerjaan beres, desa makin maju, dan bebas lembur!\n\nJangan lupa tombol SIMPAN di-tap dan BAGIKAN ke grup perangkat desa ya. Punya pengalaman seputar pelaporan BUMDes? Cerita di kolom komentar yuk!\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asn_go_digital",
+     "#pemerintahandesa",
+     "#danadesa",
+     "#bumdes",
+     "#siskeudes",
+     "#perangkatdesa",
+     "#digitalisasidesa",
+     "#asnindonesia"
+    ],
+    "_qc": {
+     "issues": [
+      "Mengubah sapaan 'Cicilia' menjadi netral sesuai persona editor profesional",
+      "Memastikan semua teks di bawah 45 kata per slide",
+      "Memperbaiki beberapa kata tidak baku dan EYD"
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/01021204/slide_01.jpg",
+    "public/01021204/slide_02.jpg",
+    "public/01021204/slide_03.jpg",
+    "public/01021204/slide_04.jpg",
+    "public/01021204/slide_05.jpg",
+    "public/01021204/slide_06.jpg",
+    "public/01021204/slide_07.jpg"
+   ],
+   "scheduled_at": "2027-01-02T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhrXrgaG_zt/",
+    "fb": "https://facebook.com/468307299696116_122232393512589464"
+   },
+   "published_at": "2027-01-02T12:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Reels #01020904 dikirim ke Bos",
-   "at": "2027-01-02 09:04"
+   "last": "Draft #01021204 dikirim ke Bos",
+   "at": "2027-01-02 12:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2027-01-02 09:04"
+   "at": "2027-01-02 12:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Naskah Reels: \"Bikin laporan kantor sepuluh kali lebih cepat!\"",
-   "at": "2027-01-02 09:04"
+   "last": "Draft selesai: \"4 Kesalahan Fatal Laporan Dana Desa & Solusinya\"",
+   "at": "2027-01-02 12:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "Cek berita selesai — risiko rendah",
-   "at": "2027-01-02 08:06"
+   "last": "QC selesai — risiko rendah, 3 catatan",
+   "at": "2027-01-02 12:04"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Reels 39 detik siap (gaya navy)",
-   "at": "2027-01-02 09:04"
+   "last": "7 slide gaya tosca siap",
+   "at": "2027-01-02 12:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #01020904 dikirim ke Bos",
-   "at": "2027-01-02 09:06"
+   "last": "Paket TikTok #01021204 dikirim ke Bos",
+   "at": "2027-01-02 12:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
-   "at": "2027-01-02 09:04"
+   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
+   "at": "2027-01-02 12:04"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -25612,6 +25707,86 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-02 12:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #01021204 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-02 12:05",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01021204..."
+  },
+  {
+   "at": "2027-01-02 12:05",
+   "agent": "humas",
+   "msg": "#01021204 → ig, fb"
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #01021204 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "kepala",
+   "msg": "Draft #01021204 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "desain",
+   "msg": "7 slide gaya tosca siap"
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "desain",
+   "msg": "Mendesain gaya tosca/kanan/ceklis/chat..."
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 3 catatan"
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"4 Kesalahan Fatal Laporan Dana Desa & Solusinya\""
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "naskah",
+   "msg": "Menulis carousel: dana desa, BUMDes, pelaporan & pertanggungjawaban"
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2027-01-02 12:04",
+   "agent": "kepala",
+   "msg": "Jadwal 12:00 WIT: carousel desa"
+  },
   {
    "at": "2027-01-02 09:06",
    "agent": "humas",
@@ -25831,107 +26006,16 @@
    "at": "2027-01-02 06:34",
    "agent": "cuan",
    "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
-  },
-  {
-   "at": "2027-01-02 06:34",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2027-01-02 06:34",
-   "agent": "kepala",
-   "msg": "Jadwal 06:30 WIT: carousel desa"
-  },
-  {
-   "at": "2027-01-02 06:34",
-   "agent": "naskah",
-   "msg": "Brief video Flow #F01020634 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-02 06:33",
-   "agent": "naskah",
-   "msg": "Menulis brief video Flow: digitalisasi layanan desa, website desa, Prod"
-  },
-  {
-   "at": "2027-01-02 06:33",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas — Paket Kantor"
-  },
-  {
-   "at": "2027-01-01 20:09",
-   "agent": "humas",
-   "msg": "Paket TikTok #01012006 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-01 20:07",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #01012006..."
-  },
-  {
-   "at": "2027-01-01 20:07",
-   "agent": "humas",
-   "msg": "#01012006 → ig, fb"
-  },
-  {
-   "at": "2027-01-01 20:06",
-   "agent": "humas",
-   "msg": "Menerbitkan #01012006 ke IG & FB..."
-  },
-  {
-   "at": "2027-01-01 20:06",
-   "agent": "kepala",
-   "msg": "Draft #01012006 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-01 20:06",
-   "agent": "desain",
-   "msg": "7 slide gaya tosca siap"
-  },
-  {
-   "at": "2027-01-01 20:06",
-   "agent": "desain",
-   "msg": "Mendesain gaya tosca/kanan/kartu/angka..."
-  },
-  {
-   "at": "2027-01-01 20:06",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2027-01-01 20:05",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2027-01-01 20:05",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Langkah Taktis Taklukkan Waktu CAT SKD\""
-  },
-  {
-   "at": "2027-01-01 20:03",
-   "agent": "naskah",
-   "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
   }
  ],
  "stats": {
-  "published": 292,
-  "drafts": 358
+  "published": 293,
+  "drafts": 359
  },
- "updated": "2027-01-02T09:06+09:00",
- "cuan_rot": 230,
+ "updated": "2027-01-02T12:06+09:00",
+ "cuan_rot": 231,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "tegas",
-   "expr": "cemberut",
-   "theme": "kertas",
-   "cover": "potret",
-   "list": "ceklis",
-   "detail": "versus",
-   "pose": "tegas__cemberut_tangan_di_pinggang",
-   "flip": false,
-   "cta": "potret"
-  },
   {
    "mood": "menjelaskan",
    "expr": "ceria",
@@ -26140,10 +26224,20 @@
    "pose": "semangat__tangan_mengepal",
    "flip": false,
    "cta": "badan"
+  },
+  {
+   "mood": "tegas",
+   "expr": "cemberut",
+   "theme": "tosca",
+   "cover": "kanan",
+   "list": "ceklis",
+   "detail": "chat",
+   "pose": "tegas__cemberut_tangan_di_pinggang",
+   "flip": true,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Kesalahan Fatal Saat Menyusun Perencanaan Desa",
   "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
   "Bikin Laporan Dana Desa Anti Pusing Pakai AI",
   "Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK",
@@ -26182,7 +26276,8 @@
   "Langkah Taktis Kelola Waktu CAT SKD",
   "Prompt AI Andalan Operator Digitalisasi Desa",
   "Dosen PPPK Kemenag Lulus Administrasi CPNS 2026",
-  "Bikin laporan kantor sepuluh kali lebih cepat!"
+  "Bikin laporan kantor sepuluh kali lebih cepat!",
+  "Kesalahan Fatal Laporan Dana Desa & Solusinya"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -26671,12 +26766,17 @@
     "did": "01020904",
     "status": "proses",
     "at": "2027-01-02T09:04+09:00"
+   },
+   "3": {
+    "did": "01021204",
+    "status": "proses",
+    "at": "2027-01-02T12:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-02",
-  "dibuat": "2027-01-02T09:06+09:00",
+  "dibuat": "2027-01-02T12:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -26717,9 +26817,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Listicle",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Kesalahan Fatal Laporan Dana Desa & Solusinya",
+    "id": "01021204",
+    "status": "terbit",
+    "terbit": "12:05"
    },
    {
     "slot": 4,
@@ -26729,7 +26830,7 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 5,
