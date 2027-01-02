@@ -25654,50 +25654,133 @@
    },
    "published_at": "2027-01-02T12:05+09:00",
    "errors": []
+  },
+  "01021534": {
+   "id": "01021534",
+   "status": "published",
+   "created": "2027-01-02T15:34+09:00",
+   "pillar": "AI untuk Kerja Kantor",
+   "topic": "prompt ChatGPT/Claude/Gemini untuk surat dinas, notulen, laporan",
+   "format": "carousel_tutorial",
+   "product": "naskah",
+   "content": {
+    "hook": "Bikin Surat Dinas & Laporan Tanpa Ribet",
+    "subtitle": "Trik pakai AI untuk Rekan ASN dan Sobat Desa.",
+    "mood": "semangat",
+    "items": [
+     {
+      "title": "Siapkan Kerangka Pokok",
+      "sub": "Tulis poin utama yang mau dibahas.",
+      "icon": "📝"
+     },
+     {
+      "title": "Gunakan Formula Prompt",
+      "sub": "Masukkan perintah terstruktur ke asisten AI.",
+      "icon": "🤖"
+     },
+     {
+      "title": "Review dan Edit",
+      "sub": "Sesuaikan tata naskah dengan aturan instansi.",
+      "icon": "✅"
+     }
+    ],
+    "details": [
+     {
+      "title": "Siapkan Kerangka Pokok",
+      "body": "Halo Rekan ASN & Sobat Desa! Tulis dulu poin penting seperti tujuan surat dan tanggal kegiatan agar AI paham konteks. Hindari memasukkan data rahasia jabatan.",
+      "icon": "📝"
+     },
+     {
+      "title": "Gunakan Formula Prompt",
+      "body": "Ketik perintah jelas seperti: 'Bertindaklah sebagai ahli administrasi pemerintahan. Buatkan draf surat undangan rapat formal sesuai standar kedinasan.'",
+      "icon": "🤖"
+     },
+     {
+      "title": "Review dan Edit",
+      "body": "Jangan langsung salin-tempel! Periksa kembali isinya, pastikan tidak ada data fiktif, lalu sesuaikan dengan Pedoman Tata Naskah Dinas instansi.",
+      "icon": "✅"
+     }
+    ],
+    "note": "Cek selalu regulasi tata naskah dinas terbaru di instansi Anda.",
+    "cta": "Bagikan trik ini ke rekan kerja kantor yuk!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Beban administrasi menumpuk bikin lembur? Tenang, ada trik kilat menyusun draf dokumen pakai AI dengan tetap menjaga kerahasiaan data!\n\nIkuti langkah mudah di slide untuk hasilkan draf dokumen profesional. Selalu sesuaikan hasilnya dengan aturan tata naskah dinas setempat ya.\n\nSimpan postingan ini buat panduan kerja, dan bagikan ke rekan kantor biar makin produktif!\n\nTulis di komentar, AI apa yang sering Anda pakai?\n\n🛠 Capek ngetik surat dinas dari nol? Generator Naskah Dinas — mulai Rp49.000 (sekali bayar). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://asngodigital.netlify.app",
+    "hashtags": [
+     "#asndigital",
+     "#asnkece",
+     "#pemerintahandesa",
+     "#tipsasn",
+     "#digitalisasi",
+     "#suratdinas",
+     "#produktivitas",
+     "#asnindonesia"
+    ],
+    "_qc": {
+     "issues": [
+      "Nama karakter 'Cicilia' pada caption tidak sesuai dengan persona Kak Agus (editor pemerintahan).",
+      "Terdapat potensi pelanggaran keamanan data jika ASN memasukkan rahasia jabatan ke AI publik, perlu penegasan kehati-hatian data instansi."
+     ],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/01021534/slide_01.jpg",
+    "public/01021534/slide_02.jpg",
+    "public/01021534/slide_03.jpg",
+    "public/01021534/slide_04.jpg",
+    "public/01021534/slide_05.jpg",
+    "public/01021534/slide_06.jpg"
+   ],
+   "scheduled_at": "2027-01-02T19:00+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/p/DhrvtDmkT3S/",
+    "fb": "https://facebook.com/468307299696116_122232410330589464"
+   },
+   "published_at": "2027-01-02T15:35+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Draft #01021204 dikirim ke Bos",
-   "at": "2027-01-02 12:04"
+   "last": "Draft #01021534 dikirim ke Bos",
+   "at": "2027-01-02 15:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
    "last": "Menemukan 10 berita tren minggu ini",
-   "at": "2027-01-02 12:04"
+   "at": "2027-01-02 15:33"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Draft selesai: \"4 Kesalahan Fatal Laporan Dana Desa & Solusinya\"",
-   "at": "2027-01-02 12:04"
+   "last": "Draft selesai: \"Bikin Surat Dinas & Laporan 10 Menit Saja\"",
+   "at": "2027-01-02 15:33"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
    "status": "idle",
-   "last": "QC selesai — risiko rendah, 3 catatan",
-   "at": "2027-01-02 12:04"
+   "last": "QC selesai — risiko rendah, 2 catatan",
+   "at": "2027-01-02 15:34"
   },
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "7 slide gaya tosca siap",
-   "at": "2027-01-02 12:04"
+   "last": "6 slide gaya navy siap",
+   "at": "2027-01-02 15:34"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #01021204 dikirim ke Bos",
-   "at": "2027-01-02 12:06"
+   "last": "Paket TikTok #01021534 dikirim ke Bos",
+   "at": "2027-01-02 15:36"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
    "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2027-01-02 12:04"
+   "at": "2027-01-02 15:33"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -25707,6 +25790,86 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-02 15:36",
+   "agent": "humas",
+   "msg": "Paket TikTok #01021534 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-02 15:35",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01021534..."
+  },
+  {
+   "at": "2027-01-02 15:35",
+   "agent": "humas",
+   "msg": "#01021534 → ig, fb"
+  },
+  {
+   "at": "2027-01-02 15:34",
+   "agent": "humas",
+   "msg": "Menerbitkan #01021534 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-02 15:34",
+   "agent": "kepala",
+   "msg": "Draft #01021534 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-02 15:34",
+   "agent": "desain",
+   "msg": "6 slide gaya navy siap"
+  },
+  {
+   "at": "2027-01-02 15:34",
+   "agent": "desain",
+   "msg": "Mendesain gaya navy/potret/kartu/angka..."
+  },
+  {
+   "at": "2027-01-02 15:34",
+   "agent": "qc",
+   "msg": "QC selesai — risiko rendah, 2 catatan"
+  },
+  {
+   "at": "2027-01-02 15:33",
+   "agent": "qc",
+   "msg": "Mengecek fakta, regulasi & bahasa..."
+  },
+  {
+   "at": "2027-01-02 15:33",
+   "agent": "naskah",
+   "msg": "Draft selesai: \"Bikin Surat Dinas & Laporan 10 Menit Saja\""
+  },
+  {
+   "at": "2027-01-02 15:33",
+   "agent": "naskah",
+   "msg": "Menulis carousel: prompt ChatGPT/Claude/Gemini untuk surat dinas, no"
+  },
+  {
+   "at": "2027-01-02 15:33",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2027-01-02 15:33",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2027-01-02 15:33",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
+  },
+  {
+   "at": "2027-01-02 15:33",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi konten"
+  },
+  {
+   "at": "2027-01-02 15:33",
+   "agent": "kepala",
+   "msg": "Jadwal 15:30 WIT: carousel ai"
+  },
   {
    "at": "2027-01-02 12:06",
    "agent": "humas",
@@ -25926,107 +26089,16 @@
    "at": "2027-01-02 08:03",
    "agent": "riset",
    "msg": "Mencari berita terkini dari media tepercaya..."
-  },
-  {
-   "at": "2027-01-02 08:03",
-   "agent": "kepala",
-   "msg": "Meminta tim memantau berita terkini"
-  },
-  {
-   "at": "2027-01-02 08:03",
-   "agent": "kepala",
-   "msg": "Jadwal 08:00 WIT: berita ai"
-  },
-  {
-   "at": "2027-01-02 06:38",
-   "agent": "humas",
-   "msg": "Paket TikTok #01020635 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-02 06:36",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #01020635..."
-  },
-  {
-   "at": "2027-01-02 06:36",
-   "agent": "humas",
-   "msg": "#01020635 → ig, fb"
-  },
-  {
-   "at": "2027-01-02 06:35",
-   "agent": "humas",
-   "msg": "Menerbitkan #01020635 ke IG & FB..."
-  },
-  {
-   "at": "2027-01-02 06:35",
-   "agent": "kepala",
-   "msg": "Draft #01020635 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-02 06:35",
-   "agent": "desain",
-   "msg": "7 slide gaya merah siap"
-  },
-  {
-   "at": "2027-01-02 06:35",
-   "agent": "desain",
-   "msg": "Mendesain gaya merah/potret/grid/chat..."
-  },
-  {
-   "at": "2027-01-02 06:35",
-   "agent": "qc",
-   "msg": "QC selesai — risiko rendah, 2 catatan"
-  },
-  {
-   "at": "2027-01-02 06:35",
-   "agent": "qc",
-   "msg": "Mengecek fakta, regulasi & bahasa..."
-  },
-  {
-   "at": "2027-01-02 06:35",
-   "agent": "naskah",
-   "msg": "Draft selesai: \"4 Prompt AI Andalan Operator Digitalisasi Desa\""
-  },
-  {
-   "at": "2027-01-02 06:34",
-   "agent": "naskah",
-   "msg": "Menulis carousel: digitalisasi layanan desa, website desa, Prodeskel"
-  },
-  {
-   "at": "2027-01-02 06:34",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2027-01-02 06:34",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2027-01-02 06:34",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Generator Naskah Dinas"
   }
  ],
  "stats": {
-  "published": 293,
-  "drafts": 359
+  "published": 294,
+  "drafts": 360
  },
- "updated": "2027-01-02T12:06+09:00",
+ "updated": "2027-01-02T15:36+09:00",
  "cuan_rot": 231,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "menjelaskan",
-   "expr": "ceria",
-   "theme": "merah",
-   "cover": "kanan",
-   "list": "kartu",
-   "detail": "chat",
-   "pose": "menjelaskan__tangan_terbuka",
-   "flip": false,
-   "cta": "badan"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -26235,10 +26307,20 @@
    "pose": "tegas__cemberut_tangan_di_pinggang",
    "flip": true,
    "cta": "potret"
+  },
+  {
+   "mood": "semangat",
+   "expr": "gembira",
+   "theme": "navy",
+   "cover": "potret",
+   "list": "kartu",
+   "detail": "angka",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "potret"
   }
  ],
  "recent_hooks": [
-  "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
   "Bikin Laporan Dana Desa Anti Pusing Pakai AI",
   "Komdigi Perkuat Puluhan Frekuensi Demi Kelancaran Konser BTS di GBK",
   "Biar kerjaan kantor kelar sebelum jam empat!",
@@ -26277,7 +26359,8 @@
   "Prompt AI Andalan Operator Digitalisasi Desa",
   "Dosen PPPK Kemenag Lulus Administrasi CPNS 2026",
   "Bikin laporan kantor sepuluh kali lebih cepat!",
-  "Kesalahan Fatal Laporan Dana Desa & Solusinya"
+  "Kesalahan Fatal Laporan Dana Desa & Solusinya",
+  "Bikin Surat Dinas & Laporan Tanpa Ribet"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -26771,12 +26854,17 @@
     "did": "01021204",
     "status": "proses",
     "at": "2027-01-02T12:04+09:00"
+   },
+   "4": {
+    "did": "01021534",
+    "status": "proses",
+    "at": "2027-01-02T15:34+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-02",
-  "dibuat": "2027-01-02T12:06+09:00",
+  "dibuat": "2027-01-02T15:36+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -26828,9 +26916,10 @@
     "tipe": "carousel",
     "jenis": "Carousel Tutorial",
     "pilar": "AI untuk Kerja Kantor",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin Surat Dinas & Laporan Tanpa Ribet",
+    "id": "01021534",
+    "status": "terbit",
+    "terbit": "15:35"
    },
    {
     "slot": 5,
@@ -26840,7 +26929,7 @@
     "pilar": "Berita pilihan",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 6,
