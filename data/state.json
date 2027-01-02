@@ -25790,8 +25790,8 @@
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #01021704 dikirim ke Bos",
-   "at": "2027-01-02 17:04"
+   "last": "Jadwal 18:30 WIT: reels desa",
+   "at": "2027-01-02 18:34"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
@@ -25837,6 +25837,11 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-02 18:34",
+   "agent": "kepala",
+   "msg": "Jadwal 18:30 WIT: reels desa"
+  },
   {
    "at": "2027-01-02 17:05",
    "agent": "humas",
@@ -26131,18 +26136,13 @@
    "at": "2027-01-02 09:04",
    "agent": "riset",
    "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2027-01-02 09:04",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
   }
  ],
  "stats": {
   "published": 295,
   "drafts": 361
  },
- "updated": "2027-01-02T17:05+09:00",
+ "updated": "2027-01-02T18:34+09:00",
  "cuan_rot": 231,
  "last_followers": 130,
  "style_hist": [
@@ -26913,12 +26913,17 @@
     "did": "01021704",
     "status": "proses",
     "at": "2027-01-02T17:04+09:00"
+   },
+   "6": {
+    "did": "F01020634",
+    "status": "proses",
+    "at": "2027-01-02T18:34+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-02",
-  "dibuat": "2027-01-02T17:05+09:00",
+  "dibuat": "2027-01-02T18:34+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -26992,9 +26997,9 @@
     "tipe": "reels",
     "jenis": "Video Flow",
     "pilar": "Pemerintahan Desa",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Update Prodeskel Desa Anti Ribet",
+    "id": "F01020634",
+    "status": "menunggu"
    },
    {
     "slot": 7,
@@ -27004,18 +27009,10 @@
     "pilar": "AI untuk Kerja Kantor",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    }
   ],
-  "manual": [
-   {
-    "jam": "06:34",
-    "id": "F01020634",
-    "jenis": "Carousel",
-    "judul": "Update Prodeskel Desa Anti Ribet",
-    "status": "proses"
-   }
-  ],
+  "manual": [],
   "besok_tanggal": "2027-01-03",
   "besok": [
    {
