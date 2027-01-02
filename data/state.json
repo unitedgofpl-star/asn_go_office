@@ -25500,26 +25500,85 @@
    "errors": [
     "IG: Meta API: Media ID is not available"
    ]
+  },
+  "01020904": {
+   "id": "01020904",
+   "type": "reels",
+   "status": "published",
+   "created": "2027-01-02T09:04+09:00",
+   "pillar": "Digitalisasi ASN",
+   "topic": "Google Workspace / Excel untuk laporan kantor",
+   "format": "reels",
+   "product": "cpns",
+   "content": {
+    "hook": "Bikin laporan kantor sepuluh kali lebih cepat!",
+    "caption": "Halo Rekan ASN & Sobat Desa! Sering pusing pas rekap data laporan kantor yang numpuk? Tenang, Cicilia punya trik kilat pakai Excel dan Google Sheets biar kerjaan cepat beres tanpa lembur. Yuk tonton videonya sampai habis, praktikkan sekarang, dan rasakan bedanya! Jangan lupa simpan video ini dan bagikan ke rekan kerja sebelah ya. Coba ngaku, siapa di sini yang sering lembur gara-gara rumus Excel error?\n\n🎯 Mau lolos SKD CPNS 2026/2027? Simulasi CAT CPNS 2026/2027 — Rp49.000 (sekali bayar, 1 perangkat). Beli lewat link di bio 👉 https://lynk.id/asngodigital\nℹ️ Info: https://simulasi-cpns-2026-2027.netlify.app\n🆓 Coba gratis: https://simulasi-cpns-2026-2027.netlify.app/demo/",
+    "hashtags": [
+     "#asn_go_digitals",
+     "#digitalisasiasn",
+     "#tipsasn",
+     "#perangkatdesa",
+     "#belajarexcel",
+     "#asnkece"
+    ],
+    "beats": [
+     {
+      "text": "Halo Rekan ASN & Sobat Desa!",
+      "icon": "👋"
+     },
+     {
+      "text": "Tinggalkan cara lama rekap data manual di Excel.",
+      "icon": "💻"
+     },
+     {
+      "text": "Gunakan rumus XLOOKUP untuk gabungkan data instan.",
+      "icon": "⚡"
+     },
+     {
+      "text": "Manfaatkan Google Sheets agar bisa kerja bareng tim.",
+      "icon": "👥"
+     },
+     {
+      "text": "Laporan beres, sore bisa tepat waktu pulang!",
+      "icon": "🏃"
+     }
+    ],
+    "_qc": {
+     "issues": [],
+     "risk": "rendah"
+    }
+   },
+   "images": [
+    "public/01020904/cover.jpg"
+   ],
+   "video": "public/01020904/reels.mp4",
+   "scheduled_at": "2027-01-02T09:04+09:00",
+   "published": {
+    "ig": "https://www.instagram.com/reel/DhrDFxISPyZ/",
+    "fb": "https://facebook.com/4736745503313420"
+   },
+   "published_at": "2027-01-02T09:05+09:00",
+   "errors": []
   }
  },
  "agents": {
   "kepala": {
    "name": "Bapa Yohanis Rumbewas (Kepala Kantor / Manajer Konten)",
    "status": "idle",
-   "last": "Berita #01020806 dikirim ke Bos",
-   "at": "2027-01-02 08:06"
+   "last": "Reels #01020904 dikirim ke Bos",
+   "at": "2027-01-02 09:04"
   },
   "riset": {
    "name": "Kaka Maria Kafiar (Analis Riset & Tren)",
    "status": "idle",
-   "last": "Berita: \"Seluruh Dosen PPPK Kemenag Lulus Administrasi CPNS 2026, SKD\" (1 sumber, 1 foto)",
-   "at": "2027-01-02 08:04"
+   "last": "Menemukan 10 berita tren minggu ini",
+   "at": "2027-01-02 09:04"
   },
   "naskah": {
    "name": "Kaka Selfina Rumansara (Penulis Konten Senior)",
    "status": "idle",
-   "last": "Rangkuman: \"Dosen PPPK Kemenag Lulus Administrasi CPNS 2026\"",
-   "at": "2027-01-02 08:06"
+   "last": "Naskah Reels: \"Bikin laporan kantor sepuluh kali lebih cepat!\"",
+   "at": "2027-01-02 09:04"
   },
   "qc": {
    "name": "Kaka Agustinus Karubaba (Verifikator Fakta & Regulasi)",
@@ -25530,20 +25589,20 @@
   "desain": {
    "name": "Kaka Elisa Wanggai (Desainer Grafis & Video)",
    "status": "idle",
-   "last": "Berita 2 slide siap",
-   "at": "2027-01-02 08:06"
+   "last": "Reels 39 detik siap (gaya navy)",
+   "at": "2027-01-02 09:04"
   },
   "humas": {
    "name": "Kaka Natalia Ayomi (Humas & Publikasi Medsos)",
    "status": "idle",
-   "last": "Paket TikTok #01020806 dikirim ke Bos",
-   "at": "2027-01-02 08:07"
+   "last": "Paket TikTok #01020904 dikirim ke Bos",
+   "at": "2027-01-02 09:06"
   },
   "cuan": {
    "name": "Kaka Yance Mansoben (Kepala Pemasaran & Penjualan)",
    "status": "idle",
-   "last": "Menyiapkan CTA produk: Generator Naskah Dinas",
-   "at": "2027-01-02 06:34"
+   "last": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027",
+   "at": "2027-01-02 09:04"
   },
   "analis": {
    "name": "Kaka Ruth Imbiri (Analis Data & Performa)",
@@ -25553,6 +25612,81 @@
   }
  },
  "log": [
+  {
+   "at": "2027-01-02 09:06",
+   "agent": "humas",
+   "msg": "Paket TikTok #01020904 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-02 09:06",
+   "agent": "humas",
+   "msg": "Menyiapkan paket TikTok #01020904..."
+  },
+  {
+   "at": "2027-01-02 09:06",
+   "agent": "humas",
+   "msg": "#01020904 → ig, fb"
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "humas",
+   "msg": "Menerbitkan #01020904 ke IG & FB..."
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "kepala",
+   "msg": "Reels #01020904 dikirim ke Bos"
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "desain",
+   "msg": "Reels 39 detik siap (gaya navy)"
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "desain",
+   "msg": "Merekam suara Cicilia & meracik musik latar..."
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "desain",
+   "msg": "Membuat Reels gaya navy..."
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "naskah",
+   "msg": "Naskah Reels: \"Bikin laporan kantor sepuluh kali lebih cepat!\""
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "naskah",
+   "msg": "Menulis naskah Reels: Google Workspace / Excel untuk laporan kantor"
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "riset",
+   "msg": "Menemukan 10 berita tren minggu ini"
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "riset",
+   "msg": "Memantau berita ASN, desa & AI..."
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "cuan",
+   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "kepala",
+   "msg": "Membagi tugas produksi Reels"
+  },
+  {
+   "at": "2027-01-02 09:04",
+   "agent": "kepala",
+   "msg": "Jadwal 09:00 WIT: reels asn"
+  },
   {
    "at": "2027-01-02 08:07",
    "agent": "humas",
@@ -25777,102 +25911,16 @@
    "at": "2027-01-01 20:03",
    "agent": "naskah",
    "msg": "Menulis carousel: persiapan seleksi CPNS/PPPK 2026/2027 — tips SKD ("
-  },
-  {
-   "at": "2027-01-01 20:03",
-   "agent": "riset",
-   "msg": "Menemukan 10 berita tren minggu ini"
-  },
-  {
-   "at": "2027-01-01 20:03",
-   "agent": "riset",
-   "msg": "Memantau berita ASN, desa & AI..."
-  },
-  {
-   "at": "2027-01-01 20:03",
-   "agent": "cuan",
-   "msg": "Menyiapkan CTA produk: Simulasi CAT CPNS 2026/2027"
-  },
-  {
-   "at": "2027-01-01 20:03",
-   "agent": "kepala",
-   "msg": "Membagi tugas produksi konten"
-  },
-  {
-   "at": "2027-01-01 20:03",
-   "agent": "kepala",
-   "msg": "Jadwal 20:00 WIT: carousel asn"
-  },
-  {
-   "at": "2027-01-01 18:34",
-   "agent": "kepala",
-   "msg": "Jadwal 18:30 WIT: reels ai"
-  },
-  {
-   "at": "2027-01-01 17:09",
-   "agent": "humas",
-   "msg": "Paket TikTok #01011707 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-01 17:08",
-   "agent": "humas",
-   "msg": "Menyiapkan paket TikTok #01011707..."
-  },
-  {
-   "at": "2027-01-01 17:08",
-   "agent": "humas",
-   "msg": "#01011707 → ig, fb"
-  },
-  {
-   "at": "2027-01-01 17:07",
-   "agent": "humas",
-   "msg": "Menerbitkan #01011707 ke IG & FB..."
-  },
-  {
-   "at": "2027-01-01 17:07",
-   "agent": "kepala",
-   "msg": "Berita #01011707 dikirim ke Bos"
-  },
-  {
-   "at": "2027-01-01 17:07",
-   "agent": "desain",
-   "msg": "Berita 2 slide siap"
-  },
-  {
-   "at": "2027-01-01 17:07",
-   "agent": "desain",
-   "msg": "Mendesain berita (1 foto)..."
-  },
-  {
-   "at": "2027-01-01 17:07",
-   "agent": "qc",
-   "msg": "Cek berita selesai — risiko sedang"
-  },
-  {
-   "at": "2027-01-01 17:05",
-   "agent": "qc",
-   "msg": "Mencocokkan rangkuman berita dengan sumber..."
   }
  ],
  "stats": {
-  "published": 291,
-  "drafts": 357
+  "published": 292,
+  "drafts": 358
  },
- "updated": "2027-01-02T08:07+09:00",
- "cuan_rot": 229,
+ "updated": "2027-01-02T09:06+09:00",
+ "cuan_rot": 230,
  "last_followers": 130,
  "style_hist": [
-  {
-   "mood": "semangat",
-   "expr": "gembira",
-   "theme": "merah",
-   "cover": "kanan",
-   "list": "grid",
-   "detail": "chat",
-   "pose": "semangat__tangan_mengepal",
-   "flip": true,
-   "cta": "badan"
-  },
   {
    "mood": "tegas",
    "expr": "cemberut",
@@ -26081,10 +26129,20 @@
    "pose": "menjelaskan__tangan_terbuka",
    "flip": true,
    "cta": "badan"
+  },
+  {
+   "mood": "semangat",
+   "expr": "semangat",
+   "theme": "navy",
+   "cover": "kiri",
+   "list": "kartu",
+   "detail": "kartu",
+   "pose": "semangat__tangan_mengepal",
+   "flip": false,
+   "cta": "badan"
   }
  ],
  "recent_hooks": [
-  "Kesalahan Fatal Tanda Tangan Elektronik di Kantor",
   "Kesalahan Fatal Saat Menyusun Perencanaan Desa",
   "Kerja ASN Lebih Cepat Pakai Tools Gratis Ini",
   "Bikin Laporan Dana Desa Anti Pusing Pakai AI",
@@ -26123,7 +26181,8 @@
   "Aturan Baru BLT Dana Desa 2027 dan Kriteria Penerimanya",
   "Langkah Taktis Kelola Waktu CAT SKD",
   "Prompt AI Andalan Operator Digitalisasi Desa",
-  "Dosen PPPK Kemenag Lulus Administrasi CPNS 2026"
+  "Dosen PPPK Kemenag Lulus Administrasi CPNS 2026",
+  "Bikin laporan kantor sepuluh kali lebih cepat!"
  ],
  "news_used": [
   "kecamatan busungbiu hadiri rapat koordinasi penyelenggaraan ",
@@ -26607,12 +26666,17 @@
     "did": "01020806",
     "status": "proses",
     "at": "2027-01-02T08:06+09:00"
+   },
+   "2": {
+    "did": "01020904",
+    "status": "proses",
+    "at": "2027-01-02T09:04+09:00"
    }
   }
  },
  "jadwal": {
   "tanggal": "2027-01-02",
-  "dibuat": "2027-01-02T08:07+09:00",
+  "dibuat": "2027-01-02T09:06+09:00",
   "hari_ini": [
    {
     "slot": 0,
@@ -26642,9 +26706,10 @@
     "tipe": "reels",
     "jenis": "Video Edukasi",
     "pilar": "Digitalisasi ASN",
-    "judul": "",
-    "id": "",
-    "status": "berikutnya"
+    "judul": "Bikin laporan kantor sepuluh kali lebih cepat!",
+    "id": "01020904",
+    "status": "terbit",
+    "terbit": "09:05"
    },
    {
     "slot": 3,
@@ -26654,7 +26719,7 @@
     "pilar": "Pemerintahan Desa",
     "judul": "",
     "id": "",
-    "status": "akan"
+    "status": "berikutnya"
    },
    {
     "slot": 4,
